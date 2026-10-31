@@ -1,0 +1,122 @@
+{
+	"$schema": "https://schemas.wp.org/trunk/block.json",
+	"apiVersion": 3,
+	"name": "bright-addons/recent-posts",
+	"version": "1.1.0",
+	"title": "Recent Posts",
+	"category": "bright-addons",
+	"icon": "list-view",
+	"description": "A compact list of recent posts with small images, numbers or titles only.",
+	"keywords": [
+		"recent posts",
+		"latest",
+		"sidebar",
+		"list",
+		"popular"
+	],
+	"textdomain": "bright-addons-blocks-library",
+	"attributes": {
+		"postType": {
+			"type": "string",
+			"default": "post"
+		},
+		"categories": {
+			"type": "array",
+			"default": []
+		},
+		"count": {
+			"type": "number",
+			"default": 5
+		},
+		"orderBy": {
+			"type": "string",
+			"default": "date"
+		},
+		"offset": {
+			"type": "number",
+			"default": 0
+		},
+		"excludeCurrent": {
+			"type": "boolean",
+			"default": true
+		},
+		"emptyText": {
+			"type": "string",
+			"default": "No posts yet."
+		},
+		"variant": {
+			"type": "string",
+			"default": "thumb-left"
+		},
+		"columns": {
+			"type": "number",
+			"default": 1
+		},
+		"thumbShape": {
+			"type": "string",
+			"default": "rounded"
+		},
+		"thumbSize": {
+			"type": "number",
+			"default": 72
+		},
+		"titleTag": {
+			"type": "string",
+			"default": "h4"
+		},
+		"titleLines": {
+			"type": "number",
+			"default": 2
+		},
+		"meta": {
+			"type": "array",
+			"default": [
+				"date",
+				"category"
+			]
+		},
+		"dateFormat": {
+			"type": "string",
+			"default": "site"
+		},
+		"dividers": {
+			"type": "boolean",
+			"default": true
+		},
+		"titleColor": {
+			"type": "string",
+			"default": ""
+		},
+		"metaColor": {
+			"type": "string",
+			"default": ""
+		},
+		"accent": {
+			"type": "string",
+			"default": ""
+		},
+		"lineColor": {
+			"type": "string",
+			"default": ""
+		}
+	},
+	"supports": {
+		"html": false,
+		"anchor": true,
+		"align": [
+			"wide",
+			"full"
+		],
+		"className": true
+	},
+	"example": {
+		"attributes": {}
+	},
+	"editorScript": "babl-editor",
+	"editorStyle": "babl-editor",
+	"style": [
+		"babl-common",
+		"file:./style.css"
+	],
+	"render": "file:./render.php"
+}

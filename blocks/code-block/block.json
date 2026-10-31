@@ -1,0 +1,116 @@
+{
+	"$schema": "https://schemas.wp.org/trunk/block.json",
+	"apiVersion": 3,
+	"name": "bright-addons/code-block",
+	"version": "1.1.0",
+	"title": "Code Block",
+	"category": "bright-addons",
+	"icon": "editor-code",
+	"description": "Code with syntax colors, line numbers, highlighted lines, a file name and a copy button.",
+	"keywords": [
+		"code",
+		"syntax",
+		"highlight",
+		"snippet",
+		"prism",
+		"pre"
+	],
+	"textdomain": "bright-addons-blocks-library",
+	"attributes": {
+		"language": {
+			"type": "string",
+			"default": "php"
+		},
+		"code": {
+			"type": "string",
+			"default": "<?php\n// Say hello to the visitor.\nfunction bright_hello( $name ) {\n\treturn 'Hello, ' . esc_html( $name ) . '!';\n}\n\necho bright_hello( 'world' );"
+		},
+		"fileName": {
+			"type": "string",
+			"default": "functions.php"
+		},
+		"showLanguage": {
+			"type": "boolean",
+			"default": true
+		},
+		"languageLabel": {
+			"type": "string",
+			"default": ""
+		},
+		"lineNumbers": {
+			"type": "boolean",
+			"default": true
+		},
+		"startLine": {
+			"type": "number",
+			"default": 1
+		},
+		"highlightLines": {
+			"type": "string",
+			"default": "3-5"
+		},
+		"wrap": {
+			"type": "boolean",
+			"default": false
+		},
+		"copy": {
+			"type": "boolean",
+			"default": true
+		},
+		"copyText": {
+			"type": "string",
+			"default": "Copy"
+		},
+		"copiedText": {
+			"type": "string",
+			"default": "Copied"
+		},
+		"theme": {
+			"type": "string",
+			"default": "dark"
+		},
+		"maxHeight": {
+			"type": "number",
+			"default": 0
+		},
+		"codeSize": {
+			"type": "number",
+			"default": 14
+		},
+		"boxBg": {
+			"type": "string",
+			"default": ""
+		},
+		"codeColor": {
+			"type": "string",
+			"default": ""
+		},
+		"accent": {
+			"type": "string",
+			"default": ""
+		}
+	},
+	"supports": {
+		"html": false,
+		"anchor": true,
+		"align": [
+			"wide",
+			"full"
+		],
+		"className": true
+	},
+	"example": {
+		"attributes": {}
+	},
+	"editorScript": "babl-editor",
+	"editorStyle": "babl-editor",
+	"style": [
+		"babl-common",
+		"file:./style.css"
+	],
+	"render": "file:./render.php",
+	"viewScript": [
+		"file:./prism.js",
+		"file:./view.js"
+	]
+}

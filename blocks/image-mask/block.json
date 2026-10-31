@@ -1,0 +1,116 @@
+{
+	"$schema": "https://schemas.wp.org/trunk/block.json",
+	"apiVersion": 3,
+	"name": "bright-addons/image-mask",
+	"version": "1.1.0",
+	"title": "Image Mask",
+	"category": "bright-addons",
+	"icon": "format-image",
+	"description": "An image cut into a shape (blob, circle, arch, star…) with a colored shape behind it and gentle motion.",
+	"keywords": [
+		"image",
+		"mask",
+		"shape",
+		"blob",
+		"clip",
+		"photo"
+	],
+	"textdomain": "bright-addons-blocks-library",
+	"attributes": {
+		"image": {
+			"type": "object",
+			"default": {}
+		},
+		"shape": {
+			"type": "string",
+			"default": "blob-1"
+		},
+		"maskFit": {
+			"type": "string",
+			"default": "stretch"
+		},
+		"ratio": {
+			"type": "string",
+			"default": "1/1"
+		},
+		"imagePosition": {
+			"type": "string",
+			"default": "center center"
+		},
+		"width": {
+			"type": "number",
+			"default": 420
+		},
+		"contentAlign": {
+			"type": "string",
+			"default": "center"
+		},
+		"linkUrl": {
+			"type": "string",
+			"default": ""
+		},
+		"newTab": {
+			"type": "boolean",
+			"default": false
+		},
+		"backdrop": {
+			"type": "boolean",
+			"default": true
+		},
+		"backdropX": {
+			"type": "number",
+			"default": 6
+		},
+		"backdropY": {
+			"type": "number",
+			"default": 5
+		},
+		"backdropRotate": {
+			"type": "number",
+			"default": 0
+		},
+		"motion": {
+			"type": "string",
+			"default": "none"
+		},
+		"motionSpeed": {
+			"type": "number",
+			"default": 6
+		},
+		"hover": {
+			"type": "string",
+			"default": "zoom"
+		},
+		"shadow": {
+			"type": "number",
+			"default": 0
+		},
+		"backdropColor": {
+			"type": "string",
+			"default": ""
+		},
+		"shadowColor": {
+			"type": "string",
+			"default": ""
+		}
+	},
+	"supports": {
+		"html": false,
+		"anchor": true,
+		"align": [
+			"wide",
+			"full"
+		],
+		"className": true
+	},
+	"example": {
+		"attributes": {}
+	},
+	"editorScript": "babl-editor",
+	"editorStyle": "babl-editor",
+	"style": [
+		"babl-common",
+		"file:./style.css"
+	],
+	"render": "file:./render.php"
+}

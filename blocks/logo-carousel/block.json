@@ -1,0 +1,102 @@
+{
+	"$schema": "https://schemas.wp.org/trunk/block.json",
+	"apiVersion": 3,
+	"name": "bright-addons/logo-carousel",
+	"version": "1.1.0",
+	"title": "Logo Carousel",
+	"category": "bright-addons",
+	"icon": "images-alt2",
+	"description": "Client and partner logos in a smooth, endless sliding row.",
+	"keywords": [
+		"logos",
+		"clients",
+		"partners",
+		"brands",
+		"marquee"
+	],
+	"textdomain": "bright-addons-blocks-library",
+	"attributes": {
+		"logos": {
+			"type": "array",
+			"default": [
+				{
+					"image": {},
+					"name": "Northside",
+					"url": ""
+				},
+				{
+					"image": {},
+					"name": "Lumen",
+					"url": ""
+				},
+				{
+					"image": {},
+					"name": "Orbit",
+					"url": ""
+				},
+				{
+					"image": {},
+					"name": "Kite & Co",
+					"url": ""
+				},
+				{
+					"image": {},
+					"name": "Peak",
+					"url": ""
+				},
+				{
+					"image": {},
+					"name": "Bloom",
+					"url": ""
+				}
+			]
+		},
+		"speed": {
+			"type": "number",
+			"default": 30
+		},
+		"logoHeight": {
+			"type": "number",
+			"default": 40
+		},
+		"gap": {
+			"type": "number",
+			"default": 64
+		},
+		"grayscale": {
+			"type": "boolean",
+			"default": true
+		},
+		"pauseOnHover": {
+			"type": "boolean",
+			"default": true
+		},
+		"fadeEdges": {
+			"type": "boolean",
+			"default": true
+		},
+		"reverse": {
+			"type": "boolean",
+			"default": false
+		}
+	},
+	"supports": {
+		"html": false,
+		"anchor": true,
+		"align": [
+			"wide",
+			"full"
+		],
+		"className": true
+	},
+	"example": {
+		"attributes": {}
+	},
+	"editorScript": "babl-editor",
+	"editorStyle": "babl-editor",
+	"style": [
+		"babl-common",
+		"file:./style.css"
+	],
+	"render": "file:./render.php"
+}

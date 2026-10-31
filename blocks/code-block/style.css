@@ -1,0 +1,309 @@
+.babl-code {
+	--babl-code-bg: #16141f;
+	--babl-code-text: #e7e5f2;
+	--babl-code-bar: color-mix(in srgb, var(--babl-code-bg) 88%, #fff);
+	--babl-code-bar-text: color-mix(in srgb, var(--babl-code-text) 72%, var(--babl-code-bg));
+	--babl-code-keyword: #c792ea;
+	--babl-code-string: #a5e1a0;
+	--babl-code-function: #82aaff;
+	--babl-code-number: #f7a76c;
+	--babl-code-comment: #8b87a3;
+	--babl-code-tag: #ff7aa2;
+	--babl-code-gutter: color-mix(in srgb, var(--babl-code-text) 42%, var(--babl-code-bg));
+	--babl-code-mark: color-mix(in srgb, var(--babl-code-function) 16%, transparent);
+	--babl-code-size: 14px;
+	--babl-code-start: 0;
+	position: relative;
+	overflow: hidden;
+	border-radius: var(--babl-radius);
+	background-color: var(--babl-code-bg);
+	color: var(--babl-code-text);
+	box-shadow: var(--babl-shadow);
+	text-align: left;
+	direction: ltr;
+}
+
+.babl-code--light {
+	--babl-code-bg: #fbfbfe;
+	--babl-code-text: #24223a;
+	--babl-code-bar: color-mix(in srgb, var(--babl-code-bg) 94%, #6f4efb);
+	--babl-code-keyword: #8a2fc9;
+	--babl-code-string: #23863a;
+	--babl-code-function: #2c5fd1;
+	--babl-code-number: #b5560c;
+	--babl-code-comment: #6e6a85;
+	--babl-code-tag: #c2185b;
+	--babl-code-mark: color-mix(in srgb, var(--babl-code-function) 11%, transparent);
+	border: 1px solid var(--babl-line);
+}
+
+.babl-code__bar {
+	display: flex;
+	align-items: center;
+	gap: 12px;
+	min-height: 46px;
+	padding: 6px 8px 6px 16px;
+	background-color: var(--babl-code-bar);
+	color: var(--babl-code-bar-text);
+	font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+	font-size: 13px;
+	line-height: 1.2;
+}
+
+.babl-code__dots {
+	display: inline-flex;
+	flex: none;
+	gap: 6px;
+}
+
+.babl-code__dots i {
+	display: block;
+	width: 10px;
+	height: 10px;
+	border-radius: 50%;
+	background-color: #ff5f57;
+}
+
+.babl-code__dots i:nth-child(2) {
+	background-color: #febc2e;
+}
+
+.babl-code__dots i:nth-child(3) {
+	background-color: #28c840;
+}
+
+.babl-code__file {
+	min-width: 0;
+	overflow: hidden;
+	font-weight: 600;
+	text-overflow: ellipsis;
+	white-space: nowrap;
+}
+
+.babl-code__lang {
+	flex: none;
+	padding: 3px 8px;
+	border: 1px solid color-mix(in srgb, currentColor 40%, transparent);
+	border-radius: 999px;
+	font-size: 11px;
+	font-weight: 700;
+	letter-spacing: 0.03em;
+}
+
+.babl-code .babl-code__copy {
+	display: inline-flex;
+	flex: none;
+	align-items: center;
+	gap: 6px;
+	min-height: 32px;
+	margin: 0 0 0 auto;
+	padding: 6px 12px;
+	border: 1px solid color-mix(in srgb, currentColor 22%, transparent);
+	border-radius: 8px;
+	background-color: transparent;
+	color: inherit;
+	font: inherit;
+	font-weight: 600;
+	line-height: 1;
+	cursor: pointer;
+	transition: background-color 0.2s ease, color 0.2s ease;
+}
+
+.babl-code .babl-code__copy .babl-svg {
+	font-size: 15px;
+}
+
+.babl-code .babl-code__copy:hover,
+.babl-code .babl-code__copy:focus-visible {
+	background-color: color-mix(in srgb, currentColor 14%, transparent);
+	color: var(--babl-code-text);
+}
+
+.babl-code .babl-code__copy:focus-visible {
+	outline: 2px solid var(--babl-code-function);
+	outline-offset: 1px;
+}
+
+/* Copying needs the script; hide the button when it is not running (editor preview, no JS). */
+.babl-code:not(.is-ready) .babl-code__copy {
+	visibility: hidden;
+}
+
+.babl-code .babl-code__copy.is-done {
+	color: var(--babl-code-string);
+}
+
+.babl-code .babl-code__pre {
+	max-height: var(--babl-code-max, none);
+	margin: 0;
+	padding: 16px 14px;
+	overflow: auto;
+	border: 0;
+	border-radius: 0;
+	background: transparent;
+	color: inherit;
+	font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, "Liberation Mono", monospace;
+	font-size: var(--babl-code-size);
+	line-height: 1.65;
+	white-space: pre;
+	tab-size: 4;
+	word-wrap: normal;
+	overflow-wrap: normal;
+}
+
+.babl-code .babl-code__pre:focus-visible {
+	outline: 2px solid var(--babl-code-function);
+	outline-offset: -2px;
+}
+
+.babl-code .babl-code__code {
+	display: block;
+	min-width: max-content;
+	padding: 0;
+	border: 0;
+	background: none;
+	color: inherit;
+	font: inherit;
+	white-space: inherit;
+}
+
+.babl-code.is-wrap .babl-code__pre {
+	white-space: pre-wrap;
+	overflow-wrap: anywhere;
+}
+
+.babl-code.is-wrap .babl-code__code {
+	min-width: 0;
+}
+
+.babl-code__line {
+	display: block;
+	min-height: 1.65em;
+	padding: 0 8px;
+	border-radius: 4px;
+}
+
+.babl-code.is-numbered .babl-code__code {
+	counter-reset: babl-code-line var(--babl-code-start);
+}
+
+.babl-code.is-numbered .babl-code__line {
+	position: relative;
+	padding-left: calc(8px + 3.4em);
+	counter-increment: babl-code-line;
+}
+
+.babl-code.is-numbered .babl-code__line::before {
+	content: counter(babl-code-line);
+	position: absolute;
+	left: 0;
+	width: 2.6em;
+	color: var(--babl-code-gutter);
+	text-align: right;
+	user-select: none;
+}
+
+.babl-code__line.is-mark {
+	background-color: var(--babl-code-mark);
+	box-shadow: inset 3px 0 0 var(--babl-code-function);
+}
+
+.babl-code__line.is-mark::before {
+	color: var(--babl-code-text);
+}
+
+.babl-code__empty {
+	margin: 0;
+	padding: 14px 16px;
+	border: 1px dashed var(--babl-line, #e7e5f5);
+	border-radius: 10px;
+	color: #4a4a68;
+}
+
+/* Token colors (Prism class names). */
+.babl-code .token.comment,
+.babl-code .token.prolog,
+.babl-code .token.doctype,
+.babl-code .token.cdata {
+	color: var(--babl-code-comment);
+	font-style: italic;
+}
+
+.babl-code .token.keyword,
+.babl-code .token.important,
+.babl-code .token.atrule,
+.babl-code .token.rule,
+.babl-code .token.selector,
+.babl-code .token.builtin,
+.babl-code .token.delimiter {
+	color: var(--babl-code-keyword);
+}
+
+.babl-code .token.string,
+.babl-code .token.char,
+.babl-code .token.attr-value,
+.babl-code .token.regex,
+.babl-code .token.inserted,
+.babl-code .token.url {
+	color: var(--babl-code-string);
+}
+
+.babl-code .token.function,
+.babl-code .token.class-name,
+.babl-code .token.function-name {
+	color: var(--babl-code-function);
+}
+
+.babl-code .token.number,
+.babl-code .token.boolean,
+.babl-code .token.constant,
+.babl-code .token.symbol,
+.babl-code .token.variable,
+.babl-code .token.unit {
+	color: var(--babl-code-number);
+}
+
+.babl-code .token.tag,
+.babl-code .token.property,
+.babl-code .token.attr-name,
+.babl-code .token.deleted,
+.babl-code .token.key {
+	color: var(--babl-code-tag);
+}
+
+.babl-code .token.punctuation,
+.babl-code .token.operator {
+	color: inherit;
+	opacity: 0.8;
+}
+
+.babl-code .token.bold {
+	font-weight: 700;
+}
+
+.babl-code .token.italic {
+	font-style: italic;
+}
+
+@media (max-width: 480px) {
+	.babl-code .babl-code__copy-text {
+		position: absolute;
+		width: 1px;
+		height: 1px;
+		overflow: hidden;
+		clip: rect(0, 0, 0, 0);
+		white-space: nowrap;
+	}
+}
+
+@media print {
+	.babl-code .babl-code__pre {
+		max-height: none;
+		overflow: visible;
+		white-space: pre-wrap;
+	}
+
+	.babl-code .babl-code__copy {
+		display: none;
+	}
+}

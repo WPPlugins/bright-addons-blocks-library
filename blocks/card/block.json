@@ -1,0 +1,90 @@
+{
+	"$schema": "https://schemas.wp.org/trunk/block.json",
+	"apiVersion": 3,
+	"name": "bright-addons/card",
+	"version": "1.1.0",
+	"title": "Card",
+	"category": "bright-addons",
+	"icon": "id",
+	"description": "An image card with a badge, title, text and a button.",
+	"keywords": [
+		"card",
+		"post",
+		"image box",
+		"badge"
+	],
+	"textdomain": "bright-addons-blocks-library",
+	"attributes": {
+		"image": {
+			"type": "object",
+			"default": {}
+		},
+		"badge": {
+			"type": "string",
+			"default": "New"
+		},
+		"title": {
+			"type": "string",
+			"default": "Card title"
+		},
+		"text": {
+			"type": "string",
+			"default": "A short description that tells visitors what this is about."
+		},
+		"buttonText": {
+			"type": "string",
+			"default": "Read more"
+		},
+		"buttonUrl": {
+			"type": "string",
+			"default": ""
+		},
+		"newTab": {
+			"type": "boolean",
+			"default": false
+		},
+		"layout": {
+			"type": "string",
+			"default": "vertical"
+		},
+		"ratio": {
+			"type": "string",
+			"default": "16/10"
+		},
+		"titleTag": {
+			"type": "string",
+			"default": "h3"
+		},
+		"boxBg": {
+			"type": "string",
+			"default": ""
+		},
+		"badgeBg": {
+			"type": "string",
+			"default": ""
+		},
+		"titleColor": {
+			"type": "string",
+			"default": ""
+		}
+	},
+	"supports": {
+		"html": false,
+		"anchor": true,
+		"align": [
+			"wide",
+			"full"
+		],
+		"className": true
+	},
+	"example": {
+		"attributes": {}
+	},
+	"editorScript": "babl-editor",
+	"editorStyle": "babl-editor",
+	"style": [
+		"babl-common",
+		"file:./style.css"
+	],
+	"render": "file:./render.php"
+}

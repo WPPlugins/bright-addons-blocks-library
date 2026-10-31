@@ -1,0 +1,80 @@
+{
+	"$schema": "https://schemas.wp.org/trunk/block.json",
+	"apiVersion": 3,
+	"name": "bright-addons/tabs",
+	"version": "1.1.0",
+	"title": "Advanced Tabs",
+	"category": "bright-addons",
+	"icon": "index-card",
+	"description": "Horizontal or vertical tabs that work with the keyboard.",
+	"keywords": [
+		"tabs",
+		"toggle",
+		"switcher",
+		"content"
+	],
+	"textdomain": "bright-addons-blocks-library",
+	"attributes": {
+		"tabs": {
+			"type": "array",
+			"default": [
+				{
+					"title": "Design",
+					"content": "We start with your goals and design a site your visitors enjoy using."
+				},
+				{
+					"title": "Build",
+					"content": "Clean, fast pages you can edit yourself in the block editor."
+				},
+				{
+					"title": "Launch",
+					"content": "We test on every device, then go live and keep an eye on speed."
+				}
+			]
+		},
+		"layout": {
+			"type": "string",
+			"default": "horizontal"
+		},
+		"variant": {
+			"type": "string",
+			"default": "pills"
+		},
+		"contentAlign": {
+			"type": "string",
+			"default": "left"
+		},
+		"activeBg": {
+			"type": "string",
+			"default": ""
+		},
+		"activeText": {
+			"type": "string",
+			"default": ""
+		},
+		"panelBg": {
+			"type": "string",
+			"default": ""
+		}
+	},
+	"supports": {
+		"html": false,
+		"anchor": true,
+		"align": [
+			"wide",
+			"full"
+		],
+		"className": true
+	},
+	"example": {
+		"attributes": {}
+	},
+	"editorScript": "babl-editor",
+	"editorStyle": "babl-editor",
+	"style": [
+		"babl-common",
+		"file:./style.css"
+	],
+	"render": "file:./render.php",
+	"viewScript": "file:./view.js"
+}

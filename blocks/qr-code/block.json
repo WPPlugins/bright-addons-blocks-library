@@ -1,0 +1,188 @@
+{
+	"$schema": "https://schemas.wp.org/trunk/block.json",
+	"apiVersion": 3,
+	"name": "bright-addons/qr-code",
+	"version": "1.1.0",
+	"title": "QR Code",
+	"category": "bright-addons",
+	"icon": "screenoptions",
+	"description": "A styled QR code for a link, this page, text, email, phone, text message, Wi-Fi login or contact card, with an optional download button.",
+	"keywords": [
+		"qr",
+		"qr code",
+		"scan",
+		"barcode",
+		"wifi",
+		"vcard"
+	],
+	"textdomain": "bright-addons-blocks-library",
+	"attributes": {
+		"content": {
+			"type": "string",
+			"default": "url"
+		},
+		"url": {
+			"type": "string",
+			"default": "https://brightaddons.com/"
+		},
+		"text": {
+			"type": "string",
+			"default": "Hello from Bright Addons!"
+		},
+		"email": {
+			"type": "string",
+			"default": "hello@example.com"
+		},
+		"subject": {
+			"type": "string",
+			"default": ""
+		},
+		"phone": {
+			"type": "string",
+			"default": "+15550100"
+		},
+		"message": {
+			"type": "string",
+			"default": ""
+		},
+		"ssid": {
+			"type": "string",
+			"default": "Guest WiFi"
+		},
+		"security": {
+			"type": "string",
+			"default": "WPA"
+		},
+		"password": {
+			"type": "string",
+			"default": ""
+		},
+		"vcName": {
+			"type": "string",
+			"default": "Jane Cooper"
+		},
+		"vcOrg": {
+			"type": "string",
+			"default": ""
+		},
+		"vcTitle": {
+			"type": "string",
+			"default": ""
+		},
+		"vcPhone": {
+			"type": "string",
+			"default": "+15550100"
+		},
+		"vcEmail": {
+			"type": "string",
+			"default": "jane@example.com"
+		},
+		"vcUrl": {
+			"type": "string",
+			"default": ""
+		},
+		"vcAddress": {
+			"type": "string",
+			"default": ""
+		},
+		"caption": {
+			"type": "string",
+			"default": "Scan me"
+		},
+		"label": {
+			"type": "string",
+			"default": ""
+		},
+		"download": {
+			"type": "boolean",
+			"default": false
+		},
+		"downloadText": {
+			"type": "string",
+			"default": "Download QR code"
+		},
+		"downloadFormat": {
+			"type": "string",
+			"default": "png"
+		},
+		"dots": {
+			"type": "string",
+			"default": "rounded"
+		},
+		"eyes": {
+			"type": "string",
+			"default": "rounded"
+		},
+		"logo": {
+			"type": "object",
+			"default": {}
+		},
+		"logoSize": {
+			"type": "number",
+			"default": 22
+		},
+		"level": {
+			"type": "string",
+			"default": "M"
+		},
+		"margin": {
+			"type": "number",
+			"default": 2
+		},
+		"size": {
+			"type": "number",
+			"default": 220
+		},
+		"contentAlign": {
+			"type": "string",
+			"default": "center"
+		},
+		"frame": {
+			"type": "boolean",
+			"default": true
+		},
+		"dark": {
+			"type": "string",
+			"default": ""
+		},
+		"eyeColor": {
+			"type": "string",
+			"default": ""
+		},
+		"light": {
+			"type": "string",
+			"default": ""
+		},
+		"captionColor": {
+			"type": "string",
+			"default": ""
+		},
+		"accent": {
+			"type": "string",
+			"default": ""
+		}
+	},
+	"supports": {
+		"html": false,
+		"anchor": true,
+		"align": [
+			"wide",
+			"full"
+		],
+		"className": true
+	},
+	"example": {
+		"attributes": {}
+	},
+	"editorScript": "babl-editor",
+	"editorStyle": "babl-editor",
+	"style": [
+		"babl-common",
+		"file:./style.css"
+	],
+	"render": "file:./render.php",
+	"viewScript": [
+		"file:./qrcode-generator.js",
+		"file:./view.js"
+	]
+}

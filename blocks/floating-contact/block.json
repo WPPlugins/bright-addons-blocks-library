@@ -1,0 +1,139 @@
+{
+	"$schema": "https://schemas.wp.org/trunk/block.json",
+	"apiVersion": 3,
+	"name": "bright-addons/floating-contact",
+	"version": "1.1.0",
+	"title": "Floating Contact",
+	"category": "bright-addons",
+	"icon": "format-chat",
+	"description": "WhatsApp, call, email and chat buttons that float in a corner of the screen, as one button that opens a list or as a stack.",
+	"keywords": [
+		"whatsapp",
+		"floating",
+		"chat",
+		"contact",
+		"call",
+		"sticky",
+		"messenger",
+		"telegram"
+	],
+	"textdomain": "bright-addons-blocks-library",
+	"attributes": {
+		"items": {
+			"type": "array",
+			"default": [
+				{
+					"channel": "whatsapp",
+					"value": "+15550100",
+					"link": "",
+					"message": "Hi! I have a question.",
+					"label": "Chat on WhatsApp",
+					"icon": "",
+					"color": ""
+				},
+				{
+					"channel": "phone",
+					"value": "+15550100",
+					"link": "",
+					"message": "",
+					"label": "Call us",
+					"icon": "",
+					"color": ""
+				},
+				{
+					"channel": "email",
+					"value": "hello@example.com",
+					"link": "",
+					"message": "",
+					"label": "Email us",
+					"icon": "",
+					"color": ""
+				}
+			]
+		},
+		"newTab": {
+			"type": "boolean",
+			"default": true
+		},
+		"mode": {
+			"type": "string",
+			"default": "toggle"
+		},
+		"mainIcon": {
+			"type": "string",
+			"default": "message-square"
+		},
+		"mainLabel": {
+			"type": "string",
+			"default": "Contact us"
+		},
+		"position": {
+			"type": "string",
+			"default": "right"
+		},
+		"offsetX": {
+			"type": "number",
+			"default": 24
+		},
+		"offsetY": {
+			"type": "number",
+			"default": 24
+		},
+		"labels": {
+			"type": "string",
+			"default": "hover"
+		},
+		"delay": {
+			"type": "number",
+			"default": 0
+		},
+		"pulse": {
+			"type": "boolean",
+			"default": true
+		},
+		"zIndex": {
+			"type": "number",
+			"default": 9990
+		},
+		"size": {
+			"type": "number",
+			"default": 56
+		},
+		"mainColor": {
+			"type": "string",
+			"default": ""
+		},
+		"iconColor": {
+			"type": "string",
+			"default": ""
+		},
+		"labelColor": {
+			"type": "string",
+			"default": ""
+		},
+		"labelBg": {
+			"type": "string",
+			"default": ""
+		}
+	},
+	"supports": {
+		"html": false,
+		"anchor": true,
+		"align": [
+			"wide",
+			"full"
+		],
+		"className": true
+	},
+	"example": {
+		"attributes": {}
+	},
+	"editorScript": "babl-editor",
+	"editorStyle": "babl-editor",
+	"style": [
+		"babl-common",
+		"file:./style.css"
+	],
+	"render": "file:./render.php",
+	"viewScript": "file:./view.js"
+}

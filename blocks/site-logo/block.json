@@ -1,0 +1,87 @@
+{
+	"$schema": "https://schemas.wp.org/trunk/block.json",
+	"apiVersion": 3,
+	"name": "bright-addons/site-logo",
+	"version": "1.1.0",
+	"title": "Site Logo",
+	"category": "bright-addons",
+	"icon": "admin-site-alt3",
+	"description": "Your site logo (or any image) linked to the home page, with the site title as a fallback and an optional tagline.",
+	"keywords": [
+		"logo",
+		"site logo",
+		"brand",
+		"header",
+		"site title"
+	],
+	"textdomain": "bright-addons-blocks-library",
+	"attributes": {
+		"source": {
+			"type": "string",
+			"default": "site"
+		},
+		"image": {
+			"type": "object",
+			"default": {}
+		},
+		"fallback": {
+			"type": "string",
+			"default": "title"
+		},
+		"showTagline": {
+			"type": "boolean",
+			"default": false
+		},
+		"linkTo": {
+			"type": "string",
+			"default": "home"
+		},
+		"linkUrl": {
+			"type": "string",
+			"default": ""
+		},
+		"newTab": {
+			"type": "boolean",
+			"default": false
+		},
+		"width": {
+			"type": "number",
+			"default": 160
+		},
+		"maxHeight": {
+			"type": "number",
+			"default": 0
+		},
+		"contentAlign": {
+			"type": "string",
+			"default": "left"
+		},
+		"titleColor": {
+			"type": "string",
+			"default": ""
+		},
+		"taglineColor": {
+			"type": "string",
+			"default": ""
+		}
+	},
+	"supports": {
+		"html": false,
+		"anchor": true,
+		"align": [
+			"wide",
+			"full"
+		],
+		"className": true
+	},
+	"example": {
+		"attributes": {}
+	},
+	"editorScript": "babl-editor",
+	"editorStyle": "babl-editor",
+	"style": [
+		"babl-common",
+		"file:./style.css"
+	],
+	"render": "file:./render.php"
+}

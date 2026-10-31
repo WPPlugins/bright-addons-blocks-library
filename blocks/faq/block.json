@@ -1,0 +1,96 @@
+{
+	"$schema": "https://schemas.wp.org/trunk/block.json",
+	"apiVersion": 3,
+	"name": "bright-addons/faq",
+	"version": "1.1.0",
+	"title": "FAQ Accordion",
+	"category": "bright-addons",
+	"icon": "editor-help",
+	"description": "Collapsible questions and answers with optional FAQ schema for search engines.",
+	"keywords": [
+		"faq",
+		"accordion",
+		"questions",
+		"toggle",
+		"schema"
+	],
+	"textdomain": "bright-addons-blocks-library",
+	"attributes": {
+		"items": {
+			"type": "array",
+			"default": [
+				{
+					"question": "Do I need to know code?",
+					"answer": "No. Every block is set up from the sidebar."
+				},
+				{
+					"question": "Will it slow my site down?",
+					"answer": "Each block only loads its own small CSS and script on pages that use it."
+				},
+				{
+					"question": "Does it work with my theme?",
+					"answer": "Yes. The blocks follow your theme fonts and work with block and classic themes."
+				}
+			]
+		},
+		"schema": {
+			"type": "boolean",
+			"default": true
+		},
+		"openFirst": {
+			"type": "boolean",
+			"default": true
+		},
+		"oneAtATime": {
+			"type": "boolean",
+			"default": true
+		},
+		"iconStyle": {
+			"type": "string",
+			"default": "plus"
+		},
+		"questionTag": {
+			"type": "string",
+			"default": "h3"
+		},
+		"variant": {
+			"type": "string",
+			"default": "cards"
+		},
+		"questionColor": {
+			"type": "string",
+			"default": ""
+		},
+		"answerColor": {
+			"type": "string",
+			"default": ""
+		},
+		"iconColor": {
+			"type": "string",
+			"default": ""
+		},
+		"itemBg": {
+			"type": "string",
+			"default": ""
+		}
+	},
+	"supports": {
+		"html": false,
+		"anchor": true,
+		"align": [
+			"wide",
+			"full"
+		],
+		"className": true
+	},
+	"example": {
+		"attributes": {}
+	},
+	"editorScript": "babl-editor",
+	"editorStyle": "babl-editor",
+	"style": [
+		"babl-common",
+		"file:./style.css"
+	],
+	"render": "file:./render.php"
+}

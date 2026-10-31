@@ -1,0 +1,92 @@
+{
+	"$schema": "https://schemas.wp.org/trunk/block.json",
+	"apiVersion": 3,
+	"name": "bright-addons/team-member",
+	"version": "1.1.0",
+	"title": "Team Member",
+	"category": "bright-addons",
+	"icon": "admin-users",
+	"description": "A team profile card with photo, name, role, short bio and social links.",
+	"keywords": [
+		"team",
+		"profile",
+		"person",
+		"staff",
+		"about"
+	],
+	"textdomain": "bright-addons-blocks-library",
+	"attributes": {
+		"image": {
+			"type": "object",
+			"default": {}
+		},
+		"name": {
+			"type": "string",
+			"default": "Alex Morgan"
+		},
+		"role": {
+			"type": "string",
+			"default": "Lead Designer"
+		},
+		"bio": {
+			"type": "string",
+			"default": "Designs clean, fast websites and loves a good grid."
+		},
+		"socials": {
+			"type": "array",
+			"default": [
+				{
+					"network": "linkedin",
+					"url": "#"
+				},
+				{
+					"network": "x",
+					"url": "#"
+				}
+			]
+		},
+		"contentAlign": {
+			"type": "string",
+			"default": "center"
+		},
+		"imageShape": {
+			"type": "string",
+			"default": "rounded"
+		},
+		"boxed": {
+			"type": "boolean",
+			"default": true
+		},
+		"nameColor": {
+			"type": "string",
+			"default": ""
+		},
+		"roleColor": {
+			"type": "string",
+			"default": ""
+		},
+		"boxBg": {
+			"type": "string",
+			"default": ""
+		}
+	},
+	"supports": {
+		"html": false,
+		"anchor": true,
+		"align": [
+			"wide",
+			"full"
+		],
+		"className": true
+	},
+	"example": {
+		"attributes": {}
+	},
+	"editorScript": "babl-editor",
+	"editorStyle": "babl-editor",
+	"style": [
+		"babl-common",
+		"file:./style.css"
+	],
+	"render": "file:./render.php"
+}

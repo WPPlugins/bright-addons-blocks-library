@@ -1,0 +1,107 @@
+{
+	"$schema": "https://schemas.wp.org/trunk/block.json",
+	"apiVersion": 3,
+	"name": "bright-addons/cf7-styler",
+	"version": "1.1.0",
+	"title": "Contact Form 7 Styler",
+	"category": "bright-addons",
+	"icon": "feedback",
+	"description": "Show a Contact Form 7 form and give it a clean, modern look that matches your site.",
+	"keywords": [
+		"contact form 7",
+		"cf7",
+		"form",
+		"contact",
+		"styler"
+	],
+	"textdomain": "bright-addons-blocks-library",
+	"attributes": {
+		"formId": {
+			"type": "string",
+			"default": ""
+		},
+		"hideLabels": {
+			"type": "boolean",
+			"default": false
+		},
+		"fieldStyle": {
+			"type": "string",
+			"default": "outlined"
+		},
+		"radius": {
+			"type": "number",
+			"default": 10
+		},
+		"gap": {
+			"type": "number",
+			"default": 18
+		},
+		"buttonAlign": {
+			"type": "string",
+			"default": "left"
+		},
+		"boxed": {
+			"type": "boolean",
+			"default": false
+		},
+		"boxBg": {
+			"type": "string",
+			"default": ""
+		},
+		"fieldBg": {
+			"type": "string",
+			"default": ""
+		},
+		"borderColor": {
+			"type": "string",
+			"default": ""
+		},
+		"accent": {
+			"type": "string",
+			"default": ""
+		},
+		"labelColor": {
+			"type": "string",
+			"default": ""
+		},
+		"textColor": {
+			"type": "string",
+			"default": ""
+		},
+		"buttonBg": {
+			"type": "string",
+			"default": ""
+		},
+		"buttonText": {
+			"type": "string",
+			"default": ""
+		},
+		"errorColor": {
+			"type": "string",
+			"default": ""
+		},
+		"successColor": {
+			"type": "string",
+			"default": ""
+		}
+	},
+	"supports": {
+		"html": false,
+		"anchor": true,
+		"align": [
+			"wide",
+			"full"
+		],
+		"className": true
+	},
+	"example": {
+		"attributes": {}
+	},
+	"editorScript": "babl-editor",
+	"editorStyle": "babl-editor",
+	"style": [
+		"babl-common",
+		"file:./style.css"
+	],
+	"render": "file:./render.php"
+}

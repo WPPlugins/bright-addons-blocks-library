@@ -1,0 +1,100 @@
+{
+	"$schema": "https://schemas.wp.org/trunk/block.json",
+	"apiVersion": 3,
+	"name": "bright-addons/countdown",
+	"version": "1.1.0",
+	"title": "Countdown Timer",
+	"category": "bright-addons",
+	"icon": "clock",
+	"description": "Count down to a date for launches, sales and events.",
+	"keywords": [
+		"countdown",
+		"timer",
+		"launch",
+		"sale",
+		"event"
+	],
+	"textdomain": "bright-addons-blocks-library",
+	"attributes": {
+		"date": {
+			"type": "string",
+			"default": ""
+		},
+		"showDays": {
+			"type": "boolean",
+			"default": true
+		},
+		"showHours": {
+			"type": "boolean",
+			"default": true
+		},
+		"showMinutes": {
+			"type": "boolean",
+			"default": true
+		},
+		"showSeconds": {
+			"type": "boolean",
+			"default": true
+		},
+		"labelDays": {
+			"type": "string",
+			"default": "Days"
+		},
+		"labelHours": {
+			"type": "string",
+			"default": "Hours"
+		},
+		"labelMinutes": {
+			"type": "string",
+			"default": "Minutes"
+		},
+		"labelSeconds": {
+			"type": "string",
+			"default": "Seconds"
+		},
+		"expiredText": {
+			"type": "string",
+			"default": "This offer has ended."
+		},
+		"variant": {
+			"type": "string",
+			"default": "boxed"
+		},
+		"contentAlign": {
+			"type": "string",
+			"default": "center"
+		},
+		"boxBg": {
+			"type": "string",
+			"default": ""
+		},
+		"numberColor": {
+			"type": "string",
+			"default": ""
+		},
+		"labelColor": {
+			"type": "string",
+			"default": ""
+		}
+	},
+	"supports": {
+		"html": false,
+		"anchor": true,
+		"align": [
+			"wide",
+			"full"
+		],
+		"className": true
+	},
+	"example": {
+		"attributes": {}
+	},
+	"editorScript": "babl-editor",
+	"editorStyle": "babl-editor",
+	"style": [
+		"babl-common",
+		"file:./style.css"
+	],
+	"render": "file:./render.php",
+	"viewScript": "file:./view.js"
+}

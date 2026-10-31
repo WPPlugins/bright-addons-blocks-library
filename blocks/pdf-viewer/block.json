@@ -1,0 +1,113 @@
+{
+	"$schema": "https://schemas.wp.org/trunk/block.json",
+	"apiVersion": 3,
+	"name": "bright-addons/pdf-viewer",
+	"version": "1.1.0",
+	"title": "PDF Viewer",
+	"category": "bright-addons",
+	"icon": "pdf",
+	"description": "Show a PDF right on the page with a title bar and open and download buttons. Phones get a tidy card with buttons.",
+	"keywords": [
+		"pdf",
+		"document",
+		"embed",
+		"brochure",
+		"download",
+		"viewer"
+	],
+	"textdomain": "bright-addons-blocks-library",
+	"attributes": {
+		"fileSource": {
+			"type": "string",
+			"default": "media"
+		},
+		"file": {
+			"type": "object",
+			"default": {}
+		},
+		"url": {
+			"type": "string",
+			"default": ""
+		},
+		"title": {
+			"type": "string",
+			"default": ""
+		},
+		"header": {
+			"type": "boolean",
+			"default": true
+		},
+		"showSize": {
+			"type": "boolean",
+			"default": true
+		},
+		"downloadText": {
+			"type": "string",
+			"default": "Download"
+		},
+		"openText": {
+			"type": "string",
+			"default": "Open in new tab"
+		},
+		"height": {
+			"type": "number",
+			"default": 680
+		},
+		"page": {
+			"type": "number",
+			"default": 1
+		},
+		"zoom": {
+			"type": "string",
+			"default": "page-width"
+		},
+		"toolbar": {
+			"type": "boolean",
+			"default": true
+		},
+		"phones": {
+			"type": "string",
+			"default": "auto"
+		},
+		"fallbackText": {
+			"type": "string",
+			"default": "This browser cannot show the PDF here. Open or download it instead."
+		},
+		"accent": {
+			"type": "string",
+			"default": ""
+		},
+		"barBg": {
+			"type": "string",
+			"default": ""
+		},
+		"titleColor": {
+			"type": "string",
+			"default": ""
+		},
+		"boxBg": {
+			"type": "string",
+			"default": ""
+		}
+	},
+	"supports": {
+		"html": false,
+		"anchor": true,
+		"align": [
+			"wide",
+			"full"
+		],
+		"className": true
+	},
+	"example": {
+		"attributes": {}
+	},
+	"editorScript": "babl-editor",
+	"editorStyle": "babl-editor",
+	"style": [
+		"babl-common",
+		"file:./style.css"
+	],
+	"render": "file:./render.php",
+	"viewScript": "file:./view.js"
+}

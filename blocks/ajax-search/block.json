@@ -1,0 +1,115 @@
+{
+	"$schema": "https://schemas.wp.org/trunk/block.json",
+	"apiVersion": 3,
+	"name": "bright-addons/ajax-search",
+	"version": "1.1.0",
+	"title": "Ajax Search",
+	"category": "bright-addons",
+	"icon": "search",
+	"description": "A search box that shows matching posts, pages and products while visitors type.",
+	"keywords": [
+		"search",
+		"live search",
+		"ajax",
+		"autocomplete",
+		"find"
+	],
+	"textdomain": "bright-addons-blocks-library",
+	"attributes": {
+		"placeholder": {
+			"type": "string",
+			"default": "Search articles, pages and more…"
+		},
+		"buttonType": {
+			"type": "string",
+			"default": "icon"
+		},
+		"buttonText": {
+			"type": "string",
+			"default": "Search"
+		},
+		"postTypes": {
+			"type": "array",
+			"default": [
+				"post",
+				"page"
+			]
+		},
+		"taxonomies": {
+			"type": "array",
+			"default": []
+		},
+		"count": {
+			"type": "number",
+			"default": 5
+		},
+		"minChars": {
+			"type": "number",
+			"default": 3
+		},
+		"showThumbs": {
+			"type": "boolean",
+			"default": true
+		},
+		"viewAll": {
+			"type": "boolean",
+			"default": true
+		},
+		"viewAllText": {
+			"type": "string",
+			"default": "View all results"
+		},
+		"noResults": {
+			"type": "string",
+			"default": "Nothing found. Try another word."
+		},
+		"height": {
+			"type": "number",
+			"default": 52
+		},
+		"maxWidth": {
+			"type": "number",
+			"default": 0
+		},
+		"shape": {
+			"type": "string",
+			"default": "rounded"
+		},
+		"accent": {
+			"type": "string",
+			"default": ""
+		},
+		"fieldBg": {
+			"type": "string",
+			"default": ""
+		},
+		"bodyColor": {
+			"type": "string",
+			"default": ""
+		},
+		"resultsBg": {
+			"type": "string",
+			"default": ""
+		}
+	},
+	"supports": {
+		"html": false,
+		"anchor": true,
+		"align": [
+			"wide",
+			"full"
+		],
+		"className": true
+	},
+	"example": {
+		"attributes": {}
+	},
+	"editorScript": "babl-editor",
+	"editorStyle": "babl-editor",
+	"style": [
+		"babl-common",
+		"file:./style.css"
+	],
+	"render": "file:./render.php",
+	"viewScript": "file:./view.js"
+}

@@ -1,0 +1,58 @@
+.babl-features {
+	display: flex;
+	flex-direction: column;
+	gap: 26px;
+	margin: 0;
+	padding: 0;
+	list-style: none;
+}
+.babl-features__item {
+	position: relative;
+	display: flex;
+	align-items: flex-start;
+	gap: 18px;
+	margin: 0;
+}
+.babl-features.has-connector .babl-features__item:not(:last-child)::before {
+	content: "";
+	position: absolute;
+	top: calc(var(--babl-icon-size, 48px) + 6px);
+	bottom: -20px;
+	left: calc(var(--babl-icon-size, 48px) / 2 - 1px);
+	width: 2px;
+	border-radius: 2px;
+	background: linear-gradient(var(--babl-accent), color-mix(in srgb, var(--babl-accent-2) 30%, transparent));
+	opacity: 0.35;
+}
+.babl-features__icon {
+	position: relative;
+	display: inline-flex;
+	align-items: center;
+	justify-content: center;
+	flex: none;
+	width: var(--babl-icon-size, 48px);
+	height: var(--babl-icon-size, 48px);
+	border-radius: 50%;
+	background: var(--babl-icon-bg, var(--babl-tint));
+	color: var(--babl-icon, var(--babl-accent));
+	font-size: calc(var(--babl-icon-size, 48px) * 0.45);
+}
+.babl-features--square .babl-features__icon {
+	border-radius: 14px;
+}
+.babl-features__body {
+	padding-top: 4px;
+}
+.babl-features__title {
+	margin: 0 0 4px;
+	color: var(--babl-title, var(--babl-ink));
+	font-size: 1.125rem;
+	font-weight: 700;
+	line-height: 1.35;
+}
+.babl-features__text {
+	margin: 0;
+	font-size: 1rem;
+	color: var(--babl-body, var(--babl-text));
+	line-height: 1.6;
+}

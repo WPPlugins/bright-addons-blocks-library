@@ -1,0 +1,126 @@
+{
+	"$schema": "https://schemas.wp.org/trunk/block.json",
+	"apiVersion": 3,
+	"name": "bright-addons/svg-draw",
+	"version": "1.1.0",
+	"title": "SVG Draw",
+	"category": "bright-addons",
+	"icon": "edit",
+	"description": "A line drawing that draws itself when it scrolls into view, on page load, on hover or as you scroll.",
+	"keywords": [
+		"svg",
+		"draw",
+		"line",
+		"animation",
+		"stroke",
+		"signature",
+		"underline"
+	],
+	"textdomain": "bright-addons-blocks-library",
+	"attributes": {
+		"source": {
+			"type": "string",
+			"default": "library"
+		},
+		"drawing": {
+			"type": "string",
+			"default": "rocket"
+		},
+		"file": {
+			"type": "object",
+			"default": {}
+		},
+		"label": {
+			"type": "string",
+			"default": ""
+		},
+		"width": {
+			"type": "number",
+			"default": 160
+		},
+		"contentAlign": {
+			"type": "string",
+			"default": "center"
+		},
+		"linkUrl": {
+			"type": "string",
+			"default": ""
+		},
+		"newTab": {
+			"type": "boolean",
+			"default": false
+		},
+		"trigger": {
+			"type": "string",
+			"default": "view"
+		},
+		"duration": {
+			"type": "number",
+			"default": 2.5
+		},
+		"delay": {
+			"type": "number",
+			"default": 0
+		},
+		"order": {
+			"type": "string",
+			"default": "sequence"
+		},
+		"easing": {
+			"type": "string",
+			"default": "ease-in-out"
+		},
+		"loop": {
+			"type": "boolean",
+			"default": false
+		},
+		"pause": {
+			"type": "number",
+			"default": 1.5
+		},
+		"fillAfter": {
+			"type": "boolean",
+			"default": true
+		},
+		"recolor": {
+			"type": "boolean",
+			"default": true
+		},
+		"strokeWidth": {
+			"type": "number",
+			"default": 1.5
+		},
+		"linecap": {
+			"type": "string",
+			"default": "round"
+		},
+		"strokeColor": {
+			"type": "string",
+			"default": ""
+		},
+		"fillColor": {
+			"type": "string",
+			"default": ""
+		}
+	},
+	"supports": {
+		"html": false,
+		"anchor": true,
+		"align": [
+			"wide",
+			"full"
+		],
+		"className": true
+	},
+	"example": {
+		"attributes": {}
+	},
+	"editorScript": "babl-editor",
+	"editorStyle": "babl-editor",
+	"style": [
+		"babl-common",
+		"file:./style.css"
+	],
+	"render": "file:./render.php",
+	"viewScript": "file:./view.js"
+}

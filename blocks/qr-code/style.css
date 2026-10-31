@@ -1,0 +1,129 @@
+.babl-qr {
+	--babl-qr-size: 220px;
+	display: flex;
+	flex-direction: column;
+	align-items: center;
+	gap: 16px;
+	text-align: center;
+}
+
+.babl-qr--left {
+	align-items: flex-start;
+	text-align: left;
+}
+
+.babl-qr--right {
+	align-items: flex-end;
+	text-align: right;
+}
+
+.babl-qr__box {
+	display: flex;
+	flex-direction: column;
+	align-items: inherit;
+	max-width: 100%;
+}
+
+.babl-qr.has-frame .babl-qr__box {
+	align-items: center;
+	padding: 18px;
+	border: 1px solid var(--babl-line);
+	border-radius: calc(var(--babl-radius) + 4px);
+	background: #fff;
+	box-shadow: var(--babl-shadow);
+	text-align: center;
+}
+
+.babl-qr__code {
+	width: var(--babl-qr-size);
+	max-width: 100%;
+	aspect-ratio: 1 / 1;
+	line-height: 0;
+	overflow: hidden;
+	border-radius: 8px;
+}
+
+.babl-qr__code svg {
+	display: block;
+	width: 100%;
+	height: 100%;
+}
+
+/* Preview pattern (until the script draws the real code). */
+.babl-qr__bg {
+	fill: var(--babl-qr-light, #fff);
+}
+
+.babl-qr__dots {
+	fill: var(--babl-qr-dark, #14122b);
+	opacity: 0.32;
+}
+
+.babl-qr__eyes {
+	fill: var(--babl-qr-eye, #6f4efb);
+	stroke: var(--babl-qr-eye, #6f4efb);
+}
+
+.babl-qr__eyes [fill="none"] {
+	fill: none;
+}
+
+.babl-qr__eyes :not([fill="none"]) {
+	stroke: none;
+}
+
+.babl-qr__preview .babl-qr__dots {
+	animation: babl-qr-pulse 1.6s ease-in-out infinite;
+}
+
+@keyframes babl-qr-pulse {
+	0%, 100% { opacity: 0.22; }
+	50% { opacity: 0.4; }
+}
+
+.babl-qr.is-too-long .babl-qr__preview .babl-qr__dots {
+	animation: none;
+	opacity: 0.12;
+}
+
+.babl-qr__caption {
+	max-width: var(--babl-qr-size);
+	margin: 14px 0 0;
+	color: var(--babl-qr-caption, var(--babl-ink));
+	font-size: 1rem;
+	font-weight: 700;
+	line-height: 1.4;
+}
+
+.babl-qr:not(.has-frame) .babl-qr__caption {
+	margin-top: 10px;
+}
+
+.babl-qr__fallback {
+	max-width: 100%;
+	color: var(--babl-accent);
+	font-size: 0.875rem;
+	word-break: break-all;
+}
+
+.babl-qr .babl-qr__download {
+	font-size: 0.9375rem;
+}
+
+.babl-qr .babl-qr__download .babl-svg {
+	font-size: 17px;
+}
+
+.babl-qr [hidden] {
+	display: none !important;
+}
+
+.babl-qr__note {
+	margin: 0;
+	padding: 16px;
+	border: 1px dashed var(--babl-line, #e7e5f5);
+	border-radius: 10px;
+	color: #4a4a68;
+	font-size: 14px;
+	text-align: center;
+}

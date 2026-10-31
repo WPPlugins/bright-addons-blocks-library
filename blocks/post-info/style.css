@@ -1,0 +1,139 @@
+.babl-pi {
+	color: var(--babl-pi-color, var(--babl-muted));
+	font-size: var(--babl-pi-size, 15px);
+	line-height: 1.5;
+}
+.babl-pi__list {
+	display: flex;
+	flex-wrap: wrap;
+	align-items: center;
+	gap: 8px 14px;
+	margin: 0;
+	padding: 0;
+	list-style: none;
+}
+.babl-pi--center .babl-pi__list {
+	justify-content: center;
+}
+.babl-pi--right .babl-pi__list {
+	justify-content: flex-end;
+}
+.babl-pi--stacked .babl-pi__list {
+	flex-direction: column;
+	align-items: flex-start;
+	gap: 10px;
+}
+.babl-pi--stacked.babl-pi--center .babl-pi__list {
+	align-items: center;
+}
+.babl-pi--stacked.babl-pi--right .babl-pi__list {
+	align-items: flex-end;
+}
+.babl-pi__item {
+	display: inline-flex;
+	align-items: center;
+	gap: 7px;
+	margin: 0;
+	padding: 0;
+}
+.babl-pi__item::marker {
+	content: none;
+}
+.babl-pi__icon {
+	display: inline-flex;
+	color: var(--babl-pi-icon, var(--babl-accent));
+	font-size: 1.05em;
+}
+.babl-pi__text a {
+	color: var(--babl-pi-link, var(--babl-ink));
+	font-weight: 600;
+	text-decoration: none;
+	transition: color 0.2s ease;
+}
+.babl-pi__text a:hover,
+.babl-pi__text a:focus-visible {
+	color: var(--babl-accent);
+	text-decoration: underline;
+	text-underline-offset: 3px;
+}
+.babl-pi .babl-pi__avatar {
+	display: block;
+	width: 2em;
+	height: 2em;
+	margin: 0;
+	border-radius: 50%;
+	object-fit: cover;
+	box-shadow: 0 0 0 2px var(--babl-white), 0 0 0 3px var(--babl-line);
+}
+/* In a row: every detail has room for a separator on its left. The list is
+   pulled left by that room and clips it, so a wrapped line never starts with a separator. */
+.babl-pi--inline {
+	--babl-pi-gap: 22px;
+	overflow: hidden;
+}
+.babl-pi--inline.babl-pi--sep-none {
+	--babl-pi-gap: 16px;
+}
+.babl-pi--inline .babl-pi__list {
+	column-gap: 0;
+	margin-left: calc(-1 * var(--babl-pi-gap));
+	padding: 3px 0;
+}
+.babl-pi--inline .babl-pi__item {
+	position: relative;
+	padding-left: var(--babl-pi-gap);
+}
+.babl-pi--inline:not(.babl-pi--sep-none) .babl-pi__item::before {
+	position: absolute;
+	top: 50%;
+	left: 0;
+	width: var(--babl-pi-gap);
+	color: var(--babl-pi-sep, #c3c0d6);
+	font-weight: 400;
+	line-height: 1;
+	text-align: center;
+	transform: translateY(-50%);
+}
+.babl-pi--sep-dot .babl-pi__item::before {
+	content: "\00b7";
+	font-weight: 800 !important;
+}
+.babl-pi--sep-slash .babl-pi__item::before {
+	content: "/";
+}
+.babl-pi--sep-pipe .babl-pi__item::before {
+	content: "|";
+}
+[dir="rtl"] .babl-pi--inline .babl-pi__list {
+	margin-right: calc(-1 * var(--babl-pi-gap));
+	margin-left: 0;
+}
+[dir="rtl"] .babl-pi--inline .babl-pi__item {
+	padding-right: var(--babl-pi-gap);
+	padding-left: 0;
+}
+[dir="rtl"] .babl-pi--inline .babl-pi__item::before {
+	right: 0;
+	left: auto;
+}
+/* Right aligned: the separator sits after each detail, so it is clipped at the line end. */
+.babl-pi--inline.babl-pi--right .babl-pi__list {
+	margin-right: calc(-1 * var(--babl-pi-gap));
+	margin-left: 0;
+}
+.babl-pi--inline.babl-pi--right .babl-pi__item {
+	padding-right: var(--babl-pi-gap);
+	padding-left: 0;
+}
+.babl-pi--inline.babl-pi--right .babl-pi__item::before {
+	right: 0;
+	left: auto;
+}
+.babl-pi__empty {
+	margin: 0;
+	padding: 14px 16px;
+	border: 1px dashed var(--babl-line);
+	border-radius: 12px;
+	color: var(--babl-muted);
+	font-size: 0.875rem;
+}

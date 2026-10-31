@@ -1,0 +1,125 @@
+{
+	"$schema": "https://schemas.wp.org/trunk/block.json",
+	"apiVersion": 3,
+	"name": "bright-addons/contact-info",
+	"version": "1.1.0",
+	"title": "Contact Info",
+	"category": "bright-addons",
+	"icon": "location",
+	"description": "Address, phone, email, opening hours and more, with automatic call, email and map links.",
+	"keywords": [
+		"contact",
+		"address",
+		"phone",
+		"email",
+		"hours",
+		"location"
+	],
+	"textdomain": "bright-addons-blocks-library",
+	"attributes": {
+		"items": {
+			"type": "array",
+			"default": [
+				{
+					"type": "address",
+					"label": "Visit us",
+					"value": "120 Market Street\nSuite 4, Springfield",
+					"linkMode": "auto",
+					"url": "",
+					"icon": ""
+				},
+				{
+					"type": "phone",
+					"label": "Call us",
+					"value": "+1 555 0100",
+					"linkMode": "auto",
+					"url": "",
+					"icon": ""
+				},
+				{
+					"type": "email",
+					"label": "Email us",
+					"value": "hello@example.com",
+					"linkMode": "auto",
+					"url": "",
+					"icon": ""
+				},
+				{
+					"type": "hours",
+					"label": "Opening hours",
+					"value": "Mon to Fri, 9:00 to 18:00",
+					"linkMode": "auto",
+					"url": "",
+					"icon": ""
+				}
+			]
+		},
+		"columns": {
+			"type": "number",
+			"default": 1
+		},
+		"iconPosition": {
+			"type": "string",
+			"default": "left"
+		},
+		"labelPosition": {
+			"type": "string",
+			"default": "above"
+		},
+		"dividers": {
+			"type": "boolean",
+			"default": false
+		},
+		"contentAlign": {
+			"type": "string",
+			"default": "left"
+		},
+		"boxed": {
+			"type": "boolean",
+			"default": false
+		},
+		"iconColor": {
+			"type": "string",
+			"default": ""
+		},
+		"iconBg": {
+			"type": "string",
+			"default": ""
+		},
+		"labelColor": {
+			"type": "string",
+			"default": ""
+		},
+		"valueColor": {
+			"type": "string",
+			"default": ""
+		},
+		"lineColor": {
+			"type": "string",
+			"default": ""
+		},
+		"boxBg": {
+			"type": "string",
+			"default": ""
+		}
+	},
+	"supports": {
+		"html": false,
+		"anchor": true,
+		"align": [
+			"wide",
+			"full"
+		],
+		"className": true
+	},
+	"example": {
+		"attributes": {}
+	},
+	"editorScript": "babl-editor",
+	"editorStyle": "babl-editor",
+	"style": [
+		"babl-common",
+		"file:./style.css"
+	],
+	"render": "file:./render.php"
+}

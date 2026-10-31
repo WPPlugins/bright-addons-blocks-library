@@ -1,0 +1,119 @@
+.babl-social {
+	--babl-si-size: 42px;
+	--babl-si-gap: 10px;
+	display: flex;
+	flex-wrap: wrap;
+	align-items: center;
+	gap: var(--babl-si-gap);
+	margin-right: 0;
+	margin-bottom: 0;
+	margin-left: 0;
+	padding: 0;
+	list-style: none;
+}
+.babl-social--center {
+	justify-content: center;
+}
+.babl-social--right {
+	justify-content: flex-end;
+}
+.babl-social--column {
+	flex-direction: column;
+	align-items: flex-start;
+}
+.babl-social--column.babl-social--center {
+	align-items: center;
+}
+.babl-social--column.babl-social--right {
+	align-items: flex-end;
+}
+.babl-social .babl-social__item {
+	--babl-brand: var(--babl-accent);
+	margin: 0;
+	padding: 0;
+	list-style: none;
+}
+.babl-social .babl-social__item::before,
+.babl-social .babl-social__item::marker {
+	content: none;
+}
+.babl-social__link {
+	display: inline-flex;
+	align-items: center;
+	justify-content: center;
+	gap: 8px;
+	min-width: var(--babl-si-size);
+	height: var(--babl-si-size);
+	border: 2px solid transparent;
+	border-radius: 50%;
+	font-size: calc(var(--babl-si-size) * 0.42);
+	font-weight: 600;
+	line-height: 1;
+	text-decoration: none;
+	transition: color 0.2s ease, background-color 0.2s ease, border-color 0.2s ease, transform 0.2s ease, filter 0.2s ease;
+}
+.babl-social__link:hover,
+.babl-social__link:focus-visible {
+	text-decoration: none;
+	transform: translateY(-2px);
+}
+.babl-social .babl-social__link:focus-visible {
+	outline: 2px solid var(--babl-brand);
+	outline-offset: 2px;
+}
+.babl-social--rounded .babl-social__link {
+	border-radius: 10px;
+}
+.babl-social--square .babl-social__link {
+	border-radius: 0;
+}
+.babl-social__label {
+	font-size: 0.875rem;
+}
+
+/* With labels the links become pills (or rounded / square buttons). */
+.babl-social.has-labels .babl-social__link {
+	padding: 0 16px 0 12px;
+	font-size: calc(var(--babl-si-size) * 0.4);
+}
+.babl-social--circle.has-labels .babl-social__link {
+	border-radius: 999px;
+}
+.babl-social--column.has-labels .babl-social__link {
+	min-width: 160px;
+	justify-content: flex-start;
+}
+
+/* Official brand colors */
+.babl-social--brand .babl-social__link {
+	background-color: var(--babl-brand);
+	color: #fff;
+}
+.babl-social--brand .babl-social__link:hover,
+.babl-social--brand .babl-social__link:focus-visible {
+	color: #fff;
+	filter: brightness(0.9);
+}
+
+/* Brand outline */
+.babl-social--outline .babl-social__link {
+	border-color: var(--babl-brand);
+	background-color: transparent;
+	color: var(--babl-brand);
+}
+.babl-social--outline .babl-social__link:hover,
+.babl-social--outline .babl-social__link:focus-visible {
+	background-color: var(--babl-brand);
+	color: #fff;
+}
+
+/* Custom colors */
+.babl-social--custom .babl-social__link {
+	background-color: var(--babl-si-bg, var(--babl-tint));
+	color: var(--babl-si-color, var(--babl-accent));
+}
+.babl-social--custom .babl-social__link:hover,
+.babl-social--custom .babl-social__link:focus-visible {
+	background-color: var(--babl-si-hover-bg, var(--babl-accent));
+	color: var(--babl-si-hover-color, #fff);
+}

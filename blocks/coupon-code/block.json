@@ -1,0 +1,80 @@
+{
+	"$schema": "https://schemas.wp.org/trunk/block.json",
+	"apiVersion": 3,
+	"name": "bright-addons/coupon-code",
+	"version": "1.1.0",
+	"title": "Coupon Code",
+	"category": "bright-addons",
+	"icon": "tickets-alt",
+	"description": "A discount code with a one-click copy button.",
+	"keywords": [
+		"coupon",
+		"discount",
+		"promo",
+		"code",
+		"deal"
+	],
+	"textdomain": "bright-addons-blocks-library",
+	"attributes": {
+		"title": {
+			"type": "string",
+			"default": "20% off your first order"
+		},
+		"text": {
+			"type": "string",
+			"default": "Use this code at checkout."
+		},
+		"code": {
+			"type": "string",
+			"default": "BRIGHT20"
+		},
+		"copyText": {
+			"type": "string",
+			"default": "Copy code"
+		},
+		"copiedText": {
+			"type": "string",
+			"default": "Copied!"
+		},
+		"expires": {
+			"type": "string",
+			"default": ""
+		},
+		"linkText": {
+			"type": "string",
+			"default": ""
+		},
+		"linkUrl": {
+			"type": "string",
+			"default": ""
+		},
+		"accent": {
+			"type": "string",
+			"default": ""
+		},
+		"boxBg": {
+			"type": "string",
+			"default": ""
+		}
+	},
+	"supports": {
+		"html": false,
+		"anchor": true,
+		"align": [
+			"wide",
+			"full"
+		],
+		"className": true
+	},
+	"example": {
+		"attributes": {}
+	},
+	"editorScript": "babl-editor",
+	"editorStyle": "babl-editor",
+	"style": [
+		"babl-common",
+		"file:./style.css"
+	],
+	"render": "file:./render.php",
+	"viewScript": "file:./view.js"
+}

@@ -1,0 +1,149 @@
+{
+	"$schema": "https://schemas.wp.org/trunk/block.json",
+	"apiVersion": 3,
+	"name": "bright-addons/post-info",
+	"version": "1.1.0",
+	"title": "Post Info",
+	"category": "bright-addons",
+	"icon": "info",
+	"description": "Author, dates, reading time, categories and comments of the current post.",
+	"keywords": [
+		"post meta",
+		"author",
+		"date",
+		"reading time",
+		"byline"
+	],
+	"textdomain": "bright-addons-blocks-library",
+	"attributes": {
+		"items": {
+			"type": "array",
+			"default": [
+				{
+					"type": "author",
+					"before": "By",
+					"icon": "",
+					"dateFormat": "",
+					"timeFormat": "",
+					"taxonomy": "category",
+					"termLimit": 3,
+					"avatar": true,
+					"link": true,
+					"customText": "",
+					"customUrl": ""
+				},
+				{
+					"type": "date",
+					"before": "",
+					"icon": "calendar",
+					"dateFormat": "",
+					"timeFormat": "",
+					"taxonomy": "category",
+					"termLimit": 3,
+					"avatar": false,
+					"link": true,
+					"customText": "",
+					"customUrl": ""
+				},
+				{
+					"type": "reading",
+					"before": "",
+					"icon": "clock",
+					"dateFormat": "",
+					"timeFormat": "",
+					"taxonomy": "category",
+					"termLimit": 3,
+					"avatar": false,
+					"link": false,
+					"customText": "",
+					"customUrl": ""
+				},
+				{
+					"type": "terms",
+					"before": "",
+					"icon": "folder",
+					"dateFormat": "",
+					"timeFormat": "",
+					"taxonomy": "category",
+					"termLimit": 3,
+					"avatar": false,
+					"link": true,
+					"customText": "",
+					"customUrl": ""
+				},
+				{
+					"type": "comments",
+					"before": "",
+					"icon": "message-square",
+					"dateFormat": "",
+					"timeFormat": "",
+					"taxonomy": "category",
+					"termLimit": 3,
+					"avatar": false,
+					"link": true,
+					"customText": "",
+					"customUrl": ""
+				}
+			]
+		},
+		"layout": {
+			"type": "string",
+			"default": "inline"
+		},
+		"separator": {
+			"type": "string",
+			"default": "dot"
+		},
+		"contentAlign": {
+			"type": "string",
+			"default": "left"
+		},
+		"wpm": {
+			"type": "number",
+			"default": 220
+		},
+		"textSize": {
+			"type": "number",
+			"default": 15
+		},
+		"bodyColor": {
+			"type": "string",
+			"default": ""
+		},
+		"linkColor": {
+			"type": "string",
+			"default": ""
+		},
+		"iconColor": {
+			"type": "string",
+			"default": ""
+		},
+		"sepColor": {
+			"type": "string",
+			"default": ""
+		}
+	},
+	"supports": {
+		"html": false,
+		"anchor": true,
+		"align": [
+			"wide",
+			"full"
+		],
+		"className": true
+	},
+	"example": {
+		"attributes": {}
+	},
+	"editorScript": "babl-editor",
+	"editorStyle": "babl-editor",
+	"style": [
+		"babl-common",
+		"file:./style.css"
+	],
+	"render": "file:./render.php",
+	"usesContext": [
+		"postId",
+		"postType"
+	]
+}

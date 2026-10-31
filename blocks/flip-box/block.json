@@ -1,0 +1,91 @@
+{
+	"$schema": "https://schemas.wp.org/trunk/block.json",
+	"apiVersion": 3,
+	"name": "bright-addons/flip-box",
+	"version": "1.1.0",
+	"title": "Flip Box",
+	"category": "bright-addons",
+	"icon": "image-flip-horizontal",
+	"description": "A card that flips over on hover or tap to show more on the back.",
+	"keywords": [
+		"flip",
+		"card",
+		"hover",
+		"3d"
+	],
+	"textdomain": "bright-addons-blocks-library",
+	"attributes": {
+		"frontIcon": {
+			"type": "string",
+			"default": "sparkles"
+		},
+		"frontTitle": {
+			"type": "string",
+			"default": "Hover me"
+		},
+		"frontText": {
+			"type": "string",
+			"default": "A little surprise on the back."
+		},
+		"backTitle": {
+			"type": "string",
+			"default": "Hello there"
+		},
+		"backText": {
+			"type": "string",
+			"default": "Flip boxes are great for services, team facts or offers."
+		},
+		"buttonText": {
+			"type": "string",
+			"default": "Learn more"
+		},
+		"buttonUrl": {
+			"type": "string",
+			"default": ""
+		},
+		"direction": {
+			"type": "string",
+			"default": "left"
+		},
+		"height": {
+			"type": "number",
+			"default": 300
+		},
+		"frontBg": {
+			"type": "string",
+			"default": ""
+		},
+		"frontText2": {
+			"type": "string",
+			"default": ""
+		},
+		"backBg": {
+			"type": "string",
+			"default": ""
+		},
+		"backText2": {
+			"type": "string",
+			"default": ""
+		}
+	},
+	"supports": {
+		"html": false,
+		"anchor": true,
+		"align": [
+			"wide",
+			"full"
+		],
+		"className": true
+	},
+	"example": {
+		"attributes": {}
+	},
+	"editorScript": "babl-editor",
+	"editorStyle": "babl-editor",
+	"style": [
+		"babl-common",
+		"file:./style.css"
+	],
+	"render": "file:./render.php",
+	"viewScript": "file:./view.js"
+}

@@ -1,0 +1,135 @@
+{
+	"$schema": "https://schemas.wp.org/trunk/block.json",
+	"apiVersion": 3,
+	"name": "bright-addons/job-listing",
+	"version": "1.1.0",
+	"title": "Job Listing",
+	"category": "bright-addons",
+	"icon": "businessperson",
+	"description": "Open positions with team buttons and location and job type filters.",
+	"keywords": [
+		"jobs",
+		"careers",
+		"hiring",
+		"vacancies",
+		"positions"
+	],
+	"textdomain": "bright-addons-blocks-library",
+	"attributes": {
+		"jobs": {
+			"type": "array",
+			"default": [
+				{
+					"title": "Product Designer",
+					"department": "Design",
+					"location": "Remote",
+					"type": "Full time",
+					"salary": "$70k – $85k",
+					"summary": "Shape how customers use our product, from first sketch to final pixel.",
+					"url": "#",
+					"isNew": true
+				},
+				{
+					"title": "Frontend Developer",
+					"department": "Engineering",
+					"location": "London",
+					"type": "Full time",
+					"salary": "",
+					"summary": "Build fast, accessible pages with modern CSS and JavaScript.",
+					"url": "#",
+					"isNew": false
+				},
+				{
+					"title": "Support Specialist",
+					"department": "Customer Success",
+					"location": "Remote",
+					"type": "Part time",
+					"salary": "",
+					"summary": "Help customers get set up and answer their questions by email and chat.",
+					"url": "#",
+					"isNew": false
+				}
+			]
+		},
+		"layout": {
+			"type": "string",
+			"default": "list"
+		},
+		"columns": {
+			"type": "number",
+			"default": 3
+		},
+		"titleTag": {
+			"type": "string",
+			"default": "h3"
+		},
+		"filter": {
+			"type": "boolean",
+			"default": true
+		},
+		"allLabel": {
+			"type": "string",
+			"default": "All teams"
+		},
+		"locationFilter": {
+			"type": "boolean",
+			"default": true
+		},
+		"typeFilter": {
+			"type": "boolean",
+			"default": false
+		},
+		"showCount": {
+			"type": "boolean",
+			"default": true
+		},
+		"buttonText": {
+			"type": "string",
+			"default": "Apply now"
+		},
+		"newTab": {
+			"type": "boolean",
+			"default": false
+		},
+		"newLabel": {
+			"type": "string",
+			"default": "New"
+		},
+		"emptyText": {
+			"type": "string",
+			"default": "No open positions match. Try another team or location."
+		},
+		"accent": {
+			"type": "string",
+			"default": ""
+		},
+		"cardBg": {
+			"type": "string",
+			"default": ""
+		},
+		"titleColor": {
+			"type": "string",
+			"default": ""
+		}
+	},
+	"supports": {
+		"html": false,
+		"anchor": true,
+		"align": [
+			"wide",
+			"full"
+		],
+		"className": true
+	},
+	"example": {
+		"attributes": {}
+	},
+	"editorScript": "babl-editor",
+	"editorStyle": "babl-editor",
+	"style": [
+		"babl-common",
+		"file:./style.css"
+	],
+	"render": "file:./render.php",
+	"viewScript": "file:./view.js"
+}

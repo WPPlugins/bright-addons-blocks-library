@@ -1,0 +1,98 @@
+{
+	"$schema": "https://schemas.wp.org/trunk/block.json",
+	"apiVersion": 3,
+	"name": "bright-addons/advanced-heading",
+	"version": "1.1.0",
+	"title": "Advanced Heading",
+	"category": "bright-addons",
+	"icon": "heading",
+	"description": "A heading with a pre-title, a highlighted phrase, a separator and a subtitle.",
+	"keywords": [
+		"title",
+		"headline",
+		"highlight",
+		"gradient"
+	],
+	"textdomain": "bright-addons-blocks-library",
+	"attributes": {
+		"preTitle": {
+			"type": "string",
+			"default": "Bright Addons"
+		},
+		"title": {
+			"type": "string",
+			"default": "Build pages that"
+		},
+		"highlight": {
+			"type": "string",
+			"default": "stand out"
+		},
+		"afterTitle": {
+			"type": "string",
+			"default": ""
+		},
+		"subtitle": {
+			"type": "string",
+			"default": "Beautiful blocks for the WordPress editor, ready in seconds."
+		},
+		"tag": {
+			"type": "string",
+			"default": "h2"
+		},
+		"contentAlign": {
+			"type": "string",
+			"default": "left"
+		},
+		"titleSize": {
+			"type": "number",
+			"default": 44
+		},
+		"highlightStyle": {
+			"type": "string",
+			"default": "gradient"
+		},
+		"separator": {
+			"type": "boolean",
+			"default": false
+		},
+		"titleColor": {
+			"type": "string",
+			"default": ""
+		},
+		"accent": {
+			"type": "string",
+			"default": ""
+		},
+		"accent2": {
+			"type": "string",
+			"default": ""
+		},
+		"preColor": {
+			"type": "string",
+			"default": ""
+		},
+		"subColor": {
+			"type": "string",
+			"default": ""
+		}
+	},
+	"supports": {
+		"html": false,
+		"anchor": true,
+		"align": [
+			"wide",
+			"full"
+		],
+		"className": true
+	},
+	"example": {
+		"attributes": {}
+	},
+	"editorScript": "babl-editor",
+	"editorStyle": "babl-editor",
+	"style": [
+		"babl-common",
+		"file:./style.css"
+	],
+	"render": "file:./render.php"
+}

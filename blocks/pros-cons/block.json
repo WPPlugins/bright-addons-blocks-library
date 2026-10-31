@@ -1,0 +1,67 @@
+{
+	"$schema": "https://schemas.wp.org/trunk/block.json",
+	"apiVersion": 3,
+	"name": "bright-addons/pros-cons",
+	"version": "1.1.0",
+	"title": "Pros and Cons",
+	"category": "bright-addons",
+	"icon": "yes-alt",
+	"description": "Two lists of good and bad points side by side.",
+	"keywords": [
+		"pros",
+		"cons",
+		"review",
+		"comparison",
+		"list"
+	],
+	"textdomain": "bright-addons-blocks-library",
+	"attributes": {
+		"prosTitle": {
+			"type": "string",
+			"default": "Pros"
+		},
+		"consTitle": {
+			"type": "string",
+			"default": "Cons"
+		},
+		"pros": {
+			"type": "string",
+			"default": "Easy to use\nLooks great on phones\nFast pages"
+		},
+		"cons": {
+			"type": "string",
+			"default": "Some features need Pro\nNo dark mode yet"
+		},
+		"layout": {
+			"type": "string",
+			"default": "side"
+		},
+		"prosColor": {
+			"type": "string",
+			"default": ""
+		},
+		"consColor": {
+			"type": "string",
+			"default": ""
+		}
+	},
+	"supports": {
+		"html": false,
+		"anchor": true,
+		"align": [
+			"wide",
+			"full"
+		],
+		"className": true
+	},
+	"example": {
+		"attributes": {}
+	},
+	"editorScript": "babl-editor",
+	"editorStyle": "babl-editor",
+	"style": [
+		"babl-common",
+		"file:./style.css"
+	],
+	"render": "file:./render.php"
+}

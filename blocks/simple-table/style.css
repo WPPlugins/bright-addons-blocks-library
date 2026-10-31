@@ -1,0 +1,194 @@
+.babl-tbl {
+	--babl-tbl-radius: 14px;
+	width: 100%;
+	min-width: 0;
+}
+.babl-tbl__caption {
+	margin: 0 0 12px;
+	color: var(--babl-muted);
+	font-size: 0.9375rem;
+	line-height: 1.5;
+}
+.babl-tbl__scroll {
+	width: 100%;
+	border: 1px solid var(--babl-tbl-line, var(--babl-line));
+	border-radius: var(--babl-tbl-radius);
+	background: var(--babl-tbl-bg, var(--babl-white));
+	box-shadow: var(--babl-shadow);
+	overflow: hidden;
+}
+
+/* Theme resets: many themes style tables and their cells. */
+.babl-tbl .babl-tbl__table {
+	width: 100%;
+	margin: 0;
+	border: 0;
+	border-collapse: collapse;
+	border-spacing: 0;
+	background: transparent;
+	font-size: 0.9375rem;
+	line-height: 1.5;
+	table-layout: auto;
+}
+.babl-tbl .babl-tbl__table th,
+.babl-tbl .babl-tbl__table td {
+	padding: 14px 18px;
+	border: 0;
+	background: transparent;
+	color: var(--babl-tbl-text, var(--babl-text));
+	font-weight: 400;
+	text-align: left;
+	vertical-align: middle;
+	transition: background-color 0.15s ease;
+}
+.babl-tbl .babl-tbl__table thead th {
+	background: var(--babl-tbl-head-bg, var(--babl-ink));
+	color: var(--babl-tbl-head-text, #fff);
+	font-size: 0.8125rem;
+	font-weight: 700;
+	letter-spacing: 0.04em;
+	text-transform: uppercase;
+}
+.babl-tbl .babl-tbl__table tbody th {
+	color: var(--babl-ink);
+	font-weight: 700;
+}
+.babl-tbl .babl-tbl__table .babl-tbl__cell--center {
+	text-align: center;
+}
+.babl-tbl .babl-tbl__table .babl-tbl__cell--right {
+	text-align: right;
+}
+.babl-tbl--lines-rows .babl-tbl__table tbody tr + tr > * {
+	border-top: 1px solid var(--babl-tbl-line, var(--babl-line));
+}
+.babl-tbl--lines-all .babl-tbl__table tr > * + * {
+	border-left: 1px solid var(--babl-tbl-line, var(--babl-line));
+}
+.babl-tbl--lines-all .babl-tbl__table tbody tr > * {
+	border-top: 1px solid var(--babl-tbl-line, var(--babl-line));
+}
+.babl-tbl--lines-all .babl-tbl__table > tbody:first-child > tr:first-child > * {
+	border-top: 0;
+}
+.babl-tbl.is-striped .babl-tbl__table tbody tr:nth-child(even) > * {
+	background: var(--babl-tbl-stripe, var(--babl-soft));
+}
+.babl-tbl.has-hover .babl-tbl__table tbody tr:hover > * {
+	background: var(--babl-tbl-hover, var(--babl-tint));
+}
+.babl-tbl .babl-tbl__table a {
+	color: var(--babl-accent);
+	text-decoration: underline;
+	text-underline-offset: 2px;
+}
+.babl-tbl .babl-tbl__table code {
+	padding: 1px 6px;
+	border-radius: 6px;
+	background: var(--babl-tint);
+	font-size: 0.875em;
+}
+
+.babl-tbl-note {
+	padding: 18px 20px;
+	border: 1px dashed #cfc7f7;
+	border-radius: 14px;
+	background: var(--babl-soft);
+	color: var(--babl-text);
+	font-size: 14px;
+	text-align: center;
+}
+
+@media (max-width: 640px) {
+	.babl-tbl--phone-scroll .babl-tbl__scroll {
+		overflow-x: auto;
+		-webkit-overflow-scrolling: touch;
+	}
+	.babl-tbl--phone-scroll .babl-tbl__table {
+		min-width: 560px;
+	}
+
+	/* Stack: every row becomes a small card, each cell labelled with its column title. */
+	.babl-tbl--phone-stack .babl-tbl__scroll {
+		border: 0;
+		border-radius: 0;
+		background: transparent;
+		box-shadow: none;
+		overflow: visible;
+	}
+	.babl-tbl--phone-stack .babl-tbl__table,
+	.babl-tbl--phone-stack .babl-tbl__table tbody,
+	.babl-tbl--phone-stack .babl-tbl__table tr,
+	.babl-tbl--phone-stack .babl-tbl__table th,
+	.babl-tbl--phone-stack .babl-tbl__table td {
+		display: block;
+		width: 100% !important;
+	}
+	.babl-tbl--phone-stack .babl-tbl__table thead {
+		position: absolute;
+		width: 1px;
+		height: 1px;
+		overflow: hidden;
+		clip-path: inset(50%);
+		white-space: nowrap;
+	}
+	.babl-tbl--phone-stack .babl-tbl__table tbody tr {
+		margin: 0 0 12px;
+		border: 1px solid var(--babl-tbl-line, var(--babl-line));
+		border-radius: var(--babl-tbl-radius);
+		background: var(--babl-tbl-bg, var(--babl-white));
+		box-shadow: var(--babl-shadow);
+		overflow: hidden;
+	}
+	.babl-tbl--phone-stack .babl-tbl__table tbody tr:last-child {
+		margin-bottom: 0;
+	}
+	.babl-tbl--phone-stack .babl-tbl__table tbody tr > * {
+		display: flex;
+		align-items: baseline;
+		justify-content: space-between;
+		gap: 16px;
+		padding: 11px 16px;
+		border: 0;
+		border-top: 1px solid var(--babl-tbl-line, var(--babl-line));
+		background: transparent;
+		text-align: right;
+		overflow-wrap: anywhere;
+	}
+	.babl-tbl--phone-stack .babl-tbl__table tbody tr > *:first-child {
+		border-top: 0;
+	}
+	.babl-tbl--phone-stack .babl-tbl__table tbody tr > *::before {
+		content: attr(data-label);
+		flex: none;
+		max-width: 50%;
+		color: var(--babl-muted);
+		font-size: 0.8125rem;
+		font-weight: 600;
+		text-align: left;
+	}
+	.babl-tbl--phone-stack .babl-tbl__table tbody tr > *[data-label=""]::before {
+		content: none;
+	}
+	/* Row titles become the card heading. */
+	.babl-tbl.babl-tbl--phone-stack .babl-tbl__table tbody tr:nth-child(n) > th {
+		display: block;
+		background: var(--babl-tbl-head-bg, var(--babl-ink));
+		color: var(--babl-tbl-head-text, #fff);
+		font-size: 1rem;
+		text-align: left;
+	}
+	.babl-tbl--phone-stack .babl-tbl__table tbody tr > th::before {
+		content: none;
+	}
+	.babl-tbl--phone-stack .babl-tbl__table tbody tr > th + * {
+		border-top: 0;
+	}
+	.babl-tbl--phone-stack.is-striped .babl-tbl__table tbody tr:nth-child(even) > td,
+	.babl-tbl--phone-stack.has-hover .babl-tbl__table tbody tr:hover > td {
+		background: transparent;
+	}
+	.babl-tbl--phone-stack.is-striped .babl-tbl__table tbody tr > td:nth-child(even) {
+		background: var(--babl-tbl-stripe, var(--babl-soft));
+	}
+}

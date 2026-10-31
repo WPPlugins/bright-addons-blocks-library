@@ -1,0 +1,83 @@
+{
+	"$schema": "https://schemas.wp.org/trunk/block.json",
+	"apiVersion": 3,
+	"name": "bright-addons/review-score",
+	"version": "1.1.0",
+	"title": "Review Score Box",
+	"category": "bright-addons",
+	"icon": "awards",
+	"description": "An overall score with rating bars per category and a verdict.",
+	"keywords": [
+		"review",
+		"score",
+		"rating",
+		"verdict"
+	],
+	"textdomain": "bright-addons-blocks-library",
+	"attributes": {
+		"title": {
+			"type": "string",
+			"default": "Our verdict"
+		},
+		"criteria": {
+			"type": "array",
+			"default": [
+				{
+					"label": "Design",
+					"score": 9.2
+				},
+				{
+					"label": "Ease of use",
+					"score": 8.8
+				},
+				{
+					"label": "Performance",
+					"score": 9.5
+				},
+				{
+					"label": "Value",
+					"score": 8.6
+				}
+			]
+		},
+		"summary": {
+			"type": "string",
+			"default": "A polished, fast set of blocks that is easy to recommend."
+		},
+		"verdict": {
+			"type": "string",
+			"default": "Excellent"
+		},
+		"maxScore": {
+			"type": "number",
+			"default": 10
+		},
+		"accent": {
+			"type": "string",
+			"default": ""
+		},
+		"boxBg": {
+			"type": "string",
+			"default": ""
+		}
+	},
+	"supports": {
+		"html": false,
+		"anchor": true,
+		"align": [
+			"wide",
+			"full"
+		],
+		"className": true
+	},
+	"example": {
+		"attributes": {}
+	},
+	"editorScript": "babl-editor",
+	"editorStyle": "babl-editor",
+	"style": [
+		"babl-common",
+		"file:./style.css"
+	],
+	"render": "file:./render.php"
+}

@@ -1,0 +1,93 @@
+{
+	"$schema": "https://schemas.wp.org/trunk/block.json",
+	"apiVersion": 3,
+	"name": "bright-addons/image-gallery",
+	"version": "1.1.0",
+	"title": "Image Gallery",
+	"category": "bright-addons",
+	"icon": "format-gallery",
+	"description": "A responsive grid of images with captions, hover effects and an accessible lightbox.",
+	"keywords": [
+		"gallery",
+		"images",
+		"photos",
+		"grid",
+		"lightbox",
+		"portfolio"
+	],
+	"textdomain": "bright-addons-blocks-library",
+	"attributes": {
+		"images": {
+			"type": "array",
+			"default": []
+		},
+		"imageSize": {
+			"type": "string",
+			"default": "medium_large"
+		},
+		"columns": {
+			"type": "number",
+			"default": 3
+		},
+		"mobileColumns": {
+			"type": "number",
+			"default": 2
+		},
+		"gap": {
+			"type": "number",
+			"default": 12
+		},
+		"ratio": {
+			"type": "string",
+			"default": "1/1"
+		},
+		"radius": {
+			"type": "number",
+			"default": 12
+		},
+		"linkTo": {
+			"type": "string",
+			"default": "lightbox"
+		},
+		"captionSource": {
+			"type": "string",
+			"default": "none"
+		},
+		"captionPosition": {
+			"type": "string",
+			"default": "hover"
+		},
+		"hover": {
+			"type": "string",
+			"default": "zoom"
+		},
+		"captionBg": {
+			"type": "string",
+			"default": ""
+		},
+		"captionColor": {
+			"type": "string",
+			"default": ""
+		}
+	},
+	"supports": {
+		"html": false,
+		"anchor": true,
+		"align": [
+			"wide",
+			"full"
+		],
+		"className": true
+	},
+	"example": {
+		"attributes": {}
+	},
+	"editorScript": "babl-editor",
+	"editorStyle": "babl-editor",
+	"style": [
+		"babl-common",
+		"file:./style.css"
+	],
+	"render": "file:./render.php",
+	"viewScript": "file:./view.js"
+}

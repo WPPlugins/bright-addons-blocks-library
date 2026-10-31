@@ -1,0 +1,132 @@
+{
+	"$schema": "https://schemas.wp.org/trunk/block.json",
+	"apiVersion": 3,
+	"name": "bright-addons/event-card",
+	"version": "1.1.0",
+	"title": "Event Card",
+	"category": "bright-addons",
+	"icon": "calendar-alt",
+	"description": "Upcoming events with date badges, place, time and a register button. Optional Event schema.",
+	"keywords": [
+		"events",
+		"calendar",
+		"workshop",
+		"meetup",
+		"schedule"
+	],
+	"textdomain": "bright-addons-blocks-library",
+	"attributes": {
+		"events": {
+			"type": "array",
+			"default": [
+				{
+					"title": "Website Speed Workshop",
+					"start": "2027-03-18T10:00",
+					"end": "2027-03-18T12:30",
+					"online": true,
+					"location": "Live on Zoom",
+					"image": {},
+					"description": "Learn how to build pages that load in under two seconds.",
+					"badge": "Free",
+					"buttonText": "Register",
+					"url": "#"
+				},
+				{
+					"title": "Web Design Meetup",
+					"start": "2027-04-08T18:00",
+					"end": "2027-04-08T20:00",
+					"online": false,
+					"location": "City Library, Hall B",
+					"image": {},
+					"description": "Short talks, open questions and coffee with local designers.",
+					"badge": "",
+					"buttonText": "Book a seat",
+					"url": "#"
+				},
+				{
+					"title": "Accessibility Day",
+					"start": "2027-05-20T09:00",
+					"end": "2027-05-21T16:00",
+					"online": false,
+					"location": "Harbour Conference Centre",
+					"image": {},
+					"description": "Two days of hands-on sessions on building websites everyone can use.",
+					"badge": "Few seats left",
+					"buttonText": "Get tickets",
+					"url": "#"
+				}
+			]
+		},
+		"layout": {
+			"type": "string",
+			"default": "grid"
+		},
+		"columns": {
+			"type": "number",
+			"default": 2
+		},
+		"showImage": {
+			"type": "boolean",
+			"default": true
+		},
+		"showTime": {
+			"type": "boolean",
+			"default": true
+		},
+		"titleTag": {
+			"type": "string",
+			"default": "h3"
+		},
+		"sort": {
+			"type": "string",
+			"default": "date"
+		},
+		"hidePast": {
+			"type": "boolean",
+			"default": true
+		},
+		"limit": {
+			"type": "number",
+			"default": 0
+		},
+		"emptyText": {
+			"type": "string",
+			"default": "No upcoming events right now. Check back soon."
+		},
+		"schema": {
+			"type": "boolean",
+			"default": false
+		},
+		"accent": {
+			"type": "string",
+			"default": ""
+		},
+		"cardBg": {
+			"type": "string",
+			"default": ""
+		},
+		"titleColor": {
+			"type": "string",
+			"default": ""
+		}
+	},
+	"supports": {
+		"html": false,
+		"anchor": true,
+		"align": [
+			"wide",
+			"full"
+		],
+		"className": true
+	},
+	"example": {
+		"attributes": {}
+	},
+	"editorScript": "babl-editor",
+	"editorStyle": "babl-editor",
+	"style": [
+		"babl-common",
+		"file:./style.css"
+	],
+	"render": "file:./render.php"
+}

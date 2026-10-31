@@ -1,0 +1,344 @@
+.babl-rc__card {
+	padding: 30px;
+	border: 1px solid var(--babl-line);
+	border-radius: 20px;
+	background: var(--babl-card-bg, var(--babl-white));
+	box-shadow: var(--babl-shadow);
+	color: var(--babl-ink);
+}
+.babl-rc__head {
+	display: flex;
+	flex-direction: column;
+	gap: 22px;
+}
+.babl-rc--img-side .babl-rc__head {
+	flex-direction: row;
+	align-items: center;
+	gap: 28px;
+}
+.babl-rc--img-side .babl-rc__media {
+	flex: 0 0 42%;
+}
+.babl-rc__media {
+	overflow: hidden;
+	border-radius: 14px;
+	background: var(--babl-soft);
+}
+.babl-rc__img {
+	display: block;
+	width: 100%;
+	height: 320px;
+	object-fit: cover;
+}
+.babl-rc--img-side .babl-rc__img {
+	height: 260px;
+}
+.babl-rc__intro {
+	flex: 1;
+	min-width: 0;
+}
+.babl-rc__tags {
+	display: flex;
+	flex-wrap: wrap;
+	gap: 6px;
+	margin: 0 0 12px;
+}
+.babl-rc__tag {
+	padding: 4px 10px;
+	border-radius: 7px;
+	background: var(--babl-tint);
+	color: var(--babl-accent);
+	font-size: 0.75rem;
+	font-weight: 700;
+	letter-spacing: 0.04em;
+	text-transform: uppercase;
+}
+.babl-rc__title {
+	margin: 0 0 10px;
+	color: var(--babl-ink);
+	font-size: clamp(1.5rem, 1.2rem + 1.2vw, 2rem);
+	font-weight: 800;
+	line-height: 1.2;
+}
+.babl-rc__desc {
+	margin: 0;
+	color: var(--babl-text);
+	font-size: 1.0625rem;
+	line-height: 1.6;
+}
+.babl-rc__print {
+	margin-top: 18px;
+	padding: 0.65em 1.2em;
+	font-size: 0.9375rem;
+}
+.babl-rc__print[hidden] {
+	display: none;
+}
+.babl-rc__meta {
+	display: grid;
+	grid-template-columns: repeat(auto-fit, minmax(130px, 1fr));
+	gap: 14px 12px;
+	margin: 24px 0 0;
+	padding: 18px;
+	border-radius: 14px;
+	background: var(--babl-rc-meta-bg, var(--babl-soft));
+}
+.babl-rc__meta-item {
+	display: grid;
+	grid-template-columns: auto 1fr;
+	column-gap: 10px;
+	align-items: center;
+	min-width: 0;
+}
+.babl-rc__meta-icon {
+	display: inline-flex;
+	grid-row: span 2;
+	align-items: center;
+	justify-content: center;
+	width: 36px;
+	height: 36px;
+	border-radius: 10px;
+	background: var(--babl-white);
+	color: var(--babl-accent);
+	font-size: 18px;
+	box-shadow: 0 1px 2px rgba(20, 18, 43, 0.06);
+}
+.babl-rc__meta dt {
+	margin: 0;
+	color: var(--babl-muted);
+	font-size: 0.6875rem;
+	font-weight: 700;
+	letter-spacing: 0.06em;
+	text-transform: uppercase;
+}
+.babl-rc__meta dd {
+	margin: 0;
+	white-space: nowrap;
+	color: var(--babl-ink);
+	font-size: 0.9375rem;
+	font-weight: 700;
+}
+.babl-rc__body {
+	display: grid;
+	grid-template-columns: minmax(0, 2fr) minmax(0, 3fr);
+	gap: 36px;
+	margin-top: 28px;
+}
+.babl-rc__h {
+	display: flex;
+	align-items: center;
+	gap: 8px;
+	margin: 0 0 14px;
+	color: var(--babl-ink);
+	font-size: 1.25rem;
+	font-weight: 800;
+	line-height: 1.3;
+}
+.babl-rc__list,
+.babl-rc__step-list {
+	margin: 0;
+	padding: 0;
+	list-style: none;
+}
+.babl-rc__ingredient {
+	position: relative;
+	margin: 0;
+	padding: 10px 0 10px 22px;
+	border-bottom: 1px solid var(--babl-line);
+	color: var(--babl-text);
+	font-size: 1rem;
+	line-height: 1.45;
+}
+.babl-rc__ingredient::before {
+	content: "";
+	position: absolute;
+	top: 1.05em;
+	left: 4px;
+	width: 7px;
+	height: 7px;
+	border-radius: 50%;
+	background: var(--babl-accent);
+}
+.babl-rc__list.is-tick .babl-rc__ingredient {
+	display: flex;
+	align-items: flex-start;
+	gap: 10px;
+	padding-left: 0;
+}
+.babl-rc__list.is-tick .babl-rc__ingredient::before {
+	display: none;
+}
+.babl-rc .babl-rc__check {
+	flex: none;
+	width: 18px;
+	height: 18px;
+	margin: 2px 0 0;
+	accent-color: var(--babl-accent);
+	cursor: pointer;
+}
+.babl-rc__check + label {
+	cursor: pointer;
+	transition: color 0.2s ease;
+}
+.babl-rc__check:checked + label {
+	color: var(--babl-muted);
+	text-decoration: line-through;
+}
+.babl-rc__check:focus-visible {
+	outline: 2px solid var(--babl-accent);
+	outline-offset: 2px;
+}
+.babl-rc__group {
+	margin: 18px 0 2px;
+	padding: 0;
+	color: var(--babl-ink);
+	font-size: 0.8125rem;
+	font-weight: 800;
+	letter-spacing: 0.05em;
+	text-transform: uppercase;
+}
+.babl-rc__group:first-child {
+	margin-top: 0;
+}
+.babl-rc__step-list {
+	counter-reset: babl-rc-step;
+}
+.babl-rc__step {
+	position: relative;
+	margin: 0 0 20px;
+	padding-left: 48px;
+	color: var(--babl-text);
+	font-size: 1rem;
+	line-height: 1.65;
+	counter-increment: babl-rc-step;
+}
+.babl-rc__step:last-child {
+	margin-bottom: 0;
+}
+.babl-rc__step::before {
+	content: counter(babl-rc-step);
+	position: absolute;
+	top: -1px;
+	left: 0;
+	display: flex;
+	align-items: center;
+	justify-content: center;
+	width: 32px;
+	height: 32px;
+	border-radius: 50%;
+	background: linear-gradient(135deg, var(--babl-accent), color-mix(in srgb, var(--babl-accent) 55%, var(--babl-accent-2)));
+	color: #fff;
+	font-size: 0.875rem;
+	font-weight: 800;
+	line-height: 1;
+}
+.babl-rc__step-name {
+	display: block;
+	font-weight: 700;
+	margin-bottom: 2px;
+	color: var(--babl-ink);
+}
+.babl-rc__step-media {
+	display: block;
+	margin-top: 10px;
+}
+.babl-rc__step-img {
+	display: block;
+	width: 100%;
+	max-width: 420px;
+	height: auto;
+	border-radius: 12px;
+}
+.babl-rc__notes {
+	margin-top: 28px;
+	padding: 18px 20px;
+	border-left: 4px solid var(--babl-accent);
+	border-radius: 12px;
+	background: var(--babl-rc-meta-bg, var(--babl-soft));
+}
+.babl-rc__notes .babl-rc__h {
+	margin-bottom: 6px;
+	font-size: 1.0625rem;
+}
+.babl-rc__notes .babl-rc__h .babl-svg {
+	color: var(--babl-accent);
+}
+.babl-rc__notes-text {
+	color: var(--babl-text);
+	line-height: 1.6;
+}
+.babl-rc__notes-text > :last-child {
+	margin-bottom: 0;
+}
+[dir="rtl"] .babl-rc__ingredient {
+	padding: 10px 22px 10px 0;
+}
+[dir="rtl"] .babl-rc__ingredient::before {
+	right: 4px;
+	left: auto;
+}
+[dir="rtl"] .babl-rc__step {
+	padding-right: 48px;
+	padding-left: 0;
+}
+[dir="rtl"] .babl-rc__step::before {
+	right: 0;
+	left: auto;
+}
+[dir="rtl"] .babl-rc__notes {
+	border-right: 4px solid var(--babl-accent);
+	border-left: 0;
+}
+@media (max-width: 782px) {
+	.babl-rc__card {
+		padding: 20px;
+	}
+	.babl-rc--img-side .babl-rc__head {
+		flex-direction: column;
+		align-items: stretch;
+	}
+	.babl-rc__img,
+	.babl-rc--img-side .babl-rc__img {
+		height: 220px;
+	}
+	.babl-rc__body {
+		grid-template-columns: minmax(0, 1fr);
+		gap: 28px;
+	}
+	.babl-rc__meta {
+		grid-template-columns: repeat(2, minmax(0, 1fr));
+	}
+}
+/* Print only the recipe whose button was pressed: view.js marks the card and
+   its ancestors, everything else is left out of the printout. */
+@media print {
+	body.babl-rc-printing *:not(.babl-rc-path):not(.is-printing):not(.is-printing *) {
+		display: none !important;
+	}
+	body.babl-rc-printing .babl-rc-path {
+		margin-top: 0 !important;
+		padding-top: 0 !important;
+	}
+	.babl-rc {
+		-webkit-print-color-adjust: exact;
+		print-color-adjust: exact;
+	}
+	.babl-rc__card {
+		padding: 0;
+		border: 0;
+		box-shadow: none;
+	}
+	.babl-rc__print,
+	.babl-rc__check {
+		display: none !important;
+	}
+	.babl-rc__img {
+		height: 200px;
+	}
+	.babl-rc__step,
+	.babl-rc__ingredient,
+	.babl-rc__meta,
+	.babl-rc__notes {
+		break-inside: avoid;
+	}
+}

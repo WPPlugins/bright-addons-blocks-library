@@ -1,0 +1,104 @@
+{
+	"$schema": "https://schemas.wp.org/trunk/block.json",
+	"apiVersion": 3,
+	"name": "bright-addons/icon-list",
+	"version": "1.1.0",
+	"title": "Icon List",
+	"category": "bright-addons",
+	"icon": "editor-ul",
+	"description": "A list with icons, links and optional Free/Pro tags before or after the text.",
+	"keywords": [
+		"list",
+		"checklist",
+		"features",
+		"tag",
+		"badge"
+	],
+	"textdomain": "bright-addons-blocks-library",
+	"attributes": {
+		"items": {
+			"type": "array",
+			"default": [
+				{
+					"text": "Drag and drop blocks",
+					"icon": "check",
+					"url": "",
+					"tagText": "Free",
+					"tagStyle": "free",
+					"tagUrl": ""
+				},
+				{
+					"text": "Mobile-ready layouts",
+					"icon": "check",
+					"url": "",
+					"tagText": "",
+					"tagStyle": "none",
+					"tagUrl": ""
+				},
+				{
+					"text": "Priority support",
+					"icon": "check",
+					"url": "",
+					"tagText": "Pro",
+					"tagStyle": "pro",
+					"tagUrl": ""
+				}
+			]
+		},
+		"tagPosition": {
+			"type": "string",
+			"default": "after"
+		},
+		"layout": {
+			"type": "string",
+			"default": "stacked"
+		},
+		"columns": {
+			"type": "number",
+			"default": 1
+		},
+		"divider": {
+			"type": "boolean",
+			"default": false
+		},
+		"iconBox": {
+			"type": "boolean",
+			"default": true
+		},
+		"gap": {
+			"type": "number",
+			"default": 12
+		},
+		"iconColor": {
+			"type": "string",
+			"default": ""
+		},
+		"iconBg": {
+			"type": "string",
+			"default": ""
+		},
+		"bodyColor": {
+			"type": "string",
+			"default": ""
+		}
+	},
+	"supports": {
+		"html": false,
+		"anchor": true,
+		"align": [
+			"wide",
+			"full"
+		],
+		"className": true
+	},
+	"example": {
+		"attributes": {}
+	},
+	"editorScript": "babl-editor",
+	"editorStyle": "babl-editor",
+	"style": [
+		"babl-common",
+		"file:./style.css"
+	],
+	"render": "file:./render.php"
+}

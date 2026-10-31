@@ -1,0 +1,232 @@
+.babl-quote {
+	--babl-quote-bar: 4px;
+	--babl-quote-size: 1.125rem;
+	--babl-quote-weight: 400;
+	--babl-quote-lh: 1.65;
+	--babl-quote-justify: flex-start;
+	position: relative;
+	margin-right: 0;
+	margin-bottom: 0;
+	margin-left: 0;
+	padding: 0;
+	color: var(--babl-quote-color, var(--babl-ink));
+}
+.babl-quote--center {
+	--babl-quote-justify: center;
+	text-align: center;
+}
+.babl-quote--right {
+	--babl-quote-justify: flex-end;
+	text-align: right;
+}
+
+/* Theme resets: many themes style blockquote, its paragraphs, cite and figcaption. */
+.babl-quote .babl-quote__text {
+	display: flow-root;
+	quotes: none;
+	margin: 0;
+	padding: 0;
+	border: 0;
+	background: none;
+	box-shadow: none;
+	color: var(--babl-quote-color, var(--babl-ink));
+	font-size: var(--babl-quote-size);
+	font-style: normal;
+	font-weight: var(--babl-quote-weight);
+	line-height: var(--babl-quote-lh);
+	letter-spacing: var(--babl-quote-ls, normal);
+	text-align: inherit;
+}
+.babl-quote .babl-quote__text::before,
+.babl-quote .babl-quote__text::after {
+	content: none;
+}
+.babl-quote .babl-quote__text p {
+	margin: 0 0 0.8em;
+	padding: 0;
+	color: inherit;
+	font: inherit;
+	letter-spacing: inherit;
+	text-align: inherit;
+}
+.babl-quote .babl-quote__text p:last-child {
+	margin-bottom: 0;
+}
+.babl-quote .babl-quote__footer {
+	display: flex;
+	align-items: center;
+	justify-content: var(--babl-quote-justify);
+	gap: 12px;
+	margin: 20px 0 0;
+	padding: 0;
+	font-style: normal;
+	text-align: inherit;
+}
+.babl-quote--right .babl-quote__footer {
+	flex-direction: row-reverse;
+	justify-content: flex-start;
+}
+.babl-quote__photo {
+	flex: none;
+	line-height: 0;
+}
+.babl-quote .babl-quote__img {
+	width: 52px;
+	height: 52px;
+	margin: 0;
+	border-radius: 50%;
+	object-fit: cover;
+}
+.babl-quote__meta {
+	display: flex;
+	flex-direction: column;
+	gap: 2px;
+	min-width: 0;
+}
+.babl-quote .babl-quote__author {
+	color: var(--babl-quote-author, var(--babl-ink));
+	font-size: 1rem;
+	font-style: normal;
+	font-weight: 700;
+	line-height: 1.3;
+}
+.babl-quote .babl-quote__role {
+	color: var(--babl-quote-role, var(--babl-muted));
+	font-size: 0.875rem;
+	line-height: 1.4;
+}
+.babl-quote__role a {
+	color: inherit;
+	text-decoration: underline;
+	text-underline-offset: 3px;
+}
+.babl-quote__role a:hover,
+.babl-quote__role a:focus-visible {
+	color: var(--babl-quote-accent, var(--babl-accent));
+}
+.babl-quote__icon {
+	display: inline-flex;
+	color: var(--babl-quote-accent, var(--babl-accent));
+	font-size: 40px;
+	line-height: 1;
+}
+.babl-quote__icon .babl-quote__mark {
+	width: 1em;
+	height: 0.75em;
+}
+
+/* Side border */
+.babl-quote--border {
+	padding-left: calc(var(--babl-quote-bar) + 20px);
+}
+.babl-quote--border::before {
+	content: "";
+	position: absolute;
+	top: 0;
+	bottom: 0;
+	left: 0;
+	width: var(--babl-quote-bar);
+	border-radius: var(--babl-quote-bar);
+	background: var(--babl-quote-accent, var(--babl-accent));
+}
+.babl-quote--border.babl-quote--right {
+	padding-right: calc(var(--babl-quote-bar) + 20px);
+	padding-left: 0;
+}
+.babl-quote--border.babl-quote--right::before {
+	right: 0;
+	left: auto;
+}
+
+/* Big quote mark */
+.babl-quote--mark {
+	--babl-quote-size: 1.375rem;
+	--babl-quote-lh: 1.55;
+	padding-top: 44px;
+	padding-left: 8px;
+}
+.babl-quote--mark .babl-quote__icon {
+	position: absolute;
+	top: 0;
+	left: 0;
+	z-index: 0;
+	font-size: 80px;
+	opacity: 0.16;
+	pointer-events: none;
+}
+.babl-quote--mark.babl-quote--center .babl-quote__icon {
+	left: 50%;
+	transform: translateX(-50%);
+}
+.babl-quote--mark.babl-quote--right .babl-quote__icon {
+	right: 0;
+	left: auto;
+}
+.babl-quote--mark .babl-quote__text {
+	position: relative;
+	z-index: 1;
+}
+
+/* Card */
+.babl-quote--card {
+	padding: 32px;
+	border: 1px solid var(--babl-line);
+	border-radius: var(--babl-radius);
+	background: var(--babl-box-bg, var(--babl-soft));
+}
+.babl-quote--card .babl-quote__icon {
+	margin-bottom: 14px;
+	font-size: 32px;
+}
+
+/* Centered */
+.babl-quote--centered {
+	--babl-quote-size: 1.375rem;
+	max-width: 760px;
+	margin-left: auto;
+	margin-right: auto;
+}
+.babl-quote--centered .babl-quote__icon {
+	justify-content: center;
+	width: 100%;
+	margin-bottom: 16px;
+	font-size: 44px;
+}
+
+/* Pull quote */
+.babl-quote--pull {
+	--babl-quote-size: 1.625rem;
+	--babl-quote-weight: 600;
+	--babl-quote-lh: 1.35;
+	--babl-quote-ls: -0.01em;
+	padding: 26px 0;
+	border-top: var(--babl-quote-bar) solid var(--babl-quote-accent, var(--babl-accent));
+	border-bottom: var(--babl-quote-bar) solid var(--babl-quote-accent, var(--babl-accent));
+}
+
+/* Drop cap on the first letter of the first paragraph. */
+.babl-quote.has-dropcap .babl-quote__text > p:first-child::first-letter {
+	float: left;
+	margin: 0.08em 0.12em 0 0;
+	color: var(--babl-quote-accent, var(--babl-accent));
+	font-size: 3.4em;
+	font-weight: 700;
+	line-height: 0.82;
+}
+.babl-quote--right.has-dropcap .babl-quote__text > p:first-child::first-letter {
+	float: right;
+	margin: 0.08em 0 0 0.12em;
+}
+
+@media (max-width: 600px) {
+	.babl-quote--card {
+		padding: 24px 20px;
+	}
+	.babl-quote--pull {
+		--babl-quote-size: 1.3rem;
+	}
+	.babl-quote--mark,
+	.babl-quote--centered {
+		--babl-quote-size: 1.1875rem;
+	}
+}

@@ -1,0 +1,121 @@
+{
+	"$schema": "https://schemas.wp.org/trunk/block.json",
+	"apiVersion": 3,
+	"name": "bright-addons/social-icons",
+	"version": "1.1.0",
+	"title": "Social Icons",
+	"category": "bright-addons",
+	"icon": "share",
+	"description": "Links to your social profiles, or share buttons for the current page, in brand colors.",
+	"keywords": [
+		"social",
+		"share",
+		"icons",
+		"facebook",
+		"instagram",
+		"linkedin"
+	],
+	"textdomain": "bright-addons-blocks-library",
+	"attributes": {
+		"mode": {
+			"type": "string",
+			"default": "profile"
+		},
+		"items": {
+			"type": "array",
+			"default": [
+				{
+					"network": "facebook",
+					"url": "#",
+					"label": "",
+					"color": ""
+				},
+				{
+					"network": "x",
+					"url": "#",
+					"label": "",
+					"color": ""
+				},
+				{
+					"network": "linkedin",
+					"url": "#",
+					"label": "",
+					"color": ""
+				},
+				{
+					"network": "instagram",
+					"url": "#",
+					"label": "",
+					"color": ""
+				}
+			]
+		},
+		"newTab": {
+			"type": "boolean",
+			"default": true
+		},
+		"showLabel": {
+			"type": "boolean",
+			"default": false
+		},
+		"shape": {
+			"type": "string",
+			"default": "circle"
+		},
+		"colorMode": {
+			"type": "string",
+			"default": "brand"
+		},
+		"direction": {
+			"type": "string",
+			"default": "row"
+		},
+		"contentAlign": {
+			"type": "string",
+			"default": "left"
+		},
+		"size": {
+			"type": "number",
+			"default": 42
+		},
+		"gap": {
+			"type": "number",
+			"default": 10
+		},
+		"iconColor": {
+			"type": "string",
+			"default": ""
+		},
+		"iconBg": {
+			"type": "string",
+			"default": ""
+		},
+		"hoverColor": {
+			"type": "string",
+			"default": ""
+		},
+		"hoverBg": {
+			"type": "string",
+			"default": ""
+		}
+	},
+	"supports": {
+		"html": false,
+		"anchor": true,
+		"align": [
+			"wide",
+			"full"
+		],
+		"className": true
+	},
+	"example": {
+		"attributes": {}
+	},
+	"editorScript": "babl-editor",
+	"editorStyle": "babl-editor",
+	"style": [
+		"babl-common",
+		"file:./style.css"
+	],
+	"render": "file:./render.php"
+}

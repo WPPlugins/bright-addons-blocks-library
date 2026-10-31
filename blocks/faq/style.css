@@ -1,0 +1,107 @@
+.babl-faq {
+	display: flex;
+	flex-direction: column;
+	gap: 12px;
+}
+.babl-faq--lines {
+	gap: 0;
+}
+.babl-faq__item {
+	border: 1px solid var(--babl-line);
+	border-radius: 14px;
+	background: var(--babl-item-bg, var(--babl-white));
+	transition: box-shadow 0.2s ease, border-color 0.2s ease;
+}
+.babl-faq__item[open] {
+	border-color: #d6d0ff;
+	box-shadow: var(--babl-shadow);
+}
+.babl-faq--lines .babl-faq__item {
+	border-width: 0 0 1px;
+	border-radius: 0;
+	background: transparent;
+	box-shadow: none;
+}
+.babl-faq__q {
+	display: flex;
+	align-items: center;
+	justify-content: space-between;
+	gap: 16px;
+	padding: 18px 22px;
+	cursor: pointer;
+	list-style: none;
+}
+.babl-faq--lines .babl-faq__q {
+	padding-left: 0;
+	padding-right: 0;
+}
+.babl-faq__q::-webkit-details-marker {
+	display: none;
+}
+.babl-faq__title {
+	margin: 0;
+	color: var(--babl-q, var(--babl-ink));
+	font-size: 1.0625rem;
+	font-weight: 700;
+	line-height: 1.4;
+}
+.babl-faq__icon {
+	position: relative;
+	flex: none;
+	width: 28px;
+	height: 28px;
+	border-radius: 50%;
+	background: var(--babl-tint);
+	color: var(--babl-icon, var(--babl-accent));
+	transition: transform 0.25s ease, background-color 0.2s ease;
+}
+.babl-faq--plus .babl-faq__icon::before,
+.babl-faq--plus .babl-faq__icon::after {
+	content: "";
+	position: absolute;
+	top: 50%;
+	left: 50%;
+	width: 12px;
+	height: 2px;
+	border-radius: 2px;
+	background: currentColor;
+	transform: translate(-50%, -50%);
+	transition: transform 0.25s ease;
+}
+.babl-faq--plus .babl-faq__icon::after {
+	transform: translate(-50%, -50%) rotate(90deg);
+}
+.babl-faq--plus .babl-faq__item[open] .babl-faq__icon::after {
+	transform: translate(-50%, -50%) rotate(0deg);
+}
+.babl-faq--chevron .babl-faq__icon::before {
+	content: "";
+	position: absolute;
+	top: 45%;
+	left: 50%;
+	width: 8px;
+	height: 8px;
+	border-right: 2px solid currentColor;
+	border-bottom: 2px solid currentColor;
+	transform: translate(-50%, -50%) rotate(45deg);
+}
+.babl-faq--chevron .babl-faq__item[open] .babl-faq__icon {
+	transform: rotate(180deg);
+}
+.babl-faq__item[open] .babl-faq__icon {
+	background: var(--babl-icon, var(--babl-accent));
+	color: #fff;
+}
+.babl-faq__a {
+	padding: 0 22px 20px;
+	color: var(--babl-answer, var(--babl-text));
+	font-size: 1rem;
+	line-height: 1.65;
+}
+.babl-faq--lines .babl-faq__a {
+	padding-left: 0;
+	padding-right: 0;
+}
+.babl-faq__a > :last-child {
+	margin-bottom: 0;
+}

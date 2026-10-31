@@ -1,0 +1,102 @@
+{
+	"$schema": "https://schemas.wp.org/trunk/block.json",
+	"apiVersion": 3,
+	"name": "bright-addons/testimonial-carousel",
+	"version": "1.1.0",
+	"title": "Testimonial Carousel",
+	"category": "bright-addons",
+	"icon": "format-quote",
+	"description": "Customer reviews in a swipeable carousel with arrows and dots.",
+	"keywords": [
+		"testimonial",
+		"review",
+		"slider",
+		"carousel",
+		"quote"
+	],
+	"textdomain": "bright-addons-blocks-library",
+	"attributes": {
+		"items": {
+			"type": "array",
+			"default": [
+				{
+					"quote": "Our new pages went live in a day. Clients keep asking who built them.",
+					"name": "Sara Lee",
+					"role": "Founder, Northside",
+					"image": {},
+					"rating": 5
+				},
+				{
+					"quote": "Clean, fast and easy to edit. Exactly what we needed.",
+					"name": "Tom Hardy",
+					"role": "Marketing Lead",
+					"image": {},
+					"rating": 5
+				},
+				{
+					"quote": "The best blocks we have used. Support is quick too.",
+					"name": "Priya Shah",
+					"role": "Web Designer",
+					"image": {},
+					"rating": 4
+				}
+			]
+		},
+		"perView": {
+			"type": "number",
+			"default": 2
+		},
+		"autoplay": {
+			"type": "boolean",
+			"default": true
+		},
+		"interval": {
+			"type": "number",
+			"default": 5000
+		},
+		"showArrows": {
+			"type": "boolean",
+			"default": true
+		},
+		"showDots": {
+			"type": "boolean",
+			"default": true
+		},
+		"showRating": {
+			"type": "boolean",
+			"default": true
+		},
+		"cardBg": {
+			"type": "string",
+			"default": ""
+		},
+		"quoteColor": {
+			"type": "string",
+			"default": ""
+		},
+		"accent": {
+			"type": "string",
+			"default": ""
+		}
+	},
+	"supports": {
+		"html": false,
+		"anchor": true,
+		"align": [
+			"wide",
+			"full"
+		],
+		"className": true
+	},
+	"example": {
+		"attributes": {}
+	},
+	"editorScript": "babl-editor",
+	"editorStyle": "babl-editor",
+	"style": [
+		"babl-common",
+		"file:./style.css"
+	],
+	"render": "file:./render.php",
+	"viewScript": "file:./view.js"
+}

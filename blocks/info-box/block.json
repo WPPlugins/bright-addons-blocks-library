@@ -1,0 +1,119 @@
+{
+	"$schema": "https://schemas.wp.org/trunk/block.json",
+	"apiVersion": 3,
+	"name": "bright-addons/info-box",
+	"version": "1.1.0",
+	"title": "Info Box",
+	"category": "bright-addons",
+	"icon": "info-outline",
+	"description": "An icon, a title with an optional Free/Pro tag, text and a link.",
+	"keywords": [
+		"icon box",
+		"feature",
+		"service",
+		"badge",
+		"tag"
+	],
+	"textdomain": "bright-addons-blocks-library",
+	"attributes": {
+		"icon": {
+			"type": "string",
+			"default": "rocket"
+		},
+		"title": {
+			"type": "string",
+			"default": "Fast to launch"
+		},
+		"titleTag": {
+			"type": "string",
+			"default": "h3"
+		},
+		"tagText": {
+			"type": "string",
+			"default": ""
+		},
+		"tagStyle": {
+			"type": "string",
+			"default": "none"
+		},
+		"tagUrl": {
+			"type": "string",
+			"default": ""
+		},
+		"text": {
+			"type": "string",
+			"default": "Ready-made blocks that look great on every screen."
+		},
+		"linkText": {
+			"type": "string",
+			"default": "Learn more"
+		},
+		"linkUrl": {
+			"type": "string",
+			"default": ""
+		},
+		"newTab": {
+			"type": "boolean",
+			"default": false
+		},
+		"boxLink": {
+			"type": "boolean",
+			"default": false
+		},
+		"layout": {
+			"type": "string",
+			"default": "top"
+		},
+		"contentAlign": {
+			"type": "string",
+			"default": "left"
+		},
+		"boxed": {
+			"type": "boolean",
+			"default": true
+		},
+		"hoverLift": {
+			"type": "boolean",
+			"default": true
+		},
+		"iconColor": {
+			"type": "string",
+			"default": ""
+		},
+		"iconBg": {
+			"type": "string",
+			"default": ""
+		},
+		"boxBg": {
+			"type": "string",
+			"default": ""
+		},
+		"titleColor": {
+			"type": "string",
+			"default": ""
+		},
+		"bodyColor": {
+			"type": "string",
+			"default": ""
+		}
+	},
+	"supports": {
+		"html": false,
+		"anchor": true,
+		"align": [
+			"wide",
+			"full"
+		],
+		"className": true
+	},
+	"example": {
+		"attributes": {}
+	},
+	"editorScript": "babl-editor",
+	"editorStyle": "babl-editor",
+	"style": [
+		"babl-common",
+		"file:./style.css"
+	],
+	"render": "file:./render.php"
+}

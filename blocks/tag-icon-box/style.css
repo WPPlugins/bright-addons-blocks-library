@@ -1,0 +1,141 @@
+.babl-tib {
+	position: relative;
+	display: flex;
+	flex-direction: row;
+	align-items: flex-start;
+	gap: 16px;
+	height: 100%;
+	color: var(--babl-body, var(--babl-text));
+	transition: transform 0.25s ease, box-shadow 0.25s ease, border-color 0.25s ease;
+}
+.babl-tib.is-boxed {
+	padding: 20px 22px;
+	border: 1px solid var(--babl-line);
+	border-radius: var(--babl-radius);
+	background: var(--babl-box-bg, var(--babl-white));
+	box-shadow: var(--babl-shadow);
+}
+.babl-tib.is-boxed:hover,
+.babl-tib.is-boxed:focus-within {
+	border-color: #d6d0ff;
+	box-shadow: var(--babl-shadow-hover);
+}
+.babl-tib.has-lift:hover,
+.babl-tib.has-lift:focus-within {
+	transform: translateY(-3px);
+}
+.babl-tib--icon-right {
+	flex-direction: row-reverse;
+}
+.babl-tib--icon-top {
+	flex-direction: column;
+}
+.babl-tib--center {
+	text-align: center;
+}
+.babl-tib--right {
+	text-align: right;
+}
+.babl-tib--icon-top.babl-tib--center {
+	align-items: center;
+}
+.babl-tib--icon-top.babl-tib--right {
+	align-items: flex-end;
+}
+.babl-tib__icon {
+	display: inline-flex;
+	align-items: center;
+	justify-content: center;
+	flex: none;
+	width: 44px;
+	height: 44px;
+	border-radius: 12px;
+	background: var(--babl-icon-bg, var(--babl-tint));
+	color: var(--babl-icon, var(--babl-accent));
+	font-size: 20px;
+	transition: color 0.25s ease, background-color 0.25s ease;
+}
+.babl-tib:hover .babl-tib__icon {
+	background: var(--babl-icon, var(--babl-accent));
+	color: var(--babl-icon-bg, #fff);
+}
+.babl-tib__body {
+	flex: 1 1 auto;
+	min-width: 0;
+}
+.babl-tib--icon-top .babl-tib__body {
+	width: 100%;
+}
+.babl-tib__eyebrow {
+	display: flex;
+	margin-bottom: 8px;
+}
+.babl-tib__head {
+	display: flex;
+	flex-wrap: wrap;
+	align-items: center;
+	gap: 4px 10px;
+	margin-bottom: 6px;
+}
+.babl-tib__head:last-child {
+	margin-bottom: 0;
+}
+.babl-tib--center .babl-tib__head,
+.babl-tib--center .babl-tib__eyebrow {
+	justify-content: center;
+}
+.babl-tib--right .babl-tib__head,
+.babl-tib--right .babl-tib__eyebrow {
+	justify-content: flex-end;
+}
+.babl-tib__title {
+	margin: 0;
+	color: var(--babl-title, var(--babl-ink));
+	font-size: 1.0625rem;
+	font-weight: 700;
+	line-height: 1.3;
+}
+.babl-tib__cover {
+	color: inherit;
+	text-decoration: none;
+}
+.babl-tib__cover:hover,
+.babl-tib__cover:focus {
+	color: inherit;
+	text-decoration: none;
+}
+.babl-tib__cover::after {
+	content: "";
+	position: absolute;
+	inset: 0;
+	z-index: 1;
+	border-radius: inherit;
+}
+.babl-tib .babl-tib__cover:focus-visible {
+	outline: none;
+}
+.babl-tib.is-linked:has(.babl-tib__cover:focus-visible) {
+	outline: 2px solid var(--babl-accent);
+	outline-offset: 3px;
+}
+.babl-tib .babl-tag {
+	position: relative;
+	z-index: 2;
+}
+.babl-tib .babl-tib__tag--custom {
+	color: var(--babl-tag-color, #fff);
+	background: var(--babl-tag-bg, var(--babl-accent));
+	border-color: var(--babl-tag-border, transparent);
+}
+.babl-tib__text {
+	margin: 0;
+	font-size: 0.9375rem;
+	line-height: 1.6;
+}
+.babl-tib.has-clamp .babl-tib__text {
+	display: -webkit-box;
+	overflow: hidden;
+	-webkit-box-orient: vertical;
+	-webkit-line-clamp: var(--babl-lines, 3);
+	line-clamp: var(--babl-lines, 3);
+}

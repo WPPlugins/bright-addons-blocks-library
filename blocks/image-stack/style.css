@@ -1,0 +1,234 @@
+.babl-is {
+	--babl-is-speed: 6s;
+	--babl-is-dist: 12px;
+	--babl-is-ratio: 1/1;
+	--babl-is-max: 520px;
+	--babl-is-radius: 18px;
+	--babl-is-card-bg: #fff;
+	--babl-is-card-text: var(--babl-ink);
+	display: flex;
+	justify-content: center;
+}
+
+.babl-is--left {
+	justify-content: flex-start;
+}
+
+.babl-is--right {
+	justify-content: flex-end;
+}
+
+.babl-is__area {
+	position: relative;
+	width: 100%;
+	max-width: var(--babl-is-max);
+	aspect-ratio: var(--babl-is-ratio);
+	/* Floating layers never widen the page; shadows still show. */
+	overflow: clip;
+	overflow-clip-margin: 40px;
+}
+
+.babl-is__layer {
+	--babl-is-r: 0deg;
+	--babl-is-delay: 0s;
+	position: absolute;
+	top: 0;
+	left: 0;
+	width: 55%;
+	z-index: calc(var(--babl-is-i, 0) + 1);
+	transform: rotate(var(--babl-is-r));
+	transition: transform 0.45s ease, scale 0.45s ease, translate 0.7s cubic-bezier(0.2, 0.7, 0.2, 1), opacity 0.7s ease;
+	transition-delay: 0s, 0s, calc(var(--babl-is-i, 0) * 140ms), calc(var(--babl-is-i, 0) * 140ms);
+}
+
+.babl-is__float {
+	display: block;
+}
+
+.babl-is__layer--float-up .babl-is__float {
+	animation: babl-is-up var(--babl-is-speed) ease-in-out infinite;
+	animation-delay: var(--babl-is-delay);
+}
+
+.babl-is__layer--float-side .babl-is__float {
+	animation: babl-is-side var(--babl-is-speed) ease-in-out infinite;
+	animation-delay: var(--babl-is-delay);
+}
+
+.babl-is__layer--float-swing .babl-is__float {
+	animation: babl-is-swing var(--babl-is-speed) ease-in-out infinite;
+	animation-delay: var(--babl-is-delay);
+}
+
+@keyframes babl-is-up {
+	0%, 100% { transform: translateY(0); }
+	50% { transform: translateY(calc(var(--babl-is-dist) * -1)); }
+}
+
+@keyframes babl-is-side {
+	0%, 100% { transform: translateX(0); }
+	50% { transform: translateX(var(--babl-is-dist)); }
+}
+
+@keyframes babl-is-swing {
+	0%, 100% { transform: rotate(-3deg); }
+	50% { transform: rotate(3deg); }
+}
+
+.babl-is__media {
+	position: relative;
+	overflow: hidden;
+	border-radius: var(--babl-is-radius);
+	box-shadow: 0 18px 40px rgba(20, 18, 43, 0.18);
+	background: var(--babl-soft);
+}
+
+.babl-is .babl-is__img {
+	display: block;
+	width: 100%;
+	height: 100%;
+	max-width: none;
+	margin: 0;
+	border: 0;
+	border-radius: 0;
+	object-fit: cover;
+}
+
+/* No image yet: soft gradients that differ per layer. */
+.babl-is__ph {
+	display: flex;
+	align-items: center;
+	justify-content: center;
+	width: 100%;
+	height: 100%;
+	color: rgba(255, 255, 255, 0.85);
+	background:
+		radial-gradient(circle at 25% 20%, rgba(255, 255, 255, 0.6), transparent 50%),
+		linear-gradient(140deg, #c9bcff, #8f74ff);
+}
+
+.babl-is__media--1 .babl-is__ph {
+	background:
+		radial-gradient(circle at 75% 25%, rgba(255, 255, 255, 0.55), transparent 50%),
+		linear-gradient(140deg, #ffd1e3, #f77fb2);
+}
+
+.babl-is__media--2 .babl-is__ph {
+	background:
+		radial-gradient(circle at 30% 30%, rgba(255, 255, 255, 0.55), transparent 50%),
+		linear-gradient(140deg, #ffe9b0, #ffb86b);
+}
+
+.babl-is__media--3 .babl-is__ph {
+	background:
+		radial-gradient(circle at 70% 30%, rgba(255, 255, 255, 0.55), transparent 50%),
+		linear-gradient(140deg, #c3f0dc, #5ccfa2);
+}
+
+.babl-is__ph .babl-svg {
+	width: 22%;
+	height: auto;
+	min-width: 24px;
+	max-width: 64px;
+}
+
+.babl-is__card {
+	display: flex;
+	align-items: center;
+	gap: 12px;
+	padding: 14px 16px;
+	border-radius: 16px;
+	background: var(--babl-is-card-bg);
+	color: var(--babl-is-card-text);
+	box-shadow: 0 16px 36px rgba(20, 18, 43, 0.16);
+}
+
+.babl-is__card-icon {
+	display: inline-flex;
+	flex: none;
+	align-items: center;
+	justify-content: center;
+	width: 42px;
+	height: 42px;
+	border-radius: 12px;
+	background: color-mix(in srgb, var(--babl-accent) 12%, #fff);
+	color: var(--babl-accent);
+	font-size: 20px;
+}
+
+.babl-is__card-body {
+	display: flex;
+	flex-direction: column;
+	gap: 2px;
+	min-width: 0;
+}
+
+.babl-is__card-title {
+	font-size: 15px;
+	font-weight: 700;
+	line-height: 1.3;
+}
+
+.babl-is__card-text {
+	font-size: 13px;
+	line-height: 1.4;
+	opacity: 0.75;
+}
+
+@media (max-width: 480px) {
+	.babl-is__card {
+		gap: 8px;
+		padding: 10px 12px;
+		border-radius: 12px;
+	}
+
+	.babl-is__card-icon {
+		width: 32px;
+		height: 32px;
+		border-radius: 9px;
+		font-size: 16px;
+	}
+
+	.babl-is__card-title {
+		font-size: 13px;
+	}
+
+	.babl-is__card-text {
+		font-size: 11px;
+	}
+}
+
+/* Hover. */
+.babl-is--hover-lift .babl-is__layer:hover {
+	z-index: 30;
+	scale: 1.04;
+}
+
+.babl-is--hover-flat .babl-is__area:hover .babl-is__layer {
+	transform: none;
+}
+
+/* Entrance: layers only hide once the script is running. */
+.babl-is--enter-rise.is-ready:not(.is-visible) .babl-is__layer {
+	opacity: 0;
+	translate: 0 28px;
+}
+
+.babl-is--enter-fade.is-ready:not(.is-visible) .babl-is__layer {
+	opacity: 0;
+}
+
+.babl-is--enter-scale.is-ready:not(.is-visible) .babl-is__layer {
+	opacity: 0;
+	scale: 0.85;
+}
+
+.babl-is__note {
+	margin: 0;
+	padding: 16px;
+	border: 1px dashed #e7e5f5;
+	border-radius: 10px;
+	color: #4a4a68;
+	font-size: 14px;
+	text-align: center;
+}

@@ -1,0 +1,282 @@
+/* Fluent Forms Styler – the form markup comes from Fluent Forms; every rule starts with the block wrapper,
+   so other forms on the page are never touched. Generated from one template for all four form stylers. */
+
+.babl-fs.babl-fs--fluent {
+	--babl-fs-accent-c: var(--babl-fs-accent, var(--babl-accent));
+	--babl-fs-error-c: var(--babl-fs-error, #d4335b);
+	--babl-fs-success-c: var(--babl-fs-success, #138a52);
+	color: var(--babl-fs-text, var(--babl-text));
+}
+
+.babl-fs.is-boxed {
+	padding: 32px;
+	border: 1px solid var(--babl-line);
+	border-radius: var(--babl-radius);
+	background: var(--babl-fs-box-bg, var(--babl-white));
+	box-shadow: var(--babl-shadow);
+}
+
+.babl-fs.babl-fs--fluent .fluentform .ff-t-container {
+	display: flex;
+	flex-wrap: wrap;
+	gap: 0 16px;
+}
+
+.babl-fs.babl-fs--fluent .fluentform .ff-t-cell {
+	flex: 1 1 200px;
+	min-width: 0;
+}
+
+.babl-fs.babl-fs--fluent .fluentform .ff-el-input--label {
+	margin: 0;
+	padding: 0;
+}
+
+.babl-fs.babl-fs--fluent .fluentform .ff-el-is-required.asterisk-right label::after {
+	content: " *";
+	color: var(--babl-fs-error-c);
+}
+
+.babl-fs.babl-fs--fluent .fluentform .ff-el-group {
+	margin: 0 0 var(--babl-fs-gap);
+}
+
+.babl-fs.babl-fs--fluent .fluentform .ff-el-input--label label {
+	display: block;
+	margin: 0 0 6px;
+	padding: 0;
+	color: var(--babl-fs-label, var(--babl-ink));
+	font-size: 0.9375rem;
+	font-weight: 600;
+	line-height: 1.4;
+}
+
+.babl-fs.babl-fs--fluent .fluentform .ff-el-help-message {
+	margin: 6px 0 0;
+	color: var(--babl-muted);
+	font-size: 0.875rem;
+	line-height: 1.5;
+}
+
+.babl-fs.babl-fs--fluent .fluentform .ff-el-form-control {
+	box-sizing: border-box;
+	width: 100%;
+	max-width: 100%;
+	min-height: 48px;
+	margin: 0;
+	padding: 11px 14px;
+	border: 1px solid var(--babl-fs-border, #d9d6ea);
+	border-radius: var(--babl-fs-radius);
+	background-color: var(--babl-fs-field-bg, #fff);
+	box-shadow: none;
+	color: var(--babl-fs-text, var(--babl-ink));
+	font: inherit;
+	font-size: 1rem;
+	font-weight: 400;
+	line-height: 1.4;
+	transition: border-color 0.2s ease, box-shadow 0.2s ease, background-color 0.2s ease;
+}
+
+.babl-fs.babl-fs--fluent .fluentform textarea.ff-el-form-control {
+	height: 150px;
+	min-height: 120px;
+	resize: vertical;
+}
+
+.babl-fs.babl-fs--fluent .fluentform .ff-el-form-control::placeholder {
+	color: var(--babl-muted);
+	opacity: 1;
+}
+
+.babl-fs.babl-fs--fluent .fluentform .ff-el-form-control:focus {
+	border-color: var(--babl-fs-accent-c);
+	box-shadow: 0 0 0 3px color-mix(in srgb, var(--babl-fs-accent-c) 20%, transparent);
+	outline: none;
+}
+
+.babl-fs.babl-fs--fluent.babl-fs--filled .fluentform .ff-el-form-control {
+	border-color: var(--babl-fs-border, transparent);
+	background-color: var(--babl-fs-field-bg, var(--babl-soft));
+}
+
+.babl-fs.babl-fs--fluent.babl-fs--filled .fluentform .ff-el-form-control:focus {
+	border-color: var(--babl-fs-accent-c);
+	background-color: var(--babl-fs-field-bg, #fff);
+}
+
+.babl-fs.babl-fs--fluent.babl-fs--underline .fluentform .ff-el-form-control {
+	padding-right: 2px;
+	padding-left: 2px;
+	border-width: 0 0 2px;
+	border-radius: 0;
+	background-color: var(--babl-fs-field-bg, transparent);
+}
+
+.babl-fs.babl-fs--fluent.babl-fs--underline .fluentform .ff-el-form-control:focus {
+	box-shadow: none;
+}
+
+.babl-fs.babl-fs--fluent .fluentform .ff-el-form-check-label {
+	display: flex;
+	align-items: center;
+	gap: 8px;
+	margin: 0 0 6px;
+}
+
+.babl-fs.babl-fs--fluent .fluentform .ff-el-form-check-input {
+	width: 18px;
+	height: 18px;
+	margin: 0;
+	accent-color: var(--babl-fs-accent-c);
+}
+
+.babl-fs.babl-fs--fluent .fluentform .ff-el-form-check-label {
+	margin: 0;
+	color: var(--babl-fs-text, var(--babl-text));
+	font-size: 1rem;
+	font-weight: 400;
+}
+
+.babl-fs.babl-fs--fluent .fluentform .ff_submit_btn_wrapper {
+	display: flex;
+	flex-wrap: wrap;
+	align-items: center;
+	gap: 12px;
+	margin: 4px 0 0;
+	padding: 0;
+	text-align: left;
+}
+
+.babl-fs.babl-fs--fluent .fluentform .ff-btn-submit {
+	display: inline-flex;
+	align-items: center;
+	justify-content: center;
+	width: auto;
+	min-height: 48px;
+	margin: 0;
+	padding: 13px 28px;
+	border: 0;
+	border-radius: var(--babl-fs-radius);
+	background-color: var(--babl-fs-btn-bg, var(--babl-fs-accent-c)) !important;
+	background-image: none;
+	box-shadow: none;
+	color: var(--babl-fs-btn-text, #fff) !important;
+	font: inherit;
+	font-size: 1rem;
+	font-weight: 600;
+	line-height: 1.2;
+	text-transform: none;
+	cursor: pointer;
+	transition: transform 0.2s ease, box-shadow 0.2s ease, filter 0.2s ease;
+}
+
+.babl-fs.babl-fs--fluent .fluentform .ff-btn-submit:hover,
+.babl-fs.babl-fs--fluent .fluentform .ff-btn-submit:focus-visible {
+	background-color: var(--babl-fs-btn-bg, var(--babl-fs-accent-c)) !important;
+	color: var(--babl-fs-btn-text, #fff) !important;
+	filter: brightness(0.94);
+	transform: translateY(-1px);
+	box-shadow: 0 10px 24px color-mix(in srgb, var(--babl-fs-btn-bg, var(--babl-fs-accent-c)) 30%, transparent);
+}
+
+.babl-fs.babl-fs--fluent .fluentform .ff-btn-submit:focus-visible {
+	outline: 2px solid var(--babl-fs-accent-c);
+	outline-offset: 2px;
+}
+
+.babl-fs.babl-fs--fluent.babl-fs--btn-center .fluentform .ff_submit_btn_wrapper {
+	justify-content: center;
+	text-align: center;
+}
+
+.babl-fs.babl-fs--fluent.babl-fs--btn-right .fluentform .ff_submit_btn_wrapper {
+	justify-content: flex-end;
+	text-align: right;
+}
+
+.babl-fs.babl-fs--fluent.babl-fs--btn-full .fluentform .ff-btn-submit {
+	width: 100%;
+}
+
+.babl-fs.babl-fs--fluent .fluentform .ff-el-is-error .text-danger,
+.babl-fs.babl-fs--fluent .fluentform .error.text-danger {
+	display: block;
+	margin: 6px 0 0;
+	color: var(--babl-fs-error-c);
+	font-size: 0.875rem;
+	font-weight: 500;
+	font-style: normal;
+}
+
+.babl-fs.babl-fs--fluent .fluentform .ff-el-is-error .ff-el-form-control {
+	border-color: var(--babl-fs-error-c) !important;
+}
+
+.babl-fs.babl-fs--fluent .fluentform .ff-errors-in-stack {
+	margin: 16px 0 0;
+	padding: 12px 16px;
+	border: 1px solid color-mix(in srgb, var(--babl-fs-error-c) 35%, transparent);
+	border-radius: var(--babl-fs-radius);
+	background: color-mix(in srgb, var(--babl-fs-error-c) 7%, #fff);
+	color: var(--babl-fs-error-c);
+	font-size: 0.9375rem;
+	line-height: 1.5;
+}
+
+.babl-fs.babl-fs--fluent .ff-message-success {
+	margin: 16px 0 0;
+	padding: 14px 18px;
+	border: 1px solid color-mix(in srgb, var(--babl-fs-success-c) 35%, transparent);
+	border-radius: var(--babl-fs-radius);
+	background: color-mix(in srgb, var(--babl-fs-success-c) 8%, #fff);
+	color: var(--babl-fs-success-c);
+	font-size: 0.9375rem;
+	line-height: 1.5;
+}
+
+.babl-fs.babl-fs--fluent.babl-fs--hide-labels .fluentform .ff-el-input--label label {
+	position: absolute !important;
+	width: 1px !important;
+	height: 1px !important;
+	margin: -1px !important;
+	padding: 0 !important;
+	overflow: hidden !important;
+	clip: rect(0 0 0 0) !important;
+	clip-path: inset(50%) !important;
+	border: 0 !important;
+	white-space: nowrap !important;
+}
+
+@media (max-width: 600px) {
+	.babl-fs.is-boxed {
+		padding: 22px 18px;
+	}
+}
+
+.babl-fs-notice {
+	display: flex;
+	align-items: center;
+	gap: 12px;
+	padding: 18px 20px;
+	border: 1px dashed #cfc7f7;
+	border-radius: 14px;
+	background: var(--babl-soft);
+	color: var(--babl-text);
+	font-size: 14px;
+	line-height: 1.5;
+}
+
+.babl-fs-notice__icon {
+	flex: none;
+	width: 22px;
+	height: 22px;
+	color: var(--babl-accent);
+}
+
+.babl-fs-notice__text {
+	margin: 0;
+}
+
+.babl-fs-notice__text strong {
+	color: var(--babl-ink);
+}

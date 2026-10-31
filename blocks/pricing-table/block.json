@@ -1,0 +1,112 @@
+{
+	"$schema": "https://schemas.wp.org/trunk/block.json",
+	"apiVersion": 3,
+	"name": "bright-addons/pricing-table",
+	"version": "1.1.0",
+	"title": "Pricing Table",
+	"category": "bright-addons",
+	"icon": "money-alt",
+	"description": "Show one plan with its price, features and a button.",
+	"keywords": [
+		"pricing",
+		"plan",
+		"price",
+		"table",
+		"subscription"
+	],
+	"textdomain": "bright-addons-blocks-library",
+	"attributes": {
+		"title": {
+			"type": "string",
+			"default": "Starter"
+		},
+		"description": {
+			"type": "string",
+			"default": "Everything you need to launch."
+		},
+		"currency": {
+			"type": "string",
+			"default": "$"
+		},
+		"price": {
+			"type": "string",
+			"default": "29"
+		},
+		"period": {
+			"type": "string",
+			"default": "/ month"
+		},
+		"originalPrice": {
+			"type": "string",
+			"default": ""
+		},
+		"features": {
+			"type": "array",
+			"default": [
+				{
+					"text": "1 website",
+					"included": true
+				},
+				{
+					"text": "All free blocks",
+					"included": true
+				},
+				{
+					"text": "Email support",
+					"included": true
+				},
+				{
+					"text": "White label",
+					"included": false
+				}
+			]
+		},
+		"buttonText": {
+			"type": "string",
+			"default": "Choose plan"
+		},
+		"buttonUrl": {
+			"type": "string",
+			"default": ""
+		},
+		"featured": {
+			"type": "boolean",
+			"default": false
+		},
+		"badge": {
+			"type": "string",
+			"default": "Popular"
+		},
+		"contentAlign": {
+			"type": "string",
+			"default": "center"
+		},
+		"accent": {
+			"type": "string",
+			"default": ""
+		},
+		"boxBg": {
+			"type": "string",
+			"default": ""
+		}
+	},
+	"supports": {
+		"html": false,
+		"anchor": true,
+		"align": [
+			"wide",
+			"full"
+		],
+		"className": true
+	},
+	"example": {
+		"attributes": {}
+	},
+	"editorScript": "babl-editor",
+	"editorStyle": "babl-editor",
+	"style": [
+		"babl-common",
+		"file:./style.css"
+	],
+	"render": "file:./render.php"
+}

@@ -1,0 +1,135 @@
+{
+	"$schema": "https://schemas.wp.org/trunk/block.json",
+	"apiVersion": 3,
+	"name": "bright-addons/image-stack",
+	"version": "1.1.0",
+	"title": "Image Stack",
+	"category": "bright-addons",
+	"icon": "images-alt",
+	"description": "Overlapping images and floating info cards, placed freely in one area, with entrance and float animations.",
+	"keywords": [
+		"images",
+		"collage",
+		"stack",
+		"layers",
+		"hero",
+		"floating card"
+	],
+	"textdomain": "bright-addons-blocks-library",
+	"attributes": {
+		"layers": {
+			"type": "array",
+			"default": [
+				{
+					"type": "image",
+					"image": {},
+					"ratio": "4/5",
+					"icon": "",
+					"title": "Main image",
+					"text": "",
+					"x": 2,
+					"y": 8,
+					"w": 56,
+					"rotate": -3,
+					"z": 0,
+					"float": "none",
+					"floatDelay": 0
+				},
+				{
+					"type": "image",
+					"image": {},
+					"ratio": "1/1",
+					"icon": "",
+					"title": "Second image",
+					"text": "",
+					"x": 44,
+					"y": 2,
+					"w": 52,
+					"rotate": 4,
+					"z": 0,
+					"float": "up",
+					"floatDelay": 1.5
+				},
+				{
+					"type": "card",
+					"image": {},
+					"ratio": "auto",
+					"icon": "star",
+					"title": "4.9 rating",
+					"text": "From 2,000+ happy customers",
+					"x": 38,
+					"y": 70,
+					"w": 56,
+					"rotate": 0,
+					"z": 0,
+					"float": "side",
+					"floatDelay": 0
+				}
+			]
+		},
+		"boxRatio": {
+			"type": "string",
+			"default": "1/1"
+		},
+		"maxWidth": {
+			"type": "number",
+			"default": 520
+		},
+		"contentAlign": {
+			"type": "string",
+			"default": "center"
+		},
+		"entrance": {
+			"type": "string",
+			"default": "rise"
+		},
+		"hover": {
+			"type": "string",
+			"default": "lift"
+		},
+		"floatSpeed": {
+			"type": "number",
+			"default": 6
+		},
+		"floatDistance": {
+			"type": "number",
+			"default": 12
+		},
+		"imageRadius": {
+			"type": "number",
+			"default": 18
+		},
+		"cardBg": {
+			"type": "string",
+			"default": ""
+		},
+		"cardText": {
+			"type": "string",
+			"default": ""
+		},
+		"accent": {
+			"type": "string",
+			"default": ""
+		}
+	},
+	"supports": {
+		"html": false,
+		"anchor": true,
+		"align": [
+			"wide",
+			"full"
+		],
+		"className": true
+	},
+	"example": {
+		"attributes": {}
+	},
+	"editorScript": "babl-editor",
+	"editorStyle": "babl-editor",
+	"style": [
+		"babl-common",
+		"file:./style.css"
+	],
+	"render": "file:./render.php",
+	"viewScript": "file:./view.js"
+}

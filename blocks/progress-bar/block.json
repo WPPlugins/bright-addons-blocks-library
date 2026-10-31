@@ -1,0 +1,92 @@
+{
+	"$schema": "https://schemas.wp.org/trunk/block.json",
+	"apiVersion": 3,
+	"name": "bright-addons/progress-bar",
+	"version": "1.1.0",
+	"title": "Progress Bars",
+	"category": "bright-addons",
+	"icon": "chart-bar",
+	"description": "Animated progress bars for skills, goals or stats.",
+	"keywords": [
+		"skills",
+		"progress",
+		"bar",
+		"percentage"
+	],
+	"textdomain": "bright-addons-blocks-library",
+	"attributes": {
+		"items": {
+			"type": "array",
+			"default": [
+				{
+					"label": "Design",
+					"value": 92
+				},
+				{
+					"label": "Development",
+					"value": 84
+				},
+				{
+					"label": "Marketing",
+					"value": 71
+				}
+			]
+		},
+		"showPercent": {
+			"type": "boolean",
+			"default": true
+		},
+		"height": {
+			"type": "number",
+			"default": 10
+		},
+		"useGradient": {
+			"type": "boolean",
+			"default": true
+		},
+		"striped": {
+			"type": "boolean",
+			"default": false
+		},
+		"labelInside": {
+			"type": "boolean",
+			"default": false
+		},
+		"barColor": {
+			"type": "string",
+			"default": ""
+		},
+		"barColor2": {
+			"type": "string",
+			"default": ""
+		},
+		"trackColor": {
+			"type": "string",
+			"default": ""
+		},
+		"labelColor": {
+			"type": "string",
+			"default": ""
+		}
+	},
+	"supports": {
+		"html": false,
+		"anchor": true,
+		"align": [
+			"wide",
+			"full"
+		],
+		"className": true
+	},
+	"example": {
+		"attributes": {}
+	},
+	"editorScript": "babl-editor",
+	"editorStyle": "babl-editor",
+	"style": [
+		"babl-common",
+		"file:./style.css"
+	],
+	"render": "file:./render.php",
+	"viewScript": "file:./view.js"
+}

@@ -1,0 +1,75 @@
+{
+	"$schema": "https://schemas.wp.org/trunk/block.json",
+	"apiVersion": 3,
+	"name": "bright-addons/stat-card",
+	"version": "1.1.0",
+	"title": "Stat Card",
+	"category": "bright-addons",
+	"icon": "chart-line",
+	"description": "A key number with its change and a small trend chart.",
+	"keywords": [
+		"stat",
+		"kpi",
+		"metric",
+		"dashboard",
+		"sparkline"
+	],
+	"textdomain": "bright-addons-blocks-library",
+	"attributes": {
+		"label": {
+			"type": "string",
+			"default": "Monthly visitors"
+		},
+		"value": {
+			"type": "string",
+			"default": "48,920"
+		},
+		"change": {
+			"type": "string",
+			"default": "+12.4%"
+		},
+		"trend": {
+			"type": "string",
+			"default": "up"
+		},
+		"period": {
+			"type": "string",
+			"default": "vs last month"
+		},
+		"icon": {
+			"type": "string",
+			"default": "users"
+		},
+		"sparkline": {
+			"type": "string",
+			"default": "12,18,15,22,26,24,31,35"
+		},
+		"accent": {
+			"type": "string",
+			"default": ""
+		},
+		"boxBg": {
+			"type": "string",
+			"default": ""
+		}
+	},
+	"supports": {
+		"html": false,
+		"anchor": true,
+		"align": [
+			"wide",
+			"full"
+		],
+		"className": true
+	},
+	"example": {
+		"attributes": {}
+	},
+	"editorScript": "babl-editor",
+	"editorStyle": "babl-editor",
+	"style": [
+		"babl-common",
+		"file:./style.css"
+	],
+	"render": "file:./render.php"
+}

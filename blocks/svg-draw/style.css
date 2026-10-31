@@ -1,0 +1,72 @@
+.babl-svgd {
+	--babl-svgd-stroke: var(--babl-accent);
+	--babl-svgd-fill: color-mix(in srgb, var(--babl-accent) 16%, #fff);
+	--babl-svgd-width: 1.5;
+	--babl-svgd-cap: round;
+	--babl-svgd-w: 160px;
+	display: flex;
+	justify-content: center;
+	color: var(--babl-svgd-stroke);
+}
+
+.babl-svgd--left {
+	justify-content: flex-start;
+}
+
+.babl-svgd--right {
+	justify-content: flex-end;
+}
+
+.babl-svgd__link {
+	display: block;
+	max-width: 100%;
+	color: inherit;
+	border-radius: 8px;
+}
+
+.babl-svgd__art {
+	display: block;
+	width: var(--babl-svgd-w);
+	max-width: 100%;
+	line-height: 0;
+}
+
+.babl-svgd__art svg {
+	display: block;
+	width: 100%;
+	height: auto;
+	max-width: 100%;
+	overflow: visible;
+}
+
+.babl-svgd.is-recolor .babl-svgd__art :is(path, circle, ellipse, line, polyline, polygon, rect) {
+	stroke: var(--babl-svgd-stroke);
+	stroke-width: var(--babl-svgd-width);
+	stroke-linecap: var(--babl-svgd-cap);
+	stroke-linejoin: round;
+	fill: none;
+}
+
+/* Fill: shown when there is no script (or in the editor), faded in after drawing otherwise. */
+.babl-svgd.is-recolor[data-fill="yes"] .babl-svgd__art :is(path, circle, ellipse, polygon, rect) {
+	fill: var(--babl-svgd-fill);
+}
+
+.babl-svgd[data-fill="yes"].is-ready .babl-svgd__art :is(path, circle, ellipse, polygon, rect) {
+	fill-opacity: 0;
+	transition: fill-opacity 0.6s ease;
+}
+
+.babl-svgd[data-fill="yes"].is-ready.is-filled .babl-svgd__art :is(path, circle, ellipse, polygon, rect) {
+	fill-opacity: 1;
+}
+
+.babl-svgd__note {
+	margin: 0;
+	padding: 16px;
+	border: 1px dashed #e7e5f5;
+	border-radius: 10px;
+	color: #4a4a68;
+	font-size: 14px;
+	text-align: center;
+}

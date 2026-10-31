@@ -1,0 +1,87 @@
+{
+	"$schema": "https://schemas.wp.org/trunk/block.json",
+	"apiVersion": 3,
+	"name": "bright-addons/feature-list",
+	"version": "1.1.0",
+	"title": "Feature List",
+	"category": "bright-addons",
+	"icon": "list-view",
+	"description": "Features with icons, titles and text, joined by a connector line.",
+	"keywords": [
+		"features",
+		"steps",
+		"list",
+		"timeline",
+		"benefits"
+	],
+	"textdomain": "bright-addons-blocks-library",
+	"attributes": {
+		"items": {
+			"type": "array",
+			"default": [
+				{
+					"icon": "search",
+					"title": "Pick a block",
+					"text": "Find it in the Bright Addons category."
+				},
+				{
+					"icon": "sliders",
+					"title": "Make it yours",
+					"text": "Change text, colors and layout from the sidebar."
+				},
+				{
+					"icon": "rocket",
+					"title": "Publish",
+					"text": "Fast, accessible pages on every device."
+				}
+			]
+		},
+		"connector": {
+			"type": "boolean",
+			"default": true
+		},
+		"iconShape": {
+			"type": "string",
+			"default": "circle"
+		},
+		"iconSize": {
+			"type": "number",
+			"default": 48
+		},
+		"iconColor": {
+			"type": "string",
+			"default": ""
+		},
+		"iconBg": {
+			"type": "string",
+			"default": ""
+		},
+		"titleColor": {
+			"type": "string",
+			"default": ""
+		},
+		"bodyColor": {
+			"type": "string",
+			"default": ""
+		}
+	},
+	"supports": {
+		"html": false,
+		"anchor": true,
+		"align": [
+			"wide",
+			"full"
+		],
+		"className": true
+	},
+	"example": {
+		"attributes": {}
+	},
+	"editorScript": "babl-editor",
+	"editorStyle": "babl-editor",
+	"style": [
+		"babl-common",
+		"file:./style.css"
+	],
+	"render": "file:./render.php"
+}

@@ -1,0 +1,98 @@
+{
+	"$schema": "https://schemas.wp.org/trunk/block.json",
+	"apiVersion": 3,
+	"name": "bright-addons/copyright",
+	"version": "1.1.0",
+	"title": "Copyright",
+	"category": "bright-addons",
+	"icon": "privacy",
+	"description": "Footer copyright text that updates the year by itself, with a privacy policy link and extra links.",
+	"keywords": [
+		"copyright",
+		"footer",
+		"year",
+		"privacy",
+		"legal"
+	],
+	"textdomain": "bright-addons-blocks-library",
+	"attributes": {
+		"text": {
+			"type": "string",
+			"default": "© {years} {site}. All rights reserved."
+		},
+		"startYear": {
+			"type": "number",
+			"default": 0
+		},
+		"privacy": {
+			"type": "boolean",
+			"default": true
+		},
+		"links": {
+			"type": "array",
+			"default": [
+				{
+					"label": "Terms",
+					"url": "#",
+					"newTab": false
+				},
+				{
+					"label": "Cookies",
+					"url": "#",
+					"newTab": false
+				}
+			]
+		},
+		"separator": {
+			"type": "string",
+			"default": "·"
+		},
+		"layout": {
+			"type": "string",
+			"default": "split"
+		},
+		"contentAlign": {
+			"type": "string",
+			"default": "left"
+		},
+		"gap": {
+			"type": "number",
+			"default": 16
+		},
+		"textColor": {
+			"type": "string",
+			"default": ""
+		},
+		"linkColor": {
+			"type": "string",
+			"default": ""
+		},
+		"linkHover": {
+			"type": "string",
+			"default": ""
+		},
+		"sepColor": {
+			"type": "string",
+			"default": ""
+		}
+	},
+	"supports": {
+		"html": false,
+		"anchor": true,
+		"align": [
+			"wide",
+			"full"
+		],
+		"className": true
+	},
+	"example": {
+		"attributes": {}
+	},
+	"editorScript": "babl-editor",
+	"editorStyle": "babl-editor",
+	"style": [
+		"babl-common",
+		"file:./style.css"
+	],
+	"render": "file:./render.php"
+}

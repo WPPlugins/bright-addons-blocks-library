@@ -1,0 +1,93 @@
+{
+	"$schema": "https://schemas.wp.org/trunk/block.json",
+	"apiVersion": 3,
+	"name": "bright-addons/dual-button",
+	"version": "1.1.0",
+	"title": "Dual Button",
+	"category": "bright-addons",
+	"icon": "button",
+	"description": "Two buttons side by side with an optional connector between them.",
+	"keywords": [
+		"buttons",
+		"cta",
+		"link"
+	],
+	"textdomain": "bright-addons-blocks-library",
+	"attributes": {
+		"primaryText": {
+			"type": "string",
+			"default": "Get started"
+		},
+		"primaryUrl": {
+			"type": "string",
+			"default": ""
+		},
+		"secondaryText": {
+			"type": "string",
+			"default": "See demo"
+		},
+		"secondaryUrl": {
+			"type": "string",
+			"default": ""
+		},
+		"newTab": {
+			"type": "boolean",
+			"default": false
+		},
+		"connector": {
+			"type": "string",
+			"default": ""
+		},
+		"contentAlign": {
+			"type": "string",
+			"default": "left"
+		},
+		"size": {
+			"type": "string",
+			"default": "md"
+		},
+		"secondaryStyle": {
+			"type": "string",
+			"default": "outline"
+		},
+		"radius": {
+			"type": "number",
+			"default": 12
+		},
+		"stackMobile": {
+			"type": "boolean",
+			"default": true
+		},
+		"primaryColor": {
+			"type": "string",
+			"default": ""
+		},
+		"primaryText2": {
+			"type": "string",
+			"default": ""
+		},
+		"secondaryColor": {
+			"type": "string",
+			"default": ""
+		}
+	},
+	"supports": {
+		"html": false,
+		"anchor": true,
+		"align": [
+			"wide",
+			"full"
+		],
+		"className": true
+	},
+	"example": {
+		"attributes": {}
+	},
+	"editorScript": "babl-editor",
+	"editorStyle": "babl-editor",
+	"style": [
+		"babl-common",
+		"file:./style.css"
+	],
+	"render": "file:./render.php"
+}

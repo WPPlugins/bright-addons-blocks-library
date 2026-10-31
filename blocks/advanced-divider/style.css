@@ -1,0 +1,166 @@
+.babl-divider {
+	--babl-dv-color: #d9d6ec;
+	--babl-dv-weight: 2px;
+	--babl-dv-pattern: 10px;
+	--babl-dv-gap: 16px;
+	--babl-dv-offset: 30px;
+	--babl-dv-space: 16px;
+	--babl-dv-width: 100%;
+	padding-top: var(--babl-dv-space);
+	padding-bottom: var(--babl-dv-space);
+}
+.babl-divider__inner {
+	display: flex;
+	align-items: center;
+	gap: var(--babl-dv-gap);
+	width: var(--babl-dv-width);
+	max-width: 100%;
+	margin-left: auto;
+	margin-right: auto;
+}
+.babl-divider--left .babl-divider__inner {
+	margin-left: 0;
+}
+.babl-divider--right .babl-divider__inner {
+	margin-right: 0;
+}
+.babl-divider__line {
+	display: block;
+	flex: 1 1 0;
+	min-width: 24px;
+	height: 0;
+	border-top: var(--babl-dv-weight) solid var(--babl-dv-color);
+	transition: transform 0.9s cubic-bezier(0.22, 1, 0.36, 1);
+}
+.babl-divider__line--before {
+	transform-origin: right center;
+}
+.babl-divider__line--after {
+	transform-origin: left center;
+}
+.babl-divider__line--before:only-child {
+	transform-origin: center;
+}
+.babl-divider__content {
+	display: inline-flex;
+	flex: 0 1 auto;
+	align-items: center;
+	gap: 10px;
+	min-width: 0;
+	text-align: center;
+}
+.babl-divider .babl-divider__text {
+	margin: 0;
+	padding: 0;
+	color: var(--babl-dv-text, var(--babl-ink));
+	font-size: 1rem;
+	font-weight: 600;
+	line-height: 1.3;
+	letter-spacing: 0.01em;
+	overflow-wrap: anywhere;
+}
+.babl-divider :where(h2, h3, h4).babl-divider__text {
+	font-size: 1.25rem;
+	font-weight: 700;
+}
+.babl-divider__icon {
+	display: inline-flex;
+	align-items: center;
+	justify-content: center;
+	color: var(--babl-dv-icon, var(--babl-accent));
+	font-size: 20px;
+}
+
+/* Content on the left or right: a short line on that side. */
+.babl-divider--pos-left .babl-divider__line--before,
+.babl-divider--pos-right .babl-divider__line--after {
+	flex: 0 0 var(--babl-dv-offset);
+	min-width: 0;
+}
+.babl-divider--pos-left .babl-divider__line--before:only-child {
+	flex: 1 1 0;
+}
+
+/* Border based styles */
+.babl-divider--dashed .babl-divider__line {
+	border-top-style: dashed;
+}
+.babl-divider--dotted .babl-divider__line {
+	border-top-style: dotted;
+}
+.babl-divider--double .babl-divider__line {
+	border-top-style: double;
+	border-top-width: max(3px, var(--babl-dv-weight));
+}
+
+/* Background based styles */
+.babl-divider--fade .babl-divider__line,
+.babl-divider--gradient .babl-divider__line {
+	height: var(--babl-dv-weight);
+	border: 0;
+	border-radius: var(--babl-dv-weight);
+}
+.babl-divider--fade .babl-divider__line--before {
+	background-image: linear-gradient(90deg, transparent, var(--babl-dv-color));
+}
+.babl-divider--fade .babl-divider__line--after {
+	background-image: linear-gradient(90deg, var(--babl-dv-color), transparent);
+}
+.babl-divider--fade .babl-divider__line--before:only-child {
+	background-image: linear-gradient(90deg, transparent, var(--babl-dv-color), transparent);
+}
+.babl-divider--gradient {
+	--babl-dv-color: var(--babl-accent);
+}
+.babl-divider--gradient .babl-divider__line--before {
+	background-image: linear-gradient(90deg, var(--babl-dv-color), var(--babl-dv-color-2, var(--babl-accent-2)));
+}
+.babl-divider--gradient .babl-divider__line--after {
+	background-image: linear-gradient(90deg, var(--babl-dv-color-2, var(--babl-accent-2)), var(--babl-dv-color));
+}
+
+/* Pattern styles drawn with a repeating mask in the line color. */
+.babl-divider--zigzag .babl-divider__line,
+.babl-divider--wave .babl-divider__line,
+.babl-divider--slashes .babl-divider__line,
+.babl-divider--dots .babl-divider__line,
+.babl-divider--chevrons .babl-divider__line {
+	height: var(--babl-dv-pattern);
+	border: 0;
+	background-color: var(--babl-dv-color);
+	-webkit-mask-image: var(--babl-dv-mask);
+	mask-image: var(--babl-dv-mask);
+	-webkit-mask-size: auto 100%;
+	mask-size: auto 100%;
+	-webkit-mask-repeat: repeat-x;
+	mask-repeat: repeat-x;
+	-webkit-mask-position: center;
+	mask-position: center;
+}
+.babl-divider--zigzag,
+.babl-divider--wave,
+.babl-divider--slashes,
+.babl-divider--dots,
+.babl-divider--chevrons {
+	--babl-dv-color: #c9c2f5;
+}
+.babl-divider--zigzag .babl-divider__line {
+	--babl-dv-mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='10' viewBox='0 0 12 10'%3E%3Cpolyline points='0%2C8.5 6%2C1.5 12%2C8.5' fill='none' stroke='%23000' stroke-width='2' stroke-linejoin='round'/%3E%3C/svg%3E");
+}
+.babl-divider--wave .babl-divider__line {
+	--babl-dv-mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='20' height='10' viewBox='0 0 20 10'%3E%3Cpath d='M0 5 Q5 0.5 10 5 T20 5' fill='none' stroke='%23000' stroke-width='2'/%3E%3C/svg%3E");
+}
+.babl-divider--slashes .babl-divider__line {
+	--babl-dv-mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='8' height='10' viewBox='0 0 8 10'%3E%3Cpath d='M1 10 L7 0' stroke='%23000' stroke-width='1.6'/%3E%3C/svg%3E");
+}
+.babl-divider--dots .babl-divider__line {
+	--babl-dv-mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='10' height='10' viewBox='0 0 10 10'%3E%3Ccircle cx='5' cy='5' r='2.6' fill='%23000'/%3E%3C/svg%3E");
+}
+.babl-divider--chevrons .babl-divider__line {
+	--babl-dv-mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='10' height='10' viewBox='0 0 10 10'%3E%3Cpolyline points='3%2C1.5 7%2C5 3%2C8.5' fill='none' stroke='%23000' stroke-width='1.8' stroke-linejoin='round' stroke-linecap='round'/%3E%3C/svg%3E");
+}
+
+/* Lines grow from the middle on first view (only once view.js is ready, so they never stay hidden). */
+.babl-divider--grow.is-ready:not(.is-visible) .babl-divider__line {
+	transform: scaleX(0);
+}

@@ -1,0 +1,145 @@
+.babl-rp {
+	--babl-rp-thumb: 72px;
+}
+.babl-rp__list {
+	display: grid;
+	grid-template-columns: repeat(var(--babl-cols, 1), minmax(0, 1fr));
+	column-gap: 32px;
+	margin: 0;
+	padding: 0;
+	list-style: none;
+}
+.babl-rp__item {
+	display: flex;
+	align-items: center;
+	gap: 16px;
+	margin: 0;
+	padding: 12px 0;
+}
+.babl-rp__item::marker {
+	content: none;
+}
+.babl-rp--lines .babl-rp__item {
+	border-bottom: 1px solid var(--babl-rp-line, var(--babl-line));
+}
+.babl-rp--lines .babl-rp__item:last-child {
+	border-bottom: 0;
+}
+.babl-rp--thumb-right .babl-rp__item {
+	flex-direction: row-reverse;
+}
+.babl-rp__thumb {
+	display: block;
+	flex: none;
+	width: var(--babl-rp-thumb);
+	height: var(--babl-rp-thumb);
+	overflow: hidden;
+	border-radius: 12px;
+	background: var(--babl-soft);
+}
+.babl-rp--square .babl-rp__thumb {
+	border-radius: 0;
+}
+.babl-rp--circle .babl-rp__thumb {
+	border-radius: 50%;
+}
+.babl-rp__thumb img {
+	display: block;
+	width: 100%;
+	height: 100%;
+	max-width: none;
+	margin: 0;
+	object-fit: cover;
+	transition: transform 0.4s ease;
+}
+.babl-rp__item:hover .babl-rp__thumb img {
+	transform: scale(1.06);
+}
+.babl-rp__ph {
+	display: flex;
+	align-items: center;
+	justify-content: center;
+	width: 100%;
+	height: 100%;
+	background: linear-gradient(135deg, var(--babl-tint), #ffe7f0);
+	color: var(--babl-accent);
+	font-size: 22px;
+}
+.babl-rp__num {
+	display: inline-flex;
+	flex: none;
+	align-items: center;
+	justify-content: center;
+	width: 38px;
+	height: 38px;
+	border-radius: 50%;
+	background: var(--babl-tint);
+	color: var(--babl-accent);
+	font-size: 0.9375rem;
+	font-weight: 800;
+	line-height: 1;
+	font-variant-numeric: tabular-nums;
+	transition: background-color 0.2s ease, color 0.2s ease;
+}
+.babl-rp__item:hover .babl-rp__num {
+	background: var(--babl-accent);
+	color: #fff;
+}
+.babl-rp__body {
+	flex: 1 1 auto;
+	min-width: 0;
+}
+.babl-rp__title {
+	margin: 0;
+	padding: 0;
+	font-size: 1rem;
+	font-weight: 700;
+	line-height: 1.4;
+}
+.babl-rp--clamp .babl-rp__title {
+	display: -webkit-box;
+	overflow: hidden;
+	-webkit-line-clamp: var(--babl-rp-lines, 2);
+	-webkit-box-orient: vertical;
+}
+.babl-rp__title a {
+	color: var(--babl-rp-title, var(--babl-ink));
+	text-decoration: none;
+	transition: color 0.2s ease;
+}
+.babl-rp__title a:hover,
+.babl-rp__title a:focus-visible {
+	color: var(--babl-accent);
+}
+.babl-rp__meta {
+	display: flex;
+	flex-wrap: wrap;
+	align-items: center;
+	gap: 2px 7px;
+	margin-top: 5px;
+	color: var(--babl-rp-meta, var(--babl-muted));
+	font-size: 0.8125rem;
+	line-height: 1.4;
+}
+.babl-rp__cat {
+	color: var(--babl-accent);
+	font-weight: 600;
+}
+.babl-rp__sep {
+	color: #c3c0d6;
+	font-weight: 800;
+}
+.babl-rp__empty {
+	margin: 0;
+	padding: 20px;
+	border: 1px dashed var(--babl-line);
+	border-radius: var(--babl-radius);
+	color: var(--babl-muted);
+	font-size: 0.9375rem;
+	text-align: center;
+}
+@media (max-width: 782px) {
+	.babl-rp__list {
+		grid-template-columns: minmax(0, 1fr);
+	}
+}

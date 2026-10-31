@@ -1,0 +1,103 @@
+.babl-card {
+	display: flex;
+	flex-direction: column;
+	height: 100%;
+	overflow: hidden;
+	border: 1px solid var(--babl-line);
+	border-radius: var(--babl-radius);
+	background: var(--babl-box-bg, var(--babl-white));
+	box-shadow: var(--babl-shadow);
+	transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+.babl-card:hover {
+	transform: translateY(-3px);
+	box-shadow: var(--babl-shadow-hover);
+}
+.babl-card--horizontal {
+	flex-direction: row;
+}
+.babl-card__media {
+	position: relative;
+	aspect-ratio: var(--babl-ratio, 16/10);
+	overflow: hidden;
+	background: var(--babl-soft);
+}
+.babl-card--horizontal .babl-card__media {
+	flex: 0 0 42%;
+	aspect-ratio: auto;
+	min-height: 220px;
+}
+.babl-card__img {
+	display: block;
+	width: 100%;
+	height: 100%;
+	object-fit: cover;
+	transition: transform 0.5s ease;
+}
+.babl-card:hover .babl-card__img {
+	transform: scale(1.04);
+}
+.babl-card__placeholder {
+	display: flex;
+	align-items: center;
+	justify-content: center;
+	width: 100%;
+	height: 100%;
+	background: linear-gradient(135deg, var(--babl-tint), #ffe7f0);
+	color: var(--babl-accent);
+	font-size: 48px;
+}
+.babl-card__badge {
+	position: absolute;
+	top: 14px;
+	left: 14px;
+	padding: 6px 10px;
+	border-radius: 8px;
+	background: var(--babl-badge-bg, var(--babl-accent));
+	color: #fff;
+	font-size: 0.75rem;
+	font-weight: 700;
+	letter-spacing: 0.04em;
+	text-transform: uppercase;
+}
+.babl-card__body {
+	display: flex;
+	flex: 1;
+	flex-direction: column;
+	gap: 10px;
+	padding: 22px 24px 24px;
+}
+.babl-card__title {
+	margin: 0;
+	color: var(--babl-title, var(--babl-ink));
+	font-size: 1.25rem;
+	font-weight: 700;
+	line-height: 1.3;
+}
+.babl-card__text {
+	margin: 0;
+	font-size: 0.9375rem;
+	color: var(--babl-text);
+	line-height: 1.6;
+}
+.babl-card__link {
+	display: inline-flex;
+	align-items: center;
+	gap: 6px;
+	margin-top: auto;
+	padding-top: 6px;
+	color: var(--babl-accent);
+	font-size: 0.9375rem;
+	font-weight: 600;
+	text-decoration: none;
+}
+@media (max-width: 600px) {
+	.babl-card--horizontal {
+		flex-direction: column;
+	}
+	.babl-card--horizontal .babl-card__media {
+		flex: none;
+		aspect-ratio: 16/10;
+		min-height: 0;
+	}
+}

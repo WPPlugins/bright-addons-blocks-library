@@ -1,0 +1,68 @@
+.babl-dualbtn {
+	display: flex;
+	flex-wrap: wrap;
+	align-items: center;
+	gap: 12px;
+}
+.babl-dualbtn--center {
+	justify-content: center;
+}
+.babl-dualbtn--right {
+	justify-content: flex-end;
+}
+.babl-dualbtn .babl-btn {
+	border-radius: var(--babl-btn-radius, 12px);
+}
+.babl-dualbtn--sm .babl-btn {
+	padding: 0.6em 1.1em;
+	font-size: 0.875rem;
+}
+.babl-dualbtn--lg .babl-btn {
+	padding: 1em 1.9em;
+	font-size: 1.125rem;
+}
+.babl-dualbtn__primary {
+	--babl-btn-bg: var(--babl-btn1-bg, var(--babl-accent));
+	--babl-btn-color: var(--babl-btn1-color, #fff);
+}
+.babl-dualbtn__secondary {
+	--babl-btn-bg: transparent;
+	--babl-btn-color: var(--babl-btn2, var(--babl-accent));
+}
+.babl-dualbtn--second-outline .babl-dualbtn__secondary {
+	border-color: var(--babl-btn2, var(--babl-accent));
+}
+.babl-dualbtn--second-soft .babl-dualbtn__secondary {
+	--babl-btn-bg: var(--babl-tint);
+}
+.babl-dualbtn--second-link .babl-dualbtn__secondary {
+	padding-left: 0.4em;
+	padding-right: 0.4em;
+}
+.babl-dualbtn__secondary:hover,
+.babl-dualbtn__secondary:focus-visible {
+	box-shadow: none;
+	background: var(--babl-tint);
+}
+.babl-dualbtn__connector {
+	display: inline-flex;
+	align-items: center;
+	justify-content: center;
+	width: 36px;
+	height: 36px;
+	border: 1px solid var(--babl-line);
+	border-radius: 50%;
+	background: #fff;
+	color: var(--babl-muted);
+	font-size: 0.8125rem;
+	font-weight: 600;
+}
+@media (max-width: 600px) {
+	.babl-dualbtn.is-stack-mobile {
+		flex-direction: column;
+		align-items: stretch;
+	}
+	.babl-dualbtn.is-stack-mobile .babl-dualbtn__connector {
+		align-self: center;
+	}
+}

@@ -1,0 +1,99 @@
+{
+	"$schema": "https://schemas.wp.org/trunk/block.json",
+	"apiVersion": 3,
+	"name": "bright-addons/counter",
+	"version": "1.1.0",
+	"title": "Counter",
+	"category": "bright-addons",
+	"icon": "performance",
+	"description": "A number that counts up when it scrolls into view.",
+	"keywords": [
+		"number",
+		"stat",
+		"count",
+		"statistics"
+	],
+	"textdomain": "bright-addons-blocks-library",
+	"attributes": {
+		"start": {
+			"type": "number",
+			"default": 0
+		},
+		"end": {
+			"type": "number",
+			"default": 250
+		},
+		"prefix": {
+			"type": "string",
+			"default": ""
+		},
+		"suffix": {
+			"type": "string",
+			"default": "+"
+		},
+		"duration": {
+			"type": "number",
+			"default": 2000
+		},
+		"label": {
+			"type": "string",
+			"default": "Happy customers"
+		},
+		"icon": {
+			"type": "string",
+			"default": ""
+		},
+		"thousands": {
+			"type": "boolean",
+			"default": true
+		},
+		"contentAlign": {
+			"type": "string",
+			"default": "center"
+		},
+		"numberSize": {
+			"type": "number",
+			"default": 52
+		},
+		"boxed": {
+			"type": "boolean",
+			"default": false
+		},
+		"numberColor": {
+			"type": "string",
+			"default": ""
+		},
+		"labelColor": {
+			"type": "string",
+			"default": ""
+		},
+		"iconColor": {
+			"type": "string",
+			"default": ""
+		},
+		"boxBg": {
+			"type": "string",
+			"default": ""
+		}
+	},
+	"supports": {
+		"html": false,
+		"anchor": true,
+		"align": [
+			"wide",
+			"full"
+		],
+		"className": true
+	},
+	"example": {
+		"attributes": {}
+	},
+	"editorScript": "babl-editor",
+	"editorStyle": "babl-editor",
+	"style": [
+		"babl-common",
+		"file:./style.css"
+	],
+	"render": "file:./render.php",
+	"viewScript": "file:./view.js"
+}

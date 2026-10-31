@@ -1,0 +1,251 @@
+.babl.babl-fc {
+	--babl-fc-x: 24px;
+	--babl-fc-y: 24px;
+	--babl-fc-size: 56px;
+	--babl-fc-gap: 12px;
+	position: fixed;
+	right: var(--babl-fc-x);
+	bottom: calc(var(--babl-fc-y) + env(safe-area-inset-bottom, 0px));
+	z-index: var(--babl-fc-z, 9990);
+	display: flex;
+	flex-direction: column;
+	align-items: flex-end;
+	gap: var(--babl-fc-gap);
+	width: auto;
+	max-width: calc(100vw - 2 * var(--babl-fc-x));
+	margin: 0;
+	transition: opacity 0.3s ease, visibility 0.3s ease, transform 0.3s ease;
+}
+.babl.babl-fc--left {
+	right: auto;
+	left: var(--babl-fc-x);
+	align-items: flex-start;
+}
+.babl-fc .babl-fc__list {
+	display: flex;
+	flex-direction: column;
+	align-items: inherit;
+	gap: var(--babl-fc-gap);
+	margin: 0;
+	padding: 0;
+	list-style: none;
+	transition: opacity 0.22s ease, transform 0.22s ease, visibility 0.22s ease;
+}
+.babl-fc .babl-fc__item {
+	margin: 0;
+	padding: 0;
+	list-style: none;
+}
+.babl-fc .babl-fc__item::before,
+.babl-fc .babl-fc__item::marker {
+	content: none;
+}
+
+/* Buttons (links and the main button): a row with the label and a round icon. */
+.babl-fc .babl-fc__button {
+	appearance: none;
+	position: relative;
+	display: inline-flex;
+	align-items: center;
+	gap: 12px;
+	width: auto;
+	height: auto;
+	min-height: 0;
+	margin: 0;
+	padding: 0;
+	border: 0;
+	border-radius: 0;
+	background: none;
+	box-shadow: none;
+	color: var(--babl-fc-text, #fff);
+	font-family: inherit;
+	font-size: 1rem;
+	line-height: 1;
+	text-decoration: none;
+	cursor: pointer;
+}
+.babl-fc--left .babl-fc__button {
+	flex-direction: row-reverse;
+}
+.babl-fc .babl-fc__main {
+	--babl-fc-brand: var(--babl-fc-main, var(--babl-accent));
+}
+.babl-fc__icon {
+	position: relative;
+	display: inline-flex;
+	align-items: center;
+	justify-content: center;
+	flex: none;
+	width: var(--babl-fc-size);
+	height: var(--babl-fc-size);
+	border-radius: 50%;
+	background-color: var(--babl-fc-color, var(--babl-fc-brand, var(--babl-accent)));
+	box-shadow: 0 8px 22px rgba(20, 18, 43, 0.22);
+	color: var(--babl-fc-text, #fff);
+	font-size: calc(var(--babl-fc-size) * 0.46);
+	transition: transform 0.2s ease, box-shadow 0.2s ease, filter 0.2s ease;
+}
+.babl-fc .babl-fc__button:hover,
+.babl-fc .babl-fc__button:focus-visible {
+	color: var(--babl-fc-text, #fff);
+	text-decoration: none;
+	background: none;
+	outline: none;
+}
+.babl-fc .babl-fc__button:hover .babl-fc__icon,
+.babl-fc .babl-fc__button:focus-visible .babl-fc__icon {
+	filter: brightness(1.06);
+	transform: translateY(-2px);
+	box-shadow: 0 12px 28px rgba(20, 18, 43, 0.28);
+}
+.babl-fc .babl-fc__button:focus-visible .babl-fc__icon {
+	outline: 3px solid var(--babl-fc-color, var(--babl-fc-brand, var(--babl-accent)));
+	outline-offset: 3px;
+}
+.babl-fc__icon--close {
+	display: none;
+	font-size: calc(var(--babl-fc-size) * 0.4);
+}
+.babl-fc.is-open .babl-fc__icon--open {
+	display: none;
+}
+.babl-fc.is-open .babl-fc__icon--close {
+	display: inline-flex;
+}
+
+/* Labels: next to the button when always shown, floating beside it on hover. */
+.babl-fc .babl-fc__label {
+	padding: 7px 12px;
+	border-radius: 8px;
+	background-color: var(--babl-fc-label-bg, #fff);
+	box-shadow: 0 4px 16px rgba(20, 18, 43, 0.16);
+	color: var(--babl-fc-label, var(--babl-ink));
+	font-size: 0.875rem;
+	font-weight: 600;
+	line-height: 1.2;
+	white-space: nowrap;
+	pointer-events: none;
+	transition: opacity 0.2s ease, transform 0.2s ease;
+}
+.babl-fc--labels-hover .babl-fc__label {
+	position: absolute;
+	top: 50%;
+	right: calc(100% + 12px);
+	opacity: 0;
+	transform: translate(6px, -50%);
+}
+.babl-fc--labels-hover.babl-fc--left .babl-fc__label {
+	right: auto;
+	left: calc(100% + 12px);
+	transform: translate(-6px, -50%);
+}
+.babl-fc--labels-hover .babl-fc__button:hover .babl-fc__label,
+.babl-fc--labels-hover .babl-fc__button:focus-visible .babl-fc__label {
+	opacity: 1;
+	transform: translate(0, -50%);
+}
+.babl-fc--labels-always .babl-fc__label {
+	overflow: hidden;
+	max-width: calc(100vw - 2 * var(--babl-fc-x) - var(--babl-fc-size) - 12px);
+	text-overflow: ellipsis;
+}
+.babl-fc--labels-never .babl-fc__label,
+.babl-fc.is-open .babl-fc__main .babl-fc__label {
+	display: none;
+}
+
+/* Toggle mode: the list opens above the main button. Hidden only once the script is ready. */
+.babl-fc--toggle.is-ready:not(.is-open) .babl-fc__list {
+	visibility: hidden;
+	opacity: 0;
+	pointer-events: none;
+	transform: translateY(10px);
+}
+.babl-fc--toggle:not(.is-ready):not(.is-preview) .babl-fc__main {
+	display: none;
+}
+
+/* Appear after a delay (only once the script is ready). */
+.babl-fc.is-ready.is-waiting {
+	visibility: hidden;
+	opacity: 0;
+	transform: translateY(12px);
+}
+
+/* Pulse ring around the first button. */
+.babl-fc.has-pulse.babl-fc--toggle .babl-fc__main .babl-fc__icon--open::after,
+.babl-fc.has-pulse.babl-fc--stack .babl-fc__item:first-child .babl-fc__icon::after {
+	content: "";
+	position: absolute;
+	inset: 0;
+	border-radius: inherit;
+	box-shadow: 0 0 0 0 var(--babl-fc-color, var(--babl-fc-brand, var(--babl-accent)));
+	animation: babl-fc-pulse 2.4s ease-out infinite;
+	pointer-events: none;
+}
+@keyframes babl-fc-pulse {
+	0% {
+		box-shadow: 0 0 0 0 var(--babl-fc-color, var(--babl-fc-brand, var(--babl-accent)));
+		opacity: 0.55;
+	}
+	70% {
+		box-shadow: 0 0 0 16px var(--babl-fc-color, var(--babl-fc-brand, var(--babl-accent)));
+		opacity: 0;
+	}
+	100% {
+		box-shadow: 0 0 0 0 var(--babl-fc-color, var(--babl-fc-brand, var(--babl-accent)));
+		opacity: 0;
+	}
+}
+
+/* Editor preview: shown in place so it does not cover the editor. */
+.babl.babl-fc.is-preview {
+	position: static;
+	align-items: flex-end;
+	max-width: none;
+	padding: 16px 16px 16px 160px;
+	border: 1px dashed #cfc7f7;
+	border-radius: 14px;
+	background: var(--babl-soft);
+}
+.babl.babl-fc--left.is-preview {
+	align-items: flex-start;
+	padding: 16px 160px 16px 16px;
+}
+.babl-fc__note {
+	display: flex;
+	align-items: center;
+	gap: 6px;
+	align-self: stretch;
+	margin: 0 0 4px;
+	color: var(--babl-muted);
+	font-size: 12px;
+	font-weight: 600;
+}
+.babl-fc--right .babl-fc__note {
+	justify-content: flex-end;
+}
+.babl-fc-note {
+	padding: 18px 20px;
+	border: 1px dashed #cfc7f7;
+	border-radius: 14px;
+	background: var(--babl-soft);
+	color: var(--babl-text);
+	font-size: 14px;
+	text-align: center;
+}
+
+@media (prefers-reduced-motion: reduce) {
+	.babl-fc.has-pulse .babl-fc__icon::after {
+		animation: none;
+		content: none;
+	}
+}
+@media print {
+	.babl.babl-fc {
+		display: none;
+	}
+}
+.babl-fc [hidden] {
+	display: none !important;
+}

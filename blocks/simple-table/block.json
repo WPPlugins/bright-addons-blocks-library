@@ -1,0 +1,128 @@
+{
+	"$schema": "https://schemas.wp.org/trunk/block.json",
+	"apiVersion": 3,
+	"name": "bright-addons/simple-table",
+	"version": "1.1.0",
+	"title": "Simple Table",
+	"category": "bright-addons",
+	"icon": "editor-table",
+	"description": "A clean, responsive table: type one row per line with | between cells. Rows stack into cards on phones.",
+	"keywords": [
+		"table",
+		"comparison",
+		"pricing",
+		"specs",
+		"data"
+	],
+	"textdomain": "bright-addons-blocks-library",
+	"attributes": {
+		"columns": {
+			"type": "array",
+			"default": [
+				{
+					"label": "Plan",
+					"align": "left",
+					"width": ""
+				},
+				{
+					"label": "Storage",
+					"align": "center",
+					"width": ""
+				},
+				{
+					"label": "Support",
+					"align": "center",
+					"width": ""
+				},
+				{
+					"label": "Price",
+					"align": "right",
+					"width": ""
+				}
+			]
+		},
+		"rows": {
+			"type": "string",
+			"default": "Basic | 10 GB | Email | Free\nPlus | 100 GB | <strong>Chat</strong> | $12 / month\nTeam | 1 TB | Phone and chat | $30 / month"
+		},
+		"caption": {
+			"type": "string",
+			"default": ""
+		},
+		"header": {
+			"type": "boolean",
+			"default": true
+		},
+		"firstCol": {
+			"type": "boolean",
+			"default": true
+		},
+		"striped": {
+			"type": "boolean",
+			"default": true
+		},
+		"borders": {
+			"type": "string",
+			"default": "rows"
+		},
+		"hover": {
+			"type": "boolean",
+			"default": true
+		},
+		"phones": {
+			"type": "string",
+			"default": "stack"
+		},
+		"radius": {
+			"type": "number",
+			"default": 14
+		},
+		"headBg": {
+			"type": "string",
+			"default": ""
+		},
+		"headText": {
+			"type": "string",
+			"default": ""
+		},
+		"cellBg": {
+			"type": "string",
+			"default": ""
+		},
+		"textColor": {
+			"type": "string",
+			"default": ""
+		},
+		"lineColor": {
+			"type": "string",
+			"default": ""
+		},
+		"stripeColor": {
+			"type": "string",
+			"default": ""
+		},
+		"hoverColor": {
+			"type": "string",
+			"default": ""
+		}
+	},
+	"supports": {
+		"html": false,
+		"anchor": true,
+		"align": [
+			"wide",
+			"full"
+		],
+		"className": true
+	},
+	"example": {
+		"attributes": {}
+	},
+	"editorScript": "babl-editor",
+	"editorStyle": "babl-editor",
+	"style": [
+		"babl-common",
+		"file:./style.css"
+	],
+	"render": "file:./render.php"
+}

@@ -1,0 +1,238 @@
+{
+	"$schema": "https://schemas.wp.org/trunk/block.json",
+	"apiVersion": 3,
+	"name": "bright-addons/recipe-card",
+	"version": "1.1.0",
+	"title": "Recipe Card",
+	"category": "bright-addons",
+	"icon": "carrot",
+	"description": "A recipe with times, servings, ingredients to tick off, steps, notes, a print button and Recipe schema.",
+	"keywords": [
+		"recipe",
+		"food",
+		"cooking",
+		"ingredients",
+		"schema"
+	],
+	"textdomain": "bright-addons-blocks-library",
+	"attributes": {
+		"title": {
+			"type": "string",
+			"default": "Easy Banana Bread"
+		},
+		"titleTag": {
+			"type": "string",
+			"default": "h2"
+		},
+		"description": {
+			"type": "string",
+			"default": "Soft, moist banana bread made in one bowl. Ready for the oven in 15 minutes."
+		},
+		"image": {
+			"type": "object",
+			"default": {}
+		},
+		"imagePosition": {
+			"type": "string",
+			"default": "top"
+		},
+		"author": {
+			"type": "string",
+			"default": ""
+		},
+		"prepTime": {
+			"type": "number",
+			"default": 15
+		},
+		"cookTime": {
+			"type": "number",
+			"default": 60
+		},
+		"restTime": {
+			"type": "number",
+			"default": 20
+		},
+		"restLabel": {
+			"type": "string",
+			"default": "Cooling"
+		},
+		"servings": {
+			"type": "string",
+			"default": "10 slices"
+		},
+		"calories": {
+			"type": "number",
+			"default": 240
+		},
+		"course": {
+			"type": "string",
+			"default": "Dessert"
+		},
+		"cuisine": {
+			"type": "string",
+			"default": "American"
+		},
+		"difficulty": {
+			"type": "string",
+			"default": "easy"
+		},
+		"keywords": {
+			"type": "string",
+			"default": "banana bread, quick bread, baking"
+		},
+		"ingredientsTitle": {
+			"type": "string",
+			"default": "Ingredients"
+		},
+		"ingredients": {
+			"type": "array",
+			"default": [
+				{
+					"text": "3 ripe bananas, mashed",
+					"isGroup": false
+				},
+				{
+					"text": "80 g melted butter",
+					"isGroup": false
+				},
+				{
+					"text": "150 g brown sugar",
+					"isGroup": false
+				},
+				{
+					"text": "1 egg, beaten",
+					"isGroup": false
+				},
+				{
+					"text": "1 tsp vanilla extract",
+					"isGroup": false
+				},
+				{
+					"text": "For the topping",
+					"isGroup": true
+				},
+				{
+					"text": "1 tbsp demerara sugar",
+					"isGroup": false
+				}
+			]
+		},
+		"tick": {
+			"type": "boolean",
+			"default": true
+		},
+		"stepsTitle": {
+			"type": "string",
+			"default": "Instructions"
+		},
+		"steps": {
+			"type": "array",
+			"default": [
+				{
+					"name": "",
+					"text": "Heat the oven to 175 °C and line a loaf tin with baking paper.",
+					"image": {}
+				},
+				{
+					"name": "",
+					"text": "Mash the bananas in a large bowl, then stir in the melted butter, sugar, egg and vanilla.",
+					"image": {}
+				},
+				{
+					"name": "",
+					"text": "Sprinkle in the baking soda, add the flour and stir until just combined.",
+					"image": {}
+				},
+				{
+					"name": "Bake",
+					"text": "Pour into the tin, sprinkle with demerara sugar and bake for about 60 minutes, until a skewer comes out clean.",
+					"image": {}
+				}
+			]
+		},
+		"notesTitle": {
+			"type": "string",
+			"default": "Notes"
+		},
+		"notes": {
+			"type": "string",
+			"default": "Keeps for 3 days in an airtight tin, or freeze slices for up to <strong>3 months</strong>."
+		},
+		"print": {
+			"type": "boolean",
+			"default": true
+		},
+		"printText": {
+			"type": "string",
+			"default": "Print recipe"
+		},
+		"labelPrep": {
+			"type": "string",
+			"default": "Prep"
+		},
+		"labelCook": {
+			"type": "string",
+			"default": "Cook"
+		},
+		"labelTotal": {
+			"type": "string",
+			"default": "Total"
+		},
+		"labelServings": {
+			"type": "string",
+			"default": "Servings"
+		},
+		"labelCalories": {
+			"type": "string",
+			"default": "Calories"
+		},
+		"schema": {
+			"type": "boolean",
+			"default": true
+		},
+		"videoUrl": {
+			"type": "string",
+			"default": ""
+		},
+		"ratingValue": {
+			"type": "number",
+			"default": 0
+		},
+		"ratingCount": {
+			"type": "number",
+			"default": 0
+		},
+		"accent": {
+			"type": "string",
+			"default": ""
+		},
+		"cardBg": {
+			"type": "string",
+			"default": ""
+		},
+		"metaBg": {
+			"type": "string",
+			"default": ""
+		}
+	},
+	"supports": {
+		"html": false,
+		"anchor": true,
+		"align": [
+			"wide",
+			"full"
+		],
+		"className": true
+	},
+	"example": {
+		"attributes": {}
+	},
+	"editorScript": "babl-editor",
+	"editorStyle": "babl-editor",
+	"style": [
+		"babl-common",
+		"file:./style.css"
+	],
+	"render": "file:./render.php",
+	"viewScript": "file:./view.js"
+}

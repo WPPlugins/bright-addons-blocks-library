@@ -1,0 +1,136 @@
+{
+	"$schema": "https://schemas.wp.org/trunk/block.json",
+	"apiVersion": 3,
+	"name": "bright-addons/tag-icon-box",
+	"version": "1.1.0",
+	"title": "Tag Icon Box",
+	"category": "bright-addons",
+	"icon": "id-alt",
+	"description": "A compact icon box with a title, a Free/Pro/New/Hot or custom-colored tag and a short description.",
+	"keywords": [
+		"icon box",
+		"tag",
+		"badge",
+		"feature",
+		"free",
+		"pro"
+	],
+	"textdomain": "bright-addons-blocks-library",
+	"attributes": {
+		"icon": {
+			"type": "string",
+			"default": "layers"
+		},
+		"iconPosition": {
+			"type": "string",
+			"default": "left"
+		},
+		"title": {
+			"type": "string",
+			"default": "Ready-made sections"
+		},
+		"titleTag": {
+			"type": "string",
+			"default": "h3"
+		},
+		"description": {
+			"type": "string",
+			"default": "Drop in a polished hero, pricing or FAQ section and edit the words."
+		},
+		"linkUrl": {
+			"type": "string",
+			"default": ""
+		},
+		"newTab": {
+			"type": "boolean",
+			"default": false
+		},
+		"showTag": {
+			"type": "boolean",
+			"default": true
+		},
+		"tagText": {
+			"type": "string",
+			"default": "Free"
+		},
+		"tagStyle": {
+			"type": "string",
+			"default": "free"
+		},
+		"tagPosition": {
+			"type": "string",
+			"default": "after"
+		},
+		"tagUrl": {
+			"type": "string",
+			"default": ""
+		},
+		"tagColor": {
+			"type": "string",
+			"default": ""
+		},
+		"tagBg": {
+			"type": "string",
+			"default": ""
+		},
+		"tagBorder": {
+			"type": "string",
+			"default": ""
+		},
+		"contentAlign": {
+			"type": "string",
+			"default": "left"
+		},
+		"boxed": {
+			"type": "boolean",
+			"default": true
+		},
+		"hoverLift": {
+			"type": "boolean",
+			"default": true
+		},
+		"maxLines": {
+			"type": "number",
+			"default": 0
+		},
+		"iconColor": {
+			"type": "string",
+			"default": ""
+		},
+		"iconBg": {
+			"type": "string",
+			"default": ""
+		},
+		"boxBg": {
+			"type": "string",
+			"default": ""
+		},
+		"titleColor": {
+			"type": "string",
+			"default": ""
+		},
+		"bodyColor": {
+			"type": "string",
+			"default": ""
+		}
+	},
+	"supports": {
+		"html": false,
+		"anchor": true,
+		"align": [
+			"wide",
+			"full"
+		],
+		"className": true
+	},
+	"example": {
+		"attributes": {}
+	},
+	"editorScript": "babl-editor",
+	"editorStyle": "babl-editor",
+	"style": [
+		"babl-common",
+		"file:./style.css"
+	],
+	"render": "file:./render.php"
+}

@@ -1,0 +1,103 @@
+{
+	"$schema": "https://schemas.wp.org/trunk/block.json",
+	"apiVersion": 3,
+	"name": "bright-addons/blockquote",
+	"version": "1.1.0",
+	"title": "Blockquote",
+	"category": "bright-addons",
+	"icon": "format-quote",
+	"description": "A styled quotation with author, role or source link and photo, in five designs.",
+	"keywords": [
+		"quote",
+		"blockquote",
+		"pull quote",
+		"citation",
+		"testimonial"
+	],
+	"textdomain": "bright-addons-blocks-library",
+	"attributes": {
+		"variant": {
+			"type": "string",
+			"default": "border"
+		},
+		"quote": {
+			"type": "string",
+			"default": "Speed is a feature. Every extra second a page takes to load costs you visitors who never come back."
+		},
+		"dropCap": {
+			"type": "boolean",
+			"default": false
+		},
+		"showIcon": {
+			"type": "boolean",
+			"default": true
+		},
+		"icon": {
+			"type": "string",
+			"default": ""
+		},
+		"author": {
+			"type": "string",
+			"default": "Jane Cooper"
+		},
+		"role": {
+			"type": "string",
+			"default": "Product Designer"
+		},
+		"sourceUrl": {
+			"type": "string",
+			"default": ""
+		},
+		"newTab": {
+			"type": "boolean",
+			"default": false
+		},
+		"photo": {
+			"type": "object",
+			"default": {}
+		},
+		"contentAlign": {
+			"type": "string",
+			"default": "left"
+		},
+		"accent": {
+			"type": "string",
+			"default": ""
+		},
+		"quoteColor": {
+			"type": "string",
+			"default": ""
+		},
+		"authorColor": {
+			"type": "string",
+			"default": ""
+		},
+		"roleColor": {
+			"type": "string",
+			"default": ""
+		},
+		"boxBg": {
+			"type": "string",
+			"default": ""
+		}
+	},
+	"supports": {
+		"html": false,
+		"anchor": true,
+		"align": [
+			"wide",
+			"full"
+		],
+		"className": true
+	},
+	"example": {
+		"attributes": {}
+	},
+	"editorScript": "babl-editor",
+	"editorStyle": "babl-editor",
+	"style": [
+		"babl-common",
+		"file:./style.css"
+	],
+	"render": "file:./render.php"
+}

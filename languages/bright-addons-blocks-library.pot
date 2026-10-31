@@ -1,0 +1,6776 @@
+# Copyright (C) 2026 Bright Addons
+# This file is distributed under the GPL-2.0-or-later.
+msgid ""
+msgstr ""
+"Project-Id-Version: Bright Addons Blocks Library 1.1.0\n"
+"Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/bright-addons-blocks-library\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"POT-Creation-Date: 2026-10-30T09:45:58+00:00\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"X-Generator: WP-CLI 2.12.0\n"
+"X-Domain: bright-addons-blocks-library\n"
+
+#. Plugin Name of the plugin
+#: bright-addons-blocks-library.php
+msgid "Bright Addons Blocks Library"
+msgstr ""
+
+#. Plugin URI of the plugin
+#: bright-addons-blocks-library.php
+msgid "https://brightaddons.com/"
+msgstr ""
+
+#. Description of the plugin
+#: bright-addons-blocks-library.php
+msgid "25 beautiful, fast blocks for the WordPress block editor: advanced heading, info box, icon list, counter, tabs, FAQ with schema, pricing table, testimonial carousel, countdown, post grid and more."
+msgstr ""
+
+#. Author of the plugin
+#: bright-addons-blocks-library.php
+#: includes/class-babl-admin.php:157
+#: includes/class-babl-plugin.php:211
+msgid "Bright Addons"
+msgstr ""
+
+#: blocks/ajax-search/render.php:29
+msgid "Search"
+msgstr ""
+
+#: blocks/ajax-search/render.php:42
+msgid "Searching…"
+msgstr ""
+
+#. translators: %d: number of results.
+#: blocks/ajax-search/render.php:44
+#, php-format
+msgid "%d results found. Use the up and down arrows to browse."
+msgstr ""
+
+#: blocks/ajax-search/render.php:45
+msgid "Live results are not available right now. Press Enter to search the site."
+msgstr ""
+
+#: blocks/ajax-search/render.php:84
+msgid "Search suggestions"
+msgstr ""
+
+#: blocks/alert/render.php:33
+msgid "Close this message"
+msgstr ""
+
+#: blocks/code-block/render.php:15
+#: assets/js/blocks-config.js:3772
+#: assets/js/blocks-config.js:6795
+msgid "Plain text"
+msgstr ""
+
+#: blocks/code-block/render.php:48
+msgid "Paste your code in the block settings."
+msgstr ""
+
+#: blocks/code-block/render.php:63
+msgid "Copy"
+msgstr ""
+
+#: blocks/code-block/render.php:65
+msgid "Copied"
+msgstr ""
+
+#. translators: %s: file name or language name.
+#: blocks/code-block/render.php:110
+#, php-format
+msgid "Code: %s"
+msgstr ""
+
+#: blocks/copyright/render.php:39
+msgid "Privacy Policy"
+msgstr ""
+
+#: blocks/copyright/render.php:99
+msgid "Footer links"
+msgstr ""
+
+#: blocks/event-card/render.php:65
+msgid "Past event"
+msgstr ""
+
+#: blocks/event-card/render.php:86
+msgid "Online"
+msgstr ""
+
+#: blocks/floating-contact/render.php:17
+#: assets/js/blocks-config.js:4053
+#: assets/js/blocks-config.js:4642
+#: assets/js/blocks-config.js:6940
+msgid "Phone"
+msgstr ""
+
+#: blocks/floating-contact/render.php:18
+#: assets/js/blocks-config.js:4646
+msgid "Text message"
+msgstr ""
+
+#: blocks/floating-contact/render.php:19
+#: blocks/team-member/render.php:40
+#: includes/blocks/social-icons.php:31
+#: assets/js/blocks-config.js:752
+#: assets/js/blocks-config.js:4057
+#: assets/js/blocks-config.js:4650
+#: assets/js/blocks-config.js:6948
+#: assets/js/blocks-config.js:8213
+msgid "Email"
+msgstr ""
+
+#: blocks/floating-contact/render.php:22
+#: assets/js/blocks-config.js:4662
+msgid "Custom link"
+msgstr ""
+
+#: blocks/floating-contact/render.php:88
+msgid "Add a button with a number, address or link to show the floating contact buttons."
+msgstr ""
+
+#: blocks/floating-contact/render.php:99
+msgid "Contact us"
+msgstr ""
+
+#: blocks/floating-contact/render.php:131
+msgid "Shows fixed in the corner on your site"
+msgstr ""
+
+#: blocks/image-comparison/render.php:32
+#: assets/js/blocks-config.js:2478
+msgid "After image"
+msgstr ""
+
+#: blocks/image-comparison/render.php:39
+#: assets/js/blocks-config.js:2473
+msgid "Before image"
+msgstr ""
+
+#: blocks/image-comparison/render.php:47
+msgid "Move to compare the before and after images"
+msgstr ""
+
+#: blocks/image-gallery/render.php:93
+msgid "Choose images in the block settings (Images → Choose images)."
+msgstr ""
+
+#: blocks/image-gallery/render.php:100
+msgid "Image viewer"
+msgstr ""
+
+#: blocks/image-gallery/render.php:101
+msgid "Close"
+msgstr ""
+
+#: blocks/image-gallery/render.php:102
+msgid "Previous image"
+msgstr ""
+
+#: blocks/image-gallery/render.php:103
+msgid "Next image"
+msgstr ""
+
+#. translators: 1: current image number, 2: number of images. Keep %1$s and %2$s.
+#: blocks/image-gallery/render.php:105
+#, php-format
+msgid "%1$s of %2$s"
+msgstr ""
+
+#. translators: 1: image number, 2: number of images.
+#: blocks/image-gallery/render.php:141
+#, php-format
+msgid "Open image %1$d of %2$d"
+msgstr ""
+
+#: blocks/image-mask/render.php:58
+#: blocks/svg-draw/render.php:69
+msgid "Open link"
+msgstr ""
+
+#: blocks/image-stack/render.php:19
+msgid "Add a layer in the block settings."
+msgstr ""
+
+#: blocks/job-listing/render.php:51
+msgid "Apply now"
+msgstr ""
+
+#. translators: %d: number of open jobs.
+#: blocks/job-listing/render.php:68
+#: blocks/job-listing/render.php:70
+#: blocks/job-listing/render.php:72
+#: blocks/job-listing/render.php:119
+#, php-format
+msgid "%d open position"
+msgid_plural "%d open positions"
+msgstr[0] ""
+msgstr[1] ""
+
+#: blocks/job-listing/render.php:77
+msgid "No open positions right now."
+msgstr ""
+
+#: blocks/job-listing/render.php:82
+msgid "Filter by team"
+msgstr ""
+
+#: blocks/job-listing/render.php:83
+msgid "All teams"
+msgstr ""
+
+#: blocks/job-listing/render.php:93
+#: assets/js/blocks-config.js:6110
+msgid "Location"
+msgstr ""
+
+#: blocks/job-listing/render.php:95
+msgid "All locations"
+msgstr ""
+
+#: blocks/job-listing/render.php:104
+#: assets/js/blocks-config.js:6115
+msgid "Job type"
+msgstr ""
+
+#: blocks/job-listing/render.php:106
+msgid "All job types"
+msgstr ""
+
+#: blocks/job-listing/render.php:159
+msgid "No open positions match."
+msgstr ""
+
+#: blocks/pdf-viewer/render.php:46
+msgid "PDF Viewer"
+msgstr ""
+
+#: blocks/pdf-viewer/render.php:47
+msgid "Choose a PDF from the Media Library or paste its address in the block settings."
+msgstr ""
+
+#. translators: %s: file size, for example 1.2 MB.
+#: blocks/pdf-viewer/render.php:120
+#, php-format
+msgid "PDF, %s"
+msgstr ""
+
+#: blocks/pdf-viewer/render.php:138
+msgid "Open PDF"
+msgstr ""
+
+#: blocks/pdf-viewer/render.php:139
+msgid "Download"
+msgstr ""
+
+#. translators: %d: minutes needed to read the post.
+#: blocks/post-grid/render.php:70
+#: includes/blocks/post-info.php:145
+#, php-format
+msgid "%d min read"
+msgid_plural "%d min read"
+msgstr[0] ""
+msgstr[1] ""
+
+#: blocks/post-grid/render.php:86
+msgid "No posts found."
+msgstr ""
+
+#: blocks/post-info/render.php:71
+msgid "Post details show here when the block is inside a post."
+msgstr ""
+
+#: blocks/pricing-table/render.php:51
+msgid "(not included)"
+msgstr ""
+
+#: blocks/qr-code/render.php:23
+msgid "Fill in what the QR code should open."
+msgstr ""
+
+#: blocks/qr-code/render.php:52
+msgid "QR code"
+msgstr ""
+
+#: blocks/qr-code/render.php:56
+msgid "Download QR code"
+msgstr ""
+
+#: blocks/recent-posts/render.php:85
+msgid "(no title)"
+msgstr ""
+
+#: blocks/recipe-card/render.php:35
+msgid "Prep"
+msgstr ""
+
+#: blocks/recipe-card/render.php:38
+msgid "Cook"
+msgstr ""
+
+#: blocks/recipe-card/render.php:41
+msgid "Extra"
+msgstr ""
+
+#: blocks/recipe-card/render.php:44
+msgid "Total"
+msgstr ""
+
+#: blocks/recipe-card/render.php:48
+#: assets/js/blocks-config.js:7547
+msgid "Servings"
+msgstr ""
+
+#. translators: %d: calories per serving.
+#: blocks/recipe-card/render.php:53
+msgid "Calories"
+msgstr ""
+
+#. translators: %d: calories per serving.
+#: blocks/recipe-card/render.php:53
+#, php-format
+msgid "%d kcal"
+msgstr ""
+
+#: blocks/recipe-card/render.php:56
+#: assets/js/blocks-config.js:7576
+msgid "Easy"
+msgstr ""
+
+#: blocks/recipe-card/render.php:57
+#: assets/js/blocks-config.js:609
+#: assets/js/blocks-config.js:5217
+#: assets/js/blocks-config.js:7084
+#: assets/js/blocks-config.js:7580
+msgid "Medium"
+msgstr ""
+
+#: blocks/recipe-card/render.php:58
+#: assets/js/blocks-config.js:7584
+msgid "Hard"
+msgstr ""
+
+#: blocks/recipe-card/render.php:62
+#: assets/js/blocks-config.js:7568
+msgid "Difficulty"
+msgstr ""
+
+#: blocks/recipe-card/render.php:102
+msgid "Print recipe"
+msgstr ""
+
+#: blocks/recipe-card/render.php:155
+#: assets/js/blocks-config.js:7597
+#: assets/js/blocks-config.js:7608
+msgid "Ingredients"
+msgstr ""
+
+#: blocks/recipe-card/render.php:174
+msgid "Instructions"
+msgstr ""
+
+#: blocks/recipe-card/render.php:198
+#: assets/js/blocks-config.js:7681
+msgid "Notes"
+msgstr ""
+
+#. translators: 1: score, 2: maximum score.
+#: blocks/review-score/render.php:31
+#, php-format
+msgid "Score %1$s out of %2$s"
+msgstr ""
+
+#: blocks/simple-table/render.php:42
+msgid "Add columns and rows to build the table."
+msgstr ""
+
+#: blocks/site-logo/render.php:35
+msgid "No logo is set. Add one in Appearance, Customize or Site Identity, or choose an image."
+msgstr ""
+
+#. translators: %s: network name.
+#: blocks/social-icons/render.php:57
+#, php-format
+msgid "Share on %s"
+msgstr ""
+
+#: blocks/social-icons/render.php:81
+msgid "(share this page)"
+msgstr ""
+
+#. translators: 1: rating, 2: maximum rating.
+#: blocks/star-rating/render.php:26
+#, php-format
+msgid "Rated %1$s out of %2$s"
+msgstr ""
+
+#: blocks/svg-draw/render.php:21
+msgid "Pick an SVG file from the Media Library (your site must allow SVG uploads)."
+msgstr ""
+
+#: blocks/team-member/render.php:32
+#: assets/js/blocks-config.js:720
+#: assets/js/blocks-config.js:4065
+#: assets/js/blocks-config.js:6956
+msgid "Website"
+msgstr ""
+
+#: blocks/testimonial-carousel/render.php:28
+msgid "Testimonials"
+msgstr ""
+
+#: blocks/testimonial-carousel/render.php:40
+msgid "slide"
+msgstr ""
+
+#. translators: %d: number of stars.
+#: blocks/testimonial-carousel/render.php:42
+#, php-format
+msgid "%d out of 5 stars"
+msgstr ""
+
+#: blocks/testimonial-carousel/render.php:66
+msgid "Previous"
+msgstr ""
+
+#: blocks/testimonial-carousel/render.php:72
+msgid "Next"
+msgstr ""
+
+#: includes/blocks/ajax-search.php:197
+msgid "This search box is out of date. Please reload the page."
+msgstr ""
+
+#. translators: %d: number of items in the category or tag.
+#: includes/blocks/ajax-search.php:323
+#, php-format
+msgid "%d item"
+msgid_plural "%d items"
+msgstr[0] ""
+msgstr[1] ""
+
+#. translators: 1: start date or time, 2: end date or time.
+#: includes/blocks/event-card.php:107
+#: includes/blocks/event-card.php:111
+#, php-format
+msgid "%1$s – %2$s"
+msgstr ""
+
+#. translators: %d: form id.
+#: includes/blocks/form-stylers.php:94
+#: includes/blocks/form-stylers.php:106
+#: includes/blocks/form-stylers.php:122
+#, php-format
+msgid "Form #%d"
+msgstr ""
+
+#. translators: %s: form plugin name.
+#: includes/blocks/form-stylers.php:202
+#, php-format
+msgid "Install and activate %s to show a form here."
+msgstr ""
+
+#. translators: %s: form plugin name.
+#: includes/blocks/form-stylers.php:206
+#, php-format
+msgid "Create a form in %s first, then choose it in the block settings."
+msgstr ""
+
+#: includes/blocks/form-stylers.php:207
+msgid "Choose a form in the block settings."
+msgstr ""
+
+#. translators: %s: time span, for example "3 days".
+#. translators: %s: time difference, for example "3 days".
+#: includes/blocks/post-info.php:90
+#: includes/blocks/recent-posts.php:78
+#, php-format
+msgid "%s ago"
+msgstr ""
+
+#: includes/blocks/post-info.php:175
+msgid "No comments"
+msgstr ""
+
+#. translators: %s: number of comments.
+#: includes/blocks/post-info.php:177
+#: includes/blocks/recent-posts.php:96
+#, php-format
+msgid "%s comment"
+msgid_plural "%s comments"
+msgstr[0] ""
+msgstr[1] ""
+
+#. translators: %d: number of hours.
+#: includes/blocks/recipe-card.php:32
+#, php-format
+msgid "%d hr"
+msgid_plural "%d hrs"
+msgstr[0] ""
+msgstr[1] ""
+
+#. translators: %d: number of minutes.
+#: includes/blocks/recipe-card.php:36
+#, php-format
+msgid "%d min"
+msgid_plural "%d mins"
+msgstr[0] ""
+msgstr[1] ""
+
+#. translators: %d: calories.
+#: includes/blocks/recipe-card.php:152
+#, php-format
+msgid "%d calories"
+msgstr ""
+
+#. translators: %d: step number.
+#: includes/blocks/recipe-card.php:165
+#, php-format
+msgid "Step %d"
+msgstr ""
+
+#: includes/blocks/social-icons.php:32
+#: assets/js/blocks-config.js:410
+#: assets/js/blocks-config.js:4091
+#: assets/js/blocks-config.js:4290
+#: assets/js/blocks-config.js:4458
+#: assets/js/blocks-config.js:4685
+#: assets/js/blocks-config.js:8014
+#: assets/js/blocks-config.js:8019
+msgid "Link"
+msgstr ""
+
+#: includes/class-babl-admin.php:54
+#: includes/class-babl-admin.php:153
+msgid "Bright Addons Blocks"
+msgstr ""
+
+#: includes/class-babl-admin.php:55
+msgid "Bright Blocks"
+msgstr ""
+
+#: includes/class-babl-admin.php:122
+#: assets/js/blocks-config.js:1067
+#: assets/js/blocks-config.js:2493
+msgid "Settings"
+msgstr ""
+
+#: includes/class-babl-admin.php:158
+msgid "Blocks Library"
+msgstr ""
+
+#. translators: 1: number of active blocks, 2: total number of blocks.
+#: includes/class-babl-admin.php:163
+#, php-format
+msgid "%1$d of %2$d blocks are switched on. Switch off the ones you do not use and they will not load at all."
+msgstr ""
+
+#: includes/class-babl-admin.php:171
+msgid "Bright Addons Pro"
+msgstr ""
+
+#: includes/class-babl-admin.php:172
+msgid "More blocks, Elementor widgets and extensions with one licence."
+msgstr ""
+
+#: includes/class-babl-admin.php:179
+msgid "Blocks"
+msgstr ""
+
+#: includes/class-babl-admin.php:181
+msgid "Switch all on"
+msgstr ""
+
+#: includes/class-babl-admin.php:182
+msgid "Switch all off"
+msgstr ""
+
+#: includes/class-babl-admin.php:201
+msgid "Save changes"
+msgstr ""
+
+#: includes/class-babl-plugin.php:154
+msgid "Violet"
+msgstr ""
+
+#: includes/class-babl-plugin.php:155
+msgid "Pink"
+msgstr ""
+
+#: includes/class-babl-plugin.php:156
+msgid "Gold"
+msgstr ""
+
+#: includes/class-babl-plugin.php:157
+msgid "Ink"
+msgstr ""
+
+#: includes/class-babl-plugin.php:158
+msgid "Slate"
+msgstr ""
+
+#: includes/class-babl-plugin.php:159
+#: assets/js/blocks-config.js:628
+#: assets/js/blocks-config.js:1610
+msgid "Soft"
+msgstr ""
+
+#: includes/class-babl-plugin.php:160
+msgid "White"
+msgstr ""
+
+#: assets/js/blocks-config.js:11
+#: assets/js/blocks-config.js:174
+#: assets/js/blocks-config.js:676
+#: assets/js/blocks-config.js:839
+#: assets/js/blocks-config.js:1206
+#: assets/js/blocks-config.js:1411
+#: assets/js/blocks-config.js:1558
+#: assets/js/blocks-config.js:2089
+#: assets/js/blocks-config.js:2254
+#: assets/js/blocks-config.js:2321
+#: assets/js/blocks-config.js:2636
+#: assets/js/blocks-config.js:6778
+#: assets/js/blocks-config.js:8720
+msgid "Content"
+msgstr ""
+
+#: assets/js/blocks-config.js:16
+#: assets/js/blocks-config.js:160
+msgid "Pre-title"
+msgstr ""
+
+#: assets/js/blocks-config.js:21
+#: assets/js/blocks-config.js:145
+#: assets/js/blocks-config.js:184
+#: assets/js/blocks-config.js:367
+#: assets/js/blocks-config.js:1201
+#: assets/js/blocks-config.js:1311
+#: assets/js/blocks-config.js:1326
+#: assets/js/blocks-config.js:1426
+#: assets/js/blocks-config.js:1549
+#: assets/js/blocks-config.js:1586
+#: assets/js/blocks-config.js:2099
+#: assets/js/blocks-config.js:2326
+#: assets/js/blocks-config.js:2407
+#: assets/js/blocks-config.js:2733
+#: assets/js/blocks-config.js:2793
+#: assets/js/blocks-config.js:4410
+#: assets/js/blocks-config.js:4600
+#: assets/js/blocks-config.js:6326
+#: assets/js/blocks-config.js:6443
+#: assets/js/blocks-config.js:7415
+#: assets/js/blocks-config.js:8731
+#: assets/js/blocks-config.js:8980
+msgid "Title"
+msgstr ""
+
+#: assets/js/blocks-config.js:26
+msgid "Highlighted text"
+msgstr ""
+
+#: assets/js/blocks-config.js:31
+msgid "Text after the highlight"
+msgstr ""
+
+#: assets/js/blocks-config.js:36
+#: assets/js/blocks-config.js:165
+msgid "Subtitle"
+msgstr ""
+
+#: assets/js/blocks-config.js:41
+msgid "HTML tag"
+msgstr ""
+
+#: assets/js/blocks-config.js:45
+#: assets/js/blocks-config.js:193
+#: assets/js/blocks-config.js:1121
+#: assets/js/blocks-config.js:1435
+#: assets/js/blocks-config.js:2108
+#: assets/js/blocks-config.js:2939
+#: assets/js/blocks-config.js:4510
+#: assets/js/blocks-config.js:6178
+#: assets/js/blocks-config.js:7324
+#: assets/js/blocks-config.js:7453
+#: assets/js/blocks-config.js:8740
+msgid "H1"
+msgstr ""
+
+#: assets/js/blocks-config.js:49
+#: assets/js/blocks-config.js:197
+#: assets/js/blocks-config.js:1125
+#: assets/js/blocks-config.js:1439
+#: assets/js/blocks-config.js:2112
+#: assets/js/blocks-config.js:2943
+#: assets/js/blocks-config.js:3100
+#: assets/js/blocks-config.js:4514
+#: assets/js/blocks-config.js:6182
+#: assets/js/blocks-config.js:7328
+#: assets/js/blocks-config.js:7457
+#: assets/js/blocks-config.js:8744
+msgid "H2"
+msgstr ""
+
+#: assets/js/blocks-config.js:53
+#: assets/js/blocks-config.js:201
+#: assets/js/blocks-config.js:1129
+#: assets/js/blocks-config.js:1443
+#: assets/js/blocks-config.js:2116
+#: assets/js/blocks-config.js:2947
+#: assets/js/blocks-config.js:3104
+#: assets/js/blocks-config.js:4518
+#: assets/js/blocks-config.js:6186
+#: assets/js/blocks-config.js:7332
+#: assets/js/blocks-config.js:7461
+#: assets/js/blocks-config.js:8748
+msgid "H3"
+msgstr ""
+
+#: assets/js/blocks-config.js:57
+#: assets/js/blocks-config.js:205
+#: assets/js/blocks-config.js:1133
+#: assets/js/blocks-config.js:1447
+#: assets/js/blocks-config.js:2120
+#: assets/js/blocks-config.js:2951
+#: assets/js/blocks-config.js:3108
+#: assets/js/blocks-config.js:4522
+#: assets/js/blocks-config.js:6190
+#: assets/js/blocks-config.js:7336
+#: assets/js/blocks-config.js:7465
+#: assets/js/blocks-config.js:8752
+msgid "H4"
+msgstr ""
+
+#: assets/js/blocks-config.js:61
+#: assets/js/blocks-config.js:209
+#: assets/js/blocks-config.js:1137
+#: assets/js/blocks-config.js:1451
+#: assets/js/blocks-config.js:2124
+#: assets/js/blocks-config.js:2955
+#: assets/js/blocks-config.js:3112
+#: assets/js/blocks-config.js:4526
+#: assets/js/blocks-config.js:6194
+#: assets/js/blocks-config.js:7340
+#: assets/js/blocks-config.js:7469
+#: assets/js/blocks-config.js:8756
+msgid "H5"
+msgstr ""
+
+#: assets/js/blocks-config.js:65
+#: assets/js/blocks-config.js:213
+#: assets/js/blocks-config.js:1141
+#: assets/js/blocks-config.js:1455
+#: assets/js/blocks-config.js:2128
+#: assets/js/blocks-config.js:2959
+#: assets/js/blocks-config.js:3116
+#: assets/js/blocks-config.js:4530
+#: assets/js/blocks-config.js:6198
+#: assets/js/blocks-config.js:7344
+#: assets/js/blocks-config.js:7473
+#: assets/js/blocks-config.js:8760
+msgid "H6"
+msgstr ""
+
+#: assets/js/blocks-config.js:69
+#: assets/js/blocks-config.js:217
+#: assets/js/blocks-config.js:1145
+#: assets/js/blocks-config.js:1459
+#: assets/js/blocks-config.js:2132
+#: assets/js/blocks-config.js:2963
+#: assets/js/blocks-config.js:3096
+#: assets/js/blocks-config.js:4534
+#: assets/js/blocks-config.js:6202
+#: assets/js/blocks-config.js:7348
+#: assets/js/blocks-config.js:7477
+#: assets/js/blocks-config.js:8764
+msgid "div"
+msgstr ""
+
+#: assets/js/blocks-config.js:73
+#: assets/js/blocks-config.js:221
+#: assets/js/blocks-config.js:1149
+#: assets/js/blocks-config.js:1463
+#: assets/js/blocks-config.js:2136
+#: assets/js/blocks-config.js:2967
+#: assets/js/blocks-config.js:3092
+#: assets/js/blocks-config.js:4538
+#: assets/js/blocks-config.js:6206
+#: assets/js/blocks-config.js:7352
+#: assets/js/blocks-config.js:7481
+#: assets/js/blocks-config.js:8768
+msgid "p"
+msgstr ""
+
+#: assets/js/blocks-config.js:80
+#: assets/js/blocks-config.js:297
+#: assets/js/blocks-config.js:454
+#: assets/js/blocks-config.js:474
+#: assets/js/blocks-config.js:577
+#: assets/js/blocks-config.js:766
+#: assets/js/blocks-config.js:888
+#: assets/js/blocks-config.js:983
+#: assets/js/blocks-config.js:1214
+#: assets/js/blocks-config.js:1219
+#: assets/js/blocks-config.js:1346
+#: assets/js/blocks-config.js:1490
+#: assets/js/blocks-config.js:1495
+#: assets/js/blocks-config.js:1659
+#: assets/js/blocks-config.js:1892
+#: assets/js/blocks-config.js:2168
+#: assets/js/blocks-config.js:2173
+#: assets/js/blocks-config.js:2281
+#: assets/js/blocks-config.js:2286
+#: assets/js/blocks-config.js:2745
+#: assets/js/blocks-config.js:2858
+#: assets/js/blocks-config.js:3186
+#: assets/js/blocks-config.js:3387
+#: assets/js/blocks-config.js:3559
+#: assets/js/blocks-config.js:3637
+#: assets/js/blocks-config.js:4127
+#: assets/js/blocks-config.js:4307
+#: assets/js/blocks-config.js:4312
+#: assets/js/blocks-config.js:4471
+#: assets/js/blocks-config.js:4893
+#: assets/js/blocks-config.js:5073
+#: assets/js/blocks-config.js:5259
+#: assets/js/blocks-config.js:6149
+#: assets/js/blocks-config.js:6668
+#: assets/js/blocks-config.js:6673
+#: assets/js/blocks-config.js:7247
+#: assets/js/blocks-config.js:7854
+#: assets/js/blocks-config.js:8054
+#: assets/js/blocks-config.js:8251
+#: assets/js/blocks-config.js:8898
+#: assets/js/blocks-config.js:9023
+msgid "Layout"
+msgstr ""
+
+#: assets/js/blocks-config.js:85
+#: assets/js/blocks-config.js:317
+#: assets/js/blocks-config.js:582
+#: assets/js/blocks-config.js:771
+#: assets/js/blocks-config.js:893
+#: assets/js/blocks-config.js:1671
+#: assets/js/blocks-config.js:1916
+#: assets/js/blocks-config.js:2050
+#: assets/js/blocks-config.js:2207
+#: assets/js/blocks-config.js:3198
+#: assets/js/blocks-config.js:3564
+#: assets/js/blocks-config.js:4173
+#: assets/js/blocks-config.js:4331
+#: assets/js/blocks-config.js:5587
+#: assets/js/blocks-config.js:5965
+#: assets/js/blocks-config.js:6714
+#: assets/js/blocks-config.js:7115
+#: assets/js/blocks-config.js:7809
+#: assets/js/blocks-config.js:8074
+#: assets/js/blocks-config.js:8314
+#: assets/js/blocks-config.js:8500
+#: assets/js/blocks-config.js:8922
+msgid "Alignment"
+msgstr ""
+
+#: assets/js/blocks-config.js:89
+#: assets/js/blocks-config.js:310
+#: assets/js/blocks-config.js:321
+#: assets/js/blocks-config.js:586
+#: assets/js/blocks-config.js:775
+#: assets/js/blocks-config.js:897
+#: assets/js/blocks-config.js:1257
+#: assets/js/blocks-config.js:1355
+#: assets/js/blocks-config.js:1675
+#: assets/js/blocks-config.js:1920
+#: assets/js/blocks-config.js:2054
+#: assets/js/blocks-config.js:2211
+#: assets/js/blocks-config.js:3144
+#: assets/js/blocks-config.js:3202
+#: assets/js/blocks-config.js:3568
+#: assets/js/blocks-config.js:3679
+#: assets/js/blocks-config.js:4143
+#: assets/js/blocks-config.js:4177
+#: assets/js/blocks-config.js:4335
+#: assets/js/blocks-config.js:4935
+#: assets/js/blocks-config.js:5115
+#: assets/js/blocks-config.js:5568
+#: assets/js/blocks-config.js:5591
+#: assets/js/blocks-config.js:5969
+#: assets/js/blocks-config.js:6718
+#: assets/js/blocks-config.js:7119
+#: assets/js/blocks-config.js:7813
+#: assets/js/blocks-config.js:8078
+#: assets/js/blocks-config.js:8318
+#: assets/js/blocks-config.js:8504
+#: assets/js/blocks-config.js:8907
+#: assets/js/blocks-config.js:8926
+#: assets/js/blocks-config.js:9065
+msgid "Left"
+msgstr ""
+
+#: assets/js/blocks-config.js:93
+#: assets/js/blocks-config.js:325
+#: assets/js/blocks-config.js:590
+#: assets/js/blocks-config.js:779
+#: assets/js/blocks-config.js:901
+#: assets/js/blocks-config.js:1261
+#: assets/js/blocks-config.js:1679
+#: assets/js/blocks-config.js:1924
+#: assets/js/blocks-config.js:2058
+#: assets/js/blocks-config.js:2215
+#: assets/js/blocks-config.js:3148
+#: assets/js/blocks-config.js:3206
+#: assets/js/blocks-config.js:3572
+#: assets/js/blocks-config.js:3683
+#: assets/js/blocks-config.js:4181
+#: assets/js/blocks-config.js:4339
+#: assets/js/blocks-config.js:4939
+#: assets/js/blocks-config.js:5119
+#: assets/js/blocks-config.js:5556
+#: assets/js/blocks-config.js:5595
+#: assets/js/blocks-config.js:5973
+#: assets/js/blocks-config.js:6722
+#: assets/js/blocks-config.js:7123
+#: assets/js/blocks-config.js:7817
+#: assets/js/blocks-config.js:8082
+#: assets/js/blocks-config.js:8322
+#: assets/js/blocks-config.js:8508
+#: assets/js/blocks-config.js:8930
+#: assets/js/blocks-config.js:9069
+msgid "Center"
+msgstr ""
+
+#: assets/js/blocks-config.js:97
+#: assets/js/blocks-config.js:329
+#: assets/js/blocks-config.js:594
+#: assets/js/blocks-config.js:783
+#: assets/js/blocks-config.js:905
+#: assets/js/blocks-config.js:1265
+#: assets/js/blocks-config.js:1359
+#: assets/js/blocks-config.js:1683
+#: assets/js/blocks-config.js:1928
+#: assets/js/blocks-config.js:2062
+#: assets/js/blocks-config.js:2219
+#: assets/js/blocks-config.js:3152
+#: assets/js/blocks-config.js:3210
+#: assets/js/blocks-config.js:3576
+#: assets/js/blocks-config.js:3687
+#: assets/js/blocks-config.js:4185
+#: assets/js/blocks-config.js:4343
+#: assets/js/blocks-config.js:4943
+#: assets/js/blocks-config.js:5123
+#: assets/js/blocks-config.js:5572
+#: assets/js/blocks-config.js:5599
+#: assets/js/blocks-config.js:5977
+#: assets/js/blocks-config.js:6726
+#: assets/js/blocks-config.js:7127
+#: assets/js/blocks-config.js:7821
+#: assets/js/blocks-config.js:8086
+#: assets/js/blocks-config.js:8326
+#: assets/js/blocks-config.js:8512
+#: assets/js/blocks-config.js:8915
+#: assets/js/blocks-config.js:8934
+#: assets/js/blocks-config.js:9073
+msgid "Right"
+msgstr ""
+
+#: assets/js/blocks-config.js:104
+msgid "Title size (px)"
+msgstr ""
+
+#: assets/js/blocks-config.js:111
+msgid "Highlight style"
+msgstr ""
+
+#: assets/js/blocks-config.js:115
+msgid "Gradient text"
+msgstr ""
+
+#: assets/js/blocks-config.js:119
+msgid "Accent color"
+msgstr ""
+
+#: assets/js/blocks-config.js:123
+#: assets/js/blocks-config.js:1242
+#: assets/js/blocks-config.js:3654
+#: assets/js/blocks-config.js:4910
+#: assets/js/blocks-config.js:5090
+#: assets/js/blocks-config.js:9040
+msgid "Underline"
+msgstr ""
+
+#: assets/js/blocks-config.js:127
+msgid "Marker"
+msgstr ""
+
+#: assets/js/blocks-config.js:134
+msgid "Show separator"
+msgstr ""
+
+#: assets/js/blocks-config.js:139
+#: assets/js/blocks-config.js:346
+#: assets/js/blocks-config.js:516
+#: assets/js/blocks-config.js:651
+#: assets/js/blocks-config.js:814
+#: assets/js/blocks-config.js:924
+#: assets/js/blocks-config.js:1010
+#: assets/js/blocks-config.js:1156
+#: assets/js/blocks-config.js:1275
+#: assets/js/blocks-config.js:1381
+#: assets/js/blocks-config.js:1533
+#: assets/js/blocks-config.js:1690
+#: assets/js/blocks-config.js:1805
+#: assets/js/blocks-config.js:1935
+#: assets/js/blocks-config.js:2069
+#: assets/js/blocks-config.js:2229
+#: assets/js/blocks-config.js:2301
+#: assets/js/blocks-config.js:2382
+#: assets/js/blocks-config.js:2448
+#: assets/js/blocks-config.js:2533
+#: assets/js/blocks-config.js:2692
+#: assets/js/blocks-config.js:2777
+#: assets/js/blocks-config.js:2974
+#: assets/js/blocks-config.js:3264
+#: assets/js/blocks-config.js:3427
+#: assets/js/blocks-config.js:3583
+#: assets/js/blocks-config.js:3703
+#: assets/js/blocks-config.js:4001
+#: assets/js/blocks-config.js:4205
+#: assets/js/blocks-config.js:4357
+#: assets/js/blocks-config.js:4584
+#: assets/js/blocks-config.js:4844
+#: assets/js/blocks-config.js:4959
+#: assets/js/blocks-config.js:5139
+#: assets/js/blocks-config.js:5405
+#: assets/js/blocks-config.js:5726
+#: assets/js/blocks-config.js:6054
+#: assets/js/blocks-config.js:6261
+#: assets/js/blocks-config.js:6427
+#: assets/js/blocks-config.js:6748
+#: assets/js/blocks-config.js:7139
+#: assets/js/blocks-config.js:7409
+#: assets/js/blocks-config.js:7763
+#: assets/js/blocks-config.js:7920
+#: assets/js/blocks-config.js:8093
+#: assets/js/blocks-config.js:8280
+#: assets/js/blocks-config.js:8347
+#: assets/js/blocks-config.js:8700
+#: assets/js/blocks-config.js:8959
+#: assets/js/blocks-config.js:9089
+msgid "Colors"
+msgstr ""
+
+#: assets/js/blocks-config.js:150
+#: assets/js/blocks-config.js:1821
+#: assets/js/blocks-config.js:2075
+#: assets/js/blocks-config.js:2388
+#: assets/js/blocks-config.js:2454
+#: assets/js/blocks-config.js:2698
+#: assets/js/blocks-config.js:2985
+#: assets/js/blocks-config.js:3433
+#: assets/js/blocks-config.js:4590
+#: assets/js/blocks-config.js:6267
+#: assets/js/blocks-config.js:7425
+#: assets/js/blocks-config.js:7769
+msgid "Accent"
+msgstr ""
+
+#: assets/js/blocks-config.js:155
+msgid "Accent 2 (gradient end)"
+msgstr ""
+
+#: assets/js/blocks-config.js:179
+#: assets/js/blocks-config.js:352
+#: assets/js/blocks-config.js:405
+#: assets/js/blocks-config.js:522
+#: assets/js/blocks-config.js:940
+#: assets/js/blocks-config.js:1087
+#: assets/js/blocks-config.js:1172
+#: assets/js/blocks-config.js:1305
+#: assets/js/blocks-config.js:2680
+#: assets/js/blocks-config.js:2728
+#: assets/js/blocks-config.js:2783
+#: assets/js/blocks-config.js:3062
+#: assets/js/blocks-config.js:3129
+#: assets/js/blocks-config.js:3285
+#: assets/js/blocks-config.js:3308
+#: assets/js/blocks-config.js:4211
+#: assets/js/blocks-config.js:5814
+#: assets/js/blocks-config.js:6070
+#: assets/js/blocks-config.js:6660
+#: assets/js/blocks-config.js:8364
+#: assets/js/blocks-config.js:8725
+#: assets/js/blocks-config.js:8965
+msgid "Icon"
+msgstr ""
+
+#: assets/js/blocks-config.js:189
+#: assets/js/blocks-config.js:1431
+#: assets/js/blocks-config.js:2104
+#: assets/js/blocks-config.js:2935
+#: assets/js/blocks-config.js:4506
+#: assets/js/blocks-config.js:7320
+#: assets/js/blocks-config.js:8736
+msgid "Title tag"
+msgstr ""
+
+#: assets/js/blocks-config.js:228
+#: assets/js/blocks-config.js:372
+#: assets/js/blocks-config.js:400
+#: assets/js/blocks-config.js:532
+#: assets/js/blocks-config.js:1316
+#: assets/js/blocks-config.js:1331
+#: assets/js/blocks-config.js:1470
+#: assets/js/blocks-config.js:1591
+#: assets/js/blocks-config.js:2143
+#: assets/js/blocks-config.js:2245
+#: assets/js/blocks-config.js:2412
+#: assets/js/blocks-config.js:2738
+#: assets/js/blocks-config.js:2798
+#: assets/js/blocks-config.js:3058
+#: assets/js/blocks-config.js:3073
+#: assets/js/blocks-config.js:3280
+#: assets/js/blocks-config.js:3312
+#: assets/js/blocks-config.js:3443
+#: assets/js/blocks-config.js:4012
+#: assets/js/blocks-config.js:4245
+#: assets/js/blocks-config.js:4250
+#: assets/js/blocks-config.js:4285
+#: assets/js/blocks-config.js:4363
+#: assets/js/blocks-config.js:5828
+#: assets/js/blocks-config.js:6535
+#: assets/js/blocks-config.js:6754
+#: assets/js/blocks-config.js:6830
+msgid "Text"
+msgstr ""
+
+#: assets/js/blocks-config.js:233
+msgid "Link text"
+msgstr ""
+
+#: assets/js/blocks-config.js:238
+msgid "Link URL"
+msgstr ""
+
+#: assets/js/blocks-config.js:243
+#: assets/js/blocks-config.js:1485
+#: assets/js/blocks-config.js:3549
+#: assets/js/blocks-config.js:4295
+#: assets/js/blocks-config.js:8046
+#: assets/js/blocks-config.js:8787
+msgid "Open in a new tab"
+msgstr ""
+
+#: assets/js/blocks-config.js:248
+msgid "Make the whole box clickable"
+msgstr ""
+
+#: assets/js/blocks-config.js:253
+#: assets/js/blocks-config.js:8792
+msgid "Tag"
+msgstr ""
+
+#: assets/js/blocks-config.js:259
+#: assets/js/blocks-config.js:415
+#: assets/js/blocks-config.js:8802
+#: assets/js/blocks-config.js:8871
+msgid "Tag text"
+msgstr ""
+
+#: assets/js/blocks-config.js:260
+msgid "For example Free, Pro or New. Leave empty for no tag."
+msgstr ""
+
+#: assets/js/blocks-config.js:265
+#: assets/js/blocks-config.js:420
+#: assets/js/blocks-config.js:8810
+msgid "Tag style"
+msgstr ""
+
+#: assets/js/blocks-config.js:269
+#: assets/js/blocks-config.js:424
+msgid "No tag"
+msgstr ""
+
+#: assets/js/blocks-config.js:273
+#: assets/js/blocks-config.js:428
+#: assets/js/blocks-config.js:8814
+msgid "Free (green)"
+msgstr ""
+
+#: assets/js/blocks-config.js:277
+#: assets/js/blocks-config.js:432
+#: assets/js/blocks-config.js:8818
+msgid "Pro (violet)"
+msgstr ""
+
+#: assets/js/blocks-config.js:281
+#: assets/js/blocks-config.js:436
+#: assets/js/blocks-config.js:8822
+msgid "New (pink)"
+msgstr ""
+
+#: assets/js/blocks-config.js:285
+#: assets/js/blocks-config.js:440
+#: assets/js/blocks-config.js:8826
+msgid "Hot (amber)"
+msgstr ""
+
+#: assets/js/blocks-config.js:292
+#: assets/js/blocks-config.js:8862
+msgid "Tag link (optional)"
+msgstr ""
+
+#: assets/js/blocks-config.js:302
+#: assets/js/blocks-config.js:4139
+#: assets/js/blocks-config.js:8903
+msgid "Icon position"
+msgstr ""
+
+#: assets/js/blocks-config.js:306
+#: assets/js/blocks-config.js:4147
+#: assets/js/blocks-config.js:5560
+#: assets/js/blocks-config.js:8911
+msgid "Top"
+msgstr ""
+
+#: assets/js/blocks-config.js:336
+#: assets/js/blocks-config.js:809
+#: assets/js/blocks-config.js:919
+#: assets/js/blocks-config.js:4200
+#: assets/js/blocks-config.js:8941
+msgid "Card style"
+msgstr ""
+
+#: assets/js/blocks-config.js:341
+#: assets/js/blocks-config.js:8946
+msgid "Lift on hover"
+msgstr ""
+
+#: assets/js/blocks-config.js:357
+#: assets/js/blocks-config.js:527
+#: assets/js/blocks-config.js:2788
+#: assets/js/blocks-config.js:4216
+#: assets/js/blocks-config.js:8970
+msgid "Icon background"
+msgstr ""
+
+#: assets/js/blocks-config.js:362
+#: assets/js/blocks-config.js:1941
+#: assets/js/blocks-config.js:8975
+msgid "Box background"
+msgstr ""
+
+#: assets/js/blocks-config.js:381
+#: assets/js/blocks-config.js:8141
+msgid "Items"
+msgstr ""
+
+#: assets/js/blocks-config.js:386
+msgid "List items"
+msgstr ""
+
+#: assets/js/blocks-config.js:447
+msgid "Tag link"
+msgstr ""
+
+#: assets/js/blocks-config.js:459
+#: assets/js/blocks-config.js:8840
+msgid "Tag position"
+msgstr ""
+
+#: assets/js/blocks-config.js:463
+msgid "Before text"
+msgstr ""
+
+#: assets/js/blocks-config.js:467
+msgid "After text"
+msgstr ""
+
+#: assets/js/blocks-config.js:478
+#: assets/js/blocks-config.js:2177
+#: assets/js/blocks-config.js:2294
+#: assets/js/blocks-config.js:6681
+msgid "Stacked"
+msgstr ""
+
+#: assets/js/blocks-config.js:482
+msgid "Inline"
+msgstr ""
+
+#: assets/js/blocks-config.js:489
+#: assets/js/blocks-config.js:2863
+#: assets/js/blocks-config.js:4132
+#: assets/js/blocks-config.js:4486
+#: assets/js/blocks-config.js:5264
+#: assets/js/blocks-config.js:6164
+#: assets/js/blocks-config.js:7275
+#: assets/js/blocks-config.js:7788
+#: assets/js/blocks-config.js:7793
+msgid "Columns"
+msgstr ""
+
+#: assets/js/blocks-config.js:499
+msgid "Space between items (px)"
+msgstr ""
+
+#: assets/js/blocks-config.js:506
+msgid "Icon in a soft square"
+msgstr ""
+
+#: assets/js/blocks-config.js:511
+msgid "Divider between items"
+msgstr ""
+
+#: assets/js/blocks-config.js:541
+#: assets/js/blocks-config.js:4609
+#: assets/js/blocks-config.js:4619
+msgid "Buttons"
+msgstr ""
+
+#: assets/js/blocks-config.js:546
+msgid "Primary button text"
+msgstr ""
+
+#: assets/js/blocks-config.js:551
+msgid "Primary button link"
+msgstr ""
+
+#: assets/js/blocks-config.js:556
+msgid "Secondary button text"
+msgstr ""
+
+#: assets/js/blocks-config.js:561
+msgid "Secondary button link"
+msgstr ""
+
+#: assets/js/blocks-config.js:566
+msgid "Connector text"
+msgstr ""
+
+#: assets/js/blocks-config.js:567
+msgid "Small text between the buttons, for example \"or\". Leave empty for none."
+msgstr ""
+
+#: assets/js/blocks-config.js:572
+msgid "Open links in a new tab"
+msgstr ""
+
+#: assets/js/blocks-config.js:601
+msgid "Size"
+msgstr ""
+
+#: assets/js/blocks-config.js:605
+msgid "Small"
+msgstr ""
+
+#: assets/js/blocks-config.js:613
+#: assets/js/blocks-config.js:5225
+msgid "Large"
+msgstr ""
+
+#: assets/js/blocks-config.js:620
+msgid "Secondary style"
+msgstr ""
+
+#: assets/js/blocks-config.js:624
+#: assets/js/blocks-config.js:1614
+msgid "Outline"
+msgstr ""
+
+#: assets/js/blocks-config.js:632
+msgid "Text link"
+msgstr ""
+
+#: assets/js/blocks-config.js:639
+#: assets/js/blocks-config.js:3661
+#: assets/js/blocks-config.js:4917
+#: assets/js/blocks-config.js:5097
+#: assets/js/blocks-config.js:5316
+#: assets/js/blocks-config.js:7913
+#: assets/js/blocks-config.js:9047
+msgid "Corner radius (px)"
+msgstr ""
+
+#: assets/js/blocks-config.js:646
+msgid "Stack on phones"
+msgstr ""
+
+#: assets/js/blocks-config.js:657
+msgid "Primary background"
+msgstr ""
+
+#: assets/js/blocks-config.js:662
+msgid "Primary text"
+msgstr ""
+
+#: assets/js/blocks-config.js:667
+msgid "Secondary color"
+msgstr ""
+
+#: assets/js/blocks-config.js:681
+#: assets/js/blocks-config.js:1748
+#: assets/js/blocks-config.js:3554
+msgid "Photo"
+msgstr ""
+
+#: assets/js/blocks-config.js:686
+#: assets/js/blocks-config.js:820
+#: assets/js/blocks-config.js:1738
+#: assets/js/blocks-config.js:3533
+#: assets/js/blocks-config.js:3599
+msgid "Name"
+msgstr ""
+
+#: assets/js/blocks-config.js:691
+#: assets/js/blocks-config.js:825
+#: assets/js/blocks-config.js:3604
+msgid "Role"
+msgstr ""
+
+#: assets/js/blocks-config.js:696
+msgid "Short bio"
+msgstr ""
+
+#: assets/js/blocks-config.js:701
+msgid "Social links"
+msgstr ""
+
+#: assets/js/blocks-config.js:706
+#: assets/js/blocks-config.js:4263
+#: assets/js/blocks-config.js:4368
+#: assets/js/blocks-config.js:6759
+msgid "Links"
+msgstr ""
+
+#: assets/js/blocks-config.js:716
+#: assets/js/blocks-config.js:8153
+msgid "Network"
+msgstr ""
+
+#: assets/js/blocks-config.js:724
+msgid "X (Twitter)"
+msgstr ""
+
+#: assets/js/blocks-config.js:728
+#: assets/js/blocks-config.js:8165
+msgid "LinkedIn"
+msgstr ""
+
+#: assets/js/blocks-config.js:732
+#: assets/js/blocks-config.js:8157
+msgid "Facebook"
+msgstr ""
+
+#: assets/js/blocks-config.js:736
+#: assets/js/blocks-config.js:8169
+msgid "Instagram"
+msgstr ""
+
+#: assets/js/blocks-config.js:740
+#: assets/js/blocks-config.js:8201
+msgid "GitHub"
+msgstr ""
+
+#: assets/js/blocks-config.js:744
+#: assets/js/blocks-config.js:8173
+msgid "YouTube"
+msgstr ""
+
+#: assets/js/blocks-config.js:748
+#: assets/js/blocks-config.js:8205
+msgid "Dribbble"
+msgstr ""
+
+#: assets/js/blocks-config.js:759
+msgid "URL or email"
+msgstr ""
+
+#: assets/js/blocks-config.js:790
+msgid "Photo shape"
+msgstr ""
+
+#: assets/js/blocks-config.js:794
+#: assets/js/blocks-config.js:3412
+#: assets/js/blocks-config.js:7034
+#: assets/js/blocks-config.js:7053
+#: assets/js/blocks-config.js:7286
+#: assets/js/blocks-config.js:8269
+msgid "Rounded"
+msgstr ""
+
+#: assets/js/blocks-config.js:798
+#: assets/js/blocks-config.js:2759
+#: assets/js/blocks-config.js:5439
+#: assets/js/blocks-config.js:7057
+#: assets/js/blocks-config.js:7294
+#: assets/js/blocks-config.js:8265
+msgid "Circle"
+msgstr ""
+
+#: assets/js/blocks-config.js:802
+#: assets/js/blocks-config.js:1522
+#: assets/js/blocks-config.js:2522
+#: assets/js/blocks-config.js:2763
+#: assets/js/blocks-config.js:2887
+#: assets/js/blocks-config.js:3420
+#: assets/js/blocks-config.js:5289
+#: assets/js/blocks-config.js:5791
+#: assets/js/blocks-config.js:5934
+#: assets/js/blocks-config.js:7049
+#: assets/js/blocks-config.js:7290
+#: assets/js/blocks-config.js:8273
+#: assets/js/blocks-config.js:8686
+msgid "Square"
+msgstr ""
+
+#: assets/js/blocks-config.js:830
+#: assets/js/blocks-config.js:945
+#: assets/js/blocks-config.js:1539
+#: assets/js/blocks-config.js:1811
+#: assets/js/blocks-config.js:2080
+#: assets/js/blocks-config.js:2980
+#: assets/js/blocks-config.js:3609
+#: assets/js/blocks-config.js:3709
+#: assets/js/blocks-config.js:4236
+#: assets/js/blocks-config.js:4595
+#: assets/js/blocks-config.js:4965
+#: assets/js/blocks-config.js:5145
+#: assets/js/blocks-config.js:6060
+#: assets/js/blocks-config.js:7774
+#: assets/js/blocks-config.js:9095
+msgid "Card background"
+msgstr ""
+
+#: assets/js/blocks-config.js:844
+msgid "Start number"
+msgstr ""
+
+#: assets/js/blocks-config.js:849
+msgid "End number"
+msgstr ""
+
+#: assets/js/blocks-config.js:854
+msgid "Prefix"
+msgstr ""
+
+#: assets/js/blocks-config.js:859
+msgid "Suffix"
+msgstr ""
+
+#: assets/js/blocks-config.js:864
+#: assets/js/blocks-config.js:935
+#: assets/js/blocks-config.js:969
+#: assets/js/blocks-config.js:1031
+#: assets/js/blocks-config.js:1649
+#: assets/js/blocks-config.js:1706
+#: assets/js/blocks-config.js:2370
+#: assets/js/blocks-config.js:2641
+#: assets/js/blocks-config.js:4080
+#: assets/js/blocks-config.js:4154
+#: assets/js/blocks-config.js:4221
+#: assets/js/blocks-config.js:4707
+#: assets/js/blocks-config.js:8230
+msgid "Label"
+msgstr ""
+
+#: assets/js/blocks-config.js:869
+#: assets/js/blocks-config.js:4713
+msgid "Icon (optional)"
+msgstr ""
+
+#: assets/js/blocks-config.js:875
+msgid "Animation time (ms)"
+msgstr ""
+
+#: assets/js/blocks-config.js:883
+msgid "Thousands separator"
+msgstr ""
+
+#: assets/js/blocks-config.js:912
+msgid "Number size (px)"
+msgstr ""
+
+#: assets/js/blocks-config.js:930
+msgid "Number"
+msgstr ""
+
+#: assets/js/blocks-config.js:954
+#: assets/js/blocks-config.js:959
+msgid "Bars"
+msgstr ""
+
+#: assets/js/blocks-config.js:962
+msgid "New skill"
+msgstr ""
+
+#: assets/js/blocks-config.js:974
+msgid "Value (%)"
+msgstr ""
+
+#: assets/js/blocks-config.js:988
+msgid "Show percentage"
+msgstr ""
+
+#: assets/js/blocks-config.js:993
+msgid "Bar height (px)"
+msgstr ""
+
+#: assets/js/blocks-config.js:1000
+msgid "Gradient bar"
+msgstr ""
+
+#: assets/js/blocks-config.js:1005
+msgid "Striped"
+msgstr ""
+
+#: assets/js/blocks-config.js:1016
+msgid "Bar"
+msgstr ""
+
+#: assets/js/blocks-config.js:1021
+msgid "Bar gradient end"
+msgstr ""
+
+#: assets/js/blocks-config.js:1026
+msgid "Track"
+msgstr ""
+
+#: assets/js/blocks-config.js:1040
+#: assets/js/blocks-config.js:1045
+msgid "Questions"
+msgstr ""
+
+#: assets/js/blocks-config.js:1055
+#: assets/js/blocks-config.js:1162
+msgid "Question"
+msgstr ""
+
+#: assets/js/blocks-config.js:1060
+#: assets/js/blocks-config.js:1167
+msgid "Answer"
+msgstr ""
+
+#: assets/js/blocks-config.js:1072
+msgid "Add FAQ schema (JSON-LD)"
+msgstr ""
+
+#: assets/js/blocks-config.js:1077
+msgid "Open the first question"
+msgstr ""
+
+#: assets/js/blocks-config.js:1082
+msgid "Only one open at a time"
+msgstr ""
+
+#: assets/js/blocks-config.js:1091
+msgid "Plus"
+msgstr ""
+
+#: assets/js/blocks-config.js:1095
+msgid "Chevron"
+msgstr ""
+
+#: assets/js/blocks-config.js:1102
+#: assets/js/blocks-config.js:1234
+#: assets/js/blocks-config.js:1606
+#: assets/js/blocks-config.js:1897
+#: assets/js/blocks-config.js:3462
+#: assets/js/blocks-config.js:7252
+msgid "Style"
+msgstr ""
+
+#: assets/js/blocks-config.js:1106
+#: assets/js/blocks-config.js:4475
+#: assets/js/blocks-config.js:6157
+msgid "Cards"
+msgstr ""
+
+#: assets/js/blocks-config.js:1110
+#: assets/js/blocks-config.js:3905
+#: assets/js/blocks-config.js:4231
+#: assets/js/blocks-config.js:7430
+#: assets/js/blocks-config.js:7879
+#: assets/js/blocks-config.js:7946
+#: assets/js/blocks-config.js:8586
+#: assets/js/blocks-config.js:8655
+#: assets/js/blocks-config.js:8706
+msgid "Lines"
+msgstr ""
+
+#: assets/js/blocks-config.js:1117
+msgid "Question tag"
+msgstr ""
+
+#: assets/js/blocks-config.js:1177
+msgid "Item background"
+msgstr ""
+
+#: assets/js/blocks-config.js:1186
+#: assets/js/blocks-config.js:1191
+msgid "Tabs"
+msgstr ""
+
+#: assets/js/blocks-config.js:1194
+msgid "New tab"
+msgstr ""
+
+#: assets/js/blocks-config.js:1207
+msgid "Basic HTML like <strong> and <a> is allowed."
+msgstr ""
+
+#: assets/js/blocks-config.js:1223
+#: assets/js/blocks-config.js:8303
+msgid "Horizontal"
+msgstr ""
+
+#: assets/js/blocks-config.js:1227
+#: assets/js/blocks-config.js:8307
+msgid "Vertical"
+msgstr ""
+
+#: assets/js/blocks-config.js:1238
+msgid "Pills"
+msgstr ""
+
+#: assets/js/blocks-config.js:1246
+#: assets/js/blocks-config.js:1901
+msgid "Boxed"
+msgstr ""
+
+#: assets/js/blocks-config.js:1253
+msgid "Tab alignment"
+msgstr ""
+
+#: assets/js/blocks-config.js:1281
+msgid "Active tab"
+msgstr ""
+
+#: assets/js/blocks-config.js:1286
+msgid "Active tab text"
+msgstr ""
+
+#: assets/js/blocks-config.js:1291
+msgid "Panel background"
+msgstr ""
+
+#: assets/js/blocks-config.js:1300
+msgid "Front"
+msgstr ""
+
+#: assets/js/blocks-config.js:1321
+msgid "Back"
+msgstr ""
+
+#: assets/js/blocks-config.js:1336
+#: assets/js/blocks-config.js:1475
+#: assets/js/blocks-config.js:1995
+#: assets/js/blocks-config.js:2148
+#: assets/js/blocks-config.js:2428
+#: assets/js/blocks-config.js:3323
+#: assets/js/blocks-config.js:3744
+#: assets/js/blocks-config.js:3948
+#: assets/js/blocks-config.js:4453
+#: assets/js/blocks-config.js:5000
+#: assets/js/blocks-config.js:5180
+#: assets/js/blocks-config.js:6994
+#: assets/js/blocks-config.js:9130
+msgid "Button text"
+msgstr ""
+
+#: assets/js/blocks-config.js:1341
+#: assets/js/blocks-config.js:1480
+#: assets/js/blocks-config.js:2000
+#: assets/js/blocks-config.js:2153
+msgid "Button link"
+msgstr ""
+
+#: assets/js/blocks-config.js:1351
+msgid "Flip direction"
+msgstr ""
+
+#: assets/js/blocks-config.js:1363
+#: assets/js/blocks-config.js:2660
+msgid "Up"
+msgstr ""
+
+#: assets/js/blocks-config.js:1367
+#: assets/js/blocks-config.js:2664
+msgid "Down"
+msgstr ""
+
+#: assets/js/blocks-config.js:1374
+#: assets/js/blocks-config.js:3393
+#: assets/js/blocks-config.js:6363
+msgid "Height (px)"
+msgstr ""
+
+#: assets/js/blocks-config.js:1387
+msgid "Front background"
+msgstr ""
+
+#: assets/js/blocks-config.js:1392
+msgid "Front text"
+msgstr ""
+
+#: assets/js/blocks-config.js:1397
+msgid "Back background"
+msgstr ""
+
+#: assets/js/blocks-config.js:1402
+msgid "Back text"
+msgstr ""
+
+#: assets/js/blocks-config.js:1416
+#: assets/js/blocks-config.js:4436
+#: assets/js/blocks-config.js:5425
+#: assets/js/blocks-config.js:5430
+#: assets/js/blocks-config.js:5761
+#: assets/js/blocks-config.js:5772
+#: assets/js/blocks-config.js:7494
+#: assets/js/blocks-config.js:7986
+msgid "Image"
+msgstr ""
+
+#: assets/js/blocks-config.js:1421
+#: assets/js/blocks-config.js:1544
+msgid "Badge"
+msgstr ""
+
+#: assets/js/blocks-config.js:1499
+msgid "Image on top"
+msgstr ""
+
+#: assets/js/blocks-config.js:1503
+msgid "Image left"
+msgstr ""
+
+#: assets/js/blocks-config.js:1510
+#: assets/js/blocks-config.js:2875
+msgid "Image ratio"
+msgstr ""
+
+#: assets/js/blocks-config.js:1514
+#: assets/js/blocks-config.js:2879
+msgid "16:10"
+msgstr ""
+
+#: assets/js/blocks-config.js:1518
+#: assets/js/blocks-config.js:2518
+#: assets/js/blocks-config.js:2883
+msgid "4:3"
+msgstr ""
+
+#: assets/js/blocks-config.js:1526
+msgid "Portrait"
+msgstr ""
+
+#: assets/js/blocks-config.js:1563
+#: assets/js/blocks-config.js:4045
+msgid "Type"
+msgstr ""
+
+#: assets/js/blocks-config.js:1567
+msgid "Info"
+msgstr ""
+
+#: assets/js/blocks-config.js:1571
+msgid "Success"
+msgstr ""
+
+#: assets/js/blocks-config.js:1575
+msgid "Warning"
+msgstr ""
+
+#: assets/js/blocks-config.js:1579
+msgid "Error"
+msgstr ""
+
+#: assets/js/blocks-config.js:1596
+msgid "Show icon"
+msgstr ""
+
+#: assets/js/blocks-config.js:1601
+msgid "Can be closed"
+msgstr ""
+
+#: assets/js/blocks-config.js:1618
+#: assets/js/blocks-config.js:3003
+msgid "Solid"
+msgstr ""
+
+#: assets/js/blocks-config.js:1629
+#: assets/js/blocks-config.js:1634
+msgid "Rating"
+msgstr ""
+
+#: assets/js/blocks-config.js:1642
+msgid "Number of stars"
+msgstr ""
+
+#: assets/js/blocks-config.js:1654
+msgid "Show the score"
+msgstr ""
+
+#: assets/js/blocks-config.js:1664
+msgid "Star size (px)"
+msgstr ""
+
+#: assets/js/blocks-config.js:1696
+#: assets/js/blocks-config.js:1753
+#: assets/js/blocks-config.js:1800
+msgid "Stars"
+msgstr ""
+
+#: assets/js/blocks-config.js:1701
+msgid "Empty stars"
+msgstr ""
+
+#: assets/js/blocks-config.js:1715
+#: assets/js/blocks-config.js:1720
+msgid "Reviews"
+msgstr ""
+
+#: assets/js/blocks-config.js:1733
+msgid "Review"
+msgstr ""
+
+#: assets/js/blocks-config.js:1743
+msgid "Role or company"
+msgstr ""
+
+#: assets/js/blocks-config.js:1762
+msgid "Carousel"
+msgstr ""
+
+#: assets/js/blocks-config.js:1767
+msgid "Cards per view (desktop)"
+msgstr ""
+
+#: assets/js/blocks-config.js:1774
+msgid "Autoplay"
+msgstr ""
+
+#: assets/js/blocks-config.js:1779
+msgid "Autoplay delay (ms)"
+msgstr ""
+
+#: assets/js/blocks-config.js:1790
+msgid "Arrows"
+msgstr ""
+
+#: assets/js/blocks-config.js:1795
+#: assets/js/blocks-config.js:3039
+#: assets/js/blocks-config.js:7026
+msgid "Dots"
+msgstr ""
+
+#: assets/js/blocks-config.js:1816
+msgid "Review text"
+msgstr ""
+
+#: assets/js/blocks-config.js:1830
+msgid "Timer"
+msgstr ""
+
+#: assets/js/blocks-config.js:1835
+msgid "End date and time"
+msgstr ""
+
+#: assets/js/blocks-config.js:1836
+msgid "Uses your site time zone (Settings › General). Leave empty to count down 7 days from now."
+msgstr ""
+
+#: assets/js/blocks-config.js:1841
+msgid "Text when finished"
+msgstr ""
+
+#: assets/js/blocks-config.js:1846
+#: assets/js/blocks-config.js:1872
+msgid "Days"
+msgstr ""
+
+#: assets/js/blocks-config.js:1851
+#: assets/js/blocks-config.js:1877
+msgid "Hours"
+msgstr ""
+
+#: assets/js/blocks-config.js:1856
+#: assets/js/blocks-config.js:1882
+msgid "Minutes"
+msgstr ""
+
+#: assets/js/blocks-config.js:1861
+#: assets/js/blocks-config.js:1887
+msgid "Seconds"
+msgstr ""
+
+#: assets/js/blocks-config.js:1866
+#: assets/js/blocks-config.js:1951
+#: assets/js/blocks-config.js:3729
+#: assets/js/blocks-config.js:4799
+#: assets/js/blocks-config.js:4985
+#: assets/js/blocks-config.js:5165
+#: assets/js/blocks-config.js:9115
+msgid "Labels"
+msgstr ""
+
+#: assets/js/blocks-config.js:1905
+msgid "Plain"
+msgstr ""
+
+#: assets/js/blocks-config.js:1909
+#: assets/js/blocks-config.js:2196
+#: assets/js/blocks-config.js:3974
+msgid "Dark"
+msgstr ""
+
+#: assets/js/blocks-config.js:1946
+msgid "Numbers"
+msgstr ""
+
+#: assets/js/blocks-config.js:1960
+msgid "Plan"
+msgstr ""
+
+#: assets/js/blocks-config.js:1965
+msgid "Plan name"
+msgstr ""
+
+#: assets/js/blocks-config.js:1970
+#: assets/js/blocks-config.js:4441
+#: assets/js/blocks-config.js:8775
+#: assets/js/blocks-config.js:8985
+msgid "Description"
+msgstr ""
+
+#: assets/js/blocks-config.js:1975
+msgid "Currency"
+msgstr ""
+
+#: assets/js/blocks-config.js:1980
+msgid "Price"
+msgstr ""
+
+#: assets/js/blocks-config.js:1985
+msgid "Period"
+msgstr ""
+
+#: assets/js/blocks-config.js:1990
+msgid "Old price (optional)"
+msgstr ""
+
+#: assets/js/blocks-config.js:2005
+#: assets/js/blocks-config.js:2010
+#: assets/js/blocks-config.js:2712
+#: assets/js/blocks-config.js:2717
+msgid "Features"
+msgstr ""
+
+#: assets/js/blocks-config.js:2020
+msgid "Feature"
+msgstr ""
+
+#: assets/js/blocks-config.js:2025
+msgid "Included"
+msgstr ""
+
+#: assets/js/blocks-config.js:2032
+msgid "Highlight"
+msgstr ""
+
+#: assets/js/blocks-config.js:2037
+msgid "Featured plan"
+msgstr ""
+
+#: assets/js/blocks-config.js:2042
+msgid "Badge text"
+msgstr ""
+
+#: assets/js/blocks-config.js:2094
+msgid "Eyebrow"
+msgstr ""
+
+#: assets/js/blocks-config.js:2158
+msgid "Second link text"
+msgstr ""
+
+#: assets/js/blocks-config.js:2163
+msgid "Second link"
+msgstr ""
+
+#: assets/js/blocks-config.js:2181
+msgid "Text left, buttons right"
+msgstr ""
+
+#: assets/js/blocks-config.js:2188
+#: assets/js/blocks-config.js:2235
+#: assets/js/blocks-config.js:2393
+#: assets/js/blocks-config.js:2459
+#: assets/js/blocks-config.js:2703
+#: assets/js/blocks-config.js:4007
+#: assets/js/blocks-config.js:8369
+msgid "Background"
+msgstr ""
+
+#: assets/js/blocks-config.js:2192
+#: assets/js/blocks-config.js:3023
+msgid "Gradient"
+msgstr ""
+
+#: assets/js/blocks-config.js:2200
+#: assets/js/blocks-config.js:3978
+msgid "Light"
+msgstr ""
+
+#: assets/js/blocks-config.js:2240
+msgid "Gradient end"
+msgstr ""
+
+#: assets/js/blocks-config.js:2259
+msgid "Pros title"
+msgstr ""
+
+#: assets/js/blocks-config.js:2264
+msgid "Pros"
+msgstr ""
+
+#: assets/js/blocks-config.js:2265
+#: assets/js/blocks-config.js:2276
+msgid "One point per line."
+msgstr ""
+
+#: assets/js/blocks-config.js:2270
+msgid "Cons title"
+msgstr ""
+
+#: assets/js/blocks-config.js:2275
+msgid "Cons"
+msgstr ""
+
+#: assets/js/blocks-config.js:2290
+msgid "Side by side"
+msgstr ""
+
+#: assets/js/blocks-config.js:2307
+msgid "Pros accent"
+msgstr ""
+
+#: assets/js/blocks-config.js:2312
+msgid "Cons accent"
+msgstr ""
+
+#: assets/js/blocks-config.js:2331
+msgid "Verdict word"
+msgstr ""
+
+#: assets/js/blocks-config.js:2336
+msgid "Summary"
+msgstr ""
+
+#: assets/js/blocks-config.js:2341
+msgid "Score out of"
+msgstr ""
+
+#: assets/js/blocks-config.js:2345
+msgid "5"
+msgstr ""
+
+#: assets/js/blocks-config.js:2349
+msgid "10"
+msgstr ""
+
+#: assets/js/blocks-config.js:2353
+msgid "100"
+msgstr ""
+
+#: assets/js/blocks-config.js:2360
+msgid "Criteria"
+msgstr ""
+
+#: assets/js/blocks-config.js:2363
+msgid "New criterion"
+msgstr ""
+
+#: assets/js/blocks-config.js:2375
+msgid "Score"
+msgstr ""
+
+#: assets/js/blocks-config.js:2402
+msgid "Coupon"
+msgstr ""
+
+#: assets/js/blocks-config.js:2417
+#: assets/js/blocks-config.js:3763
+#: assets/js/blocks-config.js:3879
+#: assets/js/blocks-config.js:7145
+msgid "Code"
+msgstr ""
+
+#: assets/js/blocks-config.js:2422
+msgid "Expiry note (optional)"
+msgstr ""
+
+#: assets/js/blocks-config.js:2423
+msgid "For example \"Ends 31 December\"."
+msgstr ""
+
+#: assets/js/blocks-config.js:2433
+#: assets/js/blocks-config.js:3956
+msgid "Text after copying"
+msgstr ""
+
+#: assets/js/blocks-config.js:2438
+msgid "Store link text (optional)"
+msgstr ""
+
+#: assets/js/blocks-config.js:2443
+msgid "Store link"
+msgstr ""
+
+#: assets/js/blocks-config.js:2468
+#: assets/js/blocks-config.js:5199
+#: assets/js/blocks-config.js:5204
+msgid "Images"
+msgstr ""
+
+#: assets/js/blocks-config.js:2483
+msgid "Before label"
+msgstr ""
+
+#: assets/js/blocks-config.js:2488
+msgid "After label"
+msgstr ""
+
+#: assets/js/blocks-config.js:2498
+msgid "Start position (%)"
+msgstr ""
+
+#: assets/js/blocks-config.js:2505
+#: assets/js/blocks-config.js:8256
+msgid "Show labels"
+msgstr ""
+
+#: assets/js/blocks-config.js:2510
+#: assets/js/blocks-config.js:3408
+#: assets/js/blocks-config.js:5435
+#: assets/js/blocks-config.js:8261
+msgid "Shape"
+msgstr ""
+
+#: assets/js/blocks-config.js:2514
+msgid "16:9"
+msgstr ""
+
+#: assets/js/blocks-config.js:2526
+msgid "Image height"
+msgstr ""
+
+#: assets/js/blocks-config.js:2539
+msgid "Handle"
+msgstr ""
+
+#: assets/js/blocks-config.js:2548
+#: assets/js/blocks-config.js:2553
+msgid "Logos"
+msgstr ""
+
+#: assets/js/blocks-config.js:2564
+#: assets/js/blocks-config.js:7965
+#: assets/js/blocks-config.js:7970
+msgid "Logo"
+msgstr ""
+
+#: assets/js/blocks-config.js:2569
+msgid "Name (alt text, shown when no image)"
+msgstr ""
+
+#: assets/js/blocks-config.js:2574
+#: assets/js/blocks-config.js:5606
+#: assets/js/blocks-config.js:6543
+#: assets/js/blocks-config.js:8519
+msgid "Link (optional)"
+msgstr ""
+
+#: assets/js/blocks-config.js:2581
+#: assets/js/blocks-config.js:5657
+#: assets/js/blocks-config.js:5991
+msgid "Motion"
+msgstr ""
+
+#: assets/js/blocks-config.js:2586
+msgid "Loop time (seconds)"
+msgstr ""
+
+#: assets/js/blocks-config.js:2593
+msgid "Move right"
+msgstr ""
+
+#: assets/js/blocks-config.js:2598
+msgid "Pause on hover"
+msgstr ""
+
+#: assets/js/blocks-config.js:2603
+#: assets/js/blocks-config.js:3964
+#: assets/js/blocks-config.js:7020
+msgid "Look"
+msgstr ""
+
+#: assets/js/blocks-config.js:2608
+msgid "Logo height (px)"
+msgstr ""
+
+#: assets/js/blocks-config.js:2615
+msgid "Space between logos (px)"
+msgstr ""
+
+#: assets/js/blocks-config.js:2622
+msgid "Grey until hover"
+msgstr ""
+
+#: assets/js/blocks-config.js:2627
+msgid "Fade the edges"
+msgstr ""
+
+#: assets/js/blocks-config.js:2646
+msgid "Value"
+msgstr ""
+
+#: assets/js/blocks-config.js:2651
+msgid "Change"
+msgstr ""
+
+#: assets/js/blocks-config.js:2656
+msgid "Trend"
+msgstr ""
+
+#: assets/js/blocks-config.js:2668
+#: assets/js/blocks-config.js:8690
+msgid "Flat"
+msgstr ""
+
+#: assets/js/blocks-config.js:2675
+msgid "Period text"
+msgstr ""
+
+#: assets/js/blocks-config.js:2686
+msgid "Chart values"
+msgstr ""
+
+#: assets/js/blocks-config.js:2687
+msgid "Numbers separated by commas. Leave empty to hide the chart."
+msgstr ""
+
+#: assets/js/blocks-config.js:2721
+msgid "New feature"
+msgstr ""
+
+#: assets/js/blocks-config.js:2750
+msgid "Connector line"
+msgstr ""
+
+#: assets/js/blocks-config.js:2755
+msgid "Icon shape"
+msgstr ""
+
+#: assets/js/blocks-config.js:2770
+msgid "Icon size (px)"
+msgstr ""
+
+#: assets/js/blocks-config.js:2807
+msgid "Query"
+msgstr ""
+
+#: assets/js/blocks-config.js:2812
+#: assets/js/blocks-config.js:7196
+msgid "Number of posts"
+msgstr ""
+
+#: assets/js/blocks-config.js:2819
+#: assets/js/blocks-config.js:6616
+#: assets/js/blocks-config.js:7374
+msgid "Category"
+msgstr ""
+
+#: assets/js/blocks-config.js:2824
+#: assets/js/blocks-config.js:4545
+#: assets/js/blocks-config.js:7203
+msgid "Order"
+msgstr ""
+
+#: assets/js/blocks-config.js:2828
+#: assets/js/blocks-config.js:7207
+msgid "Newest first"
+msgstr ""
+
+#: assets/js/blocks-config.js:2832
+#: assets/js/blocks-config.js:7211
+msgid "Recently updated"
+msgstr ""
+
+#: assets/js/blocks-config.js:2836
+#: assets/js/blocks-config.js:7219
+msgid "Title A–Z"
+msgstr ""
+
+#: assets/js/blocks-config.js:2840
+#: assets/js/blocks-config.js:7215
+msgid "Most comments"
+msgstr ""
+
+#: assets/js/blocks-config.js:2844
+#: assets/js/blocks-config.js:7223
+msgid "Random"
+msgstr ""
+
+#: assets/js/blocks-config.js:2851
+#: assets/js/blocks-config.js:7230
+msgid "Skip posts"
+msgstr ""
+
+#: assets/js/blocks-config.js:2870
+msgid "Featured image"
+msgstr ""
+
+#: assets/js/blocks-config.js:2897
+msgid "Category label"
+msgstr ""
+
+#: assets/js/blocks-config.js:2902
+msgid "Date and reading time"
+msgstr ""
+
+#: assets/js/blocks-config.js:2907
+msgid "Excerpt"
+msgstr ""
+
+#: assets/js/blocks-config.js:2912
+msgid "Excerpt length (words)"
+msgstr ""
+
+#: assets/js/blocks-config.js:2922
+msgid "Read more link"
+msgstr ""
+
+#: assets/js/blocks-config.js:2927
+msgid "Read more text"
+msgstr ""
+
+#: assets/js/blocks-config.js:2994
+msgid "Divider"
+msgstr ""
+
+#: assets/js/blocks-config.js:2999
+msgid "Line style"
+msgstr ""
+
+#: assets/js/blocks-config.js:3007
+msgid "Dashed"
+msgstr ""
+
+#: assets/js/blocks-config.js:3011
+msgid "Dotted"
+msgstr ""
+
+#: assets/js/blocks-config.js:3015
+msgid "Double"
+msgstr ""
+
+#: assets/js/blocks-config.js:3019
+msgid "Fade"
+msgstr ""
+
+#: assets/js/blocks-config.js:3027
+msgid "Zigzag"
+msgstr ""
+
+#: assets/js/blocks-config.js:3031
+msgid "Wave"
+msgstr ""
+
+#: assets/js/blocks-config.js:3035
+msgid "Slashes"
+msgstr ""
+
+#: assets/js/blocks-config.js:3043
+msgid "Chevrons"
+msgstr ""
+
+#: assets/js/blocks-config.js:3050
+msgid "Middle content"
+msgstr ""
+
+#: assets/js/blocks-config.js:3054
+#: assets/js/blocks-config.js:3316
+#: assets/js/blocks-config.js:5333
+#: assets/js/blocks-config.js:5398
+#: assets/js/blocks-config.js:5661
+#: assets/js/blocks-config.js:5696
+#: assets/js/blocks-config.js:5876
+#: assets/js/blocks-config.js:6001
+#: assets/js/blocks-config.js:6024
+#: assets/js/blocks-config.js:6692
+#: assets/js/blocks-config.js:7891
+msgid "None"
+msgstr ""
+
+#: assets/js/blocks-config.js:3066
+msgid "Icon and text"
+msgstr ""
+
+#: assets/js/blocks-config.js:3084
+msgid "Text tag"
+msgstr ""
+
+#: assets/js/blocks-config.js:3088
+msgid "span"
+msgstr ""
+
+#: assets/js/blocks-config.js:3140
+msgid "Content position"
+msgstr ""
+
+#: assets/js/blocks-config.js:3166
+msgid "Line before content (px)"
+msgstr ""
+
+#: assets/js/blocks-config.js:3169
+msgid "Length of the short line when the content sits on the left or right."
+msgstr ""
+
+#: assets/js/blocks-config.js:3180
+msgid "Draw lines when visible"
+msgstr ""
+
+#: assets/js/blocks-config.js:3181
+msgid "The lines grow out from the middle the first time the divider scrolls into view."
+msgstr ""
+
+#: assets/js/blocks-config.js:3191
+#: assets/js/blocks-config.js:5850
+msgid "Width (%)"
+msgstr ""
+
+#: assets/js/blocks-config.js:3217
+msgid "Line weight (px)"
+msgstr ""
+
+#: assets/js/blocks-config.js:3234
+msgid "Pattern height (px)"
+msgstr ""
+
+#: assets/js/blocks-config.js:3250
+msgid "Space around content (px)"
+msgstr ""
+
+#: assets/js/blocks-config.js:3257
+msgid "Space above and below (px)"
+msgstr ""
+
+#: assets/js/blocks-config.js:3270
+msgid "Line"
+msgstr ""
+
+#: assets/js/blocks-config.js:3275
+msgid "Second color (gradient)"
+msgstr ""
+
+#: assets/js/blocks-config.js:3294
+msgid "Search box"
+msgstr ""
+
+#: assets/js/blocks-config.js:3299
+msgid "Placeholder"
+msgstr ""
+
+#: assets/js/blocks-config.js:3304
+#: assets/js/blocks-config.js:3675
+#: assets/js/blocks-config.js:4931
+#: assets/js/blocks-config.js:5111
+#: assets/js/blocks-config.js:7165
+#: assets/js/blocks-config.js:9061
+msgid "Button"
+msgstr ""
+
+#: assets/js/blocks-config.js:3331
+msgid "Search in"
+msgstr ""
+
+#: assets/js/blocks-config.js:3336
+msgid "Content types"
+msgstr ""
+
+#: assets/js/blocks-config.js:3338
+msgid "Only published, public content without a password is ever shown."
+msgstr ""
+
+#: assets/js/blocks-config.js:3343
+msgid "Also match categories and tags"
+msgstr ""
+
+#: assets/js/blocks-config.js:3345
+msgid "Optional. Shows matching categories, tags or product categories too."
+msgstr ""
+
+#: assets/js/blocks-config.js:3350
+msgid "Results per group"
+msgstr ""
+
+#: assets/js/blocks-config.js:3357
+msgid "Start after (characters)"
+msgstr ""
+
+#: assets/js/blocks-config.js:3364
+#: assets/js/blocks-config.js:4496
+msgid "Show images"
+msgstr ""
+
+#: assets/js/blocks-config.js:3369
+msgid "Show a \"view all results\" link"
+msgstr ""
+
+#: assets/js/blocks-config.js:3374
+msgid "View all text"
+msgstr ""
+
+#: assets/js/blocks-config.js:3382
+msgid "No results text"
+msgstr ""
+
+#: assets/js/blocks-config.js:3400
+msgid "Max width (px, 0 = full width)"
+msgstr ""
+
+#: assets/js/blocks-config.js:3416
+msgid "Pill"
+msgstr ""
+
+#: assets/js/blocks-config.js:3438
+#: assets/js/blocks-config.js:3714
+#: assets/js/blocks-config.js:4970
+#: assets/js/blocks-config.js:5150
+#: assets/js/blocks-config.js:9100
+msgid "Field background"
+msgstr ""
+
+#: assets/js/blocks-config.js:3448
+msgid "Results background"
+msgstr ""
+
+#: assets/js/blocks-config.js:3457
+#: assets/js/blocks-config.js:3489
+msgid "Quote"
+msgstr ""
+
+#: assets/js/blocks-config.js:3466
+msgid "Side border"
+msgstr ""
+
+#: assets/js/blocks-config.js:3470
+msgid "Big quote mark"
+msgstr ""
+
+#: assets/js/blocks-config.js:3474
+msgid "Card"
+msgstr ""
+
+#: assets/js/blocks-config.js:3478
+msgid "Centered"
+msgstr ""
+
+#: assets/js/blocks-config.js:3482
+msgid "Pull quote"
+msgstr ""
+
+#: assets/js/blocks-config.js:3495
+msgid "Drop cap"
+msgstr ""
+
+#: assets/js/blocks-config.js:3496
+msgid "Makes the first letter large, like in a printed article."
+msgstr ""
+
+#: assets/js/blocks-config.js:3501
+msgid "Quote icon"
+msgstr ""
+
+#: assets/js/blocks-config.js:3513
+msgid "Custom icon"
+msgstr ""
+
+#: assets/js/blocks-config.js:3515
+msgid "Leave empty to use the built-in quote mark."
+msgstr ""
+
+#: assets/js/blocks-config.js:3528
+msgid "Author and source"
+msgstr ""
+
+#: assets/js/blocks-config.js:3538
+msgid "Role or source"
+msgstr ""
+
+#: assets/js/blocks-config.js:3543
+msgid "Source link"
+msgstr ""
+
+#: assets/js/blocks-config.js:3544
+msgid "Links the role or source text, and tells browsers where the quote comes from."
+msgstr ""
+
+#: assets/js/blocks-config.js:3589
+msgid "Accent (border, mark, drop cap)"
+msgstr ""
+
+#: assets/js/blocks-config.js:3594
+msgid "Quote text"
+msgstr ""
+
+#: assets/js/blocks-config.js:3618
+#: assets/js/blocks-config.js:3623
+#: assets/js/blocks-config.js:4874
+#: assets/js/blocks-config.js:4879
+#: assets/js/blocks-config.js:5019
+#: assets/js/blocks-config.js:5024
+#: assets/js/blocks-config.js:8994
+#: assets/js/blocks-config.js:8999
+msgid "Form"
+msgstr ""
+
+#: assets/js/blocks-config.js:3625
+#: assets/js/blocks-config.js:4881
+#: assets/js/blocks-config.js:5026
+#: assets/js/blocks-config.js:9001
+msgid "— Choose a form —"
+msgstr ""
+
+#: assets/js/blocks-config.js:3626
+msgid "No Contact Form 7 forms yet. Create a form in Contact Form 7 first, then choose it here."
+msgstr ""
+
+#: assets/js/blocks-config.js:3631
+#: assets/js/blocks-config.js:4887
+#: assets/js/blocks-config.js:5067
+#: assets/js/blocks-config.js:9017
+msgid "Hide field labels"
+msgstr ""
+
+#: assets/js/blocks-config.js:3632
+#: assets/js/blocks-config.js:4888
+#: assets/js/blocks-config.js:5068
+#: assets/js/blocks-config.js:9018
+msgid "Labels stay readable for screen readers. Add placeholders to your fields so visitors still know what to type."
+msgstr ""
+
+#: assets/js/blocks-config.js:3642
+#: assets/js/blocks-config.js:4898
+#: assets/js/blocks-config.js:5078
+#: assets/js/blocks-config.js:9028
+msgid "Field style"
+msgstr ""
+
+#: assets/js/blocks-config.js:3646
+#: assets/js/blocks-config.js:4902
+#: assets/js/blocks-config.js:5082
+#: assets/js/blocks-config.js:9032
+msgid "Outlined"
+msgstr ""
+
+#: assets/js/blocks-config.js:3650
+#: assets/js/blocks-config.js:4906
+#: assets/js/blocks-config.js:5086
+#: assets/js/blocks-config.js:9036
+msgid "Filled"
+msgstr ""
+
+#: assets/js/blocks-config.js:3668
+#: assets/js/blocks-config.js:4924
+#: assets/js/blocks-config.js:5104
+#: assets/js/blocks-config.js:9054
+msgid "Space between fields (px)"
+msgstr ""
+
+#: assets/js/blocks-config.js:3691
+#: assets/js/blocks-config.js:4947
+#: assets/js/blocks-config.js:5127
+#: assets/js/blocks-config.js:9077
+msgid "Full"
+msgstr ""
+
+#: assets/js/blocks-config.js:3698
+#: assets/js/blocks-config.js:4954
+#: assets/js/blocks-config.js:5134
+#: assets/js/blocks-config.js:9084
+msgid "Card around the form"
+msgstr ""
+
+#: assets/js/blocks-config.js:3719
+#: assets/js/blocks-config.js:4975
+#: assets/js/blocks-config.js:5155
+#: assets/js/blocks-config.js:9105
+msgid "Field border"
+msgstr ""
+
+#: assets/js/blocks-config.js:3724
+#: assets/js/blocks-config.js:4980
+#: assets/js/blocks-config.js:5160
+#: assets/js/blocks-config.js:9110
+msgid "Focus and accent"
+msgstr ""
+
+#: assets/js/blocks-config.js:3734
+#: assets/js/blocks-config.js:4990
+#: assets/js/blocks-config.js:5170
+#: assets/js/blocks-config.js:9120
+msgid "Field text"
+msgstr ""
+
+#: assets/js/blocks-config.js:3739
+#: assets/js/blocks-config.js:4995
+#: assets/js/blocks-config.js:5175
+#: assets/js/blocks-config.js:9125
+msgid "Button background"
+msgstr ""
+
+#: assets/js/blocks-config.js:3749
+#: assets/js/blocks-config.js:5005
+#: assets/js/blocks-config.js:5185
+#: assets/js/blocks-config.js:9135
+msgid "Errors"
+msgstr ""
+
+#: assets/js/blocks-config.js:3754
+#: assets/js/blocks-config.js:5010
+#: assets/js/blocks-config.js:5190
+#: assets/js/blocks-config.js:9140
+msgid "Success message"
+msgstr ""
+
+#: assets/js/blocks-config.js:3768
+msgid "Language"
+msgstr ""
+
+#: assets/js/blocks-config.js:3776
+msgid "HTML / XML"
+msgstr ""
+
+#: assets/js/blocks-config.js:3780
+msgid "CSS"
+msgstr ""
+
+#: assets/js/blocks-config.js:3784
+msgid "SCSS"
+msgstr ""
+
+#: assets/js/blocks-config.js:3788
+msgid "JavaScript"
+msgstr ""
+
+#: assets/js/blocks-config.js:3792
+msgid "TypeScript"
+msgstr ""
+
+#: assets/js/blocks-config.js:3796
+msgid "JSX"
+msgstr ""
+
+#: assets/js/blocks-config.js:3800
+msgid "TSX"
+msgstr ""
+
+#: assets/js/blocks-config.js:3804
+msgid "JSON"
+msgstr ""
+
+#: assets/js/blocks-config.js:3808
+msgid "PHP"
+msgstr ""
+
+#: assets/js/blocks-config.js:3812
+msgid "Python"
+msgstr ""
+
+#: assets/js/blocks-config.js:3816
+msgid "Bash / Shell"
+msgstr ""
+
+#: assets/js/blocks-config.js:3820
+msgid "SQL"
+msgstr ""
+
+#: assets/js/blocks-config.js:3824
+msgid "YAML"
+msgstr ""
+
+#: assets/js/blocks-config.js:3828
+msgid "Java"
+msgstr ""
+
+#: assets/js/blocks-config.js:3832
+msgid "C"
+msgstr ""
+
+#: assets/js/blocks-config.js:3836
+msgid "C++"
+msgstr ""
+
+#: assets/js/blocks-config.js:3840
+msgid "C#"
+msgstr ""
+
+#: assets/js/blocks-config.js:3844
+msgid "Go"
+msgstr ""
+
+#: assets/js/blocks-config.js:3848
+msgid "Ruby"
+msgstr ""
+
+#: assets/js/blocks-config.js:3852
+msgid "Rust"
+msgstr ""
+
+#: assets/js/blocks-config.js:3856
+msgid "Diff"
+msgstr ""
+
+#: assets/js/blocks-config.js:3860
+msgid "INI"
+msgstr ""
+
+#: assets/js/blocks-config.js:3864
+msgid "Dockerfile"
+msgstr ""
+
+#: assets/js/blocks-config.js:3868
+msgid "Nginx"
+msgstr ""
+
+#: assets/js/blocks-config.js:3872
+msgid "Apache (.htaccess)"
+msgstr ""
+
+#: assets/js/blocks-config.js:3881
+msgid "Shown exactly as typed. It is never run."
+msgstr ""
+
+#: assets/js/blocks-config.js:3886
+msgid "File name (optional)"
+msgstr ""
+
+#: assets/js/blocks-config.js:3891
+msgid "Show the language"
+msgstr ""
+
+#: assets/js/blocks-config.js:3896
+msgid "Language label (optional)"
+msgstr ""
+
+#: assets/js/blocks-config.js:3897
+msgid "Leave empty to use the language name."
+msgstr ""
+
+#: assets/js/blocks-config.js:3910
+msgid "Line numbers"
+msgstr ""
+
+#: assets/js/blocks-config.js:3915
+msgid "First line number"
+msgstr ""
+
+#: assets/js/blocks-config.js:3925
+msgid "Highlight lines"
+msgstr ""
+
+#: assets/js/blocks-config.js:3926
+msgid "Line numbers separated by commas. Ranges like 5-7 work too."
+msgstr ""
+
+#: assets/js/blocks-config.js:3931
+msgid "Wrap long lines"
+msgstr ""
+
+#: assets/js/blocks-config.js:3932
+msgid "Off: long lines scroll sideways."
+msgstr ""
+
+#: assets/js/blocks-config.js:3937
+msgid "Copy button"
+msgstr ""
+
+#: assets/js/blocks-config.js:3943
+msgid "Show the copy button"
+msgstr ""
+
+#: assets/js/blocks-config.js:3970
+msgid "Theme"
+msgstr ""
+
+#: assets/js/blocks-config.js:3985
+msgid "Font size (px)"
+msgstr ""
+
+#: assets/js/blocks-config.js:3992
+#: assets/js/blocks-config.js:8066
+msgid "Max height (px)"
+msgstr ""
+
+#: assets/js/blocks-config.js:3996
+msgid "0 shows all the code. Longer code scrolls inside the box."
+msgstr ""
+
+#: assets/js/blocks-config.js:4017
+msgid "Accent (highlighted lines, functions)"
+msgstr ""
+
+#: assets/js/blocks-config.js:4026
+msgid "Contact details"
+msgstr ""
+
+#: assets/js/blocks-config.js:4031
+#: assets/js/blocks-config.js:4085
+#: assets/js/blocks-config.js:4226
+#: assets/js/blocks-config.js:6457
+#: assets/js/blocks-config.js:6467
+#: assets/js/blocks-config.js:7366
+#: assets/js/blocks-config.js:7420
+msgid "Details"
+msgstr ""
+
+#: assets/js/blocks-config.js:4035
+msgid "Call us"
+msgstr ""
+
+#: assets/js/blocks-config.js:4049
+#: assets/js/blocks-config.js:6964
+#: assets/js/blocks-config.js:8038
+msgid "Address"
+msgstr ""
+
+#: assets/js/blocks-config.js:4061
+msgid "Opening hours"
+msgstr ""
+
+#: assets/js/blocks-config.js:4069
+#: assets/js/blocks-config.js:4638
+#: assets/js/blocks-config.js:8185
+msgid "WhatsApp"
+msgstr ""
+
+#: assets/js/blocks-config.js:4073
+msgid "Other"
+msgstr ""
+
+#: assets/js/blocks-config.js:4095
+msgid "Automatic"
+msgstr ""
+
+#: assets/js/blocks-config.js:4099
+msgid "My own link"
+msgstr ""
+
+#: assets/js/blocks-config.js:4103
+#: assets/js/blocks-config.js:8031
+msgid "No link"
+msgstr ""
+
+#: assets/js/blocks-config.js:4106
+msgid "Automatic makes phone numbers call, email addresses open the mail app, addresses open a map and websites open the site."
+msgstr ""
+
+#: assets/js/blocks-config.js:4111
+msgid "Link address"
+msgstr ""
+
+#: assets/js/blocks-config.js:4119
+msgid "Icon (leave empty for the default)"
+msgstr ""
+
+#: assets/js/blocks-config.js:4158
+msgid "Above the details"
+msgstr ""
+
+#: assets/js/blocks-config.js:4162
+msgid "Before the details"
+msgstr ""
+
+#: assets/js/blocks-config.js:4166
+#: assets/js/blocks-config.js:4811
+msgid "Hidden"
+msgstr ""
+
+#: assets/js/blocks-config.js:4195
+msgid "Lines between items"
+msgstr ""
+
+#: assets/js/blocks-config.js:4252
+msgid "Tags: {year} this year, {years} first year to this year, {site} site title, {site_link} site title linked home, {tagline} site tagline."
+msgstr ""
+
+#: assets/js/blocks-config.js:4257
+msgid "First year"
+msgstr ""
+
+#: assets/js/blocks-config.js:4258
+msgid "Used by {years}, for example 2019–2026. Leave 0 to show only this year."
+msgstr ""
+
+#: assets/js/blocks-config.js:4268
+msgid "Privacy policy link"
+msgstr ""
+
+#: assets/js/blocks-config.js:4269
+msgid "Adds the page set in Settings, Privacy (when it is published)."
+msgstr ""
+
+#: assets/js/blocks-config.js:4274
+msgid "More links"
+msgstr ""
+
+#: assets/js/blocks-config.js:4277
+msgid "Terms"
+msgstr ""
+
+#: assets/js/blocks-config.js:4302
+#: assets/js/blocks-config.js:4378
+#: assets/js/blocks-config.js:6688
+#: assets/js/blocks-config.js:6769
+msgid "Separator"
+msgstr ""
+
+#: assets/js/blocks-config.js:4316
+msgid "Text and links in one line"
+msgstr ""
+
+#: assets/js/blocks-config.js:4320
+msgid "Links below the text"
+msgstr ""
+
+#: assets/js/blocks-config.js:4324
+msgid "Text left, links right"
+msgstr ""
+
+#: assets/js/blocks-config.js:4350
+msgid "Space between (px)"
+msgstr ""
+
+#: assets/js/blocks-config.js:4373
+msgid "Links on hover"
+msgstr ""
+
+#: assets/js/blocks-config.js:4387
+#: assets/js/blocks-config.js:4392
+msgid "Events"
+msgstr ""
+
+#: assets/js/blocks-config.js:4395
+msgid "New event"
+msgstr ""
+
+#: assets/js/blocks-config.js:4415
+msgid "Starts"
+msgstr ""
+
+#: assets/js/blocks-config.js:4420
+msgid "Ends (optional)"
+msgstr ""
+
+#: assets/js/blocks-config.js:4425
+msgid "Online event"
+msgstr ""
+
+#: assets/js/blocks-config.js:4430
+msgid "Place"
+msgstr ""
+
+#: assets/js/blocks-config.js:4431
+msgid "Venue and address. For online events you can write the platform, for example Zoom."
+msgstr ""
+
+#: assets/js/blocks-config.js:4447
+msgid "Badge (optional)"
+msgstr ""
+
+#: assets/js/blocks-config.js:4448
+msgid "For example \"Free\" or \"Few seats left\"."
+msgstr ""
+
+#: assets/js/blocks-config.js:4459
+msgid "Registration or event page. Also the join link of online events in the schema."
+msgstr ""
+
+#: assets/js/blocks-config.js:4466
+msgid "Layout and order"
+msgstr ""
+
+#: assets/js/blocks-config.js:4479
+#: assets/js/blocks-config.js:6153
+msgid "List"
+msgstr ""
+
+#: assets/js/blocks-config.js:4501
+msgid "Show time"
+msgstr ""
+
+#: assets/js/blocks-config.js:4549
+msgid "Soonest first"
+msgstr ""
+
+#: assets/js/blocks-config.js:4553
+msgid "As listed"
+msgstr ""
+
+#: assets/js/blocks-config.js:4560
+msgid "Hide past events"
+msgstr ""
+
+#: assets/js/blocks-config.js:4561
+msgid "An event is past once it has ended (or started, when it has no end). The editor still shows them, marked as past."
+msgstr ""
+
+#: assets/js/blocks-config.js:4566
+msgid "Show at most (0 = all)"
+msgstr ""
+
+#: assets/js/blocks-config.js:4573
+msgid "Text when nothing is coming up"
+msgstr ""
+
+#: assets/js/blocks-config.js:4578
+msgid "Add Event schema (JSON-LD)"
+msgstr ""
+
+#: assets/js/blocks-config.js:4579
+msgid "Only for real events with a date and a place (or a link for online events)."
+msgstr ""
+
+#: assets/js/blocks-config.js:4614
+msgid "On your site these buttons float in a corner of the screen. In the editor they show in place so you can select the block."
+msgstr ""
+
+#: assets/js/blocks-config.js:4634
+msgid "Channel"
+msgstr ""
+
+#: assets/js/blocks-config.js:4654
+msgid "Messenger"
+msgstr ""
+
+#: assets/js/blocks-config.js:4658
+#: assets/js/blocks-config.js:8189
+msgid "Telegram"
+msgstr ""
+
+#: assets/js/blocks-config.js:4669
+msgid "Number, address or username"
+msgstr ""
+
+#: assets/js/blocks-config.js:4680
+msgid "WhatsApp, phone and SMS: full number with country code, for example +15550100. Email: the address. Messenger and Telegram: the username."
+msgstr ""
+
+#: assets/js/blocks-config.js:4693
+msgid "Ready-made message"
+msgstr ""
+
+#: assets/js/blocks-config.js:4702
+msgid "Optional. Filled in for the visitor, who can still edit it. For email this becomes the subject."
+msgstr ""
+
+#: assets/js/blocks-config.js:4708
+msgid "Shown next to the button. Leave empty to use the channel name."
+msgstr ""
+
+#: assets/js/blocks-config.js:4715
+msgid "Leave empty for the channel icon."
+msgstr ""
+
+#: assets/js/blocks-config.js:4720
+msgid "Button color"
+msgstr ""
+
+#: assets/js/blocks-config.js:4727
+msgid "Open chat apps in a new tab"
+msgstr ""
+
+#: assets/js/blocks-config.js:4728
+msgid "For WhatsApp, Messenger, Telegram and custom links."
+msgstr ""
+
+#: assets/js/blocks-config.js:4733
+msgid "Display"
+msgstr ""
+
+#: assets/js/blocks-config.js:4738
+#: assets/js/blocks-config.js:6486
+msgid "Show"
+msgstr ""
+
+#: assets/js/blocks-config.js:4742
+msgid "One main button"
+msgstr ""
+
+#: assets/js/blocks-config.js:4746
+msgid "All buttons"
+msgstr ""
+
+#: assets/js/blocks-config.js:4753
+msgid "Main button icon"
+msgstr ""
+
+#: assets/js/blocks-config.js:4761
+msgid "Main button label"
+msgstr ""
+
+#: assets/js/blocks-config.js:4765
+msgid "Read out by screen readers, and shown when labels are always visible."
+msgstr ""
+
+#: assets/js/blocks-config.js:4770
+msgid "Corner"
+msgstr ""
+
+#: assets/js/blocks-config.js:4774
+msgid "Bottom left"
+msgstr ""
+
+#: assets/js/blocks-config.js:4778
+msgid "Bottom right"
+msgstr ""
+
+#: assets/js/blocks-config.js:4785
+msgid "Distance from the side (px)"
+msgstr ""
+
+#: assets/js/blocks-config.js:4792
+msgid "Distance from the bottom (px)"
+msgstr ""
+
+#: assets/js/blocks-config.js:4803
+msgid "On hover"
+msgstr ""
+
+#: assets/js/blocks-config.js:4807
+msgid "Always"
+msgstr ""
+
+#: assets/js/blocks-config.js:4818
+msgid "Button size (px)"
+msgstr ""
+
+#: assets/js/blocks-config.js:4825
+msgid "Appear after (seconds)"
+msgstr ""
+
+#: assets/js/blocks-config.js:4828
+msgid "0 shows the buttons right away."
+msgstr ""
+
+#: assets/js/blocks-config.js:4833
+msgid "Pulse effect"
+msgstr ""
+
+#: assets/js/blocks-config.js:4834
+msgid "A soft ring that pulses around the first button. Off for visitors who prefer less motion."
+msgstr ""
+
+#: assets/js/blocks-config.js:4839
+msgid "Stack order (z-index)"
+msgstr ""
+
+#: assets/js/blocks-config.js:4850
+msgid "Main button"
+msgstr ""
+
+#: assets/js/blocks-config.js:4855
+#: assets/js/blocks-config.js:6764
+#: assets/js/blocks-config.js:8113
+msgid "Icons"
+msgstr ""
+
+#: assets/js/blocks-config.js:4860
+msgid "Label text"
+msgstr ""
+
+#: assets/js/blocks-config.js:4865
+msgid "Label background"
+msgstr ""
+
+#: assets/js/blocks-config.js:4882
+msgid "No Fluent Forms forms yet. Create a form in Fluent Forms first, then choose it here."
+msgstr ""
+
+#: assets/js/blocks-config.js:5027
+msgid "No Gravity Forms forms yet. Create a form in Gravity Forms first, then choose it here."
+msgstr ""
+
+#: assets/js/blocks-config.js:5032
+#: assets/js/blocks-config.js:9007
+msgid "Show form title"
+msgstr ""
+
+#: assets/js/blocks-config.js:5037
+#: assets/js/blocks-config.js:9012
+msgid "Show form description"
+msgstr ""
+
+#: assets/js/blocks-config.js:5042
+msgid "Send without page reload"
+msgstr ""
+
+#: assets/js/blocks-config.js:5047
+msgid "Gravity Forms theme"
+msgstr ""
+
+#: assets/js/blocks-config.js:5051
+msgid "Basic (best for styling here)"
+msgstr ""
+
+#: assets/js/blocks-config.js:5055
+msgid "Orbital"
+msgstr ""
+
+#: assets/js/blocks-config.js:5059
+msgid "As set in the form"
+msgstr ""
+
+#: assets/js/blocks-config.js:5062
+msgid "Needs Gravity Forms 2.7 or newer."
+msgstr ""
+
+#: assets/js/blocks-config.js:5209
+msgid "Image size in the grid"
+msgstr ""
+
+#: assets/js/blocks-config.js:5213
+msgid "Thumbnail"
+msgstr ""
+
+#: assets/js/blocks-config.js:5221
+msgid "Medium large"
+msgstr ""
+
+#: assets/js/blocks-config.js:5229
+msgid "Full size"
+msgstr ""
+
+#: assets/js/blocks-config.js:5236
+msgid "Click opens"
+msgstr ""
+
+#: assets/js/blocks-config.js:5240
+msgid "Lightbox"
+msgstr ""
+
+#: assets/js/blocks-config.js:5244
+msgid "Image file"
+msgstr ""
+
+#: assets/js/blocks-config.js:5248
+msgid "Attachment page"
+msgstr ""
+
+#: assets/js/blocks-config.js:5252
+msgid "Nothing"
+msgstr ""
+
+#: assets/js/blocks-config.js:5271
+msgid "Columns on phones"
+msgstr ""
+
+#: assets/js/blocks-config.js:5278
+#: assets/js/blocks-config.js:8340
+msgid "Gap (px)"
+msgstr ""
+
+#: assets/js/blocks-config.js:5285
+#: assets/js/blocks-config.js:5780
+#: assets/js/blocks-config.js:7282
+msgid "Image shape"
+msgstr ""
+
+#: assets/js/blocks-config.js:5293
+#: assets/js/blocks-config.js:5537
+#: assets/js/blocks-config.js:5803
+#: assets/js/blocks-config.js:5942
+msgid "Landscape 4:3"
+msgstr ""
+
+#: assets/js/blocks-config.js:5297
+#: assets/js/blocks-config.js:5541
+msgid "Landscape 3:2"
+msgstr ""
+
+#: assets/js/blocks-config.js:5301
+#: assets/js/blocks-config.js:5545
+#: assets/js/blocks-config.js:5807
+#: assets/js/blocks-config.js:5950
+msgid "Wide 16:9"
+msgstr ""
+
+#: assets/js/blocks-config.js:5305
+#: assets/js/blocks-config.js:5529
+#: assets/js/blocks-config.js:5799
+msgid "Portrait 3:4"
+msgstr ""
+
+#: assets/js/blocks-config.js:5309
+#: assets/js/blocks-config.js:5787
+msgid "Original"
+msgstr ""
+
+#: assets/js/blocks-config.js:5323
+msgid "Captions and hover"
+msgstr ""
+
+#: assets/js/blocks-config.js:5329
+#: assets/js/blocks-config.js:6972
+#: assets/js/blocks-config.js:7160
+#: assets/js/blocks-config.js:7848
+msgid "Caption"
+msgstr ""
+
+#: assets/js/blocks-config.js:5337
+msgid "Image caption"
+msgstr ""
+
+#: assets/js/blocks-config.js:5341
+msgid "Image title"
+msgstr ""
+
+#: assets/js/blocks-config.js:5345
+msgid "Alternative text"
+msgstr ""
+
+#: assets/js/blocks-config.js:5352
+msgid "Caption position"
+msgstr ""
+
+#: assets/js/blocks-config.js:5356
+msgid "Below the image"
+msgstr ""
+
+#: assets/js/blocks-config.js:5360
+msgid "On the image"
+msgstr ""
+
+#: assets/js/blocks-config.js:5364
+msgid "On the image, on hover"
+msgstr ""
+
+#: assets/js/blocks-config.js:5378
+#: assets/js/blocks-config.js:5692
+msgid "Hover effect"
+msgstr ""
+
+#: assets/js/blocks-config.js:5382
+#: assets/js/blocks-config.js:6376
+msgid "Zoom"
+msgstr ""
+
+#: assets/js/blocks-config.js:5386
+msgid "Lift"
+msgstr ""
+
+#: assets/js/blocks-config.js:5390
+#: assets/js/blocks-config.js:5708
+msgid "Gray to color"
+msgstr ""
+
+#: assets/js/blocks-config.js:5394
+msgid "Darken"
+msgstr ""
+
+#: assets/js/blocks-config.js:5411
+msgid "Caption background (on the image)"
+msgstr ""
+
+#: assets/js/blocks-config.js:5416
+msgid "Caption text"
+msgstr ""
+
+#: assets/js/blocks-config.js:5443
+msgid "Rounded square"
+msgstr ""
+
+#: assets/js/blocks-config.js:5447
+msgid "Blob 1"
+msgstr ""
+
+#: assets/js/blocks-config.js:5451
+msgid "Blob 2"
+msgstr ""
+
+#: assets/js/blocks-config.js:5455
+msgid "Blob 3"
+msgstr ""
+
+#: assets/js/blocks-config.js:5459
+msgid "Morphing blob (animated)"
+msgstr ""
+
+#: assets/js/blocks-config.js:5463
+msgid "Hexagon"
+msgstr ""
+
+#: assets/js/blocks-config.js:5467
+msgid "Diamond"
+msgstr ""
+
+#: assets/js/blocks-config.js:5471
+msgid "Triangle"
+msgstr ""
+
+#: assets/js/blocks-config.js:5475
+#: assets/js/blocks-config.js:8419
+msgid "Star"
+msgstr ""
+
+#: assets/js/blocks-config.js:5479
+#: assets/js/blocks-config.js:8423
+msgid "Heart"
+msgstr ""
+
+#: assets/js/blocks-config.js:5483
+msgid "Arch"
+msgstr ""
+
+#: assets/js/blocks-config.js:5487
+#: assets/js/blocks-config.js:8451
+msgid "Leaf"
+msgstr ""
+
+#: assets/js/blocks-config.js:5491
+msgid "Brush stroke"
+msgstr ""
+
+#: assets/js/blocks-config.js:5498
+msgid "Shape fit"
+msgstr ""
+
+#: assets/js/blocks-config.js:5502
+msgid "Stretch to the box"
+msgstr ""
+
+#: assets/js/blocks-config.js:5506
+msgid "Fit inside"
+msgstr ""
+
+#: assets/js/blocks-config.js:5510
+msgid "Fill and crop"
+msgstr ""
+
+#: assets/js/blocks-config.js:5517
+msgid "Box shape"
+msgstr ""
+
+#: assets/js/blocks-config.js:5521
+msgid "Square 1:1"
+msgstr ""
+
+#: assets/js/blocks-config.js:5525
+#: assets/js/blocks-config.js:5795
+#: assets/js/blocks-config.js:5946
+msgid "Portrait 4:5"
+msgstr ""
+
+#: assets/js/blocks-config.js:5533
+msgid "Portrait 2:3"
+msgstr ""
+
+#: assets/js/blocks-config.js:5552
+msgid "Image focus"
+msgstr ""
+
+#: assets/js/blocks-config.js:5564
+msgid "Bottom"
+msgstr ""
+
+#: assets/js/blocks-config.js:5579
+#: assets/js/blocks-config.js:8059
+#: assets/js/blocks-config.js:8492
+msgid "Width (px)"
+msgstr ""
+
+#: assets/js/blocks-config.js:5611
+#: assets/js/blocks-config.js:8524
+msgid "Open the link in a new tab"
+msgstr ""
+
+#: assets/js/blocks-config.js:5616
+msgid "Shape behind and motion"
+msgstr ""
+
+#: assets/js/blocks-config.js:5622
+msgid "Colored shape behind"
+msgstr ""
+
+#: assets/js/blocks-config.js:5627
+msgid "Shape behind: move sideways (%)"
+msgstr ""
+
+#: assets/js/blocks-config.js:5637
+msgid "Shape behind: move down (%)"
+msgstr ""
+
+#: assets/js/blocks-config.js:5647
+msgid "Shape behind: rotate (deg)"
+msgstr ""
+
+#: assets/js/blocks-config.js:5665
+msgid "Float up and down"
+msgstr ""
+
+#: assets/js/blocks-config.js:5669
+msgid "Sway"
+msgstr ""
+
+#: assets/js/blocks-config.js:5673
+msgid "Breathe"
+msgstr ""
+
+#: assets/js/blocks-config.js:5677
+msgid "Shape behind circles around"
+msgstr ""
+
+#: assets/js/blocks-config.js:5684
+msgid "Motion speed (seconds)"
+msgstr ""
+
+#: assets/js/blocks-config.js:5700
+msgid "Zoom image"
+msgstr ""
+
+#: assets/js/blocks-config.js:5704
+msgid "Zoom out image"
+msgstr ""
+
+#: assets/js/blocks-config.js:5712
+msgid "Tilt shape"
+msgstr ""
+
+#: assets/js/blocks-config.js:5719
+msgid "Shadow blur (px)"
+msgstr ""
+
+#: assets/js/blocks-config.js:5732
+msgid "Shape behind"
+msgstr ""
+
+#: assets/js/blocks-config.js:5737
+msgid "Shadow"
+msgstr ""
+
+#: assets/js/blocks-config.js:5746
+#: assets/js/blocks-config.js:5751
+msgid "Layers"
+msgstr ""
+
+#: assets/js/blocks-config.js:5757
+msgid "Layer"
+msgstr ""
+
+#: assets/js/blocks-config.js:5765
+msgid "Info card"
+msgstr ""
+
+#: assets/js/blocks-config.js:5823
+msgid "Title (for images: a name, used as alt text when the image has none)"
+msgstr ""
+
+#: assets/js/blocks-config.js:5836
+msgid "From left (%)"
+msgstr ""
+
+#: assets/js/blocks-config.js:5843
+msgid "From top (%)"
+msgstr ""
+
+#: assets/js/blocks-config.js:5857
+msgid "Rotate (deg)"
+msgstr ""
+
+#: assets/js/blocks-config.js:5864
+msgid "Layer order (0 = list order)"
+msgstr ""
+
+#: assets/js/blocks-config.js:5867
+msgid "Higher numbers sit on top."
+msgstr ""
+
+#: assets/js/blocks-config.js:5872
+msgid "Float"
+msgstr ""
+
+#: assets/js/blocks-config.js:5880
+msgid "Up and down"
+msgstr ""
+
+#: assets/js/blocks-config.js:5884
+msgid "Side to side"
+msgstr ""
+
+#: assets/js/blocks-config.js:5888
+msgid "Swing"
+msgstr ""
+
+#: assets/js/blocks-config.js:5895
+msgid "Float delay (seconds)"
+msgstr ""
+
+#: assets/js/blocks-config.js:5906
+msgid "New layer"
+msgstr ""
+
+#: assets/js/blocks-config.js:5920
+msgid "Layers are placed inside the area below. Keep \"From left\" plus \"Width\" at 100% or less so nothing sticks out."
+msgstr ""
+
+#: assets/js/blocks-config.js:5925
+msgid "Area"
+msgstr ""
+
+#: assets/js/blocks-config.js:5930
+msgid "Area shape"
+msgstr ""
+
+#: assets/js/blocks-config.js:5938
+msgid "Landscape 5:4"
+msgstr ""
+
+#: assets/js/blocks-config.js:5957
+msgid "Max width (px)"
+msgstr ""
+
+#: assets/js/blocks-config.js:5984
+msgid "Image corner radius (px)"
+msgstr ""
+
+#: assets/js/blocks-config.js:5997
+msgid "Entrance"
+msgstr ""
+
+#: assets/js/blocks-config.js:6005
+msgid "Rise one by one"
+msgstr ""
+
+#: assets/js/blocks-config.js:6009
+msgid "Fade one by one"
+msgstr ""
+
+#: assets/js/blocks-config.js:6013
+msgid "Grow one by one"
+msgstr ""
+
+#: assets/js/blocks-config.js:6020
+msgid "Hover"
+msgstr ""
+
+#: assets/js/blocks-config.js:6028
+msgid "Lift the layer under the pointer"
+msgstr ""
+
+#: assets/js/blocks-config.js:6032
+msgid "Straighten rotated layers"
+msgstr ""
+
+#: assets/js/blocks-config.js:6039
+msgid "Float speed (seconds)"
+msgstr ""
+
+#: assets/js/blocks-config.js:6047
+msgid "Float distance (px)"
+msgstr ""
+
+#: assets/js/blocks-config.js:6065
+#: assets/js/blocks-config.js:6421
+msgid "Card text"
+msgstr ""
+
+#: assets/js/blocks-config.js:6079
+#: assets/js/blocks-config.js:6084
+msgid "Jobs"
+msgstr ""
+
+#: assets/js/blocks-config.js:6087
+msgid "New position"
+msgstr ""
+
+#: assets/js/blocks-config.js:6100
+#: assets/js/blocks-config.js:6277
+#: assets/js/blocks-config.js:6932
+msgid "Job title"
+msgstr ""
+
+#: assets/js/blocks-config.js:6105
+msgid "Department"
+msgstr ""
+
+#: assets/js/blocks-config.js:6116
+msgid "For example Full time, Part time or Contract."
+msgstr ""
+
+#: assets/js/blocks-config.js:6121
+msgid "Salary (optional)"
+msgstr ""
+
+#: assets/js/blocks-config.js:6126
+#: assets/js/blocks-config.js:7488
+msgid "Short description"
+msgstr ""
+
+#: assets/js/blocks-config.js:6132
+msgid "Apply link"
+msgstr ""
+
+#: assets/js/blocks-config.js:6137
+msgid "Mark as new"
+msgstr ""
+
+#: assets/js/blocks-config.js:6144
+msgid "Layout and filters"
+msgstr ""
+
+#: assets/js/blocks-config.js:6174
+msgid "Job title tag"
+msgstr ""
+
+#: assets/js/blocks-config.js:6213
+msgid "Department buttons"
+msgstr ""
+
+#: assets/js/blocks-config.js:6218
+msgid "\"All\" button text"
+msgstr ""
+
+#: assets/js/blocks-config.js:6226
+msgid "Location drop-down"
+msgstr ""
+
+#: assets/js/blocks-config.js:6231
+msgid "Job type drop-down"
+msgstr ""
+
+#: assets/js/blocks-config.js:6236
+msgid "Number of open jobs"
+msgstr ""
+
+#: assets/js/blocks-config.js:6241
+msgid "Apply button text"
+msgstr ""
+
+#: assets/js/blocks-config.js:6246
+msgid "Open apply links in a new tab"
+msgstr ""
+
+#: assets/js/blocks-config.js:6251
+msgid "\"New\" badge text"
+msgstr ""
+
+#: assets/js/blocks-config.js:6256
+msgid "Text when no job matches"
+msgstr ""
+
+#: assets/js/blocks-config.js:6272
+msgid "Job background"
+msgstr ""
+
+#: assets/js/blocks-config.js:6286
+msgid "PDF file"
+msgstr ""
+
+#: assets/js/blocks-config.js:6291
+#: assets/js/blocks-config.js:8393
+msgid "Source"
+msgstr ""
+
+#: assets/js/blocks-config.js:6295
+msgid "Media Library"
+msgstr ""
+
+#: assets/js/blocks-config.js:6299
+#: assets/js/blocks-config.js:6822
+msgid "Web address"
+msgstr ""
+
+#: assets/js/blocks-config.js:6306
+msgid "PDF"
+msgstr ""
+
+#: assets/js/blocks-config.js:6317
+msgid "PDF address"
+msgstr ""
+
+#: assets/js/blocks-config.js:6318
+msgid "Files on your own site work best. Some sites do not allow their files to be shown on other sites."
+msgstr ""
+
+#: assets/js/blocks-config.js:6327
+msgid "Leave empty to use the file name."
+msgstr ""
+
+#: assets/js/blocks-config.js:6332
+msgid "Title bar"
+msgstr ""
+
+#: assets/js/blocks-config.js:6337
+msgid "Show file size"
+msgstr ""
+
+#: assets/js/blocks-config.js:6346
+#: assets/js/blocks-config.js:6983
+msgid "Download button"
+msgstr ""
+
+#: assets/js/blocks-config.js:6347
+#: assets/js/blocks-config.js:6353
+msgid "Leave empty to hide the button."
+msgstr ""
+
+#: assets/js/blocks-config.js:6352
+msgid "Open button"
+msgstr ""
+
+#: assets/js/blocks-config.js:6358
+msgid "Viewer"
+msgstr ""
+
+#: assets/js/blocks-config.js:6371
+msgid "Start at page"
+msgstr ""
+
+#: assets/js/blocks-config.js:6380
+msgid "Fit the width"
+msgstr ""
+
+#: assets/js/blocks-config.js:6384
+msgid "Whole page"
+msgstr ""
+
+#: assets/js/blocks-config.js:6388
+msgid "100%"
+msgstr ""
+
+#: assets/js/blocks-config.js:6392
+msgid "Browser default"
+msgstr ""
+
+#: assets/js/blocks-config.js:6399
+msgid "Viewer toolbar"
+msgstr ""
+
+#: assets/js/blocks-config.js:6400
+msgid "Some browsers always show their toolbar."
+msgstr ""
+
+#: assets/js/blocks-config.js:6405
+#: assets/js/blocks-config.js:7898
+msgid "On phones"
+msgstr ""
+
+#: assets/js/blocks-config.js:6409
+msgid "Show the viewer when the browser can"
+msgstr ""
+
+#: assets/js/blocks-config.js:6413
+msgid "Always show buttons instead"
+msgstr ""
+
+#: assets/js/blocks-config.js:6416
+msgid "Many phone browsers cannot show a PDF inside a page. Visitors then get a card with open and download buttons."
+msgstr ""
+
+#: assets/js/blocks-config.js:6433
+msgid "Accent (icon and buttons)"
+msgstr ""
+
+#: assets/js/blocks-config.js:6438
+msgid "Title bar background"
+msgstr ""
+
+#: assets/js/blocks-config.js:6448
+msgid "Viewer background"
+msgstr ""
+
+#: assets/js/blocks-config.js:6462
+msgid "Shows the details of the post this block is in. The editor preview uses your latest post when there is none."
+msgstr ""
+
+#: assets/js/blocks-config.js:6490
+#: assets/js/blocks-config.js:7378
+#: assets/js/blocks-config.js:7514
+msgid "Author"
+msgstr ""
+
+#: assets/js/blocks-config.js:6494
+msgid "Published date"
+msgstr ""
+
+#: assets/js/blocks-config.js:6498
+msgid "Updated date"
+msgstr ""
+
+#: assets/js/blocks-config.js:6502
+msgid "Published time"
+msgstr ""
+
+#: assets/js/blocks-config.js:6506
+msgid "Reading time"
+msgstr ""
+
+#: assets/js/blocks-config.js:6510
+msgid "Categories (or other taxonomy)"
+msgstr ""
+
+#: assets/js/blocks-config.js:6514
+msgid "Tags"
+msgstr ""
+
+#: assets/js/blocks-config.js:6518
+#: assets/js/blocks-config.js:7382
+msgid "Comments"
+msgstr ""
+
+#: assets/js/blocks-config.js:6522
+msgid "Custom text"
+msgstr ""
+
+#: assets/js/blocks-config.js:6529
+msgid "Text before"
+msgstr ""
+
+#: assets/js/blocks-config.js:6530
+msgid "For example \"By\" or \"Updated\"."
+msgstr ""
+
+#: assets/js/blocks-config.js:6551
+#: assets/js/blocks-config.js:7389
+msgid "Date format"
+msgstr ""
+
+#: assets/js/blocks-config.js:6555
+#: assets/js/blocks-config.js:6596
+#: assets/js/blocks-config.js:7393
+msgid "Site setting"
+msgstr ""
+
+#: assets/js/blocks-config.js:6559
+msgid "January 1, 2026"
+msgstr ""
+
+#: assets/js/blocks-config.js:6563
+msgid "1 January 2026"
+msgstr ""
+
+#: assets/js/blocks-config.js:6567
+msgid "2026-01-01"
+msgstr ""
+
+#: assets/js/blocks-config.js:6571
+msgid "01/01/2026"
+msgstr ""
+
+#: assets/js/blocks-config.js:6575
+msgid "01/01/2026 (day first)"
+msgstr ""
+
+#: assets/js/blocks-config.js:6579
+msgid "Time ago (3 days ago)"
+msgstr ""
+
+#: assets/js/blocks-config.js:6592
+msgid "Time format"
+msgstr ""
+
+#: assets/js/blocks-config.js:6600
+msgid "4:30 pm"
+msgstr ""
+
+#: assets/js/blocks-config.js:6604
+msgid "16:30"
+msgstr ""
+
+#: assets/js/blocks-config.js:6614
+msgid "Taxonomy"
+msgstr ""
+
+#: assets/js/blocks-config.js:6624
+msgid "Show at most"
+msgstr ""
+
+#: assets/js/blocks-config.js:6637
+msgid "Author picture"
+msgstr ""
+
+#: assets/js/blocks-config.js:6645
+msgid "Link it"
+msgstr ""
+
+#: assets/js/blocks-config.js:6646
+msgid "Author to the author page, date to the day archive, terms to their archive, comments to the comment section."
+msgstr ""
+
+#: assets/js/blocks-config.js:6677
+msgid "In a row"
+msgstr ""
+
+#: assets/js/blocks-config.js:6696
+msgid "·"
+msgstr ""
+
+#: assets/js/blocks-config.js:6700
+msgid "/"
+msgstr ""
+
+#: assets/js/blocks-config.js:6704
+msgid "|"
+msgstr ""
+
+#: assets/js/blocks-config.js:6733
+msgid "Text size (px)"
+msgstr ""
+
+#: assets/js/blocks-config.js:6740
+msgid "Reading speed (words per minute)"
+msgstr ""
+
+#: assets/js/blocks-config.js:6783
+msgid "The code opens"
+msgstr ""
+
+#: assets/js/blocks-config.js:6787
+msgid "A web address"
+msgstr ""
+
+#: assets/js/blocks-config.js:6791
+msgid "This page"
+msgstr ""
+
+#: assets/js/blocks-config.js:6799
+msgid "An email"
+msgstr ""
+
+#: assets/js/blocks-config.js:6803
+msgid "A phone call"
+msgstr ""
+
+#: assets/js/blocks-config.js:6807
+msgid "A text message"
+msgstr ""
+
+#: assets/js/blocks-config.js:6811
+msgid "Wi-Fi login"
+msgstr ""
+
+#: assets/js/blocks-config.js:6815
+msgid "Contact card"
+msgstr ""
+
+#: assets/js/blocks-config.js:6831
+msgid "Keep it short: long text makes a dense code that is hard to scan."
+msgstr ""
+
+#: assets/js/blocks-config.js:6839
+msgid "Email address"
+msgstr ""
+
+#: assets/js/blocks-config.js:6847
+msgid "Subject"
+msgstr ""
+
+#: assets/js/blocks-config.js:6855
+msgid "Phone number"
+msgstr ""
+
+#: assets/js/blocks-config.js:6866
+msgid "Message"
+msgstr ""
+
+#: assets/js/blocks-config.js:6877
+msgid "Network name"
+msgstr ""
+
+#: assets/js/blocks-config.js:6885
+msgid "Security"
+msgstr ""
+
+#: assets/js/blocks-config.js:6889
+msgid "WPA / WPA2 / WPA3"
+msgstr ""
+
+#: assets/js/blocks-config.js:6893
+msgid "WEP"
+msgstr ""
+
+#: assets/js/blocks-config.js:6897
+msgid "No password"
+msgstr ""
+
+#: assets/js/blocks-config.js:6907
+msgid "Password"
+msgstr ""
+
+#: assets/js/blocks-config.js:6908
+msgid "Anyone who can see this page can read the password. Use it for guest networks only."
+msgstr ""
+
+#: assets/js/blocks-config.js:6916
+msgid "Full name"
+msgstr ""
+
+#: assets/js/blocks-config.js:6924
+msgid "Company"
+msgstr ""
+
+#: assets/js/blocks-config.js:6977
+#: assets/js/blocks-config.js:8486
+msgid "Description for screen readers"
+msgstr ""
+
+#: assets/js/blocks-config.js:6978
+msgid "For example \"QR code that opens our website\"."
+msgstr ""
+
+#: assets/js/blocks-config.js:6989
+msgid "Show a download button"
+msgstr ""
+
+#: assets/js/blocks-config.js:7002
+msgid "File type"
+msgstr ""
+
+#: assets/js/blocks-config.js:7006
+msgid "PNG"
+msgstr ""
+
+#: assets/js/blocks-config.js:7010
+msgid "SVG"
+msgstr ""
+
+#: assets/js/blocks-config.js:7030
+msgid "Squares"
+msgstr ""
+
+#: assets/js/blocks-config.js:7038
+msgid "Circles"
+msgstr ""
+
+#: assets/js/blocks-config.js:7045
+#: assets/js/blocks-config.js:7150
+msgid "Corner squares"
+msgstr ""
+
+#: assets/js/blocks-config.js:7064
+msgid "Logo in the middle (optional)"
+msgstr ""
+
+#: assets/js/blocks-config.js:7069
+msgid "Logo size (%)"
+msgstr ""
+
+#: assets/js/blocks-config.js:7076
+msgid "Error correction"
+msgstr ""
+
+#: assets/js/blocks-config.js:7080
+msgid "Low (smallest code)"
+msgstr ""
+
+#: assets/js/blocks-config.js:7088
+msgid "High"
+msgstr ""
+
+#: assets/js/blocks-config.js:7092
+msgid "Highest"
+msgstr ""
+
+#: assets/js/blocks-config.js:7095
+msgid "Codes with a logo always use Highest, so they still scan."
+msgstr ""
+
+#: assets/js/blocks-config.js:7100
+msgid "Quiet border (dots)"
+msgstr ""
+
+#: assets/js/blocks-config.js:7107
+#: assets/js/blocks-config.js:8333
+msgid "Size (px)"
+msgstr ""
+
+#: assets/js/blocks-config.js:7134
+msgid "Card around the code"
+msgstr ""
+
+#: assets/js/blocks-config.js:7155
+msgid "Code background"
+msgstr ""
+
+#: assets/js/blocks-config.js:7174
+#: assets/js/blocks-config.js:7181
+msgid "Posts"
+msgstr ""
+
+#: assets/js/blocks-config.js:7179
+msgid "Post type"
+msgstr ""
+
+#: assets/js/blocks-config.js:7186
+msgid "Categories"
+msgstr ""
+
+#: assets/js/blocks-config.js:7188
+msgid "Leave empty to show all categories."
+msgstr ""
+
+#: assets/js/blocks-config.js:7237
+msgid "Leave out the current post"
+msgstr ""
+
+#: assets/js/blocks-config.js:7242
+msgid "Text when there are no posts"
+msgstr ""
+
+#: assets/js/blocks-config.js:7256
+msgid "Image on the left"
+msgstr ""
+
+#: assets/js/blocks-config.js:7260
+msgid "Image on the right"
+msgstr ""
+
+#: assets/js/blocks-config.js:7264
+msgid "Numbered list"
+msgstr ""
+
+#: assets/js/blocks-config.js:7268
+msgid "Titles only"
+msgstr ""
+
+#: assets/js/blocks-config.js:7307
+msgid "Image size (px)"
+msgstr ""
+
+#: assets/js/blocks-config.js:7359
+msgid "Title lines (0 = no limit)"
+msgstr ""
+
+#: assets/js/blocks-config.js:7370
+msgid "Date"
+msgstr ""
+
+#: assets/js/blocks-config.js:7397
+msgid "3 days ago"
+msgstr ""
+
+#: assets/js/blocks-config.js:7404
+msgid "Lines between posts"
+msgstr ""
+
+#: assets/js/blocks-config.js:7439
+msgid "Recipe"
+msgstr ""
+
+#: assets/js/blocks-config.js:7444
+msgid "Recipe name"
+msgstr ""
+
+#: assets/js/blocks-config.js:7449
+msgid "Name tag"
+msgstr ""
+
+#: assets/js/blocks-config.js:7499
+msgid "Image position"
+msgstr ""
+
+#: assets/js/blocks-config.js:7503
+msgid "Above"
+msgstr ""
+
+#: assets/js/blocks-config.js:7507
+msgid "Beside the name"
+msgstr ""
+
+#: assets/js/blocks-config.js:7515
+msgid "Leave empty to use the post author."
+msgstr ""
+
+#: assets/js/blocks-config.js:7520
+msgid "Times and servings"
+msgstr ""
+
+#: assets/js/blocks-config.js:7526
+msgid "Prep time (minutes)"
+msgstr ""
+
+#: assets/js/blocks-config.js:7531
+msgid "Cook time (minutes)"
+msgstr ""
+
+#: assets/js/blocks-config.js:7536
+msgid "Extra time (minutes)"
+msgstr ""
+
+#: assets/js/blocks-config.js:7541
+msgid "Extra time label"
+msgstr ""
+
+#: assets/js/blocks-config.js:7542
+msgid "For example Resting, Chilling or Rising. The total adds all three."
+msgstr ""
+
+#: assets/js/blocks-config.js:7552
+msgid "Calories per serving"
+msgstr ""
+
+#: assets/js/blocks-config.js:7553
+msgid "0 hides it."
+msgstr ""
+
+#: assets/js/blocks-config.js:7558
+msgid "Course"
+msgstr ""
+
+#: assets/js/blocks-config.js:7563
+msgid "Cuisine"
+msgstr ""
+
+#: assets/js/blocks-config.js:7572
+msgid "Do not show"
+msgstr ""
+
+#: assets/js/blocks-config.js:7591
+msgid "Keywords"
+msgstr ""
+
+#: assets/js/blocks-config.js:7592
+msgid "Separated by commas. Used in the schema only."
+msgstr ""
+
+#: assets/js/blocks-config.js:7603
+#: assets/js/blocks-config.js:7642
+msgid "Heading"
+msgstr ""
+
+#: assets/js/blocks-config.js:7618
+msgid "Ingredient"
+msgstr ""
+
+#: assets/js/blocks-config.js:7623
+msgid "Group heading"
+msgstr ""
+
+#: assets/js/blocks-config.js:7624
+msgid "A small heading such as \"For the topping\"."
+msgstr ""
+
+#: assets/js/blocks-config.js:7631
+msgid "Tick off while cooking"
+msgstr ""
+
+#: assets/js/blocks-config.js:7636
+msgid "Steps and notes"
+msgstr ""
+
+#: assets/js/blocks-config.js:7647
+msgid "Steps"
+msgstr ""
+
+#: assets/js/blocks-config.js:7658
+msgid "Step title (optional)"
+msgstr ""
+
+#: assets/js/blocks-config.js:7663
+msgid "Step"
+msgstr ""
+
+#: assets/js/blocks-config.js:7669
+msgid "Step photo (optional)"
+msgstr ""
+
+#: assets/js/blocks-config.js:7676
+msgid "Notes heading"
+msgstr ""
+
+#: assets/js/blocks-config.js:7683
+msgid "Simple HTML such as <strong> and links is allowed."
+msgstr ""
+
+#: assets/js/blocks-config.js:7688
+msgid "Print, labels and schema"
+msgstr ""
+
+#: assets/js/blocks-config.js:7694
+msgid "Print button"
+msgstr ""
+
+#: assets/js/blocks-config.js:7699
+msgid "Print button text"
+msgstr ""
+
+#: assets/js/blocks-config.js:7707
+msgid "Label: prep"
+msgstr ""
+
+#: assets/js/blocks-config.js:7712
+msgid "Label: cook"
+msgstr ""
+
+#: assets/js/blocks-config.js:7717
+msgid "Label: total"
+msgstr ""
+
+#: assets/js/blocks-config.js:7722
+msgid "Label: servings"
+msgstr ""
+
+#: assets/js/blocks-config.js:7727
+msgid "Label: calories"
+msgstr ""
+
+#: assets/js/blocks-config.js:7732
+msgid "Add Recipe schema (JSON-LD)"
+msgstr ""
+
+#: assets/js/blocks-config.js:7733
+msgid "Search engines need a photo: the recipe image, else the featured image, else the site logo. Use it once per recipe."
+msgstr ""
+
+#: assets/js/blocks-config.js:7738
+msgid "Recipe video link (optional)"
+msgstr ""
+
+#: assets/js/blocks-config.js:7746
+msgid "Average rating 1–5 (optional)"
+msgstr ""
+
+#: assets/js/blocks-config.js:7747
+msgid "Only ratings real visitors gave. Both rating fields are needed."
+msgstr ""
+
+#: assets/js/blocks-config.js:7755
+msgid "Number of ratings (optional)"
+msgstr ""
+
+#: assets/js/blocks-config.js:7779
+msgid "Times background"
+msgstr ""
+
+#: assets/js/blocks-config.js:7796
+msgid "Column"
+msgstr ""
+
+#: assets/js/blocks-config.js:7804
+msgid "Column title"
+msgstr ""
+
+#: assets/js/blocks-config.js:7828
+msgid "Width"
+msgstr ""
+
+#: assets/js/blocks-config.js:7829
+msgid "auto, 30% or 160px. Leave empty for automatic."
+msgstr ""
+
+#: assets/js/blocks-config.js:7836
+#: assets/js/blocks-config.js:7841
+#: assets/js/blocks-config.js:7883
+msgid "Rows"
+msgstr ""
+
+#: assets/js/blocks-config.js:7843
+msgid "One row per line. Separate cells with |. Bold, italic and links are allowed."
+msgstr ""
+
+#: assets/js/blocks-config.js:7849
+msgid "Optional short description shown above the table."
+msgstr ""
+
+#: assets/js/blocks-config.js:7859
+msgid "Header row"
+msgstr ""
+
+#: assets/js/blocks-config.js:7864
+msgid "First column as row titles"
+msgstr ""
+
+#: assets/js/blocks-config.js:7869
+msgid "Striped rows"
+msgstr ""
+
+#: assets/js/blocks-config.js:7874
+msgid "Highlight row on hover"
+msgstr ""
+
+#: assets/js/blocks-config.js:7887
+msgid "All cells"
+msgstr ""
+
+#: assets/js/blocks-config.js:7902
+msgid "Stack as cards"
+msgstr ""
+
+#: assets/js/blocks-config.js:7906
+msgid "Scroll sideways"
+msgstr ""
+
+#: assets/js/blocks-config.js:7926
+msgid "Header background"
+msgstr ""
+
+#: assets/js/blocks-config.js:7931
+msgid "Header text"
+msgstr ""
+
+#: assets/js/blocks-config.js:7936
+msgid "Cell background"
+msgstr ""
+
+#: assets/js/blocks-config.js:7941
+msgid "Cell text"
+msgstr ""
+
+#: assets/js/blocks-config.js:7951
+msgid "Stripes"
+msgstr ""
+
+#: assets/js/blocks-config.js:7956
+msgid "Row hover"
+msgstr ""
+
+#: assets/js/blocks-config.js:7974
+msgid "Site logo (Site Identity)"
+msgstr ""
+
+#: assets/js/blocks-config.js:7978
+msgid "Choose an image"
+msgstr ""
+
+#: assets/js/blocks-config.js:7981
+msgid "The site logo changes everywhere when you change it in WordPress."
+msgstr ""
+
+#: assets/js/blocks-config.js:7994
+msgid "When there is no logo"
+msgstr ""
+
+#: assets/js/blocks-config.js:7998
+msgid "Show the site title"
+msgstr ""
+
+#: assets/js/blocks-config.js:8002
+msgid "Show nothing"
+msgstr ""
+
+#: assets/js/blocks-config.js:8009
+msgid "Show tagline"
+msgstr ""
+
+#: assets/js/blocks-config.js:8023
+msgid "Home page"
+msgstr ""
+
+#: assets/js/blocks-config.js:8027
+msgid "Custom address"
+msgstr ""
+
+#: assets/js/blocks-config.js:8069
+msgid "0 means no limit."
+msgstr ""
+
+#: assets/js/blocks-config.js:8099
+msgid "Site title"
+msgstr ""
+
+#: assets/js/blocks-config.js:8104
+msgid "Tagline"
+msgstr ""
+
+#: assets/js/blocks-config.js:8118
+msgid "Mode"
+msgstr ""
+
+#: assets/js/blocks-config.js:8122
+msgid "Link to my profiles"
+msgstr ""
+
+#: assets/js/blocks-config.js:8126
+msgid "Share this page"
+msgstr ""
+
+#: assets/js/blocks-config.js:8133
+msgid "Share mode supports Facebook, X, LinkedIn, Pinterest, WhatsApp, Telegram, Reddit, Threads and Email. Other networks are skipped."
+msgstr ""
+
+#: assets/js/blocks-config.js:8161
+msgid "X"
+msgstr ""
+
+#: assets/js/blocks-config.js:8177
+msgid "TikTok"
+msgstr ""
+
+#: assets/js/blocks-config.js:8181
+msgid "Pinterest"
+msgstr ""
+
+#: assets/js/blocks-config.js:8193
+msgid "Reddit"
+msgstr ""
+
+#: assets/js/blocks-config.js:8197
+msgid "Threads"
+msgstr ""
+
+#: assets/js/blocks-config.js:8209
+msgid "Behance"
+msgstr ""
+
+#: assets/js/blocks-config.js:8217
+#: assets/js/blocks-config.js:8292
+msgid "Custom"
+msgstr ""
+
+#: assets/js/blocks-config.js:8224
+msgid "Profile link or email"
+msgstr ""
+
+#: assets/js/blocks-config.js:8225
+msgid "Used in \"Link to my profiles\" mode."
+msgstr ""
+
+#: assets/js/blocks-config.js:8231
+msgid "Leave empty to use the network name."
+msgstr ""
+
+#: assets/js/blocks-config.js:8236
+msgid "Custom color"
+msgstr ""
+
+#: assets/js/blocks-config.js:8243
+msgid "Open profiles in a new tab"
+msgstr ""
+
+#: assets/js/blocks-config.js:8284
+msgid "Official brand colors"
+msgstr ""
+
+#: assets/js/blocks-config.js:8288
+msgid "Brand outline"
+msgstr ""
+
+#: assets/js/blocks-config.js:8299
+msgid "Direction"
+msgstr ""
+
+#: assets/js/blocks-config.js:8353
+msgid "These colors are used when Colors is set to Custom."
+msgstr ""
+
+#: assets/js/blocks-config.js:8374
+msgid "Icon on hover"
+msgstr ""
+
+#: assets/js/blocks-config.js:8379
+msgid "Background on hover"
+msgstr ""
+
+#: assets/js/blocks-config.js:8388
+#: assets/js/blocks-config.js:8408
+msgid "Drawing"
+msgstr ""
+
+#: assets/js/blocks-config.js:8397
+msgid "Built-in"
+msgstr ""
+
+#: assets/js/blocks-config.js:8401
+#: assets/js/blocks-config.js:8474
+msgid "SVG file"
+msgstr ""
+
+#: assets/js/blocks-config.js:8415
+msgid "Check in a circle"
+msgstr ""
+
+#: assets/js/blocks-config.js:8427
+msgid "Light bulb"
+msgstr ""
+
+#: assets/js/blocks-config.js:8431
+msgid "Rocket"
+msgstr ""
+
+#: assets/js/blocks-config.js:8435
+msgid "Envelope"
+msgstr ""
+
+#: assets/js/blocks-config.js:8439
+msgid "Chat bubble"
+msgstr ""
+
+#: assets/js/blocks-config.js:8443
+msgid "Shopping cart"
+msgstr ""
+
+#: assets/js/blocks-config.js:8447
+msgid "House"
+msgstr ""
+
+#: assets/js/blocks-config.js:8455
+msgid "Curved arrow"
+msgstr ""
+
+#: assets/js/blocks-config.js:8459
+msgid "Signature scribble"
+msgstr ""
+
+#: assets/js/blocks-config.js:8463
+msgid "Hand drawn underline"
+msgstr ""
+
+#: assets/js/blocks-config.js:8467
+msgid "Hand drawn circle"
+msgstr ""
+
+#: assets/js/blocks-config.js:8481
+msgid "Works best with line drawings (strokes). Scripts, links, styles and images inside the file are removed. Your site must allow SVG uploads."
+msgstr ""
+
+#: assets/js/blocks-config.js:8487
+msgid "Leave empty if the drawing is only decoration."
+msgstr ""
+
+#: assets/js/blocks-config.js:8529
+msgid "Animation"
+msgstr ""
+
+#: assets/js/blocks-config.js:8534
+msgid "Start"
+msgstr ""
+
+#: assets/js/blocks-config.js:8538
+msgid "When it scrolls into view"
+msgstr ""
+
+#: assets/js/blocks-config.js:8542
+msgid "When the page loads"
+msgstr ""
+
+#: assets/js/blocks-config.js:8546
+msgid "Draw again on hover"
+msgstr ""
+
+#: assets/js/blocks-config.js:8550
+msgid "Follow the scroll"
+msgstr ""
+
+#: assets/js/blocks-config.js:8557
+msgid "Duration (seconds)"
+msgstr ""
+
+#: assets/js/blocks-config.js:8572
+msgid "Delay (seconds)"
+msgstr ""
+
+#: assets/js/blocks-config.js:8590
+msgid "One after another"
+msgstr ""
+
+#: assets/js/blocks-config.js:8594
+msgid "All at once"
+msgstr ""
+
+#: assets/js/blocks-config.js:8601
+msgid "Easing"
+msgstr ""
+
+#: assets/js/blocks-config.js:8605
+msgid "Smooth"
+msgstr ""
+
+#: assets/js/blocks-config.js:8609
+msgid "Even speed"
+msgstr ""
+
+#: assets/js/blocks-config.js:8613
+msgid "Fast start"
+msgstr ""
+
+#: assets/js/blocks-config.js:8627
+msgid "Repeat"
+msgstr ""
+
+#: assets/js/blocks-config.js:8638
+msgid "Pause between repeats (seconds)"
+msgstr ""
+
+#: assets/js/blocks-config.js:8649
+msgid "Fill in after drawing"
+msgstr ""
+
+#: assets/js/blocks-config.js:8650
+msgid "Fades in the fill color once the lines are done."
+msgstr ""
+
+#: assets/js/blocks-config.js:8661
+msgid "Use these line settings"
+msgstr ""
+
+#: assets/js/blocks-config.js:8662
+msgid "Turn off to keep the colors and line widths of your own SVG file."
+msgstr ""
+
+#: assets/js/blocks-config.js:8667
+msgid "Line width"
+msgstr ""
+
+#: assets/js/blocks-config.js:8678
+msgid "Line ends"
+msgstr ""
+
+#: assets/js/blocks-config.js:8682
+msgid "Round"
+msgstr ""
+
+#: assets/js/blocks-config.js:8711
+msgid "Fill"
+msgstr ""
+
+#: assets/js/blocks-config.js:8781
+msgid "Box link"
+msgstr ""
+
+#: assets/js/blocks-config.js:8782
+msgid "Optional. Makes the whole box clickable."
+msgstr ""
+
+#: assets/js/blocks-config.js:8797
+msgid "Show tag"
+msgstr ""
+
+#: assets/js/blocks-config.js:8830
+msgid "Custom colors"
+msgstr ""
+
+#: assets/js/blocks-config.js:8844
+msgid "After the title"
+msgstr ""
+
+#: assets/js/blocks-config.js:8848
+msgid "Before the title"
+msgstr ""
+
+#: assets/js/blocks-config.js:8852
+msgid "Above the title"
+msgstr ""
+
+#: assets/js/blocks-config.js:8863
+msgid "The tag gets its own link, separate from the box link."
+msgstr ""
+
+#: assets/js/blocks-config.js:8880
+msgid "Tag background"
+msgstr ""
+
+#: assets/js/blocks-config.js:8889
+msgid "Tag border"
+msgstr ""
+
+#: assets/js/blocks-config.js:8951
+msgid "Description max lines"
+msgstr ""
+
+#: assets/js/blocks-config.js:8954
+msgid "Cuts long text with \"…\". 0 shows all of it."
+msgstr ""
+
+#: assets/js/blocks-config.js:9002
+msgid "No WPForms forms yet. Create a form in WPForms first, then choose it here."
+msgstr ""
+
+#: assets/js/editor.js:100
+#: assets/js/editor.js:206
+#: assets/js/editor.js:255
+msgid "You do not have permission to upload media."
+msgstr ""
+
+#: assets/js/editor.js:115
+msgid "Replace"
+msgstr ""
+
+#: assets/js/editor.js:115
+msgid "Choose image"
+msgstr ""
+
+#: assets/js/editor.js:117
+#: assets/js/editor.js:272
+#: assets/js/editor.js:404
+msgid "Remove"
+msgstr ""
+
+#: assets/js/editor.js:138
+msgid "Search icons"
+msgstr ""
+
+#: assets/js/editor.js:152
+msgid "No icon"
+msgstr ""
+
+#: assets/js/editor.js:183
+msgid "All categories"
+msgstr ""
+
+#: assets/js/editor.js:235
+msgid "Edit gallery"
+msgstr ""
+
+#: assets/js/editor.js:235
+msgid "Choose images"
+msgstr ""
+
+#: assets/js/editor.js:237
+msgid "Clear"
+msgstr ""
+
+#: assets/js/editor.js:270
+msgid "Replace file"
+msgstr ""
+
+#: assets/js/editor.js:270
+msgid "Choose file"
+msgstr ""
+
+#: assets/js/editor.js:311
+#: assets/js/editor.js:318
+msgid "Nothing to choose from yet."
+msgstr ""
+
+#: assets/js/editor.js:320
+msgid "— Select —"
+msgstr ""
+
+#. translators: %d: item number.
+#: assets/js/editor.js:382
+#, js-format
+msgid "Item %d"
+msgstr ""
+
+#: assets/js/editor.js:402
+msgid "Move up"
+msgstr ""
+
+#: assets/js/editor.js:403
+msgid "Move down"
+msgstr ""
+
+#: assets/js/editor.js:425
+msgid "Add item"
+msgstr ""
+
+#: blocks/advanced-divider/block.json
+msgctxt "block title"
+msgid "Advanced Divider"
+msgstr ""
+
+#: blocks/advanced-divider/block.json
+msgctxt "block description"
+msgid "A divider line in 11 styles with optional text and/or an icon in the middle."
+msgstr ""
+
+#: blocks/advanced-divider/block.json
+msgctxt "block keyword"
+msgid "divider"
+msgstr ""
+
+#: blocks/advanced-divider/block.json
+msgctxt "block keyword"
+msgid "separator"
+msgstr ""
+
+#: blocks/advanced-divider/block.json
+#: blocks/svg-draw/block.json
+msgctxt "block keyword"
+msgid "line"
+msgstr ""
+
+#: blocks/advanced-divider/block.json
+msgctxt "block keyword"
+msgid "hr"
+msgstr ""
+
+#: blocks/advanced-divider/block.json
+msgctxt "block keyword"
+msgid "spacer"
+msgstr ""
+
+#: blocks/advanced-heading/block.json
+msgctxt "block title"
+msgid "Advanced Heading"
+msgstr ""
+
+#: blocks/advanced-heading/block.json
+msgctxt "block description"
+msgid "A heading with a pre-title, a highlighted phrase, a separator and a subtitle."
+msgstr ""
+
+#: blocks/advanced-heading/block.json
+msgctxt "block keyword"
+msgid "title"
+msgstr ""
+
+#: blocks/advanced-heading/block.json
+msgctxt "block keyword"
+msgid "headline"
+msgstr ""
+
+#: blocks/advanced-heading/block.json
+#: blocks/code-block/block.json
+msgctxt "block keyword"
+msgid "highlight"
+msgstr ""
+
+#: blocks/advanced-heading/block.json
+msgctxt "block keyword"
+msgid "gradient"
+msgstr ""
+
+#: blocks/ajax-search/block.json
+msgctxt "block title"
+msgid "Ajax Search"
+msgstr ""
+
+#: blocks/ajax-search/block.json
+msgctxt "block description"
+msgid "A search box that shows matching posts, pages and products while visitors type."
+msgstr ""
+
+#: blocks/ajax-search/block.json
+msgctxt "block keyword"
+msgid "search"
+msgstr ""
+
+#: blocks/ajax-search/block.json
+msgctxt "block keyword"
+msgid "live search"
+msgstr ""
+
+#: blocks/ajax-search/block.json
+msgctxt "block keyword"
+msgid "ajax"
+msgstr ""
+
+#: blocks/ajax-search/block.json
+msgctxt "block keyword"
+msgid "autocomplete"
+msgstr ""
+
+#: blocks/ajax-search/block.json
+msgctxt "block keyword"
+msgid "find"
+msgstr ""
+
+#: blocks/alert/block.json
+msgctxt "block title"
+msgid "Alert / Notice"
+msgstr ""
+
+#: blocks/alert/block.json
+msgctxt "block description"
+msgid "An info, success, warning or error notice that visitors can dismiss."
+msgstr ""
+
+#: blocks/alert/block.json
+msgctxt "block keyword"
+msgid "notice"
+msgstr ""
+
+#: blocks/alert/block.json
+msgctxt "block keyword"
+msgid "message"
+msgstr ""
+
+#: blocks/alert/block.json
+msgctxt "block keyword"
+msgid "callout"
+msgstr ""
+
+#: blocks/alert/block.json
+msgctxt "block keyword"
+msgid "warning"
+msgstr ""
+
+#: blocks/alert/block.json
+msgctxt "block keyword"
+msgid "info"
+msgstr ""
+
+#: blocks/blockquote/block.json
+msgctxt "block title"
+msgid "Blockquote"
+msgstr ""
+
+#: blocks/blockquote/block.json
+msgctxt "block description"
+msgid "A styled quotation with author, role or source link and photo, in five designs."
+msgstr ""
+
+#: blocks/blockquote/block.json
+#: blocks/testimonial-carousel/block.json
+msgctxt "block keyword"
+msgid "quote"
+msgstr ""
+
+#: blocks/blockquote/block.json
+msgctxt "block keyword"
+msgid "blockquote"
+msgstr ""
+
+#: blocks/blockquote/block.json
+msgctxt "block keyword"
+msgid "pull quote"
+msgstr ""
+
+#: blocks/blockquote/block.json
+msgctxt "block keyword"
+msgid "citation"
+msgstr ""
+
+#: blocks/blockquote/block.json
+#: blocks/testimonial-carousel/block.json
+msgctxt "block keyword"
+msgid "testimonial"
+msgstr ""
+
+#: blocks/call-to-action/block.json
+msgctxt "block title"
+msgid "Call to Action"
+msgstr ""
+
+#: blocks/call-to-action/block.json
+msgctxt "block description"
+msgid "A headline, short text and buttons on a bold background."
+msgstr ""
+
+#: blocks/call-to-action/block.json
+#: blocks/dual-button/block.json
+msgctxt "block keyword"
+msgid "cta"
+msgstr ""
+
+#: blocks/call-to-action/block.json
+msgctxt "block keyword"
+msgid "banner"
+msgstr ""
+
+#: blocks/call-to-action/block.json
+#: blocks/coupon-code/block.json
+msgctxt "block keyword"
+msgid "promo"
+msgstr ""
+
+#: blocks/call-to-action/block.json
+msgctxt "block keyword"
+msgid "signup"
+msgstr ""
+
+#: blocks/card/block.json
+msgctxt "block title"
+msgid "Card"
+msgstr ""
+
+#: blocks/card/block.json
+msgctxt "block description"
+msgid "An image card with a badge, title, text and a button."
+msgstr ""
+
+#: blocks/card/block.json
+#: blocks/flip-box/block.json
+msgctxt "block keyword"
+msgid "card"
+msgstr ""
+
+#: blocks/card/block.json
+msgctxt "block keyword"
+msgid "post"
+msgstr ""
+
+#: blocks/card/block.json
+msgctxt "block keyword"
+msgid "image box"
+msgstr ""
+
+#: blocks/card/block.json
+#: blocks/icon-list/block.json
+#: blocks/info-box/block.json
+#: blocks/tag-icon-box/block.json
+msgctxt "block keyword"
+msgid "badge"
+msgstr ""
+
+#: blocks/cf7-styler/block.json
+msgctxt "block title"
+msgid "Contact Form 7 Styler"
+msgstr ""
+
+#: blocks/cf7-styler/block.json
+msgctxt "block description"
+msgid "Show a Contact Form 7 form and give it a clean, modern look that matches your site."
+msgstr ""
+
+#: blocks/cf7-styler/block.json
+msgctxt "block keyword"
+msgid "contact form 7"
+msgstr ""
+
+#: blocks/cf7-styler/block.json
+msgctxt "block keyword"
+msgid "cf7"
+msgstr ""
+
+#: blocks/cf7-styler/block.json
+#: blocks/fluent-forms-styler/block.json
+#: blocks/gravity-forms-styler/block.json
+#: blocks/wpforms-styler/block.json
+msgctxt "block keyword"
+msgid "form"
+msgstr ""
+
+#: blocks/cf7-styler/block.json
+#: blocks/contact-info/block.json
+#: blocks/floating-contact/block.json
+#: blocks/fluent-forms-styler/block.json
+#: blocks/gravity-forms-styler/block.json
+#: blocks/wpforms-styler/block.json
+msgctxt "block keyword"
+msgid "contact"
+msgstr ""
+
+#: blocks/cf7-styler/block.json
+#: blocks/fluent-forms-styler/block.json
+#: blocks/gravity-forms-styler/block.json
+#: blocks/wpforms-styler/block.json
+msgctxt "block keyword"
+msgid "styler"
+msgstr ""
+
+#: blocks/code-block/block.json
+msgctxt "block title"
+msgid "Code Block"
+msgstr ""
+
+#: blocks/code-block/block.json
+msgctxt "block description"
+msgid "Code with syntax colors, line numbers, highlighted lines, a file name and a copy button."
+msgstr ""
+
+#: blocks/code-block/block.json
+#: blocks/coupon-code/block.json
+msgctxt "block keyword"
+msgid "code"
+msgstr ""
+
+#: blocks/code-block/block.json
+msgctxt "block keyword"
+msgid "syntax"
+msgstr ""
+
+#: blocks/code-block/block.json
+msgctxt "block keyword"
+msgid "snippet"
+msgstr ""
+
+#: blocks/code-block/block.json
+msgctxt "block keyword"
+msgid "prism"
+msgstr ""
+
+#: blocks/code-block/block.json
+msgctxt "block keyword"
+msgid "pre"
+msgstr ""
+
+#: blocks/contact-info/block.json
+msgctxt "block title"
+msgid "Contact Info"
+msgstr ""
+
+#: blocks/contact-info/block.json
+msgctxt "block description"
+msgid "Address, phone, email, opening hours and more, with automatic call, email and map links."
+msgstr ""
+
+#: blocks/contact-info/block.json
+msgctxt "block keyword"
+msgid "address"
+msgstr ""
+
+#: blocks/contact-info/block.json
+msgctxt "block keyword"
+msgid "phone"
+msgstr ""
+
+#: blocks/contact-info/block.json
+msgctxt "block keyword"
+msgid "email"
+msgstr ""
+
+#: blocks/contact-info/block.json
+msgctxt "block keyword"
+msgid "hours"
+msgstr ""
+
+#: blocks/contact-info/block.json
+msgctxt "block keyword"
+msgid "location"
+msgstr ""
+
+#: blocks/copyright/block.json
+msgctxt "block title"
+msgid "Copyright"
+msgstr ""
+
+#: blocks/copyright/block.json
+msgctxt "block description"
+msgid "Footer copyright text that updates the year by itself, with a privacy policy link and extra links."
+msgstr ""
+
+#: blocks/copyright/block.json
+msgctxt "block keyword"
+msgid "copyright"
+msgstr ""
+
+#: blocks/copyright/block.json
+msgctxt "block keyword"
+msgid "footer"
+msgstr ""
+
+#: blocks/copyright/block.json
+msgctxt "block keyword"
+msgid "year"
+msgstr ""
+
+#: blocks/copyright/block.json
+msgctxt "block keyword"
+msgid "privacy"
+msgstr ""
+
+#: blocks/copyright/block.json
+msgctxt "block keyword"
+msgid "legal"
+msgstr ""
+
+#: blocks/countdown/block.json
+msgctxt "block title"
+msgid "Countdown Timer"
+msgstr ""
+
+#: blocks/countdown/block.json
+msgctxt "block description"
+msgid "Count down to a date for launches, sales and events."
+msgstr ""
+
+#: blocks/countdown/block.json
+msgctxt "block keyword"
+msgid "countdown"
+msgstr ""
+
+#: blocks/countdown/block.json
+msgctxt "block keyword"
+msgid "timer"
+msgstr ""
+
+#: blocks/countdown/block.json
+msgctxt "block keyword"
+msgid "launch"
+msgstr ""
+
+#: blocks/countdown/block.json
+msgctxt "block keyword"
+msgid "sale"
+msgstr ""
+
+#: blocks/countdown/block.json
+msgctxt "block keyword"
+msgid "event"
+msgstr ""
+
+#: blocks/counter/block.json
+msgctxt "block title"
+msgid "Counter"
+msgstr ""
+
+#: blocks/counter/block.json
+msgctxt "block description"
+msgid "A number that counts up when it scrolls into view."
+msgstr ""
+
+#: blocks/counter/block.json
+msgctxt "block keyword"
+msgid "number"
+msgstr ""
+
+#: blocks/counter/block.json
+#: blocks/stat-card/block.json
+msgctxt "block keyword"
+msgid "stat"
+msgstr ""
+
+#: blocks/counter/block.json
+msgctxt "block keyword"
+msgid "count"
+msgstr ""
+
+#: blocks/counter/block.json
+msgctxt "block keyword"
+msgid "statistics"
+msgstr ""
+
+#: blocks/coupon-code/block.json
+msgctxt "block title"
+msgid "Coupon Code"
+msgstr ""
+
+#: blocks/coupon-code/block.json
+msgctxt "block description"
+msgid "A discount code with a one-click copy button."
+msgstr ""
+
+#: blocks/coupon-code/block.json
+msgctxt "block keyword"
+msgid "coupon"
+msgstr ""
+
+#: blocks/coupon-code/block.json
+msgctxt "block keyword"
+msgid "discount"
+msgstr ""
+
+#: blocks/coupon-code/block.json
+msgctxt "block keyword"
+msgid "deal"
+msgstr ""
+
+#: blocks/dual-button/block.json
+msgctxt "block title"
+msgid "Dual Button"
+msgstr ""
+
+#: blocks/dual-button/block.json
+msgctxt "block description"
+msgid "Two buttons side by side with an optional connector between them."
+msgstr ""
+
+#: blocks/dual-button/block.json
+msgctxt "block keyword"
+msgid "buttons"
+msgstr ""
+
+#: blocks/dual-button/block.json
+msgctxt "block keyword"
+msgid "link"
+msgstr ""
+
+#: blocks/event-card/block.json
+msgctxt "block title"
+msgid "Event Card"
+msgstr ""
+
+#: blocks/event-card/block.json
+msgctxt "block description"
+msgid "Upcoming events with date badges, place, time and a register button. Optional Event schema."
+msgstr ""
+
+#: blocks/event-card/block.json
+msgctxt "block keyword"
+msgid "events"
+msgstr ""
+
+#: blocks/event-card/block.json
+msgctxt "block keyword"
+msgid "calendar"
+msgstr ""
+
+#: blocks/event-card/block.json
+msgctxt "block keyword"
+msgid "workshop"
+msgstr ""
+
+#: blocks/event-card/block.json
+msgctxt "block keyword"
+msgid "meetup"
+msgstr ""
+
+#: blocks/event-card/block.json
+msgctxt "block keyword"
+msgid "schedule"
+msgstr ""
+
+#: blocks/faq/block.json
+msgctxt "block title"
+msgid "FAQ Accordion"
+msgstr ""
+
+#: blocks/faq/block.json
+msgctxt "block description"
+msgid "Collapsible questions and answers with optional FAQ schema for search engines."
+msgstr ""
+
+#: blocks/faq/block.json
+msgctxt "block keyword"
+msgid "faq"
+msgstr ""
+
+#: blocks/faq/block.json
+msgctxt "block keyword"
+msgid "accordion"
+msgstr ""
+
+#: blocks/faq/block.json
+msgctxt "block keyword"
+msgid "questions"
+msgstr ""
+
+#: blocks/faq/block.json
+#: blocks/tabs/block.json
+msgctxt "block keyword"
+msgid "toggle"
+msgstr ""
+
+#: blocks/faq/block.json
+#: blocks/recipe-card/block.json
+msgctxt "block keyword"
+msgid "schema"
+msgstr ""
+
+#: blocks/feature-list/block.json
+msgctxt "block title"
+msgid "Feature List"
+msgstr ""
+
+#: blocks/feature-list/block.json
+msgctxt "block description"
+msgid "Features with icons, titles and text, joined by a connector line."
+msgstr ""
+
+#: blocks/feature-list/block.json
+#: blocks/icon-list/block.json
+msgctxt "block keyword"
+msgid "features"
+msgstr ""
+
+#: blocks/feature-list/block.json
+msgctxt "block keyword"
+msgid "steps"
+msgstr ""
+
+#: blocks/feature-list/block.json
+#: blocks/icon-list/block.json
+#: blocks/pros-cons/block.json
+#: blocks/recent-posts/block.json
+msgctxt "block keyword"
+msgid "list"
+msgstr ""
+
+#: blocks/feature-list/block.json
+msgctxt "block keyword"
+msgid "timeline"
+msgstr ""
+
+#: blocks/feature-list/block.json
+msgctxt "block keyword"
+msgid "benefits"
+msgstr ""
+
+#: blocks/flip-box/block.json
+msgctxt "block title"
+msgid "Flip Box"
+msgstr ""
+
+#: blocks/flip-box/block.json
+msgctxt "block description"
+msgid "A card that flips over on hover or tap to show more on the back."
+msgstr ""
+
+#: blocks/flip-box/block.json
+msgctxt "block keyword"
+msgid "flip"
+msgstr ""
+
+#: blocks/flip-box/block.json
+msgctxt "block keyword"
+msgid "hover"
+msgstr ""
+
+#: blocks/flip-box/block.json
+msgctxt "block keyword"
+msgid "3d"
+msgstr ""
+
+#: blocks/floating-contact/block.json
+msgctxt "block title"
+msgid "Floating Contact"
+msgstr ""
+
+#: blocks/floating-contact/block.json
+msgctxt "block description"
+msgid "WhatsApp, call, email and chat buttons that float in a corner of the screen, as one button that opens a list or as a stack."
+msgstr ""
+
+#: blocks/floating-contact/block.json
+msgctxt "block keyword"
+msgid "whatsapp"
+msgstr ""
+
+#: blocks/floating-contact/block.json
+msgctxt "block keyword"
+msgid "floating"
+msgstr ""
+
+#: blocks/floating-contact/block.json
+msgctxt "block keyword"
+msgid "chat"
+msgstr ""
+
+#: blocks/floating-contact/block.json
+msgctxt "block keyword"
+msgid "call"
+msgstr ""
+
+#: blocks/floating-contact/block.json
+msgctxt "block keyword"
+msgid "sticky"
+msgstr ""
+
+#: blocks/floating-contact/block.json
+msgctxt "block keyword"
+msgid "messenger"
+msgstr ""
+
+#: blocks/floating-contact/block.json
+msgctxt "block keyword"
+msgid "telegram"
+msgstr ""
+
+#: blocks/fluent-forms-styler/block.json
+msgctxt "block title"
+msgid "Fluent Forms Styler"
+msgstr ""
+
+#: blocks/fluent-forms-styler/block.json
+msgctxt "block description"
+msgid "Show a Fluent Forms form and give it a clean, modern look that matches your site."
+msgstr ""
+
+#: blocks/fluent-forms-styler/block.json
+msgctxt "block keyword"
+msgid "fluent forms"
+msgstr ""
+
+#: blocks/fluent-forms-styler/block.json
+msgctxt "block keyword"
+msgid "fluentform"
+msgstr ""
+
+#: blocks/gravity-forms-styler/block.json
+msgctxt "block title"
+msgid "Gravity Forms Styler"
+msgstr ""
+
+#: blocks/gravity-forms-styler/block.json
+msgctxt "block description"
+msgid "Show a Gravity Forms form and give it a clean, modern look that matches your site."
+msgstr ""
+
+#: blocks/gravity-forms-styler/block.json
+msgctxt "block keyword"
+msgid "gravity forms"
+msgstr ""
+
+#: blocks/icon-list/block.json
+msgctxt "block title"
+msgid "Icon List"
+msgstr ""
+
+#: blocks/icon-list/block.json
+msgctxt "block description"
+msgid "A list with icons, links and optional Free/Pro tags before or after the text."
+msgstr ""
+
+#: blocks/icon-list/block.json
+msgctxt "block keyword"
+msgid "checklist"
+msgstr ""
+
+#: blocks/icon-list/block.json
+#: blocks/info-box/block.json
+#: blocks/tag-icon-box/block.json
+msgctxt "block keyword"
+msgid "tag"
+msgstr ""
+
+#: blocks/image-comparison/block.json
+msgctxt "block title"
+msgid "Image Comparison"
+msgstr ""
+
+#: blocks/image-comparison/block.json
+msgctxt "block description"
+msgid "A before and after slider for two images."
+msgstr ""
+
+#: blocks/image-comparison/block.json
+msgctxt "block keyword"
+msgid "before after"
+msgstr ""
+
+#: blocks/image-comparison/block.json
+msgctxt "block keyword"
+msgid "compare"
+msgstr ""
+
+#: blocks/image-comparison/block.json
+#: blocks/testimonial-carousel/block.json
+msgctxt "block keyword"
+msgid "slider"
+msgstr ""
+
+#: blocks/image-comparison/block.json
+#: blocks/image-mask/block.json
+msgctxt "block keyword"
+msgid "image"
+msgstr ""
+
+#: blocks/image-gallery/block.json
+msgctxt "block title"
+msgid "Image Gallery"
+msgstr ""
+
+#: blocks/image-gallery/block.json
+msgctxt "block description"
+msgid "A responsive grid of images with captions, hover effects and an accessible lightbox."
+msgstr ""
+
+#: blocks/image-gallery/block.json
+msgctxt "block keyword"
+msgid "gallery"
+msgstr ""
+
+#: blocks/image-gallery/block.json
+#: blocks/image-stack/block.json
+msgctxt "block keyword"
+msgid "images"
+msgstr ""
+
+#: blocks/image-gallery/block.json
+msgctxt "block keyword"
+msgid "photos"
+msgstr ""
+
+#: blocks/image-gallery/block.json
+#: blocks/post-grid/block.json
+msgctxt "block keyword"
+msgid "grid"
+msgstr ""
+
+#: blocks/image-gallery/block.json
+msgctxt "block keyword"
+msgid "lightbox"
+msgstr ""
+
+#: blocks/image-gallery/block.json
+msgctxt "block keyword"
+msgid "portfolio"
+msgstr ""
+
+#: blocks/image-mask/block.json
+msgctxt "block title"
+msgid "Image Mask"
+msgstr ""
+
+#: blocks/image-mask/block.json
+msgctxt "block description"
+msgid "An image cut into a shape (blob, circle, arch, star…) with a colored shape behind it and gentle motion."
+msgstr ""
+
+#: blocks/image-mask/block.json
+msgctxt "block keyword"
+msgid "mask"
+msgstr ""
+
+#: blocks/image-mask/block.json
+msgctxt "block keyword"
+msgid "shape"
+msgstr ""
+
+#: blocks/image-mask/block.json
+msgctxt "block keyword"
+msgid "blob"
+msgstr ""
+
+#: blocks/image-mask/block.json
+msgctxt "block keyword"
+msgid "clip"
+msgstr ""
+
+#: blocks/image-mask/block.json
+msgctxt "block keyword"
+msgid "photo"
+msgstr ""
+
+#: blocks/image-stack/block.json
+msgctxt "block title"
+msgid "Image Stack"
+msgstr ""
+
+#: blocks/image-stack/block.json
+msgctxt "block description"
+msgid "Overlapping images and floating info cards, placed freely in one area, with entrance and float animations."
+msgstr ""
+
+#: blocks/image-stack/block.json
+msgctxt "block keyword"
+msgid "collage"
+msgstr ""
+
+#: blocks/image-stack/block.json
+msgctxt "block keyword"
+msgid "stack"
+msgstr ""
+
+#: blocks/image-stack/block.json
+msgctxt "block keyword"
+msgid "layers"
+msgstr ""
+
+#: blocks/image-stack/block.json
+msgctxt "block keyword"
+msgid "hero"
+msgstr ""
+
+#: blocks/image-stack/block.json
+msgctxt "block keyword"
+msgid "floating card"
+msgstr ""
+
+#: blocks/info-box/block.json
+msgctxt "block title"
+msgid "Info Box"
+msgstr ""
+
+#: blocks/info-box/block.json
+msgctxt "block description"
+msgid "An icon, a title with an optional Free/Pro tag, text and a link."
+msgstr ""
+
+#: blocks/info-box/block.json
+#: blocks/tag-icon-box/block.json
+msgctxt "block keyword"
+msgid "icon box"
+msgstr ""
+
+#: blocks/info-box/block.json
+#: blocks/tag-icon-box/block.json
+msgctxt "block keyword"
+msgid "feature"
+msgstr ""
+
+#: blocks/info-box/block.json
+msgctxt "block keyword"
+msgid "service"
+msgstr ""
+
+#: blocks/job-listing/block.json
+msgctxt "block title"
+msgid "Job Listing"
+msgstr ""
+
+#: blocks/job-listing/block.json
+msgctxt "block description"
+msgid "Open positions with team buttons and location and job type filters."
+msgstr ""
+
+#: blocks/job-listing/block.json
+msgctxt "block keyword"
+msgid "jobs"
+msgstr ""
+
+#: blocks/job-listing/block.json
+msgctxt "block keyword"
+msgid "careers"
+msgstr ""
+
+#: blocks/job-listing/block.json
+msgctxt "block keyword"
+msgid "hiring"
+msgstr ""
+
+#: blocks/job-listing/block.json
+msgctxt "block keyword"
+msgid "vacancies"
+msgstr ""
+
+#: blocks/job-listing/block.json
+msgctxt "block keyword"
+msgid "positions"
+msgstr ""
+
+#: blocks/logo-carousel/block.json
+msgctxt "block title"
+msgid "Logo Carousel"
+msgstr ""
+
+#: blocks/logo-carousel/block.json
+msgctxt "block description"
+msgid "Client and partner logos in a smooth, endless sliding row."
+msgstr ""
+
+#: blocks/logo-carousel/block.json
+msgctxt "block keyword"
+msgid "logos"
+msgstr ""
+
+#: blocks/logo-carousel/block.json
+msgctxt "block keyword"
+msgid "clients"
+msgstr ""
+
+#: blocks/logo-carousel/block.json
+msgctxt "block keyword"
+msgid "partners"
+msgstr ""
+
+#: blocks/logo-carousel/block.json
+msgctxt "block keyword"
+msgid "brands"
+msgstr ""
+
+#: blocks/logo-carousel/block.json
+msgctxt "block keyword"
+msgid "marquee"
+msgstr ""
+
+#: blocks/pdf-viewer/block.json
+msgctxt "block title"
+msgid "PDF Viewer"
+msgstr ""
+
+#: blocks/pdf-viewer/block.json
+msgctxt "block description"
+msgid "Show a PDF right on the page with a title bar and open and download buttons. Phones get a tidy card with buttons."
+msgstr ""
+
+#: blocks/pdf-viewer/block.json
+msgctxt "block keyword"
+msgid "pdf"
+msgstr ""
+
+#: blocks/pdf-viewer/block.json
+msgctxt "block keyword"
+msgid "document"
+msgstr ""
+
+#: blocks/pdf-viewer/block.json
+msgctxt "block keyword"
+msgid "embed"
+msgstr ""
+
+#: blocks/pdf-viewer/block.json
+msgctxt "block keyword"
+msgid "brochure"
+msgstr ""
+
+#: blocks/pdf-viewer/block.json
+msgctxt "block keyword"
+msgid "download"
+msgstr ""
+
+#: blocks/pdf-viewer/block.json
+msgctxt "block keyword"
+msgid "viewer"
+msgstr ""
+
+#: blocks/post-grid/block.json
+msgctxt "block title"
+msgid "Post Grid"
+msgstr ""
+
+#: blocks/post-grid/block.json
+msgctxt "block description"
+msgid "Your latest posts in a responsive grid of cards."
+msgstr ""
+
+#: blocks/post-grid/block.json
+msgctxt "block keyword"
+msgid "posts"
+msgstr ""
+
+#: blocks/post-grid/block.json
+msgctxt "block keyword"
+msgid "blog"
+msgstr ""
+
+#: blocks/post-grid/block.json
+msgctxt "block keyword"
+msgid "news"
+msgstr ""
+
+#: blocks/post-grid/block.json
+msgctxt "block keyword"
+msgid "latest posts"
+msgstr ""
+
+#: blocks/post-info/block.json
+msgctxt "block title"
+msgid "Post Info"
+msgstr ""
+
+#: blocks/post-info/block.json
+msgctxt "block description"
+msgid "Author, dates, reading time, categories and comments of the current post."
+msgstr ""
+
+#: blocks/post-info/block.json
+msgctxt "block keyword"
+msgid "post meta"
+msgstr ""
+
+#: blocks/post-info/block.json
+msgctxt "block keyword"
+msgid "author"
+msgstr ""
+
+#: blocks/post-info/block.json
+msgctxt "block keyword"
+msgid "date"
+msgstr ""
+
+#: blocks/post-info/block.json
+msgctxt "block keyword"
+msgid "reading time"
+msgstr ""
+
+#: blocks/post-info/block.json
+msgctxt "block keyword"
+msgid "byline"
+msgstr ""
+
+#: blocks/pricing-table/block.json
+msgctxt "block title"
+msgid "Pricing Table"
+msgstr ""
+
+#: blocks/pricing-table/block.json
+msgctxt "block description"
+msgid "Show one plan with its price, features and a button."
+msgstr ""
+
+#: blocks/pricing-table/block.json
+#: blocks/simple-table/block.json
+msgctxt "block keyword"
+msgid "pricing"
+msgstr ""
+
+#: blocks/pricing-table/block.json
+msgctxt "block keyword"
+msgid "plan"
+msgstr ""
+
+#: blocks/pricing-table/block.json
+msgctxt "block keyword"
+msgid "price"
+msgstr ""
+
+#: blocks/pricing-table/block.json
+#: blocks/simple-table/block.json
+msgctxt "block keyword"
+msgid "table"
+msgstr ""
+
+#: blocks/pricing-table/block.json
+msgctxt "block keyword"
+msgid "subscription"
+msgstr ""
+
+#: blocks/progress-bar/block.json
+msgctxt "block title"
+msgid "Progress Bars"
+msgstr ""
+
+#: blocks/progress-bar/block.json
+msgctxt "block description"
+msgid "Animated progress bars for skills, goals or stats."
+msgstr ""
+
+#: blocks/progress-bar/block.json
+msgctxt "block keyword"
+msgid "skills"
+msgstr ""
+
+#: blocks/progress-bar/block.json
+msgctxt "block keyword"
+msgid "progress"
+msgstr ""
+
+#: blocks/progress-bar/block.json
+msgctxt "block keyword"
+msgid "bar"
+msgstr ""
+
+#: blocks/progress-bar/block.json
+msgctxt "block keyword"
+msgid "percentage"
+msgstr ""
+
+#: blocks/pros-cons/block.json
+msgctxt "block title"
+msgid "Pros and Cons"
+msgstr ""
+
+#: blocks/pros-cons/block.json
+msgctxt "block description"
+msgid "Two lists of good and bad points side by side."
+msgstr ""
+
+#: blocks/pros-cons/block.json
+msgctxt "block keyword"
+msgid "pros"
+msgstr ""
+
+#: blocks/pros-cons/block.json
+msgctxt "block keyword"
+msgid "cons"
+msgstr ""
+
+#: blocks/pros-cons/block.json
+#: blocks/review-score/block.json
+#: blocks/star-rating/block.json
+#: blocks/testimonial-carousel/block.json
+msgctxt "block keyword"
+msgid "review"
+msgstr ""
+
+#: blocks/pros-cons/block.json
+#: blocks/simple-table/block.json
+msgctxt "block keyword"
+msgid "comparison"
+msgstr ""
+
+#: blocks/qr-code/block.json
+msgctxt "block title"
+msgid "QR Code"
+msgstr ""
+
+#: blocks/qr-code/block.json
+msgctxt "block description"
+msgid "A styled QR code for a link, this page, text, email, phone, text message, Wi-Fi login or contact card, with an optional download button."
+msgstr ""
+
+#: blocks/qr-code/block.json
+msgctxt "block keyword"
+msgid "qr"
+msgstr ""
+
+#: blocks/qr-code/block.json
+msgctxt "block keyword"
+msgid "qr code"
+msgstr ""
+
+#: blocks/qr-code/block.json
+msgctxt "block keyword"
+msgid "scan"
+msgstr ""
+
+#: blocks/qr-code/block.json
+msgctxt "block keyword"
+msgid "barcode"
+msgstr ""
+
+#: blocks/qr-code/block.json
+msgctxt "block keyword"
+msgid "wifi"
+msgstr ""
+
+#: blocks/qr-code/block.json
+msgctxt "block keyword"
+msgid "vcard"
+msgstr ""
+
+#: blocks/recent-posts/block.json
+msgctxt "block title"
+msgid "Recent Posts"
+msgstr ""
+
+#: blocks/recent-posts/block.json
+msgctxt "block description"
+msgid "A compact list of recent posts with small images, numbers or titles only."
+msgstr ""
+
+#: blocks/recent-posts/block.json
+msgctxt "block keyword"
+msgid "recent posts"
+msgstr ""
+
+#: blocks/recent-posts/block.json
+msgctxt "block keyword"
+msgid "latest"
+msgstr ""
+
+#: blocks/recent-posts/block.json
+msgctxt "block keyword"
+msgid "sidebar"
+msgstr ""
+
+#: blocks/recent-posts/block.json
+msgctxt "block keyword"
+msgid "popular"
+msgstr ""
+
+#: blocks/recipe-card/block.json
+msgctxt "block title"
+msgid "Recipe Card"
+msgstr ""
+
+#: blocks/recipe-card/block.json
+msgctxt "block description"
+msgid "A recipe with times, servings, ingredients to tick off, steps, notes, a print button and Recipe schema."
+msgstr ""
+
+#: blocks/recipe-card/block.json
+msgctxt "block keyword"
+msgid "recipe"
+msgstr ""
+
+#: blocks/recipe-card/block.json
+msgctxt "block keyword"
+msgid "food"
+msgstr ""
+
+#: blocks/recipe-card/block.json
+msgctxt "block keyword"
+msgid "cooking"
+msgstr ""
+
+#: blocks/recipe-card/block.json
+msgctxt "block keyword"
+msgid "ingredients"
+msgstr ""
+
+#: blocks/review-score/block.json
+msgctxt "block title"
+msgid "Review Score Box"
+msgstr ""
+
+#: blocks/review-score/block.json
+msgctxt "block description"
+msgid "An overall score with rating bars per category and a verdict."
+msgstr ""
+
+#: blocks/review-score/block.json
+#: blocks/star-rating/block.json
+msgctxt "block keyword"
+msgid "score"
+msgstr ""
+
+#: blocks/review-score/block.json
+#: blocks/star-rating/block.json
+msgctxt "block keyword"
+msgid "rating"
+msgstr ""
+
+#: blocks/review-score/block.json
+msgctxt "block keyword"
+msgid "verdict"
+msgstr ""
+
+#: blocks/simple-table/block.json
+msgctxt "block title"
+msgid "Simple Table"
+msgstr ""
+
+#: blocks/simple-table/block.json
+msgctxt "block description"
+msgid "A clean, responsive table: type one row per line with | between cells. Rows stack into cards on phones."
+msgstr ""
+
+#: blocks/simple-table/block.json
+msgctxt "block keyword"
+msgid "specs"
+msgstr ""
+
+#: blocks/simple-table/block.json
+msgctxt "block keyword"
+msgid "data"
+msgstr ""
+
+#: blocks/site-logo/block.json
+msgctxt "block title"
+msgid "Site Logo"
+msgstr ""
+
+#: blocks/site-logo/block.json
+msgctxt "block description"
+msgid "Your site logo (or any image) linked to the home page, with the site title as a fallback and an optional tagline."
+msgstr ""
+
+#: blocks/site-logo/block.json
+msgctxt "block keyword"
+msgid "logo"
+msgstr ""
+
+#: blocks/site-logo/block.json
+msgctxt "block keyword"
+msgid "site logo"
+msgstr ""
+
+#: blocks/site-logo/block.json
+msgctxt "block keyword"
+msgid "brand"
+msgstr ""
+
+#: blocks/site-logo/block.json
+msgctxt "block keyword"
+msgid "header"
+msgstr ""
+
+#: blocks/site-logo/block.json
+msgctxt "block keyword"
+msgid "site title"
+msgstr ""
+
+#: blocks/social-icons/block.json
+msgctxt "block title"
+msgid "Social Icons"
+msgstr ""
+
+#: blocks/social-icons/block.json
+msgctxt "block description"
+msgid "Links to your social profiles, or share buttons for the current page, in brand colors."
+msgstr ""
+
+#: blocks/social-icons/block.json
+msgctxt "block keyword"
+msgid "social"
+msgstr ""
+
+#: blocks/social-icons/block.json
+msgctxt "block keyword"
+msgid "share"
+msgstr ""
+
+#: blocks/social-icons/block.json
+msgctxt "block keyword"
+msgid "icons"
+msgstr ""
+
+#: blocks/social-icons/block.json
+msgctxt "block keyword"
+msgid "facebook"
+msgstr ""
+
+#: blocks/social-icons/block.json
+msgctxt "block keyword"
+msgid "instagram"
+msgstr ""
+
+#: blocks/social-icons/block.json
+msgctxt "block keyword"
+msgid "linkedin"
+msgstr ""
+
+#: blocks/star-rating/block.json
+msgctxt "block title"
+msgid "Star Rating"
+msgstr ""
+
+#: blocks/star-rating/block.json
+msgctxt "block description"
+msgid "Show a star rating with half stars, a label and the score."
+msgstr ""
+
+#: blocks/star-rating/block.json
+msgctxt "block keyword"
+msgid "stars"
+msgstr ""
+
+#: blocks/stat-card/block.json
+msgctxt "block title"
+msgid "Stat Card"
+msgstr ""
+
+#: blocks/stat-card/block.json
+msgctxt "block description"
+msgid "A key number with its change and a small trend chart."
+msgstr ""
+
+#: blocks/stat-card/block.json
+msgctxt "block keyword"
+msgid "kpi"
+msgstr ""
+
+#: blocks/stat-card/block.json
+msgctxt "block keyword"
+msgid "metric"
+msgstr ""
+
+#: blocks/stat-card/block.json
+msgctxt "block keyword"
+msgid "dashboard"
+msgstr ""
+
+#: blocks/stat-card/block.json
+msgctxt "block keyword"
+msgid "sparkline"
+msgstr ""
+
+#: blocks/svg-draw/block.json
+msgctxt "block title"
+msgid "SVG Draw"
+msgstr ""
+
+#: blocks/svg-draw/block.json
+msgctxt "block description"
+msgid "A line drawing that draws itself when it scrolls into view, on page load, on hover or as you scroll."
+msgstr ""
+
+#: blocks/svg-draw/block.json
+msgctxt "block keyword"
+msgid "svg"
+msgstr ""
+
+#: blocks/svg-draw/block.json
+msgctxt "block keyword"
+msgid "draw"
+msgstr ""
+
+#: blocks/svg-draw/block.json
+msgctxt "block keyword"
+msgid "animation"
+msgstr ""
+
+#: blocks/svg-draw/block.json
+msgctxt "block keyword"
+msgid "stroke"
+msgstr ""
+
+#: blocks/svg-draw/block.json
+msgctxt "block keyword"
+msgid "signature"
+msgstr ""
+
+#: blocks/svg-draw/block.json
+msgctxt "block keyword"
+msgid "underline"
+msgstr ""
+
+#: blocks/tabs/block.json
+msgctxt "block title"
+msgid "Advanced Tabs"
+msgstr ""
+
+#: blocks/tabs/block.json
+msgctxt "block description"
+msgid "Horizontal or vertical tabs that work with the keyboard."
+msgstr ""
+
+#: blocks/tabs/block.json
+msgctxt "block keyword"
+msgid "tabs"
+msgstr ""
+
+#: blocks/tabs/block.json
+msgctxt "block keyword"
+msgid "switcher"
+msgstr ""
+
+#: blocks/tabs/block.json
+msgctxt "block keyword"
+msgid "content"
+msgstr ""
+
+#: blocks/tag-icon-box/block.json
+msgctxt "block title"
+msgid "Tag Icon Box"
+msgstr ""
+
+#: blocks/tag-icon-box/block.json
+msgctxt "block description"
+msgid "A compact icon box with a title, a Free/Pro/New/Hot or custom-colored tag and a short description."
+msgstr ""
+
+#: blocks/tag-icon-box/block.json
+msgctxt "block keyword"
+msgid "free"
+msgstr ""
+
+#: blocks/tag-icon-box/block.json
+msgctxt "block keyword"
+msgid "pro"
+msgstr ""
+
+#: blocks/team-member/block.json
+msgctxt "block title"
+msgid "Team Member"
+msgstr ""
+
+#: blocks/team-member/block.json
+msgctxt "block description"
+msgid "A team profile card with photo, name, role, short bio and social links."
+msgstr ""
+
+#: blocks/team-member/block.json
+msgctxt "block keyword"
+msgid "team"
+msgstr ""
+
+#: blocks/team-member/block.json
+msgctxt "block keyword"
+msgid "profile"
+msgstr ""
+
+#: blocks/team-member/block.json
+msgctxt "block keyword"
+msgid "person"
+msgstr ""
+
+#: blocks/team-member/block.json
+msgctxt "block keyword"
+msgid "staff"
+msgstr ""
+
+#: blocks/team-member/block.json
+msgctxt "block keyword"
+msgid "about"
+msgstr ""
+
+#: blocks/testimonial-carousel/block.json
+msgctxt "block title"
+msgid "Testimonial Carousel"
+msgstr ""
+
+#: blocks/testimonial-carousel/block.json
+msgctxt "block description"
+msgid "Customer reviews in a swipeable carousel with arrows and dots."
+msgstr ""
+
+#: blocks/testimonial-carousel/block.json
+msgctxt "block keyword"
+msgid "carousel"
+msgstr ""
+
+#: blocks/wpforms-styler/block.json
+msgctxt "block title"
+msgid "WPForms Styler"
+msgstr ""
+
+#: blocks/wpforms-styler/block.json
+msgctxt "block description"
+msgid "Show a WPForms form and give it a clean, modern look that matches your site."
+msgstr ""
+
+#: blocks/wpforms-styler/block.json
+msgctxt "block keyword"
+msgid "wpforms"
+msgstr ""

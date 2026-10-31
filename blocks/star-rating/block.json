@@ -1,0 +1,74 @@
+{
+	"$schema": "https://schemas.wp.org/trunk/block.json",
+	"apiVersion": 3,
+	"name": "bright-addons/star-rating",
+	"version": "1.1.0",
+	"title": "Star Rating",
+	"category": "bright-addons",
+	"icon": "star-filled",
+	"description": "Show a star rating with half stars, a label and the score.",
+	"keywords": [
+		"rating",
+		"stars",
+		"review",
+		"score"
+	],
+	"textdomain": "bright-addons-blocks-library",
+	"attributes": {
+		"rating": {
+			"type": "number",
+			"default": 4.5
+		},
+		"max": {
+			"type": "number",
+			"default": 5
+		},
+		"label": {
+			"type": "string",
+			"default": "Rated by 2,400+ customers"
+		},
+		"showNumber": {
+			"type": "boolean",
+			"default": true
+		},
+		"size": {
+			"type": "number",
+			"default": 24
+		},
+		"contentAlign": {
+			"type": "string",
+			"default": "left"
+		},
+		"starColor": {
+			"type": "string",
+			"default": ""
+		},
+		"emptyColor": {
+			"type": "string",
+			"default": ""
+		},
+		"labelColor": {
+			"type": "string",
+			"default": ""
+		}
+	},
+	"supports": {
+		"html": false,
+		"anchor": true,
+		"align": [
+			"wide",
+			"full"
+		],
+		"className": true
+	},
+	"example": {
+		"attributes": {}
+	},
+	"editorScript": "babl-editor",
+	"editorStyle": "babl-editor",
+	"style": [
+		"babl-common",
+		"file:./style.css"
+	],
+	"render": "file:./render.php"
+}

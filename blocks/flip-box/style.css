@@ -1,0 +1,104 @@
+.babl-flip {
+	height: var(--babl-flip-h, 300px);
+	perspective: 1200px;
+	outline: none;
+}
+.babl-flip__inner {
+	position: relative;
+	width: 100%;
+	height: 100%;
+	transform-style: preserve-3d;
+	transition: transform 0.7s cubic-bezier(0.3, 0.7, 0.2, 1);
+}
+.babl-flip__side {
+	position: absolute;
+	inset: 0;
+	display: flex;
+	flex-direction: column;
+	align-items: center;
+	justify-content: center;
+	gap: 10px;
+	padding: 28px;
+	border-radius: var(--babl-radius);
+	text-align: center;
+	-webkit-backface-visibility: hidden;
+	backface-visibility: hidden;
+	overflow: hidden;
+}
+.babl-flip__front {
+	border: 1px solid var(--babl-line);
+	background: var(--babl-front-bg, var(--babl-white));
+	color: var(--babl-front-text, var(--babl-ink));
+	box-shadow: var(--babl-shadow);
+}
+.babl-flip__back {
+	background: var(--babl-back-bg, linear-gradient(135deg, var(--babl-accent), var(--babl-accent-2)));
+	color: var(--babl-back-text, #fff);
+}
+.babl-flip--left .babl-flip__back {
+	transform: rotateY(180deg);
+}
+.babl-flip--right .babl-flip__back {
+	transform: rotateY(-180deg);
+}
+.babl-flip--up .babl-flip__back {
+	transform: rotateX(-180deg);
+}
+.babl-flip--down .babl-flip__back {
+	transform: rotateX(180deg);
+}
+.babl-flip--left:hover .babl-flip__inner,
+.babl-flip--left:focus-within .babl-flip__inner,
+.babl-flip--left.is-flipped .babl-flip__inner {
+	transform: rotateY(-180deg);
+}
+.babl-flip--right:hover .babl-flip__inner,
+.babl-flip--right:focus-within .babl-flip__inner,
+.babl-flip--right.is-flipped .babl-flip__inner {
+	transform: rotateY(180deg);
+}
+.babl-flip--up:hover .babl-flip__inner,
+.babl-flip--up:focus-within .babl-flip__inner,
+.babl-flip--up.is-flipped .babl-flip__inner {
+	transform: rotateX(180deg);
+}
+.babl-flip--down:hover .babl-flip__inner,
+.babl-flip--down:focus-within .babl-flip__inner,
+.babl-flip--down.is-flipped .babl-flip__inner {
+	transform: rotateX(-180deg);
+}
+.babl-flip:focus-visible .babl-flip__side {
+	outline: 2px solid var(--babl-accent);
+	outline-offset: 3px;
+}
+.babl-flip__icon {
+	display: inline-flex;
+	align-items: center;
+	justify-content: center;
+	width: 60px;
+	height: 60px;
+	margin-bottom: 4px;
+	border-radius: 16px;
+	background: var(--babl-tint);
+	color: var(--babl-accent);
+	font-size: 28px;
+}
+.babl-flip__title {
+	margin: 0;
+	color: inherit;
+	font-size: 1.375rem;
+	font-weight: 800;
+	line-height: 1.25;
+}
+.babl-flip__text {
+	margin: 0;
+	font-size: 1rem;
+	color: inherit;
+	opacity: 0.85;
+	line-height: 1.6;
+}
+.babl-flip__back .babl-flip__btn {
+	--babl-btn-bg: #fff;
+	--babl-btn-color: var(--babl-ink);
+	margin-top: 8px;
+}

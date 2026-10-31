@@ -1,0 +1,112 @@
+{
+	"$schema": "https://schemas.wp.org/trunk/block.json",
+	"apiVersion": 3,
+	"name": "bright-addons/advanced-divider",
+	"version": "1.1.0",
+	"title": "Advanced Divider",
+	"category": "bright-addons",
+	"icon": "minus",
+	"description": "A divider line in 11 styles with optional text and/or an icon in the middle.",
+	"keywords": [
+		"divider",
+		"separator",
+		"line",
+		"hr",
+		"spacer"
+	],
+	"textdomain": "bright-addons-blocks-library",
+	"attributes": {
+		"lineStyle": {
+			"type": "string",
+			"default": "solid"
+		},
+		"contentType": {
+			"type": "string",
+			"default": "text"
+		},
+		"text": {
+			"type": "string",
+			"default": "Our Services"
+		},
+		"textTag": {
+			"type": "string",
+			"default": "span"
+		},
+		"icon": {
+			"type": "string",
+			"default": "sparkles"
+		},
+		"contentPosition": {
+			"type": "string",
+			"default": "center"
+		},
+		"offset": {
+			"type": "number",
+			"default": 30
+		},
+		"width": {
+			"type": "number",
+			"default": 100
+		},
+		"contentAlign": {
+			"type": "string",
+			"default": "center"
+		},
+		"weight": {
+			"type": "number",
+			"default": 2
+		},
+		"patternHeight": {
+			"type": "number",
+			"default": 10
+		},
+		"gap": {
+			"type": "number",
+			"default": 16
+		},
+		"spacing": {
+			"type": "number",
+			"default": 16
+		},
+		"grow": {
+			"type": "boolean",
+			"default": false
+		},
+		"lineColor": {
+			"type": "string",
+			"default": ""
+		},
+		"lineColor2": {
+			"type": "string",
+			"default": ""
+		},
+		"textColor": {
+			"type": "string",
+			"default": ""
+		},
+		"iconColor": {
+			"type": "string",
+			"default": ""
+		}
+	},
+	"supports": {
+		"html": false,
+		"anchor": true,
+		"align": [
+			"wide",
+			"full"
+		],
+		"className": true
+	},
+	"example": {
+		"attributes": {}
+	},
+	"editorScript": "babl-editor",
+	"editorStyle": "babl-editor",
+	"style": [
+		"babl-common",
+		"file:./style.css"
+	],
+	"render": "file:./render.php",
+	"viewScript": "file:./view.js"
+}

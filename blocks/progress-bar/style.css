@@ -1,0 +1,43 @@
+.babl-progress {
+	display: flex;
+	flex-direction: column;
+	gap: 20px;
+}
+.babl-progress__head {
+	display: flex;
+	justify-content: space-between;
+	gap: 12px;
+	margin-bottom: 8px;
+	color: var(--babl-label, var(--babl-ink));
+	font-size: 0.9375rem;
+	font-weight: 600;
+}
+.babl-progress__value {
+	color: var(--babl-muted);
+	font-variant-numeric: tabular-nums;
+}
+.babl-progress__track {
+	position: relative;
+	height: var(--babl-bar-h, 10px);
+	overflow: hidden;
+	border-radius: 999px;
+	background: var(--babl-track, var(--babl-tint));
+}
+.babl-progress__bar {
+	display: block;
+	width: var(--babl-value, 0%);
+	height: 100%;
+	border-radius: inherit;
+	background: var(--babl-bar, var(--babl-accent));
+	transition: width 1.4s cubic-bezier(0.2, 0.8, 0.2, 1);
+}
+.babl-progress.is-gradient .babl-progress__bar {
+	background: linear-gradient(90deg, var(--babl-bar, var(--babl-accent)), var(--babl-bar-2, var(--babl-accent-2)));
+}
+.babl-progress.is-striped .babl-progress__bar {
+	background-image: linear-gradient(45deg, rgba(255, 255, 255, 0.22) 25%, transparent 25%, transparent 50%, rgba(255, 255, 255, 0.22) 50%, rgba(255, 255, 255, 0.22) 75%, transparent 75%, transparent), linear-gradient(90deg, var(--babl-bar, var(--babl-accent)), var(--babl-bar-2, var(--babl-accent-2)));
+	background-size: 20px 20px, 100% 100%;
+}
+.babl-progress.is-waiting .babl-progress__bar {
+	width: 0;
+}
