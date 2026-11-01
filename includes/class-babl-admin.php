@@ -134,7 +134,11 @@ final class BABL_Admin {
 		}
 		$disabled = BABL_Plugin::disabled_blocks();
 		$blocks   = array();
+		$hidden   = (array) apply_filters( 'babl_admin_hidden_blocks', array() );
 		foreach ( BABL_Plugin::block_slugs() as $slug ) {
+			if ( in_array( $slug, $hidden, true ) ) {
+				continue;
+			}
 			$meta            = wp_json_file_decode( BABL_PATH . 'blocks/' . $slug . '/block.json', array( 'associative' => true ) );
 			$blocks[ $slug ] = array(
 				'title'       => isset( $meta['title'] ) ? $meta['title'] : $slug,

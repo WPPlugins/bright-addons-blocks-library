@@ -4,15 +4,15 @@ Tags: blocks, gutenberg blocks, block editor, page builder, landing page
 Requires at least: 6.5
 Tested up to: 7.1
 Requires PHP: 7.4
-Stable tag: 1.1.0
+Stable tag: 1.2.0
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
-51 fast, beautiful blocks for the block editor: info box, tabs, FAQ, pricing table, live search, gallery, form stylers, recipe card and more.
+52 fast blocks for the block editor: responsive Section & Columns, info box, tabs, FAQ, pricing table, live search, gallery, form stylers and more.
 
 == Description ==
 
-**Bright Addons Blocks Library** adds 51 polished, ready-to-use blocks to the WordPress block editor (Gutenberg). Every block is set up from the sidebar – no code, no page builder, no extra framework.
+**Bright Addons Blocks Library** adds 52 polished, ready-to-use blocks to the WordPress block editor (Gutenberg). Every block is set up from the sidebar – no code, no page builder, no extra framework.
 
 Built by the team behind [Bright Addons for Elementor](https://wordpress.org/plugins/bright-addons-for-elementor/), with the same clean design.
 
@@ -26,7 +26,11 @@ Built by the team behind [Bright Addons for Elementor](https://wordpress.org/plu
 * **Live preview.** What you see in the editor is exactly what visitors see.
 * **Translation ready.**
 
-= The 51 blocks =
+= The 52 blocks =
+
+**Layout**
+
+* **Section & Columns** – build any layout: 1 to 6 columns with quick layouts, nested sections, and padding, margin, gap, column width, minimum height and visibility set separately for desktop, tablet and phone. Color, gradient or image backgrounds with overlay and parallax, borders, rounded corners, shadows, 9 shape dividers, sticky columns, column order on small screens and entrance animations.
 
 **Content**
 
@@ -130,6 +134,14 @@ Yes, it can output FAQPage schema (JSON-LD) for search engines. Switch it off in
 
 Your site time zone from **Settings › General**. The Event Card uses it too.
 
+= How do the responsive settings work? =
+
+Settings with a desktop, tablet and phone switch (padding, gap, column widths, minimum height, corner radius) can have a different value per screen size. Switching the screen in the block settings also switches the editor preview. A tablet or phone value left empty uses the value of the next larger screen. Tablet is 1024px wide and below, phone 767px and below.
+
+= Can I put a section inside a column? =
+
+Yes. Add a Section block inside any column to build nested layouts, for example a card with its own two columns.
+
 = Do the form stylers include a form builder? =
 
 No. They style forms you made in Contact Form 7, WPForms, Gravity Forms or Fluent Forms. Each styler block only appears in the inserter when its form plugin is active.
@@ -155,8 +167,13 @@ All JavaScript and CSS in the plugin is the original, human-readable source. The
 5. Counters, Progress Bars, Stat Cards and Feature List.
 6. All blocks in the "Bright Addons" category of the block inserter, with settings in the sidebar.
 7. Switch blocks on or off on the Bright Blocks settings page.
+8. Section & Columns: a nested, responsive layout with per-device settings in the sidebar.
 
 == Changelog ==
+
+= 1.2.0 =
+* New: Section & Columns block – responsive, nestable layouts with per-device spacing, column widths and visibility, backgrounds with overlay and parallax, shape dividers, sticky columns and entrance animations.
+* Improved: the Section's responsive settings switch the editor preview between desktop, tablet and phone.
 
 = 1.1.0 =
 * New: 26 blocks – Tag Icon Box, Advanced Divider, Blockquote, Code Block, Simple Table, Recipe Card, Floating Contact, QR Code, Event Card, Job Listing, Site Logo, Copyright, Contact Info, Social Icons, Ajax Search, Recent Posts, Post Info, Image Gallery, Image Mask, Image Stack, SVG Draw, PDF Viewer and stylers for Contact Form 7, WPForms, Gravity Forms and Fluent Forms.
@@ -167,6 +184,9 @@ All JavaScript and CSS in the plugin is the original, human-readable source. The
 * First release with 25 blocks.
 
 == Upgrade Notice ==
+
+= 1.2.0 =
+New Section & Columns block for responsive, nested layouts.
 
 = 1.1.0 =
 26 new blocks, including live search, image gallery, recipe card, QR code and form stylers.

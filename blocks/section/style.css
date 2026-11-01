@@ -1,0 +1,184 @@
+/* Section – a responsive row of columns.
+   Settings arrive as CSS custom properties with -d (desktop), -t (tablet ≤ 1024px)
+   and -m (phone ≤ 767px) endings. An empty tablet or phone value falls back to the
+   next larger screen. Shared look (background, border, shadow, visibility,
+   animation) is also used by the Column block. */
+
+.babl-section {
+	/* Reset so a nested section never inherits its parent's settings. */
+	--bs-maxw: initial; --bs-z: initial;
+	--bs-gap-d: initial; --bs-gap-t: initial; --bs-gap-m: initial;
+	--bs-minh-d: initial; --bs-minh-t: initial; --bs-minh-m: initial;
+	--bs-pt-d: initial; --bs-pr-d: initial; --bs-pb-d: initial; --bs-pl-d: initial;
+	--bs-pt-t: initial; --bs-pr-t: initial; --bs-pb-t: initial; --bs-pl-t: initial;
+	--bs-pt-m: initial; --bs-pr-m: initial; --bs-pb-m: initial; --bs-pl-m: initial;
+	--bs-mt-d: initial; --bs-mb-d: initial; --bs-mt-t: initial; --bs-mb-t: initial; --bs-mt-m: initial; --bs-mb-m: initial;
+	--bs-bgc: initial; --bs-bgi: initial; --bs-bgp: initial; --bs-bgs: initial; --bs-bgr: initial;
+	--bs-ov: initial; --bs-ov-o: initial; --bs-color: initial; --bs-bd: initial;
+	--bs-rad-d: initial; --bs-rad-t: initial; --bs-rad-m: initial;
+	--bs-delay: initial; --bs-dur: initial;
+
+	--bs-gap-now: var(--bs-gap-d, 32px);
+	position: relative;
+	display: flex;
+	flex-direction: column;
+	justify-content: center;
+	box-sizing: border-box;
+	padding: var(--bs-pt-d, 0) var(--bs-pr-d, 0) var(--bs-pb-d, 0) var(--bs-pl-d, 0);
+	background-color: var(--bs-bgc, transparent);
+	background-image: var(--bs-bgi, none);
+	background-position: var(--bs-bgp, center center);
+	background-size: var(--bs-bgs, cover);
+	background-repeat: var(--bs-bgr, no-repeat);
+}
+
+.babl-section.has-min-height {
+	min-height: var(--bs-minh-d, 0);
+}
+.babl-section.babl-pos-top { justify-content: flex-start; }
+.babl-section.babl-pos-bottom { justify-content: flex-end; }
+.babl-section.has-fixed-bg { background-attachment: fixed; }
+.babl-section.has-content-color { color: var(--bs-color); }
+.babl-section.has-content-color :where(h1, h2, h3, h4, h5, h6, p, li, a:not(.babl-btn):not(.wp-block-button__link)) { color: inherit; }
+.babl-section.has-border { border: var(--bs-bd); }
+.babl-section.has-radius { border-radius: var(--bs-rad-d, 0); }
+.babl-section.has-overflow-hidden { overflow: hidden; }
+.babl-section.has-z { z-index: var(--bs-z); }
+.babl-section.has-m-top-d { margin-top: var(--bs-mt-d); }
+.babl-section.has-m-bottom-d { margin-bottom: var(--bs-mb-d); }
+
+.babl-section__overlay {
+	position: absolute;
+	inset: 0;
+	z-index: 0;
+	border-radius: inherit;
+	background: var(--bs-ov, transparent);
+	opacity: var(--bs-ov-o, 0.5);
+	pointer-events: none;
+}
+
+.babl-section__inner {
+	position: relative;
+	z-index: 1;
+	display: flex;
+	flex-wrap: wrap;
+	align-items: stretch;
+	justify-content: flex-start;
+	gap: var(--bs-gap-now);
+	width: 100%;
+	box-sizing: border-box;
+	margin-inline: auto;
+}
+.babl-section.is-content-boxed > .babl-section__inner {
+	max-width: var(--bs-maxw, 1200px);
+}
+
+.babl-section.babl-valign-top > .babl-section__inner { align-items: flex-start; }
+.babl-section.babl-valign-center > .babl-section__inner { align-items: center; }
+.babl-section.babl-valign-bottom > .babl-section__inner { align-items: flex-end; }
+.babl-section.babl-justify-center > .babl-section__inner { justify-content: center; }
+.babl-section.babl-justify-end > .babl-section__inner { justify-content: flex-end; }
+.babl-section.babl-justify-space-between > .babl-section__inner { justify-content: space-between; }
+.babl-section.babl-justify-space-around > .babl-section__inner { justify-content: space-around; }
+
+/* Shape dividers */
+.babl-shape {
+	position: absolute;
+	left: 0;
+	right: 0;
+	z-index: 0;
+	height: var(--shape-h, 80px);
+	line-height: 0;
+	overflow: hidden;
+	pointer-events: none;
+	color: var(--shape-color, #fff);
+}
+.babl-shape.is-front { z-index: 2; }
+.babl-shape svg {
+	display: block;
+	width: calc(100% + 2px);
+	height: 100%;
+	margin-left: -1px;
+	fill: currentColor;
+}
+.babl-shape--bottom { bottom: -1px; }
+.babl-shape--top { top: -1px; transform: rotate(180deg); }
+.babl-shape--bottom.is-flipped { transform: scaleX(-1); }
+.babl-shape--top.is-flipped { transform: rotate(180deg) scaleX(-1); }
+
+/* Shared decoration – shadows */
+.babl-section.has-shadow-sm, .babl-column.has-shadow-sm { box-shadow: 0 1px 3px rgba(20, 18, 43, 0.08), 0 1px 2px rgba(20, 18, 43, 0.05); }
+.babl-section.has-shadow-md, .babl-column.has-shadow-md { box-shadow: 0 8px 24px rgba(20, 18, 43, 0.08); }
+.babl-section.has-shadow-lg, .babl-column.has-shadow-lg { box-shadow: 0 18px 48px rgba(20, 18, 43, 0.12); }
+.babl-section.has-shadow-xl, .babl-column.has-shadow-xl { box-shadow: 0 30px 80px rgba(20, 18, 43, 0.18); }
+.babl-section.has-shadow-glow, .babl-column.has-shadow-glow { box-shadow: 0 18px 50px rgba(111, 78, 251, 0.28); }
+
+/* Shared – entrance animation (only once layout-view.js has marked the element). */
+.babl-anim.is-waiting {
+	opacity: 0;
+}
+.babl-anim.is-waiting.babl-anim--fade-up { transform: translateY(40px); }
+.babl-anim.is-waiting.babl-anim--fade-down { transform: translateY(-40px); }
+.babl-anim.is-waiting.babl-anim--fade-left { transform: translateX(40px); }
+.babl-anim.is-waiting.babl-anim--fade-right { transform: translateX(-40px); }
+.babl-anim.is-waiting.babl-anim--zoom-in { transform: scale(0.92); }
+.babl-anim.is-waiting.babl-anim--zoom-out { transform: scale(1.08); }
+.babl-section.babl-anim.is-shown {
+	transition: opacity var(--bs-dur, 700ms) ease var(--bs-delay, 0ms), transform var(--bs-dur, 700ms) cubic-bezier(0.22, 1, 0.36, 1) var(--bs-delay, 0ms);
+}
+.babl-column.babl-anim.is-shown {
+	transition: opacity var(--bc-dur, 700ms) ease var(--bc-delay, 0ms), transform var(--bc-dur, 700ms) cubic-bezier(0.22, 1, 0.36, 1) var(--bc-delay, 0ms);
+}
+
+/* Shared – visibility per device */
+@media (min-width: 1025px) {
+	.babl-hide-d:not(.babl-is-editor) { display: none !important; }
+}
+@media (min-width: 768px) and (max-width: 1024px) {
+	.babl-hide-t:not(.babl-is-editor) { display: none !important; }
+}
+@media (max-width: 767px) {
+	.babl-hide-m:not(.babl-is-editor) { display: none !important; }
+}
+
+/* ---------------------------------------------------------------- tablet */
+@media (max-width: 1024px) {
+	.babl-section {
+		--bs-gap-now: var(--bs-gap-t, var(--bs-gap-d, 24px));
+		padding:
+			var(--bs-pt-t, var(--bs-pt-d, 0))
+			var(--bs-pr-t, var(--bs-pr-d, 0))
+			var(--bs-pb-t, var(--bs-pb-d, 0))
+			var(--bs-pl-t, var(--bs-pl-d, 0));
+	}
+	.babl-section.has-min-height { min-height: var(--bs-minh-t, var(--bs-minh-d, 0)); }
+	.babl-section.has-radius { border-radius: var(--bs-rad-t, var(--bs-rad-d, 0)); }
+	.babl-section.has-fixed-bg { background-attachment: scroll; }
+	.babl-section.has-m-top-t { margin-top: var(--bs-mt-t); }
+	.babl-section.has-m-bottom-t { margin-bottom: var(--bs-mb-t); }
+	.babl-section.babl-stack-tablet > .babl-section__inner { flex-direction: column; flex-wrap: nowrap; }
+	.babl-section.babl-stack-tablet.is-reversed > .babl-section__inner { flex-direction: column-reverse; }
+}
+
+/* ---------------------------------------------------------------- phone */
+@media (max-width: 767px) {
+	.babl-section {
+		--bs-gap-now: var(--bs-gap-m, var(--bs-gap-t, var(--bs-gap-d, 20px)));
+		padding:
+			var(--bs-pt-m, var(--bs-pt-t, var(--bs-pt-d, 0)))
+			var(--bs-pr-m, var(--bs-pr-t, var(--bs-pr-d, 0)))
+			var(--bs-pb-m, var(--bs-pb-t, var(--bs-pb-d, 0)))
+			var(--bs-pl-m, var(--bs-pl-t, var(--bs-pl-d, 0)));
+	}
+	.babl-section.has-min-height { min-height: var(--bs-minh-m, var(--bs-minh-t, var(--bs-minh-d, 0))); }
+	.babl-section.has-radius { border-radius: var(--bs-rad-m, var(--bs-rad-t, var(--bs-rad-d, 0))); }
+	.babl-section.has-m-top-m { margin-top: var(--bs-mt-m); }
+	.babl-section.has-m-bottom-m { margin-bottom: var(--bs-mb-m); }
+	.babl-section.babl-stack-mobile > .babl-section__inner { flex-direction: column; flex-wrap: nowrap; }
+	.babl-section.babl-stack-mobile.is-reversed > .babl-section__inner { flex-direction: column-reverse; }
+	.babl-shape { height: calc(var(--shape-h, 80px) * 0.6); }
+}
+
+@media (prefers-reduced-motion: reduce) {
+	.babl-anim.is-waiting { opacity: 1; transform: none; }
+}

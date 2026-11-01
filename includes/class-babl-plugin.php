@@ -107,7 +107,12 @@ final class BABL_Plugin {
 	 */
 	public static function disabled_blocks() {
 		$disabled = get_option( self::OPTION_DISABLED, array() );
-		return is_array( $disabled ) ? array_map( 'sanitize_key', $disabled ) : array();
+		$disabled = is_array( $disabled ) ? array_map( 'sanitize_key', $disabled ) : array();
+		// Column only lives inside Section, so it follows Section's switch.
+		if ( in_array( 'section', $disabled, true ) && ! in_array( 'column', $disabled, true ) ) {
+			$disabled[] = 'column';
+		}
+		return $disabled;
 	}
 
 	/**

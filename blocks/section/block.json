@@ -1,0 +1,305 @@
+{
+	"$schema": "https://schemas.wp.org/trunk/block.json",
+	"apiVersion": 3,
+	"version": "1.2.0",
+	"category": "bright-addons",
+	"textdomain": "bright-addons-blocks-library",
+	"name": "bright-addons/section",
+	"title": "Section",
+	"icon": "columns",
+	"description": "A responsive section with columns. Set spacing, width, background, shape dividers and visibility for desktop, tablet and phone. Sections can be nested inside columns.",
+	"keywords": [
+		"section",
+		"columns",
+		"layout",
+		"row",
+		"container",
+		"grid",
+		"responsive"
+	],
+	"attributes": {
+		"align": {
+			"type": "string",
+			"default": "full"
+		},
+		"tag": {
+			"type": "string",
+			"default": "section"
+		},
+		"contentWidth": {
+			"type": "string",
+			"default": "boxed"
+		},
+		"maxWidth": {
+			"type": "number",
+			"default": 1200
+		},
+		"minHeight": {
+			"type": "object",
+			"default": {
+				"d": "",
+				"t": "",
+				"m": ""
+			}
+		},
+		"minHeightUnit": {
+			"type": "string",
+			"default": "px"
+		},
+		"contentPosition": {
+			"type": "string",
+			"default": "center"
+		},
+		"gap": {
+			"type": "object",
+			"default": {
+				"d": 32,
+				"t": 24,
+				"m": 20
+			}
+		},
+		"vAlign": {
+			"type": "string",
+			"default": "stretch"
+		},
+		"justify": {
+			"type": "string",
+			"default": "start"
+		},
+		"stackOn": {
+			"type": "string",
+			"default": "mobile"
+		},
+		"reverseOnStack": {
+			"type": "boolean",
+			"default": false
+		},
+		"padding": {
+			"type": "object",
+			"default": {
+				"d": {
+					"top": 80,
+					"right": 24,
+					"bottom": 80,
+					"left": 24
+				},
+				"t": {
+					"top": 64,
+					"right": "",
+					"bottom": 64,
+					"left": ""
+				},
+				"m": {
+					"top": 48,
+					"right": 16,
+					"bottom": 48,
+					"left": 16
+				}
+			}
+		},
+		"paddingUnit": {
+			"type": "string",
+			"default": "px"
+		},
+		"margin": {
+			"type": "object",
+			"default": {
+				"d": {
+					"top": "",
+					"bottom": ""
+				},
+				"t": {
+					"top": "",
+					"bottom": ""
+				},
+				"m": {
+					"top": "",
+					"bottom": ""
+				}
+			}
+		},
+		"marginUnit": {
+			"type": "string",
+			"default": "px"
+		},
+		"shapeTop": {
+			"type": "object",
+			"default": {
+				"type": "",
+				"color": "#ffffff",
+				"height": 80,
+				"flip": false,
+				"front": false
+			}
+		},
+		"shapeBottom": {
+			"type": "object",
+			"default": {
+				"type": "",
+				"color": "#ffffff",
+				"height": 80,
+				"flip": false,
+				"front": false
+			}
+		},
+		"overflow": {
+			"type": "string",
+			"default": "visible"
+		},
+		"zIndex": {
+			"type": "string",
+			"default": ""
+		},
+		"bgType": {
+			"type": "string",
+			"default": "none"
+		},
+		"bgColor": {
+			"type": "string",
+			"default": ""
+		},
+		"gradFrom": {
+			"type": "string",
+			"default": "#6F4EFB"
+		},
+		"gradTo": {
+			"type": "string",
+			"default": "#F54D94"
+		},
+		"gradAngle": {
+			"type": "number",
+			"default": 135
+		},
+		"gradType": {
+			"type": "string",
+			"default": "linear"
+		},
+		"bgImage": {
+			"type": "object",
+			"default": {}
+		},
+		"bgPosition": {
+			"type": "string",
+			"default": "center center"
+		},
+		"bgSize": {
+			"type": "string",
+			"default": "cover"
+		},
+		"bgRepeat": {
+			"type": "string",
+			"default": "no-repeat"
+		},
+		"bgFixed": {
+			"type": "boolean",
+			"default": false
+		},
+		"overlayColor": {
+			"type": "string",
+			"default": ""
+		},
+		"overlayOpacity": {
+			"type": "number",
+			"default": 50
+		},
+		"contentColor": {
+			"type": "string",
+			"default": ""
+		},
+		"borderWidth": {
+			"type": "number",
+			"default": 0
+		},
+		"borderStyle": {
+			"type": "string",
+			"default": "solid"
+		},
+		"borderColor": {
+			"type": "string",
+			"default": ""
+		},
+		"radius": {
+			"type": "object",
+			"default": {
+				"d": "",
+				"t": "",
+				"m": ""
+			}
+		},
+		"shadow": {
+			"type": "string",
+			"default": "none"
+		},
+		"hide": {
+			"type": "object",
+			"default": {
+				"d": false,
+				"t": false,
+				"m": false
+			}
+		},
+		"animation": {
+			"type": "string",
+			"default": "none"
+		},
+		"animDelay": {
+			"type": "number",
+			"default": 0
+		},
+		"animDuration": {
+			"type": "number",
+			"default": 700
+		}
+	},
+	"supports": {
+		"html": false,
+		"anchor": true,
+		"align": [
+			"wide",
+			"full"
+		],
+		"className": true
+	},
+	"example": {
+		"attributes": {
+			"bgType": "gradient"
+		},
+		"innerBlocks": [
+			{
+				"name": "bright-addons/column",
+				"attributes": {},
+				"innerBlocks": [
+					{
+						"name": "core/heading",
+						"attributes": {
+							"content": "Build any layout"
+						}
+					}
+				]
+			},
+			{
+				"name": "bright-addons/column",
+				"attributes": {},
+				"innerBlocks": [
+					{
+						"name": "core/paragraph",
+						"attributes": {
+							"content": "Columns, spacing and backgrounds for every screen size."
+						}
+					}
+				]
+			}
+		]
+	},
+	"editorScript": "babl-layout-editor",
+	"editorStyle": [
+		"babl-editor",
+		"babl-layout-editor-style"
+	],
+	"style": [
+		"babl-common",
+		"file:./style.css"
+	],
+	"viewScript": "babl-layout-view",
+	"render": "file:./render.php"
+}

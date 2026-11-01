@@ -1,0 +1,195 @@
+{
+	"$schema": "https://schemas.wp.org/trunk/block.json",
+	"apiVersion": 3,
+	"version": "1.2.0",
+	"category": "bright-addons",
+	"textdomain": "bright-addons-blocks-library",
+	"name": "bright-addons/column",
+	"title": "Column",
+	"icon": "align-center",
+	"parent": [
+		"bright-addons/section"
+	],
+	"description": "A column inside a Section. Holds any blocks, including another Section.",
+	"keywords": [
+		"column",
+		"layout"
+	],
+	"attributes": {
+		"width": {
+			"type": "object",
+			"default": {
+				"d": "",
+				"t": "",
+				"m": ""
+			}
+		},
+		"vAlign": {
+			"type": "string",
+			"default": "top"
+		},
+		"contentAlign": {
+			"type": "string",
+			"default": ""
+		},
+		"padding": {
+			"type": "object",
+			"default": {
+				"d": {
+					"top": "",
+					"right": "",
+					"bottom": "",
+					"left": ""
+				},
+				"t": {
+					"top": "",
+					"right": "",
+					"bottom": "",
+					"left": ""
+				},
+				"m": {
+					"top": "",
+					"right": "",
+					"bottom": "",
+					"left": ""
+				}
+			}
+		},
+		"paddingUnit": {
+			"type": "string",
+			"default": "px"
+		},
+		"order": {
+			"type": "object",
+			"default": {
+				"t": "",
+				"m": ""
+			}
+		},
+		"sticky": {
+			"type": "boolean",
+			"default": false
+		},
+		"stickyTop": {
+			"type": "number",
+			"default": 24
+		},
+		"bgType": {
+			"type": "string",
+			"default": "none"
+		},
+		"bgColor": {
+			"type": "string",
+			"default": ""
+		},
+		"gradFrom": {
+			"type": "string",
+			"default": "#6F4EFB"
+		},
+		"gradTo": {
+			"type": "string",
+			"default": "#F54D94"
+		},
+		"gradAngle": {
+			"type": "number",
+			"default": 135
+		},
+		"gradType": {
+			"type": "string",
+			"default": "linear"
+		},
+		"bgImage": {
+			"type": "object",
+			"default": {}
+		},
+		"bgPosition": {
+			"type": "string",
+			"default": "center center"
+		},
+		"bgSize": {
+			"type": "string",
+			"default": "cover"
+		},
+		"bgRepeat": {
+			"type": "string",
+			"default": "no-repeat"
+		},
+		"bgFixed": {
+			"type": "boolean",
+			"default": false
+		},
+		"overlayColor": {
+			"type": "string",
+			"default": ""
+		},
+		"overlayOpacity": {
+			"type": "number",
+			"default": 50
+		},
+		"contentColor": {
+			"type": "string",
+			"default": ""
+		},
+		"borderWidth": {
+			"type": "number",
+			"default": 0
+		},
+		"borderStyle": {
+			"type": "string",
+			"default": "solid"
+		},
+		"borderColor": {
+			"type": "string",
+			"default": ""
+		},
+		"radius": {
+			"type": "object",
+			"default": {
+				"d": "",
+				"t": "",
+				"m": ""
+			}
+		},
+		"shadow": {
+			"type": "string",
+			"default": "none"
+		},
+		"hide": {
+			"type": "object",
+			"default": {
+				"d": false,
+				"t": false,
+				"m": false
+			}
+		},
+		"animation": {
+			"type": "string",
+			"default": "none"
+		},
+		"animDelay": {
+			"type": "number",
+			"default": 0
+		},
+		"animDuration": {
+			"type": "number",
+			"default": 700
+		}
+	},
+	"supports": {
+		"html": false,
+		"anchor": true,
+		"className": true,
+		"reusable": false
+	},
+	"editorScript": "babl-layout-editor",
+	"editorStyle": [
+		"babl-editor",
+		"babl-layout-editor-style"
+	],
+	"style": [
+		"babl-common",
+		"file:./style.css"
+	],
+	"viewScript": "babl-layout-view",
+	"render": "file:./render.php"
+}

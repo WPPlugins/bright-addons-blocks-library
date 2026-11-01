@@ -1,0 +1,115 @@
+/* Column – one column inside a Section.
+   Width: with no width set, columns share the row equally. A width is a percentage
+   of the row; the gap is taken off so widths that add up to 100 fill one row exactly,
+   and widths like 50 + 50 + 50 + 50 wrap into two rows. */
+
+.babl-column {
+	--bc-w-d: initial; --bc-w-t: initial; --bc-w-m: initial;
+	--bc-pt-d: initial; --bc-pr-d: initial; --bc-pb-d: initial; --bc-pl-d: initial;
+	--bc-pt-t: initial; --bc-pr-t: initial; --bc-pb-t: initial; --bc-pl-t: initial;
+	--bc-pt-m: initial; --bc-pr-m: initial; --bc-pb-m: initial; --bc-pl-m: initial;
+	--bc-order-t: initial; --bc-order-m: initial; --bc-stick: initial;
+	--bc-bgc: initial; --bc-bgi: initial; --bc-bgp: initial; --bc-bgs: initial; --bc-bgr: initial;
+	--bc-ov: initial; --bc-ov-o: initial; --bc-color: initial; --bc-bd: initial;
+	--bc-rad-d: initial; --bc-rad-t: initial; --bc-rad-m: initial;
+	--bc-delay: initial; --bc-dur: initial;
+
+	position: relative;
+	display: flex;
+	flex-direction: column;
+	flex: 1 1 0;
+	min-width: 0;
+	box-sizing: border-box;
+	padding: var(--bc-pt-d, 0) var(--bc-pr-d, 0) var(--bc-pb-d, 0) var(--bc-pl-d, 0);
+	background-color: var(--bc-bgc, transparent);
+	background-image: var(--bc-bgi, none);
+	background-position: var(--bc-bgp, center center);
+	background-size: var(--bc-bgs, cover);
+	background-repeat: var(--bc-bgr, no-repeat);
+}
+
+.babl-section__inner > .babl-column.has-w-d {
+	flex: 0 1 calc(var(--bc-w-d) * 1% - var(--bs-gap-now) * (1 - var(--bc-w-d) / 100));
+}
+
+.babl-column__inner {
+	position: relative;
+	z-index: 1;
+	display: flex;
+	flex-direction: column;
+	flex: 1 1 auto;
+	min-width: 0;
+}
+.babl-column__inner > * {
+	max-width: 100%;
+}
+.babl-column.babl-cvalign-center > .babl-column__inner { justify-content: center; }
+.babl-column.babl-cvalign-bottom > .babl-column__inner { justify-content: flex-end; }
+.babl-column.babl-cvalign-space-between > .babl-column__inner { justify-content: space-between; }
+.babl-column.has-text-left { text-align: left; }
+.babl-column.has-text-center { text-align: center; }
+.babl-column.has-text-right { text-align: right; }
+
+.babl-column.has-fixed-bg { background-attachment: fixed; }
+.babl-column.has-content-color { color: var(--bc-color); }
+.babl-column.has-content-color :where(h1, h2, h3, h4, h5, h6, p, li, a:not(.babl-btn):not(.wp-block-button__link)) { color: inherit; }
+.babl-column.has-border { border: var(--bc-bd); }
+.babl-column.has-radius { border-radius: var(--bc-rad-d, 0); }
+.babl-column.has-radius.babl-bg-image { overflow: hidden; }
+.babl-column.is-sticky {
+	position: sticky;
+	top: var(--bc-stick, 24px);
+	align-self: flex-start;
+}
+
+.babl-column__overlay {
+	position: absolute;
+	inset: 0;
+	z-index: 0;
+	border-radius: inherit;
+	background: var(--bc-ov, transparent);
+	opacity: var(--bc-ov-o, 0.5);
+	pointer-events: none;
+}
+
+/* ---------------------------------------------------------------- tablet */
+@media (max-width: 1024px) {
+	.babl-column {
+		padding:
+			var(--bc-pt-t, var(--bc-pt-d, 0))
+			var(--bc-pr-t, var(--bc-pr-d, 0))
+			var(--bc-pb-t, var(--bc-pb-d, 0))
+			var(--bc-pl-t, var(--bc-pl-d, 0));
+	}
+	.babl-column.has-radius { border-radius: var(--bc-rad-t, var(--bc-rad-d, 0)); }
+	.babl-column.has-fixed-bg { background-attachment: scroll; }
+	.babl-column.is-sticky { position: relative; top: auto; align-self: auto; }
+	.babl-section__inner > .babl-column.has-w-t {
+		flex: 0 1 calc(var(--bc-w-t) * 1% - var(--bs-gap-now) * (1 - var(--bc-w-t) / 100));
+	}
+	.babl-column.has-order-t { order: var(--bc-order-t); }
+	.babl-section.babl-stack-tablet > .babl-section__inner > .babl-column {
+		flex: 0 0 auto;
+		width: 100%;
+	}
+}
+
+/* ---------------------------------------------------------------- phone */
+@media (max-width: 767px) {
+	.babl-column {
+		padding:
+			var(--bc-pt-m, var(--bc-pt-t, var(--bc-pt-d, 0)))
+			var(--bc-pr-m, var(--bc-pr-t, var(--bc-pr-d, 0)))
+			var(--bc-pb-m, var(--bc-pb-t, var(--bc-pb-d, 0)))
+			var(--bc-pl-m, var(--bc-pl-t, var(--bc-pl-d, 0)));
+	}
+	.babl-column.has-radius { border-radius: var(--bc-rad-m, var(--bc-rad-t, var(--bc-rad-d, 0))); }
+	.babl-section__inner > .babl-column.has-w-m {
+		flex: 0 1 calc(var(--bc-w-m) * 1% - var(--bs-gap-now) * (1 - var(--bc-w-m) / 100));
+	}
+	.babl-column.has-order-m { order: var(--bc-order-m); }
+	.babl-section.babl-stack-mobile > .babl-section__inner > .babl-column {
+		flex: 0 0 auto;
+		width: 100%;
+	}
+}
