@@ -13,6 +13,11 @@
 	margin-bottom: 0;
 }
 
+.babl-hf--footer {
+	/* Classic themes often float the content and sidebar. */
+	clear: both;
+}
+
 .babl-hf--header {
 	z-index: 990;
 	transition: box-shadow 0.3s ease, transform 0.35s ease;

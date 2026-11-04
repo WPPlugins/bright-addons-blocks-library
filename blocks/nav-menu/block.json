@@ -1,0 +1,162 @@
+{
+	"$schema": "https://schemas.wp.org/trunk/block.json",
+	"apiVersion": 3,
+	"name": "bright-addons/nav-menu",
+	"version": "1.3.1",
+	"title": "Nav Menu",
+	"category": "bright-addons",
+	"icon": "menu",
+	"description": "Your site menu with simple or modern dropdowns, mega menus built with blocks, and a mobile menu or slide-in panel.",
+	"keywords": [
+		"menu",
+		"navigation",
+		"nav",
+		"mega menu",
+		"dropdown",
+		"header",
+		"hamburger"
+	],
+	"textdomain": "bright-addons-blocks-library",
+	"attributes": {
+		"menu": {
+			"type": "string",
+			"default": ""
+		},
+		"layout": {
+			"type": "string",
+			"default": "horizontal"
+		},
+		"contentAlign": {
+			"type": "string",
+			"default": "left"
+		},
+		"itemStyle": {
+			"type": "string",
+			"default": "underline"
+		},
+		"gap": {
+			"type": "number",
+			"default": 28
+		},
+		"itemSize": {
+			"type": "number",
+			"default": 16
+		},
+		"itemWeight": {
+			"type": "string",
+			"default": "500"
+		},
+		"uppercase": {
+			"type": "boolean",
+			"default": false
+		},
+		"showIndicator": {
+			"type": "boolean",
+			"default": true
+		},
+		"dropdownStyle": {
+			"type": "string",
+			"default": "modern"
+		},
+		"dropdownTrigger": {
+			"type": "string",
+			"default": "hover"
+		},
+		"dropdownAnim": {
+			"type": "string",
+			"default": "slide"
+		},
+		"dropdownWidth": {
+			"type": "number",
+			"default": 230
+		},
+		"megaWidth": {
+			"type": "number",
+			"default": 820
+		},
+		"breakpoint": {
+			"type": "string",
+			"default": "tablet"
+		},
+		"mobileStyle": {
+			"type": "string",
+			"default": "offcanvas"
+		},
+		"offcanvasSide": {
+			"type": "string",
+			"default": "right"
+		},
+		"toggleLabel": {
+			"type": "string",
+			"default": ""
+		},
+		"menuLabel": {
+			"type": "string",
+			"default": "Main menu"
+		},
+		"linkColor": {
+			"type": "string",
+			"default": ""
+		},
+		"hoverColor": {
+			"type": "string",
+			"default": ""
+		},
+		"activeColor": {
+			"type": "string",
+			"default": ""
+		},
+		"pillBg": {
+			"type": "string",
+			"default": ""
+		},
+		"dropBg": {
+			"type": "string",
+			"default": ""
+		},
+		"dropLink": {
+			"type": "string",
+			"default": ""
+		},
+		"dropHover": {
+			"type": "string",
+			"default": ""
+		},
+		"dropHoverBg": {
+			"type": "string",
+			"default": ""
+		},
+		"toggleColor": {
+			"type": "string",
+			"default": ""
+		},
+		"panelBg": {
+			"type": "string",
+			"default": ""
+		},
+		"panelLink": {
+			"type": "string",
+			"default": ""
+		}
+	},
+	"supports": {
+		"html": false,
+		"anchor": true,
+		"align": [
+			"wide",
+			"full"
+		],
+		"className": true
+	},
+	"example": {
+		"attributes": {}
+	},
+	"editorScript": "babl-editor",
+	"editorStyle": "babl-editor",
+	"style": [
+		"babl-common",
+		"file:./style.css"
+	],
+	"render": "file:./render.php",
+	"viewScript": "file:./view.js"
+}

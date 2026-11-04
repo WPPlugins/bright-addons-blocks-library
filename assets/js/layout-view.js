@@ -53,7 +53,7 @@
 		var sections = document.querySelectorAll( '.babl-section.is-stretched' );
 		var viewport = document.documentElement.clientWidth;
 		Array.prototype.forEach.call( sections, function ( el ) {
-			if ( el.closest( '.babl-column' ) ) {
+			if ( el.closest( '.babl-column' ) || el.closest( '.babl-nav__mega' ) ) {
 				return;
 			}
 			// Measure where the section would sit inside its container.

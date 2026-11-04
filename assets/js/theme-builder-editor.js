@@ -60,12 +60,7 @@
 				},
 				[
 					[ { width: { d: 25, t: 30, m: 50 }, vAlign: 'center' }, [ createBlock( 'bright-addons/site-logo', {} ) ] ],
-					[ { width: { d: 50, t: 40, m: 50 }, vAlign: 'center' }, [ createBlock( 'core/navigation', { overlayMenu: 'mobile', layout: { type: 'flex', justifyContent: 'right' } }, [
-						createBlock( 'core/navigation-link', { label: __( 'Home', TD ), url: '/' } ),
-						createBlock( 'core/navigation-link', { label: __( 'About', TD ), url: '#' } ),
-						createBlock( 'core/navigation-link', { label: __( 'Services', TD ), url: '#' } ),
-						createBlock( 'core/navigation-link', { label: __( 'Contact', TD ), url: '#' } ),
-					] ) ] ],
+					[ { width: { d: 50, t: 40, m: 50 }, vAlign: 'center' }, [ createBlock( 'bright-addons/nav-menu', { contentAlign: 'right', breakpoint: 'tablet', mobileStyle: 'offcanvas' } ) ] ],
 					[ { width: { d: 25, t: 30, m: '' }, vAlign: 'center', hide: { d: false, t: false, m: true } }, [
 						createBlock( 'core/buttons', { layout: { type: 'flex', justifyContent: 'right' } }, [ createBlock( 'core/button', { text: __( 'Get started', TD ) } ) ] ),
 					] ],
@@ -112,6 +107,36 @@
 					contentColor: '#C9C4F0',
 				},
 				[ [ {}, [ createBlock( 'bright-addons/copyright', { textColor: '#C9C4F0', linkColor: '#ffffff', sepColor: '#6B6B85' } ) ] ] ]
+			),
+		];
+	}
+
+	function starterMega() {
+		function list( title, links ) {
+			return [
+				createBlock( 'core/heading', { level: 6, content: title } ),
+				createBlock( 'core/list', {}, links.map( function ( text ) {
+					return createBlock( 'core/list-item', { content: '<a href="#">' + text + '</a>' } );
+				} ) ),
+			];
+		}
+		return [
+			section(
+				{
+					stretch: false,
+					contentWidth: 'full',
+					stackOn: 'mobile',
+					gap: { d: 32, t: 24, m: 16 },
+					padding: { d: { top: 28, right: 32, bottom: 28, left: 32 }, t: { top: '', right: '', bottom: '', left: '' }, m: { top: 8, right: 0, bottom: 8, left: 0 } },
+				},
+				[
+					[ {}, list( __( 'Services', TD ), [ __( 'Web design', TD ), __( 'Development', TD ), __( 'SEO', TD ), __( 'Maintenance', TD ) ] ) ],
+					[ {}, list( __( 'Industries', TD ), [ __( 'Retail', TD ), __( 'Health', TD ), __( 'Education', TD ), __( 'Hospitality', TD ) ] ) ],
+					[ {}, list( __( 'Company', TD ), [ __( 'About us', TD ), __( 'Our work', TD ), __( 'Careers', TD ), __( 'Contact', TD ) ] ) ],
+					[ { width: { d: 34, t: '', m: '' }, bgType: 'color', bgColor: '#F6F5FF', radius: { d: 14, t: '', m: '' }, padding: { d: { top: 20, right: 20, bottom: 20, left: 20 }, t: { top: '', right: '', bottom: '', left: '' }, m: { top: '', right: '', bottom: '', left: '' } } }, [
+						createBlock( 'bright-addons/info-box', { icon: 'rocket', title: __( 'Start a project', TD ), text: __( 'Tell us what you need and get a quote within a day.', TD ), linkText: __( 'Get a quote', TD ), linkUrl: '#', boxed: false } ),
+					] ],
+				]
 			),
 		];
 	}
@@ -321,7 +346,7 @@
 			if ( DATA.presetType && DATA.presetType !== type ) {
 				patch._babl_type = DATA.presetType;
 			}
-			if ( ! rules.include || ! rules.include.length ) {
+			if ( ( DATA.presetType || type ) !== 'mega' && ( ! rules.include || ! rules.include.length ) ) {
 				patch._babl_rules = { include: [ 'site' ], except: rules.except || [] };
 			}
 			if ( Object.keys( patch ).length ) {
@@ -352,12 +377,13 @@
 			el( c.RadioControl, {
 				label: __( 'This template is a', TD ),
 				selected: type,
-				options: [ { value: 'header', label: __( 'Header', TD ) }, { value: 'footer', label: __( 'Footer', TD ) } ],
+				options: [ { value: 'header', label: __( 'Header', TD ) }, { value: 'footer', label: __( 'Footer', TD ) }, { value: 'mega', label: __( 'Mega menu', TD ) } ],
 				onChange: function ( v ) {
 					setMeta( '_babl_type', v );
 				},
 			} ),
-			el( RuleList, {
+			type === 'mega' ? el( 'p', { className: 'babl-tb-help' }, __( 'A mega menu opens from a menu item. Design it here, publish it, then go to Appearance › Menus, open a top-level item and pick this mega menu under "Mega menu". Show the menu with the Bright Addons Nav Menu block.', TD ) ) : null,
+			type !== 'mega' ? el( RuleList, {
 				title: __( 'Show on', TD ),
 				empty: __( 'Not shown anywhere yet.', TD ),
 				addLabel: __( '+ Add a place to show it', TD ),
@@ -367,8 +393,8 @@
 				onChange: function ( list ) {
 					setMeta( '_babl_rules', { include: list, except: rules.except || [] } );
 				},
-			} ),
-			el( RuleList, {
+			} ) : null,
+			type !== 'mega' ? el( RuleList, {
 				title: __( 'But not on', TD ),
 				empty: __( 'No exceptions.', TD ),
 				addLabel: __( '+ Add an exception', TD ),
@@ -379,7 +405,7 @@
 				onChange: function ( list ) {
 					setMeta( '_babl_rules', { include: rules.include || [], except: list } );
 				},
-			} ),
+			} ) : null,
 			type === 'header' ? el( c.SelectControl, {
 				label: __( 'While scrolling', TD ),
 				value: options.sticky || 'none',
@@ -390,16 +416,16 @@
 				__nextHasNoMarginBottom: true,
 				__next40pxDefaultSize: true,
 			} ) : null,
-			el( 'p', { className: 'babl-tb-help' }, __( 'When several headers (or footers) fit a page, the most specific one is used: a single page or term first, then the front page, then a post type, archive or taxonomy, then the entire site.', TD ) ),
+			type !== 'mega' ? el( 'p', { className: 'babl-tb-help' }, __( 'When several headers (or footers) fit a page, the most specific one is used: a single page or term first, then the front page, then a post type, archive or taxonomy, then the entire site.', TD ) ) : null,
 			! info.blockCount ? el(
 				'div',
 				{ className: 'babl-tb-starter' },
 				el( c.Button, {
 					variant: 'secondary',
 					onClick: function () {
-						blocks.resetBlocks( type === 'footer' ? starterFooter() : starterHeader() );
+						blocks.resetBlocks( type === 'footer' ? starterFooter() : ( type === 'mega' ? starterMega() : starterHeader() ) );
 					},
-				}, type === 'footer' ? __( 'Start with a ready-made footer', TD ) : __( 'Start with a ready-made header', TD ) )
+				}, type === 'footer' ? __( 'Start with a ready-made footer', TD ) : ( type === 'mega' ? __( 'Start with a ready-made mega menu', TD ) : __( 'Start with a ready-made header', TD ) ) )
 			) : null
 		);
 	}

@@ -2,8 +2,8 @@
 /**
  * Plugin Name:       Bright Addons Blocks Library
  * Plugin URI:        https://brightaddons.com/
- * Description:       52 beautiful, fast blocks and a Header & Footer Builder for the WordPress block editor: responsive Section & Columns, advanced heading, info box, tabs, FAQ with schema, pricing table, live search, image gallery, code block, recipe card, QR code, form stylers and more.
- * Version:           1.3.0
+ * Description:       54 beautiful, fast blocks, a Header & Footer Builder and mega menus for the WordPress block editor: Nav Menu, Form, responsive Section & Columns, advanced heading, info box, tabs, FAQ with schema, pricing table, live search, image gallery, code block, recipe card, QR code, form stylers and more.
+ * Version:           1.3.1
  * Requires at least: 6.5
  * Requires PHP:      7.4
  * Author:            Bright Addons
@@ -17,7 +17,7 @@
 
 defined( 'ABSPATH' ) || exit;
 
-define( 'BABL_VERSION', '1.3.0' );
+define( 'BABL_VERSION', '1.3.1' );
 define( 'BABL_FILE', __FILE__ );
 define( 'BABL_PATH', plugin_dir_path( __FILE__ ) );
 define( 'BABL_URL', plugin_dir_url( __FILE__ ) );

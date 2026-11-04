@@ -4,15 +4,15 @@ Tags: blocks, gutenberg blocks, block editor, page builder, landing page
 Requires at least: 6.5
 Tested up to: 7.1
 Requires PHP: 7.4
-Stable tag: 1.3.0
+Stable tag: 1.3.1
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
-52 fast blocks plus a Header & Footer Builder for the block editor: responsive Section & Columns, tabs, FAQ, pricing table, live search and more.
+54 blocks, a Header & Footer Builder and mega menus for the block editor: Nav Menu, Form, Section & Columns, tabs, FAQ, pricing table and more.
 
 == Description ==
 
-**Bright Addons Blocks Library** adds 52 polished, ready-to-use blocks to the WordPress block editor (Gutenberg). Every block is set up from the sidebar – no code, no page builder, no extra framework.
+**Bright Addons Blocks Library** adds 54 polished, ready-to-use blocks to the WordPress block editor (Gutenberg). Every block is set up from the sidebar – no code, no page builder, no extra framework.
 
 Built by the team behind [Bright Addons for Elementor](https://wordpress.org/plugins/bright-addons-for-elementor/), with the same clean design.
 
@@ -26,7 +26,7 @@ Design your site header and footer with blocks – logo, menu, buttons, contact 
 * single posts, pages, custom posts, categories, tags or terms you pick by name,
 * with exceptions ("everywhere but the checkout page").
 
-When several fit a page, the most specific one wins. Headers can scroll away, stay at the top, or hide while scrolling down and come back when scrolling up. Starter header and footer layouts get you going in one click. Works with block themes and classic themes.
+When several fit a page, the most specific one wins. Mega menus are designed here too, then attached to a menu item in Appearance › Menus. Headers can scroll away, stay at the top, or hide while scrolling down and come back when scrolling up. Starter header and footer layouts get you going in one click. Works with block themes and classic themes.
 
 = Why Bright Addons Blocks =
 
@@ -38,7 +38,12 @@ When several fit a page, the most specific one wins. Headers can scroll away, st
 * **Live preview.** What you see in the editor is exactly what visitors see.
 * **Translation ready.**
 
-= The 52 blocks =
+= The 54 blocks =
+
+**Header, menu and forms**
+
+* **Nav Menu** – your WordPress menu with modern or simple dropdowns (hover or click), up to five levels, underline or pill hover styles, and **mega menus** you design with blocks (auto or full width). Below the breakpoint it turns into a slide-in panel or drop-down menu with accordions. Keyboard friendly, with Escape to close and focus kept in the panel.
+* **Form** – a simple form builder: text, email, phone, number, URL, date, message, dropdown, radio buttons, checkboxes, consent and hidden fields, side-by-side widths, required fields, email notifications with Reply-To, saved entries under Bright Blocks › Form entries, success message or redirect, and built-in spam protection (honeypot, timing and rate limit). Works without JavaScript too.
 
 **Layout**
 
@@ -158,6 +163,18 @@ Select the Section and open Layout. **Full width** stretches the background to b
 
 Yes. With block themes it replaces the header and footer template parts; with classic themes it replaces the theme's header and footer. Go to **Bright Blocks › Header & Footer**, add a header or footer, and choose where it shows in the Header & Footer settings panel. Pages without a matching template keep your theme's own header and footer.
 
+= How do I add a mega menu? =
+
+1. Go to **Bright Blocks › Header & Footer**, click **Add a mega menu** and design it with any blocks (or start from the ready-made layout). Publish it.
+2. Go to **Appearance › Menus**, open a top-level menu item and choose the mega menu under **Mega menu**. Pick auto or full width and save the menu.
+3. Add the **Nav Menu** block to your header and choose that menu.
+
+Block themes get the Appearance › Menus screen as soon as this plugin is active.
+
+= Where do form submissions go? =
+
+They are emailed to the address you set in the Form block (or the site admin email) and saved under **Bright Blocks › Form entries**, unless you switch either off. Need multi-step forms, conditional logic or file uploads? The advanced Form Builder is coming to Bright Addons Pro.
+
 = Can I put a section inside a column? =
 
 Yes. Add a Section block inside any column to build nested layouts, for example a card with its own two columns.
@@ -189,8 +206,17 @@ All JavaScript and CSS in the plugin is the original, human-readable source. The
 7. Switch blocks on or off on the Bright Blocks settings page.
 8. Section & Columns: a nested, responsive layout with per-device settings in the sidebar.
 9. Header & Footer Builder: a header built with blocks and its display rules.
+10. Nav Menu with a full-width mega menu designed with blocks.
 
 == Changelog ==
+
+= 1.3.1 =
+* New: Nav Menu block – modern and simple dropdowns, hover or click, underline and pill styles, up to five levels, and a slide-in or drop-down mobile menu.
+* New: Mega menus – design them with blocks in Header & Footer and attach them to any top-level menu item, at auto or full width.
+* New: Form block – a simple form builder with 13 field types, email notifications, saved entries and spam protection.
+* New: block themes get Appearance › Menus while the plugin is active, so menus and mega menus can be managed there.
+* Improved: the ready-made header now uses the Nav Menu block.
+* Fixed: on classic themes with a floated sidebar the footer from the Header & Footer Builder could slide up behind the content.
 
 = 1.3.0 =
 * New: Header & Footer Builder. Design headers and footers with blocks and show them on the entire site, the front page, any post type, archives and taxonomies, or single posts, pages and terms, with exceptions. Sticky and hide-on-scroll headers, one-click starter layouts, block and classic theme support.
@@ -211,6 +237,9 @@ All JavaScript and CSS in the plugin is the original, human-readable source. The
 * First release with 25 blocks.
 
 == Upgrade Notice ==
+
+= 1.3.1 =
+New Nav Menu block with mega menus, a simple Form builder, and a footer fix for classic themes.
 
 = 1.3.0 =
 New Header & Footer Builder, and full-width Sections now break out of any theme container.

@@ -53,6 +53,7 @@ final class BABL_Theme_Builder {
 		return array(
 			'header' => __( 'Header', 'bright-addons-blocks-library' ),
 			'footer' => __( 'Footer', 'bright-addons-blocks-library' ),
+			'mega'   => __( 'Mega menu', 'bright-addons-blocks-library' ),
 		);
 	}
 
@@ -498,7 +499,7 @@ final class BABL_Theme_Builder {
 			return self::$picked[ $type ];
 		}
 		self::$picked[ $type ] = 0;
-		if ( is_admin() || ! isset( self::types()[ $type ] ) || is_singular( self::POST_TYPE ) ) {
+		if ( is_admin() || ! in_array( $type, array( 'header', 'footer' ), true ) || is_singular( self::POST_TYPE ) ) {
 			return 0;
 		}
 		// Bright Addons for Elementor has its own Header and Footer Builder: when it
@@ -831,6 +832,25 @@ final class BABL_Theme_Builder {
 			$type = self::sanitize_type( get_post_meta( $post_id, self::META_TYPE, true ) );
 			echo esc_html( self::types()[ $type ] );
 		} elseif ( 'babl_rules' === $column ) {
+			if ( 'mega' === self::sanitize_type( get_post_meta( $post_id, self::META_TYPE, true ) ) ) {
+				$used = get_posts(
+					array(
+						'post_type'      => 'nav_menu_item',
+						'posts_per_page' => 50,
+						'fields'         => 'ids',
+						'no_found_rows'  => true,
+						'meta_key'       => '_babl_mega', // phpcs:ignore WordPress.DB.SlowDBQuery.slow_db_query_meta_key -- admin list, small result.
+						'meta_value'     => $post_id, // phpcs:ignore WordPress.DB.SlowDBQuery.slow_db_query_meta_value -- admin list, small result.
+					)
+				);
+				$names = array();
+				foreach ( $used as $item_id ) {
+					$names[] = get_the_title( $item_id ) ? get_the_title( $item_id ) : get_the_title( (int) get_post_meta( $item_id, '_menu_item_object_id', true ) );
+				}
+				/* translators: %s: list of menu item names. */
+				echo esc_html( $names ? sprintf( __( 'Menu items: %s', 'bright-addons-blocks-library' ), implode( ', ', array_filter( $names ) ) ) : __( 'Not attached to a menu item yet (Appearance › Menus)', 'bright-addons-blocks-library' ) );
+				return;
+			}
 			$rules = self::get_rules( $post_id );
 			$in    = array_map( array( __CLASS__, 'token_label' ), $rules['include'] );
 			$out   = array_map( array( __CLASS__, 'token_label' ), $rules['except'] );
@@ -856,10 +876,11 @@ final class BABL_Theme_Builder {
 		}
 		$new = admin_url( 'post-new.php?post_type=' . self::POST_TYPE );
 		echo '<div class="notice notice-info babl-hf-intro"><p>';
-		esc_html_e( 'Design your site header and footer with blocks, then choose where each one shows: the entire site, the front page, all posts, pages or custom post types, archives and taxonomies, or single pages and terms. When several fit a page, the most specific one wins.', 'bright-addons-blocks-library' );
+		esc_html_e( 'Design your site header and footer with blocks, then choose where each one shows: the entire site, the front page, all posts, pages or custom post types, archives and taxonomies, or single pages and terms. When several fit a page, the most specific one wins. Mega menus are designed here too and attached to a menu item in Appearance › Menus.', 'bright-addons-blocks-library' );
 		echo '</p><p>';
 		echo '<a class="button button-primary" href="' . esc_url( add_query_arg( 'babl_type', 'header', $new ) ) . '">' . esc_html__( 'Add a header', 'bright-addons-blocks-library' ) . '</a> ';
-		echo '<a class="button" href="' . esc_url( add_query_arg( 'babl_type', 'footer', $new ) ) . '">' . esc_html__( 'Add a footer', 'bright-addons-blocks-library' ) . '</a>';
+		echo '<a class="button" href="' . esc_url( add_query_arg( 'babl_type', 'footer', $new ) ) . '">' . esc_html__( 'Add a footer', 'bright-addons-blocks-library' ) . '</a> ';
+		echo '<a class="button" href="' . esc_url( add_query_arg( 'babl_type', 'mega', $new ) ) . '">' . esc_html__( 'Add a mega menu', 'bright-addons-blocks-library' ) . '</a>';
 		echo '</p></div>';
 	}
 }

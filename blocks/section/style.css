@@ -92,8 +92,9 @@
 	margin-left: var(--bs-stretch-l, calc(50% - 50vw)) !important;
 	margin-right: var(--bs-stretch-r, calc(50% - 50vw)) !important;
 }
-/* A section inside a column always uses the column's width. */
-.babl-column .babl-section.is-stretched:not(.babl-is-editor) {
+/* A section inside a column or a mega menu always uses that width. */
+.babl-column .babl-section.is-stretched:not(.babl-is-editor),
+.babl-nav__mega .babl-section.is-stretched:not(.babl-is-editor) {
 	width: auto !important;
 	max-width: 100% !important;
 	margin-left: 0 !important;

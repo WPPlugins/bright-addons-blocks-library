@@ -5013,6 +5013,400 @@
 				}
 			]
 		},
+		"bright-addons/form": {
+			"panels": [
+				{
+					"title": __( "Fields", 'bright-addons-blocks-library' ),
+					"controls": [
+						{
+							"key": "fields",
+							"type": "repeater",
+							"label": __( "Fields", 'bright-addons-blocks-library' ),
+							"itemLabel": "label",
+							"newItem": {
+								"type": "text",
+								"label": __( "New field", 'bright-addons-blocks-library' ),
+								"placeholder": __( "", 'bright-addons-blocks-library' ),
+								"required": false,
+								"width": "100",
+								"options": "",
+								"help": __( "", 'bright-addons-blocks-library' ),
+								"value": ""
+							},
+							"fields": [
+								{
+									"key": "type",
+									"type": "select",
+									"label": __( "Type", 'bright-addons-blocks-library' ),
+									"options": [
+										{
+											"value": "text",
+											"label": __( "Text", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "email",
+											"label": __( "Email", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "phone",
+											"label": __( "Phone", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "number",
+											"label": __( "Number", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "url",
+											"label": __( "Website (URL)", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "date",
+											"label": __( "Date", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "textarea",
+											"label": __( "Paragraph (textarea)", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "select",
+											"label": __( "Dropdown", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "radio",
+											"label": __( "Radio buttons", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "checkboxes",
+											"label": __( "Checkboxes", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "checkbox",
+											"label": __( "Single checkbox", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "consent",
+											"label": __( "Consent (GDPR) checkbox", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "hidden",
+											"label": __( "Hidden", 'bright-addons-blocks-library' )
+										}
+									]
+								},
+								{
+									"key": "label",
+									"type": "text",
+									"label": __( "Label", 'bright-addons-blocks-library' ),
+									"help": __( "For checkboxes this is the text next to the box (links allowed).", 'bright-addons-blocks-library' )
+								},
+								{
+									"key": "placeholder",
+									"type": "text",
+									"label": __( "Placeholder", 'bright-addons-blocks-library' ),
+									"show": {
+										"type": [
+											"text",
+											"email",
+											"phone",
+											"number",
+											"url",
+											"textarea",
+											"select"
+										]
+									},
+									"help": __( "For a dropdown this is the empty first choice.", 'bright-addons-blocks-library' )
+								},
+								{
+									"key": "options",
+									"type": "textarea",
+									"label": __( "Options (one per line)", 'bright-addons-blocks-library' ),
+									"rows": 4,
+									"show": {
+										"type": [
+											"select",
+											"radio",
+											"checkboxes"
+										]
+									}
+								},
+								{
+									"key": "required",
+									"type": "toggle",
+									"label": __( "Required", 'bright-addons-blocks-library' )
+								},
+								{
+									"key": "width",
+									"type": "buttons",
+									"label": __( "Width on desktop", 'bright-addons-blocks-library' ),
+									"options": [
+										{
+											"value": "100",
+											"label": __( "100%", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "50",
+											"label": __( "50%", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "33",
+											"label": __( "33%", 'bright-addons-blocks-library' )
+										}
+									],
+									"help": __( "Fields are always full width on phones.", 'bright-addons-blocks-library' )
+								},
+								{
+									"key": "help",
+									"type": "text",
+									"label": __( "Help text", 'bright-addons-blocks-library' )
+								},
+								{
+									"key": "value",
+									"type": "text",
+									"label": __( "Default value", 'bright-addons-blocks-library' ),
+									"help": __( "Checkbox: type \"checked\" to tick it. Checkboxes: separate choices with commas.", 'bright-addons-blocks-library' )
+								}
+							]
+						},
+						{
+							"key": "formName",
+							"type": "text",
+							"label": __( "Form name", 'bright-addons-blocks-library' ),
+							"help": __( "Shown in the email subject and in Bright Blocks → Form entries.", 'bright-addons-blocks-library' )
+						},
+						{
+							"key": "proNote",
+							"type": "notice",
+							"label": __( "Need multi-step forms, conditional logic, file uploads or integrations? The advanced Form Builder is coming to Bright Addons Pro.", 'bright-addons-blocks-library' )
+						}
+					]
+				},
+				{
+					"title": __( "Submit and messages", 'bright-addons-blocks-library' ),
+					"initialOpen": false,
+					"controls": [
+						{
+							"key": "submitText",
+							"type": "text",
+							"label": __( "Button text", 'bright-addons-blocks-library' )
+						},
+						{
+							"key": "buttonAlign",
+							"type": "buttons",
+							"label": __( "Button", 'bright-addons-blocks-library' ),
+							"options": [
+								{
+									"value": "left",
+									"label": __( "Left", 'bright-addons-blocks-library' )
+								},
+								{
+									"value": "center",
+									"label": __( "Center", 'bright-addons-blocks-library' )
+								},
+								{
+									"value": "right",
+									"label": __( "Right", 'bright-addons-blocks-library' )
+								},
+								{
+									"value": "full",
+									"label": __( "Full", 'bright-addons-blocks-library' )
+								}
+							]
+						},
+						{
+							"key": "afterSubmit",
+							"type": "buttons",
+							"label": __( "After submit", 'bright-addons-blocks-library' ),
+							"options": [
+								{
+									"value": "message",
+									"label": __( "Show message", 'bright-addons-blocks-library' )
+								},
+								{
+									"value": "redirect",
+									"label": __( "Go to a page", 'bright-addons-blocks-library' )
+								}
+							]
+						},
+						{
+							"key": "redirectUrl",
+							"type": "url",
+							"label": __( "Redirect to", 'bright-addons-blocks-library' ),
+							"show": {
+								"afterSubmit": "redirect"
+							}
+						},
+						{
+							"key": "successMessage",
+							"type": "textarea",
+							"label": __( "Success message", 'bright-addons-blocks-library' ),
+							"rows": 2
+						},
+						{
+							"key": "errorMessage",
+							"type": "textarea",
+							"label": __( "Error message", 'bright-addons-blocks-library' ),
+							"rows": 2
+						}
+					]
+				},
+				{
+					"title": __( "Email and entries", 'bright-addons-blocks-library' ),
+					"initialOpen": false,
+					"controls": [
+						{
+							"key": "sendEmail",
+							"type": "toggle",
+							"label": __( "Email me each submission", 'bright-addons-blocks-library' )
+						},
+						{
+							"key": "emailTo",
+							"type": "text",
+							"label": __( "Send to", 'bright-addons-blocks-library' ),
+							"show": {
+								"sendEmail": true
+							},
+							"help": __( "Comma-separated email addresses. Leave empty to use the site admin email. Never shown on the page.", 'bright-addons-blocks-library' )
+						},
+						{
+							"key": "emailSubject",
+							"type": "text",
+							"label": __( "Email subject", 'bright-addons-blocks-library' ),
+							"show": {
+								"sendEmail": true
+							},
+							"help": __( "You can use {form_name} and {site_name}.", 'bright-addons-blocks-library' )
+						},
+						{
+							"key": "saveEntries",
+							"type": "toggle",
+							"label": __( "Save entries in the dashboard", 'bright-addons-blocks-library' ),
+							"help": __( "See them under Bright Blocks → Form entries.", 'bright-addons-blocks-library' )
+						},
+						{
+							"key": "mailNote",
+							"type": "notice",
+							"label": __( "Replies go to the first email field. If emails do not arrive, set up an SMTP plugin on your site.", 'bright-addons-blocks-library' )
+						}
+					]
+				},
+				{
+					"title": __( "Layout", 'bright-addons-blocks-library' ),
+					"initialOpen": false,
+					"controls": [
+						{
+							"key": "labelPosition",
+							"type": "buttons",
+							"label": __( "Labels", 'bright-addons-blocks-library' ),
+							"options": [
+								{
+									"value": "above",
+									"label": __( "Above field", 'bright-addons-blocks-library' )
+								},
+								{
+									"value": "hidden",
+									"label": __( "Placeholder only", 'bright-addons-blocks-library' )
+								}
+							],
+							"help": __( "Hidden labels stay readable for screen readers.", 'bright-addons-blocks-library' )
+						},
+						{
+							"key": "fieldStyle",
+							"type": "buttons",
+							"label": __( "Field style", 'bright-addons-blocks-library' ),
+							"options": [
+								{
+									"value": "outlined",
+									"label": __( "Outlined", 'bright-addons-blocks-library' )
+								},
+								{
+									"value": "filled",
+									"label": __( "Filled", 'bright-addons-blocks-library' )
+								},
+								{
+									"value": "underline",
+									"label": __( "Underline", 'bright-addons-blocks-library' )
+								}
+							]
+						},
+						{
+							"key": "radius",
+							"type": "range",
+							"label": __( "Corner radius (px)", 'bright-addons-blocks-library' ),
+							"min": 0,
+							"max": 30
+						},
+						{
+							"key": "gap",
+							"type": "range",
+							"label": __( "Space between fields (px)", 'bright-addons-blocks-library' ),
+							"min": 8,
+							"max": 48
+						},
+						{
+							"key": "boxed",
+							"type": "toggle",
+							"label": __( "Card around the form", 'bright-addons-blocks-library' )
+						}
+					]
+				},
+				{
+					"title": __( "Colors", 'bright-addons-blocks-library' ),
+					"initialOpen": false,
+					"controls": [
+						{
+							"key": "accent",
+							"type": "color",
+							"label": __( "Focus and accent", 'bright-addons-blocks-library' )
+						},
+						{
+							"key": "boxBg",
+							"type": "color",
+							"label": __( "Card background", 'bright-addons-blocks-library' )
+						},
+						{
+							"key": "fieldBg",
+							"type": "color",
+							"label": __( "Field background", 'bright-addons-blocks-library' )
+						},
+						{
+							"key": "borderColor",
+							"type": "color",
+							"label": __( "Field border", 'bright-addons-blocks-library' )
+						},
+						{
+							"key": "labelColor",
+							"type": "color",
+							"label": __( "Labels", 'bright-addons-blocks-library' )
+						},
+						{
+							"key": "fieldText",
+							"type": "color",
+							"label": __( "Field text", 'bright-addons-blocks-library' )
+						},
+						{
+							"key": "buttonBg",
+							"type": "color",
+							"label": __( "Button background", 'bright-addons-blocks-library' )
+						},
+						{
+							"key": "buttonColor",
+							"type": "color",
+							"label": __( "Button text", 'bright-addons-blocks-library' )
+						},
+						{
+							"key": "errorColor",
+							"type": "color",
+							"label": __( "Errors", 'bright-addons-blocks-library' )
+						},
+						{
+							"key": "successColor",
+							"type": "color",
+							"label": __( "Success message", 'bright-addons-blocks-library' )
+						}
+					]
+				}
+			]
+		},
 		"bright-addons/gravity-forms-styler": {
 			"panels": [
 				{
@@ -6275,6 +6669,346 @@
 							"key": "titleColor",
 							"type": "color",
 							"label": __( "Job title", 'bright-addons-blocks-library' )
+						}
+					]
+				}
+			]
+		},
+		"bright-addons/nav-menu": {
+			"panels": [
+				{
+					"title": __( "Menu", 'bright-addons-blocks-library' ),
+					"controls": [
+						{
+							"key": "menu",
+							"type": "source",
+							"label": __( "Menu", 'bright-addons-blocks-library' ),
+							"source": "navMenus",
+							"placeholder": __( "— Your pages (until you choose a menu) —", 'bright-addons-blocks-library' ),
+							"empty": __( "No menus yet. Create one in Appearance › Menus; until then your top pages are shown.", 'bright-addons-blocks-library' )
+						},
+						{
+							"key": "menuNote",
+							"type": "notice",
+							"label": __( "Create and edit menus in Appearance › Menus. To add a mega menu, design it in Bright Blocks › Header & Footer (type \"Mega menu\"), then pick it on a top-level menu item.", 'bright-addons-blocks-library' )
+						},
+						{
+							"key": "layout",
+							"type": "buttons",
+							"label": __( "Layout", 'bright-addons-blocks-library' ),
+							"options": [
+								{
+									"value": "horizontal",
+									"label": __( "Horizontal", 'bright-addons-blocks-library' )
+								},
+								{
+									"value": "vertical",
+									"label": __( "Vertical", 'bright-addons-blocks-library' )
+								}
+							]
+						},
+						{
+							"key": "contentAlign",
+							"type": "buttons",
+							"label": __( "Alignment", 'bright-addons-blocks-library' ),
+							"options": [
+								{
+									"value": "left",
+									"label": __( "Left", 'bright-addons-blocks-library' )
+								},
+								{
+									"value": "center",
+									"label": __( "Center", 'bright-addons-blocks-library' )
+								},
+								{
+									"value": "right",
+									"label": __( "Right", 'bright-addons-blocks-library' )
+								},
+								{
+									"value": "space-between",
+									"label": __( "Spread", 'bright-addons-blocks-library' )
+								}
+							],
+							"show": {
+								"layout": "horizontal"
+							}
+						},
+						{
+							"key": "menuLabel",
+							"type": "text",
+							"label": __( "Menu name for screen readers", 'bright-addons-blocks-library' )
+						}
+					]
+				},
+				{
+					"title": __( "Menu items", 'bright-addons-blocks-library' ),
+					"initialOpen": false,
+					"controls": [
+						{
+							"key": "itemStyle",
+							"type": "buttons",
+							"label": __( "Hover style", 'bright-addons-blocks-library' ),
+							"options": [
+								{
+									"value": "plain",
+									"label": __( "Plain", 'bright-addons-blocks-library' )
+								},
+								{
+									"value": "underline",
+									"label": __( "Underline", 'bright-addons-blocks-library' )
+								},
+								{
+									"value": "pill",
+									"label": __( "Pill", 'bright-addons-blocks-library' )
+								}
+							]
+						},
+						{
+							"key": "gap",
+							"type": "range",
+							"label": __( "Space between items (px)", 'bright-addons-blocks-library' ),
+							"min": 0,
+							"max": 64
+						},
+						{
+							"key": "itemSize",
+							"type": "range",
+							"label": __( "Text size (px)", 'bright-addons-blocks-library' ),
+							"min": 12,
+							"max": 24
+						},
+						{
+							"key": "itemWeight",
+							"type": "select",
+							"label": __( "Text weight", 'bright-addons-blocks-library' ),
+							"options": [
+								{
+									"value": "400",
+									"label": __( "Regular", 'bright-addons-blocks-library' )
+								},
+								{
+									"value": "500",
+									"label": __( "Medium", 'bright-addons-blocks-library' )
+								},
+								{
+									"value": "600",
+									"label": __( "Semibold", 'bright-addons-blocks-library' )
+								},
+								{
+									"value": "700",
+									"label": __( "Bold", 'bright-addons-blocks-library' )
+								}
+							]
+						},
+						{
+							"key": "uppercase",
+							"type": "toggle",
+							"label": __( "Uppercase", 'bright-addons-blocks-library' )
+						},
+						{
+							"key": "showIndicator",
+							"type": "toggle",
+							"label": __( "Arrow on items with a dropdown", 'bright-addons-blocks-library' )
+						}
+					]
+				},
+				{
+					"title": __( "Dropdowns and mega menus", 'bright-addons-blocks-library' ),
+					"initialOpen": false,
+					"controls": [
+						{
+							"key": "dropdownStyle",
+							"type": "buttons",
+							"label": __( "Dropdown style", 'bright-addons-blocks-library' ),
+							"options": [
+								{
+									"value": "modern",
+									"label": __( "Modern", 'bright-addons-blocks-library' )
+								},
+								{
+									"value": "simple",
+									"label": __( "Simple", 'bright-addons-blocks-library' )
+								}
+							]
+						},
+						{
+							"key": "dropdownTrigger",
+							"type": "buttons",
+							"label": __( "Open on", 'bright-addons-blocks-library' ),
+							"options": [
+								{
+									"value": "hover",
+									"label": __( "Hover", 'bright-addons-blocks-library' )
+								},
+								{
+									"value": "click",
+									"label": __( "Click", 'bright-addons-blocks-library' )
+								}
+							]
+						},
+						{
+							"key": "dropdownAnim",
+							"type": "select",
+							"label": __( "Animation", 'bright-addons-blocks-library' ),
+							"options": [
+								{
+									"value": "slide",
+									"label": __( "Slide up", 'bright-addons-blocks-library' )
+								},
+								{
+									"value": "fade",
+									"label": __( "Fade", 'bright-addons-blocks-library' )
+								},
+								{
+									"value": "scale",
+									"label": __( "Zoom", 'bright-addons-blocks-library' )
+								},
+								{
+									"value": "none",
+									"label": __( "None", 'bright-addons-blocks-library' )
+								}
+							]
+						},
+						{
+							"key": "dropdownWidth",
+							"type": "range",
+							"label": __( "Dropdown width (px)", 'bright-addons-blocks-library' ),
+							"min": 160,
+							"max": 400
+						},
+						{
+							"key": "megaWidth",
+							"type": "range",
+							"label": __( "Mega menu width (px)", 'bright-addons-blocks-library' ),
+							"min": 400,
+							"max": 1400,
+							"step": 10,
+							"help": __( "Used for mega menus set to \"Auto width\". Mega menus set to \"Full width\" span the whole window.", 'bright-addons-blocks-library' )
+						}
+					]
+				},
+				{
+					"title": __( "Mobile menu", 'bright-addons-blocks-library' ),
+					"initialOpen": false,
+					"controls": [
+						{
+							"key": "breakpoint",
+							"type": "buttons",
+							"label": __( "Switch to the mobile menu on", 'bright-addons-blocks-library' ),
+							"options": [
+								{
+									"value": "tablet",
+									"label": __( "Tablet & phone", 'bright-addons-blocks-library' )
+								},
+								{
+									"value": "mobile",
+									"label": __( "Phone", 'bright-addons-blocks-library' )
+								},
+								{
+									"value": "never",
+									"label": __( "Never", 'bright-addons-blocks-library' )
+								}
+							]
+						},
+						{
+							"key": "mobileStyle",
+							"type": "buttons",
+							"label": __( "Mobile menu", 'bright-addons-blocks-library' ),
+							"options": [
+								{
+									"value": "offcanvas",
+									"label": __( "Slide-in panel", 'bright-addons-blocks-library' )
+								},
+								{
+									"value": "dropdown",
+									"label": __( "Drop-down", 'bright-addons-blocks-library' )
+								}
+							]
+						},
+						{
+							"key": "offcanvasSide",
+							"type": "buttons",
+							"label": __( "Panel side", 'bright-addons-blocks-library' ),
+							"options": [
+								{
+									"value": "right",
+									"label": __( "Right", 'bright-addons-blocks-library' )
+								},
+								{
+									"value": "left",
+									"label": __( "Left", 'bright-addons-blocks-library' )
+								}
+							],
+							"show": {
+								"mobileStyle": "offcanvas"
+							}
+						},
+						{
+							"key": "toggleLabel",
+							"type": "text",
+							"label": __( "Text next to the menu icon", 'bright-addons-blocks-library' ),
+							"help": __( "For example \"Menu\". Leave empty for the icon only.", 'bright-addons-blocks-library' )
+						}
+					]
+				},
+				{
+					"title": __( "Colors", 'bright-addons-blocks-library' ),
+					"initialOpen": false,
+					"controls": [
+						{
+							"key": "linkColor",
+							"type": "color",
+							"label": __( "Links", 'bright-addons-blocks-library' )
+						},
+						{
+							"key": "hoverColor",
+							"type": "color",
+							"label": __( "Links on hover", 'bright-addons-blocks-library' )
+						},
+						{
+							"key": "activeColor",
+							"type": "color",
+							"label": __( "Current page", 'bright-addons-blocks-library' )
+						},
+						{
+							"key": "pillBg",
+							"type": "color",
+							"label": __( "Pill / hover background", 'bright-addons-blocks-library' )
+						},
+						{
+							"key": "dropBg",
+							"type": "color",
+							"label": __( "Dropdown background", 'bright-addons-blocks-library' )
+						},
+						{
+							"key": "dropLink",
+							"type": "color",
+							"label": __( "Dropdown links", 'bright-addons-blocks-library' )
+						},
+						{
+							"key": "dropHover",
+							"type": "color",
+							"label": __( "Dropdown links on hover", 'bright-addons-blocks-library' )
+						},
+						{
+							"key": "dropHoverBg",
+							"type": "color",
+							"label": __( "Dropdown hover background", 'bright-addons-blocks-library' )
+						},
+						{
+							"key": "toggleColor",
+							"type": "color",
+							"label": __( "Mobile menu icon", 'bright-addons-blocks-library' )
+						},
+						{
+							"key": "panelBg",
+							"type": "color",
+							"label": __( "Mobile menu background", 'bright-addons-blocks-library' )
+						},
+						{
+							"key": "panelLink",
+							"type": "color",
+							"label": __( "Mobile menu links", 'bright-addons-blocks-library' )
 						}
 					]
 				}
