@@ -81,6 +81,25 @@
 .babl-section.babl-justify-space-between > .babl-section__inner { justify-content: space-between; }
 .babl-section.babl-justify-space-around > .babl-section__inner { justify-content: space-around; }
 
+/* Full width and 100% width: break out of the theme's content container on any theme.
+   layout-view.js measures the real position and sets --bs-stretch-l / -r / -w, so the
+   section also lines up when the content area is not centered (sidebars, RTL) and
+   leaves out the scrollbar. Before it runs, the CSS-only fallback below is used. */
+.babl-section.is-stretched:not(.babl-is-editor) {
+	box-sizing: border-box;
+	width: var(--bs-stretch-w, 100vw) !important;
+	max-width: none !important;
+	margin-left: var(--bs-stretch-l, calc(50% - 50vw)) !important;
+	margin-right: var(--bs-stretch-r, calc(50% - 50vw)) !important;
+}
+/* A section inside a column always uses the column's width. */
+.babl-column .babl-section.is-stretched:not(.babl-is-editor) {
+	width: auto !important;
+	max-width: 100% !important;
+	margin-left: 0 !important;
+	margin-right: 0 !important;
+}
+
 /* Shape dividers */
 .babl-shape {
 	position: absolute;

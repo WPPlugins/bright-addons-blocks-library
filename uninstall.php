@@ -10,3 +10,5 @@ if ( ! defined( 'WP_UNINSTALL_PLUGIN' ) ) {
 }
 
 delete_option( 'babl_disabled_blocks' );
+delete_option( 'babl_installed' );
+delete_option( 'babl_review_notice' );

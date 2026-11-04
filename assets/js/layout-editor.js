@@ -211,6 +211,9 @@
 		var vars = {};
 		var classes = [ 'babl', 'babl-section', 'babl-is-editor' ];
 		classes.push( a.contentWidth === 'full' ? 'is-content-full' : 'is-content-boxed' );
+		if ( a.stretch !== false ) {
+			classes.push( 'is-stretched' );
+		}
 		classes.push( 'babl-stack-' + choice( a.stackOn, [ 'none', 'tablet', 'mobile' ], 'mobile' ) );
 		classes.push( 'babl-valign-' + choice( a.vAlign, [ 'top', 'center', 'bottom', 'stretch' ], 'stretch' ) );
 		classes.push( 'babl-justify-' + choice( a.justify, [ 'start', 'center', 'end', 'space-between', 'space-around' ], 'start' ) );
@@ -974,13 +977,35 @@
 			el(
 				c.PanelBody,
 				{ title: __( 'Layout', TD ), initialOpen: false },
-				el( Seg, {
+				props.nested
+					? el( 'p', { className: 'babl-lay-help' }, __( 'This section is inside a column, so it uses the width of that column.', TD ) )
+					: el( Seg, {
+						label: __( 'Section width', TD ),
+						value: a.stretch === false ? 'theme' : ( a.contentWidth === 'full' ? 'full100' : 'full' ),
+						onChange: function ( v ) {
+							if ( v === 'theme' ) {
+								set( { stretch: false } );
+							} else {
+								set( { stretch: true, contentWidth: v === 'full100' ? 'full' : 'boxed', align: 'full' } );
+							}
+						},
+						options: [
+							{ value: 'theme', label: __( 'Theme width', TD ) },
+							{ value: 'full', label: __( 'Full width', TD ) },
+							{ value: 'full100', label: __( '100% width', TD ) },
+						],
+						help: a.stretch === false
+							? __( 'The section stays inside your theme\'s content area.', TD )
+							: ( a.contentWidth === 'full'
+								? __( 'Section and columns both run edge to edge on every theme.', TD )
+								: __( 'The background runs edge to edge on every theme; the columns stay in a centered box.', TD ) ),
+					} ),
+				a.stretch === false || props.nested ? el( Seg, {
 					label: __( 'Content width', TD ),
 					value: a.contentWidth || 'boxed',
 					onChange: attrSetter( set, 'contentWidth' ),
 					options: [ { value: 'boxed', label: __( 'Boxed', TD ) }, { value: 'full', label: __( 'Full width', TD ) } ],
-					help: __( 'The section background always follows the block alignment (wide or full width in the toolbar); this sets how wide the columns can get.', TD ),
-				} ),
+				} ) : null,
 				a.contentWidth !== 'full' ? el( Range, { label: __( 'Content max width (px)', TD ), value: isEmpty( a.maxWidth ) ? 1200 : a.maxWidth, min: 480, max: 2000, step: 10, onChange: attrSetter( set, 'maxWidth' ) } ) : null,
 				el( ResponsiveRange, { label: __( 'Space between columns (px)', TD ), value: a.gap, min: 0, max: 160, initial: 32, unit: 'px', onChange: attrSetter( set, 'gap' ) } ),
 				el( ResponsiveRange, {
@@ -1104,6 +1129,9 @@
 		var a = props.attributes;
 		var columns = useColumns( props.clientId );
 		var editor = useDispatch( 'core/block-editor' );
+		var nested = useSelect( function ( select ) {
+			return select( 'core/block-editor' ).getBlockParentsByBlockName( props.clientId, COLUMN ).length > 0;
+		}, [ props.clientId ] );
 		var look = sectionLook( a );
 		var Tag = choice( a.tag, [ 'section', 'div', 'header', 'footer', 'main', 'article', 'aside' ], 'section' );
 		var blockProps = be.useBlockProps( { className: look.classes.join( ' ' ), style: look.vars } );
@@ -1131,7 +1159,7 @@
 					},
 				} )
 			),
-			el( SectionInspector, { attributes: a, setAttributes: props.setAttributes, clientId: props.clientId, columns: columns } ),
+			el( SectionInspector, { attributes: a, setAttributes: props.setAttributes, clientId: props.clientId, columns: columns, nested: nested } ),
 			el(
 				Tag,
 				blockProps,

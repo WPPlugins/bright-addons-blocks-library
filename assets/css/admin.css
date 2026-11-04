@@ -136,3 +136,71 @@
 	font-size: 12.5px;
 	line-height: 1.45;
 }
+.babl-admin__boxes {
+	display: grid;
+	grid-template-columns: minmax(0, 2fr) minmax(0, 1fr);
+	gap: 16px;
+	margin: 28px 0 8px;
+}
+@media (max-width: 960px) {
+	.babl-admin__boxes {
+		grid-template-columns: 1fr;
+	}
+}
+.babl-admin__box {
+	padding: 24px 28px;
+	border: 1px solid #e7e5f5;
+	border-radius: 16px;
+	background: #fff;
+}
+.babl-admin__box h2 {
+	margin: 0 0 8px;
+	font-size: 18px;
+}
+.babl-admin__box--pro {
+	border: 0;
+	background: radial-gradient(70% 120% at 100% 0%, rgba(245, 77, 148, 0.3), transparent 70%), linear-gradient(160deg, #14122b, #2a1d63);
+	color: #c9c6e6;
+}
+.babl-admin__box--pro h2 {
+	color: #fff;
+	font-size: 22px;
+}
+.babl-admin__box--pro ul {
+	margin: 12px 0 16px;
+	padding: 0;
+	list-style: none;
+}
+.babl-admin__box--pro li {
+	position: relative;
+	margin: 6px 0;
+	padding-left: 24px;
+	color: #fff;
+}
+.babl-admin__box--pro li::before {
+	content: "";
+	position: absolute;
+	top: 5px;
+	left: 2px;
+	width: 10px;
+	height: 6px;
+	border-bottom: 2px solid #ffd66b;
+	border-left: 2px solid #ffd66b;
+	transform: rotate(-45deg);
+}
+.babl-admin__cta.button-primary {
+	padding: 4px 18px;
+	border: 0;
+	background: linear-gradient(120deg, #6f4efb, #f54d94);
+	font-weight: 600;
+}
+.babl-admin__cta.button-primary:hover,
+.babl-admin__cta.button-primary:focus {
+	background: linear-gradient(120deg, #6f4efb, #f54d94);
+	filter: brightness(1.08);
+}
+.babl-admin__note {
+	margin: 0;
+	color: #a9a4d6;
+	font-size: 12px;
+}

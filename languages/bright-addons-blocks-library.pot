@@ -2,14 +2,14 @@
 # This file is distributed under the GPL-2.0-or-later.
 msgid ""
 msgstr ""
-"Project-Id-Version: Bright Addons Blocks Library 1.2.0\n"
+"Project-Id-Version: Bright Addons Blocks Library 1.3.0\n"
 "Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/bright-addons-blocks-library\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"POT-Creation-Date: 2026-11-01T12:07:45+00:00\n"
+"POT-Creation-Date: 2026-11-03T13:48:23+00:00\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "X-Generator: WP-CLI 2.12.0\n"
 "X-Domain: bright-addons-blocks-library\n"
@@ -26,12 +26,12 @@ msgstr ""
 
 #. Description of the plugin
 #: bright-addons-blocks-library.php
-msgid "52 beautiful, fast blocks for the WordPress block editor: responsive Section & Columns, advanced heading, info box, tabs, FAQ with schema, pricing table, live search, image gallery, code block, recipe card, QR code, form stylers and more."
+msgid "52 beautiful, fast blocks and a Header & Footer Builder for the WordPress block editor: responsive Section & Columns, advanced heading, info box, tabs, FAQ with schema, pricing table, live search, image gallery, code block, recipe card, QR code, form stylers and more."
 msgstr ""
 
 #. Author of the plugin
 #: bright-addons-blocks-library.php
-#: includes/class-babl-admin.php:161
+#: includes/class-babl-admin.php:199
 #: includes/class-babl-plugin.php:216
 msgid "Bright Addons"
 msgstr ""
@@ -584,53 +584,128 @@ msgstr ""
 msgid "Link"
 msgstr ""
 
-#: includes/class-babl-admin.php:54
-#: includes/class-babl-admin.php:157
+#: includes/class-babl-admin.php:66
+#: includes/class-babl-admin.php:77
+#: includes/class-babl-admin.php:195
 msgid "Bright Addons Blocks"
 msgstr ""
 
-#: includes/class-babl-admin.php:55
+#: includes/class-babl-admin.php:67
 msgid "Bright Blocks"
 msgstr ""
 
-#: includes/class-babl-admin.php:122
+#: includes/class-babl-admin.php:78
+#: includes/class-babl-admin.php:221
+msgid "Blocks"
+msgstr ""
+
+#: includes/class-babl-admin.php:143
 #: assets/js/blocks-config.js:1067
 #: assets/js/blocks-config.js:2493
 msgid "Settings"
 msgstr ""
 
-#: includes/class-babl-admin.php:162
+#: includes/class-babl-admin.php:144
+msgid "Get Pro"
+msgstr ""
+
+#: includes/class-babl-admin.php:159
+msgid "Docs"
+msgstr ""
+
+#: includes/class-babl-admin.php:160
+msgid "Support"
+msgstr ""
+
+#: includes/class-babl-admin.php:200
 msgid "Blocks Library"
 msgstr ""
 
 #. translators: 1: number of active blocks, 2: total number of blocks.
-#: includes/class-babl-admin.php:167
+#: includes/class-babl-admin.php:205
 #, php-format
 msgid "%1$d of %2$d blocks are switched on. Switch off the ones you do not use and they will not load at all."
 msgstr ""
 
-#: includes/class-babl-admin.php:175
-msgid "Bright Addons Pro"
+#: includes/class-babl-admin.php:213
+msgid "Header & Footer Builder"
 msgstr ""
 
-#: includes/class-babl-admin.php:176
-msgid "More blocks, Elementor widgets and extensions with one licence."
+#: includes/class-babl-admin.php:214
+msgid "Design your site header and footer with blocks and choose the pages they show on."
 msgstr ""
 
-#: includes/class-babl-admin.php:183
-msgid "Blocks"
-msgstr ""
-
-#: includes/class-babl-admin.php:185
+#: includes/class-babl-admin.php:223
 msgid "Switch all on"
 msgstr ""
 
-#: includes/class-babl-admin.php:186
+#: includes/class-babl-admin.php:224
 msgid "Switch all off"
 msgstr ""
 
-#: includes/class-babl-admin.php:205
+#: includes/class-babl-admin.php:243
 msgid "Save changes"
+msgstr ""
+
+#: includes/class-babl-admin.php:248
+msgid "Bright Addons Pro"
+msgstr ""
+
+#: includes/class-babl-admin.php:249
+msgid "Want more? Go Pro"
+msgstr ""
+
+#: includes/class-babl-admin.php:250
+msgid "One licence for everything Bright Addons makes, including every free block and widget."
+msgstr ""
+
+#: includes/class-babl-admin.php:252
+msgid "80 premium Elementor widgets and 10 extensions"
+msgstr ""
+
+#: includes/class-babl-admin.php:253
+msgid "Popup Builder and a full Theme Builder for Elementor"
+msgstr ""
+
+#: includes/class-babl-admin.php:254
+msgid "WooCommerce widgets: filters, mini cart, deals and more"
+msgstr ""
+
+#: includes/class-babl-admin.php:255
+msgid "Pro blocks for the block editor are on the way – included with the same licence"
+msgstr ""
+
+#: includes/class-babl-admin.php:256
+msgid "Priority email support"
+msgstr ""
+
+#: includes/class-babl-admin.php:259
+msgid "See Pro plans"
+msgstr ""
+
+#: includes/class-babl-admin.php:261
+msgid "This free plugin is complete on its own and never needs Pro."
+msgstr ""
+
+#: includes/class-babl-admin.php:264
+msgid "Help and feedback"
+msgstr ""
+
+#: includes/class-babl-admin.php:265
+msgid "Questions, ideas for new blocks or found a bug? We read every message."
+msgstr ""
+
+#: includes/class-babl-admin.php:267
+msgid "Documentation"
+msgstr ""
+
+#: includes/class-babl-admin.php:269
+msgid "Support forum"
+msgstr ""
+
+#: includes/class-babl-admin.php:271
+#: includes/class-babl-review-notice.php:122
+msgid "Leave a review"
 msgstr ""
 
 #: includes/class-babl-plugin.php:159
@@ -661,6 +736,181 @@ msgstr ""
 
 #: includes/class-babl-plugin.php:165
 msgid "White"
+msgstr ""
+
+#: includes/class-babl-review-notice.php:118
+msgid "Enjoying Bright Addons Blocks Library?"
+msgstr ""
+
+#: includes/class-babl-review-notice.php:119
+msgid "A quick review on WordPress.org helps other people find the plugin and keeps the free blocks coming. Thank you!"
+msgstr ""
+
+#: includes/class-babl-review-notice.php:123
+msgid "Maybe later"
+msgstr ""
+
+#: includes/class-babl-review-notice.php:124
+msgid "I already did, hide this"
+msgstr ""
+
+#: includes/class-babl-review-notice.php:137
+msgid "Sorry, you are not allowed to do that."
+msgstr ""
+
+#: includes/class-babl-theme-builder.php:54
+msgid "Header"
+msgstr ""
+
+#: includes/class-babl-theme-builder.php:55
+msgid "Footer"
+msgstr ""
+
+#: includes/class-babl-theme-builder.php:66
+msgid "Scrolls away with the page"
+msgstr ""
+
+#: includes/class-babl-theme-builder.php:67
+msgid "Always stays at the top"
+msgstr ""
+
+#: includes/class-babl-theme-builder.php:68
+msgid "Hides when scrolling down, shows when scrolling up"
+msgstr ""
+
+#: includes/class-babl-theme-builder.php:106
+msgid "Headers & Footers"
+msgstr ""
+
+#: includes/class-babl-theme-builder.php:107
+msgid "Header or Footer"
+msgstr ""
+
+#: includes/class-babl-theme-builder.php:108
+#: includes/class-babl-theme-builder.php:109
+msgid "Header & Footer"
+msgstr ""
+
+#: includes/class-babl-theme-builder.php:110
+msgid "Add new"
+msgstr ""
+
+#: includes/class-babl-theme-builder.php:111
+msgid "Add a header or footer"
+msgstr ""
+
+#: includes/class-babl-theme-builder.php:112
+msgid "Edit header or footer"
+msgstr ""
+
+#: includes/class-babl-theme-builder.php:113
+msgid "New header or footer"
+msgstr ""
+
+#: includes/class-babl-theme-builder.php:114
+msgid "Preview"
+msgstr ""
+
+#: includes/class-babl-theme-builder.php:115
+msgid "Search headers and footers"
+msgstr ""
+
+#: includes/class-babl-theme-builder.php:116
+msgid "No headers or footers yet."
+msgstr ""
+
+#: includes/class-babl-theme-builder.php:294
+msgid "Entire site"
+msgstr ""
+
+#: includes/class-babl-theme-builder.php:295
+msgid "Front page"
+msgstr ""
+
+#: includes/class-babl-theme-builder.php:296
+msgid "Blog page (latest posts)"
+msgstr ""
+
+#: includes/class-babl-theme-builder.php:297
+msgid "Search results"
+msgstr ""
+
+#: includes/class-babl-theme-builder.php:298
+msgid "Page not found (404)"
+msgstr ""
+
+#: includes/class-babl-theme-builder.php:299
+msgid "Author archives"
+msgstr ""
+
+#: includes/class-babl-theme-builder.php:300
+msgid "Date archives"
+msgstr ""
+
+#: includes/class-babl-theme-builder.php:304
+msgid "General"
+msgstr ""
+
+#. translators: %s: post type name, for example "Posts" or "Products".
+#: includes/class-babl-theme-builder.php:316
+#, php-format
+msgid "All %s"
+msgstr ""
+
+#. translators: %s: post type name.
+#: includes/class-babl-theme-builder.php:319
+#, php-format
+msgid "%s archive"
+msgstr ""
+
+#: includes/class-babl-theme-builder.php:323
+msgid "Posts, pages and custom post types"
+msgstr ""
+
+#. translators: %s: taxonomy name, for example "Categories".
+#: includes/class-babl-theme-builder.php:333
+#, php-format
+msgid "All %s archives"
+msgstr ""
+
+#: includes/class-babl-theme-builder.php:336
+msgid "Archives and taxonomies"
+msgstr ""
+
+#: includes/class-babl-theme-builder.php:815
+#: assets/js/blocks-config.js:1563
+#: assets/js/blocks-config.js:4045
+msgid "Type"
+msgstr ""
+
+#: includes/class-babl-theme-builder.php:816
+msgid "Shows on"
+msgstr ""
+
+#: includes/class-babl-theme-builder.php:837
+msgid "Nowhere yet"
+msgstr ""
+
+#. translators: %s: list of places.
+#: includes/class-babl-theme-builder.php:841
+#, php-format
+msgid "Not on: %s"
+msgstr ""
+
+#: includes/class-babl-theme-builder.php:859
+msgid "Design your site header and footer with blocks, then choose where each one shows: the entire site, the front page, all posts, pages or custom post types, archives and taxonomies, or single pages and terms. When several fit a page, the most specific one wins."
+msgstr ""
+
+#: includes/class-babl-theme-builder.php:861
+msgid "Add a header"
+msgstr ""
+
+#: includes/class-babl-theme-builder.php:862
+msgid "Add a footer"
+msgstr ""
+
+#: templates/theme-header.php:20
+msgid "Skip to content"
 msgstr ""
 
 #: assets/js/blocks-config.js:11
@@ -1905,11 +2155,6 @@ msgstr ""
 
 #: assets/js/blocks-config.js:1526
 msgid "Portrait"
-msgstr ""
-
-#: assets/js/blocks-config.js:1563
-#: assets/js/blocks-config.js:4045
-msgid "Type"
 msgstr ""
 
 #: assets/js/blocks-config.js:1567

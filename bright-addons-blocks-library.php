@@ -2,8 +2,8 @@
 /**
  * Plugin Name:       Bright Addons Blocks Library
  * Plugin URI:        https://brightaddons.com/
- * Description:       52 beautiful, fast blocks for the WordPress block editor: responsive Section & Columns, advanced heading, info box, tabs, FAQ with schema, pricing table, live search, image gallery, code block, recipe card, QR code, form stylers and more.
- * Version:           1.2.0
+ * Description:       52 beautiful, fast blocks and a Header & Footer Builder for the WordPress block editor: responsive Section & Columns, advanced heading, info box, tabs, FAQ with schema, pricing table, live search, image gallery, code block, recipe card, QR code, form stylers and more.
+ * Version:           1.3.0
  * Requires at least: 6.5
  * Requires PHP:      7.4
  * Author:            Bright Addons
@@ -17,7 +17,7 @@
 
 defined( 'ABSPATH' ) || exit;
 
-define( 'BABL_VERSION', '1.2.0' );
+define( 'BABL_VERSION', '1.3.0' );
 define( 'BABL_FILE', __FILE__ );
 define( 'BABL_PATH', plugin_dir_path( __FILE__ ) );
 define( 'BABL_URL', plugin_dir_url( __FILE__ ) );
@@ -26,6 +26,8 @@ require_once BABL_PATH . 'includes/helpers.php';
 require_once BABL_PATH . 'includes/icons.php';
 require_once BABL_PATH . 'includes/class-babl-plugin.php';
 require_once BABL_PATH . 'includes/class-babl-admin.php';
+require_once BABL_PATH . 'includes/class-babl-theme-builder.php';
+require_once BABL_PATH . 'includes/class-babl-review-notice.php';
 
 // Server-side helpers that belong to single blocks (search endpoint, form plugins and so on).
 foreach ( (array) glob( BABL_PATH . 'includes/blocks/*.php' ) as $babl_file ) {
@@ -34,9 +36,11 @@ foreach ( (array) glob( BABL_PATH . 'includes/blocks/*.php' ) as $babl_file ) {
 unset( $babl_file );
 
 BABL_Plugin::instance();
+BABL_Theme_Builder::init();
 
 if ( is_admin() ) {
 	BABL_Admin::instance();
+	BABL_Review_Notice::instance();
 }
 
 register_activation_hook( __FILE__, array( 'BABL_Plugin', 'activate' ) );

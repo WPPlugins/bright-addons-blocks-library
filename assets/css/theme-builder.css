@@ -1,0 +1,73 @@
+/* Bright Addons Blocks Library – Header and Footer Builder. */
+
+.babl-hf {
+	position: relative;
+	width: 100%;
+}
+
+.babl-hf > :first-child {
+	margin-top: 0;
+}
+
+.babl-hf > :last-child {
+	margin-bottom: 0;
+}
+
+.babl-hf--header {
+	z-index: 990;
+	transition: box-shadow 0.3s ease, transform 0.35s ease;
+}
+
+.babl-hf--header.is-sticky {
+	position: sticky;
+	top: var(--wp-admin--admin-bar--height, 0px);
+}
+
+.babl-hf--header.is-sticky.is-scrolled {
+	box-shadow: 0 6px 24px rgba(20, 18, 43, 0.08);
+}
+
+.babl-hf--header.babl-hf--smart.is-hidden {
+	transform: translateY(-110%);
+}
+
+/* Sections inside a header or footer already span the page. */
+.babl-hf .babl-section.is-stretched {
+	--bs-stretch-l: 0px;
+	--bs-stretch-r: 0px;
+	--bs-stretch-w: 100%;
+}
+
+.babl-skip-link.screen-reader-text {
+	position: absolute !important;
+	width: 1px;
+	height: 1px;
+	overflow: hidden;
+	clip: rect(1px, 1px, 1px, 1px);
+	white-space: nowrap;
+}
+
+.babl-skip-link.screen-reader-text:focus {
+	z-index: 100000;
+	top: 8px;
+	left: 8px;
+	width: auto;
+	height: auto;
+	padding: 12px 18px;
+	clip: auto;
+	border-radius: 6px;
+	background: #fff;
+	color: #14122b;
+	font-weight: 600;
+	box-shadow: 0 4px 16px rgba(0, 0, 0, 0.2);
+}
+
+body.babl-template-canvas {
+	margin: 0;
+}
+
+@media (prefers-reduced-motion: reduce) {
+	.babl-hf--header {
+		transition: none;
+	}
+}

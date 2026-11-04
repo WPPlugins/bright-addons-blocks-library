@@ -4,17 +4,29 @@ Tags: blocks, gutenberg blocks, block editor, page builder, landing page
 Requires at least: 6.5
 Tested up to: 7.1
 Requires PHP: 7.4
-Stable tag: 1.2.0
+Stable tag: 1.3.0
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
-52 fast blocks for the block editor: responsive Section & Columns, info box, tabs, FAQ, pricing table, live search, gallery, form stylers and more.
+52 fast blocks plus a Header & Footer Builder for the block editor: responsive Section & Columns, tabs, FAQ, pricing table, live search and more.
 
 == Description ==
 
 **Bright Addons Blocks Library** adds 52 polished, ready-to-use blocks to the WordPress block editor (Gutenberg). Every block is set up from the sidebar – no code, no page builder, no extra framework.
 
 Built by the team behind [Bright Addons for Elementor](https://wordpress.org/plugins/bright-addons-for-elementor/), with the same clean design.
+
+= Header & Footer Builder =
+
+Design your site header and footer with blocks – logo, menu, buttons, contact details, social icons, anything – and choose exactly where each one shows:
+
+* the entire site, the front page or the blog page,
+* all posts, all pages or all items of any custom post type (products, events, portfolio…),
+* post type archives, category, tag and custom taxonomy archives, search results, 404, author and date archives,
+* single posts, pages, custom posts, categories, tags or terms you pick by name,
+* with exceptions ("everywhere but the checkout page").
+
+When several fit a page, the most specific one wins. Headers can scroll away, stay at the top, or hide while scrolling down and come back when scrolling up. Starter header and footer layouts get you going in one click. Works with block themes and classic themes.
 
 = Why Bright Addons Blocks =
 
@@ -138,6 +150,14 @@ Your site time zone from **Settings › General**. The Event Card uses it too.
 
 Settings with a desktop, tablet and phone switch (padding, gap, column widths, minimum height, corner radius) can have a different value per screen size. Switching the screen in the block settings also switches the editor preview. A tablet or phone value left empty uses the value of the next larger screen. Tablet is 1024px wide and below, phone 767px and below.
 
+= How do I make a section full width? =
+
+Select the Section and open Layout. **Full width** stretches the background to both edges of the window on any theme, even when the theme wraps the content in a narrow container, and keeps the columns in a centered box. **100% width** lets the columns run edge to edge too. **Theme width** keeps the section inside your theme's content area.
+
+= Does the Header & Footer Builder work with my theme? =
+
+Yes. With block themes it replaces the header and footer template parts; with classic themes it replaces the theme's header and footer. Go to **Bright Blocks › Header & Footer**, add a header or footer, and choose where it shows in the Header & Footer settings panel. Pages without a matching template keep your theme's own header and footer.
+
 = Can I put a section inside a column? =
 
 Yes. Add a Section block inside any column to build nested layouts, for example a card with its own two columns.
@@ -168,8 +188,15 @@ All JavaScript and CSS in the plugin is the original, human-readable source. The
 6. All blocks in the "Bright Addons" category of the block inserter, with settings in the sidebar.
 7. Switch blocks on or off on the Bright Blocks settings page.
 8. Section & Columns: a nested, responsive layout with per-device settings in the sidebar.
+9. Header & Footer Builder: a header built with blocks and its display rules.
 
 == Changelog ==
+
+= 1.3.0 =
+* New: Header & Footer Builder. Design headers and footers with blocks and show them on the entire site, the front page, any post type, archives and taxonomies, or single posts, pages and terms, with exceptions. Sticky and hide-on-scroll headers, one-click starter layouts, block and classic theme support.
+* New: Section width setting – Theme width, Full width (columns boxed) or 100% width. Full width now breaks out of the theme's content container on every theme.
+* Fixed: a Section set to full width stayed inside the theme's content container on the front end.
+* New: Get Pro and Docs links on the Plugins screen, a Bright Addons Pro box on the settings page and a one-time, dismissible review request.
 
 = 1.2.0 =
 * New: Section & Columns block – responsive, nestable layouts with per-device spacing, column widths and visibility, backgrounds with overlay and parallax, shape dividers, sticky columns and entrance animations.
@@ -184,6 +211,9 @@ All JavaScript and CSS in the plugin is the original, human-readable source. The
 * First release with 25 blocks.
 
 == Upgrade Notice ==
+
+= 1.3.0 =
+New Header & Footer Builder, and full-width Sections now break out of any theme container.
 
 = 1.2.0 =
 New Section & Columns block for responsive, nested layouts.

@@ -15,6 +15,17 @@ final class BABL_Admin {
 	const PAGE = 'bright-addons-blocks';
 
 	/**
+	 * Bright Addons Pro plans page, tagged so visits from this plugin can be told apart.
+	 */
+	const PRO_URL = 'https://brightaddons.com/pricing/?utm_source=wp-plugin&utm_medium=settings&utm_campaign=free-blocks-plugin';
+
+	/**
+	 * Plugin row links.
+	 */
+	const DOCS_URL    = 'https://brightaddons.com/docs/?utm_source=wp-plugin&utm_medium=plugins-list&utm_campaign=free-blocks-plugin';
+	const SUPPORT_URL = 'https://wordpress.org/support/plugin/bright-addons-blocks-library/';
+
+	/**
 	 * Instance.
 	 *
 	 * @var BABL_Admin|null
@@ -37,10 +48,11 @@ final class BABL_Admin {
 	 * Hooks.
 	 */
 	private function __construct() {
-		add_action( 'admin_menu', array( $this, 'menu' ) );
+		add_action( 'admin_menu', array( $this, 'menu' ), 9 );
 		add_action( 'admin_init', array( $this, 'register_setting' ) );
 		add_action( 'admin_enqueue_scripts', array( $this, 'assets' ) );
 		add_filter( 'plugin_action_links_' . plugin_basename( BABL_FILE ), array( $this, 'action_links' ) );
+		add_filter( 'plugin_row_meta', array( $this, 'row_meta' ), 10, 2 );
 	}
 
 	/**
@@ -58,6 +70,15 @@ final class BABL_Admin {
 			array( $this, 'render' ),
 			$icon,
 			58
+		);
+		// First submenu item: the block switches (the Header & Footer list is added by its post type).
+		add_submenu_page(
+			self::PAGE,
+			__( 'Bright Addons Blocks', 'bright-addons-blocks-library' ),
+			__( 'Blocks', 'bright-addons-blocks-library' ),
+			'manage_options',
+			self::PAGE,
+			array( $this, 'render' )
 		);
 	}
 
@@ -120,6 +141,23 @@ final class BABL_Admin {
 	 */
 	public function action_links( $links ) {
 		array_unshift( $links, '<a href="' . esc_url( admin_url( 'admin.php?page=' . self::PAGE ) ) . '">' . esc_html__( 'Settings', 'bright-addons-blocks-library' ) . '</a>' );
+		$links[] = '<a href="' . esc_url( self::PRO_URL ) . '" target="_blank" rel="noopener noreferrer" style="color:#6f4efb;font-weight:600">' . esc_html__( 'Get Pro', 'bright-addons-blocks-library' ) . '</a>';
+		return $links;
+	}
+
+	/**
+	 * Docs and support links under the plugin description on the Plugins screen.
+	 *
+	 * @param array  $links Links.
+	 * @param string $file  Plugin file.
+	 * @return array
+	 */
+	public function row_meta( $links, $file ) {
+		if ( plugin_basename( BABL_FILE ) !== $file ) {
+			return $links;
+		}
+		$links[] = '<a href="' . esc_url( self::DOCS_URL ) . '" target="_blank" rel="noopener noreferrer">' . esc_html__( 'Docs', 'bright-addons-blocks-library' ) . '</a>';
+		$links[] = '<a href="' . esc_url( self::SUPPORT_URL ) . '" target="_blank" rel="noopener noreferrer">' . esc_html__( 'Support', 'bright-addons-blocks-library' ) . '</a>';
 		return $links;
 	}
 
@@ -171,9 +209,9 @@ final class BABL_Admin {
 						?>
 					</p>
 				</div>
-				<a class="babl-admin__pro" href="<?php echo esc_url( 'https://brightaddons.com/' ); ?>" target="_blank" rel="noopener noreferrer">
-					<strong><?php esc_html_e( 'Bright Addons Pro', 'bright-addons-blocks-library' ); ?></strong>
-					<span><?php esc_html_e( 'More blocks, Elementor widgets and extensions with one licence.', 'bright-addons-blocks-library' ); ?></span>
+				<a class="babl-admin__pro" href="<?php echo esc_url( admin_url( 'edit.php?post_type=' . BABL_Theme_Builder::POST_TYPE ) ); ?>">
+					<strong><?php esc_html_e( 'Header & Footer Builder', 'bright-addons-blocks-library' ); ?></strong>
+					<span><?php esc_html_e( 'Design your site header and footer with blocks and choose the pages they show on.', 'bright-addons-blocks-library' ); ?></span>
 				</a>
 			</div>
 
@@ -204,6 +242,36 @@ final class BABL_Admin {
 				</div>
 				<?php submit_button( __( 'Save changes', 'bright-addons-blocks-library' ) ); ?>
 			</form>
+
+			<div class="babl-admin__boxes">
+				<div class="babl-admin__box babl-admin__box--pro">
+					<p class="babl-admin__eyebrow"><?php esc_html_e( 'Bright Addons Pro', 'bright-addons-blocks-library' ); ?></p>
+					<h2><?php esc_html_e( 'Want more? Go Pro', 'bright-addons-blocks-library' ); ?></h2>
+					<p><?php esc_html_e( 'One licence for everything Bright Addons makes, including every free block and widget.', 'bright-addons-blocks-library' ); ?></p>
+					<ul>
+						<li><?php esc_html_e( '80 premium Elementor widgets and 10 extensions', 'bright-addons-blocks-library' ); ?></li>
+						<li><?php esc_html_e( 'Popup Builder and a full Theme Builder for Elementor', 'bright-addons-blocks-library' ); ?></li>
+						<li><?php esc_html_e( 'WooCommerce widgets: filters, mini cart, deals and more', 'bright-addons-blocks-library' ); ?></li>
+						<li><?php esc_html_e( 'Pro blocks for the block editor are on the way – included with the same licence', 'bright-addons-blocks-library' ); ?></li>
+						<li><?php esc_html_e( 'Priority email support', 'bright-addons-blocks-library' ); ?></li>
+					</ul>
+					<p>
+						<a class="button button-primary babl-admin__cta" href="<?php echo esc_url( self::PRO_URL ); ?>" target="_blank" rel="noopener noreferrer"><?php esc_html_e( 'See Pro plans', 'bright-addons-blocks-library' ); ?></a>
+					</p>
+					<p class="babl-admin__note"><?php esc_html_e( 'This free plugin is complete on its own and never needs Pro.', 'bright-addons-blocks-library' ); ?></p>
+				</div>
+				<div class="babl-admin__box">
+					<h2><?php esc_html_e( 'Help and feedback', 'bright-addons-blocks-library' ); ?></h2>
+					<p><?php esc_html_e( 'Questions, ideas for new blocks or found a bug? We read every message.', 'bright-addons-blocks-library' ); ?></p>
+					<p>
+						<a href="<?php echo esc_url( self::DOCS_URL ); ?>" target="_blank" rel="noopener noreferrer"><?php esc_html_e( 'Documentation', 'bright-addons-blocks-library' ); ?></a>
+						&middot;
+						<a href="<?php echo esc_url( self::SUPPORT_URL ); ?>" target="_blank" rel="noopener noreferrer"><?php esc_html_e( 'Support forum', 'bright-addons-blocks-library' ); ?></a>
+						&middot;
+						<a href="<?php echo esc_url( BABL_Review_Notice::REVIEW_URL ); ?>" target="_blank" rel="noopener noreferrer"><?php esc_html_e( 'Leave a review', 'bright-addons-blocks-library' ); ?></a>
+					</p>
+				</div>
+			</div>
 		</div>
 		<?php
 	}

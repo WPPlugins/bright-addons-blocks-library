@@ -15,6 +15,10 @@ $babl_vars    = array();
 $babl_classes = array( 'babl-section' );
 
 $babl_classes[] = 'full' === babl_attr( $babl_a, 'contentWidth', 'boxed' ) ? 'is-content-full' : 'is-content-boxed';
+// Full width / 100% width: the section breaks out of the theme's content container.
+if ( babl_attr( $babl_a, 'stretch', true ) ) {
+	$babl_classes[] = 'is-stretched';
+}
 $babl_classes[] = 'babl-stack-' . babl_choice( babl_attr( $babl_a, 'stackOn', 'mobile' ), array( 'none', 'tablet', 'mobile' ), 'mobile' );
 $babl_classes[] = 'babl-valign-' . babl_choice( babl_attr( $babl_a, 'vAlign', 'stretch' ), array( 'top', 'center', 'bottom', 'stretch' ), 'stretch' );
 $babl_classes[] = 'babl-justify-' . babl_choice( babl_attr( $babl_a, 'justify', 'start' ), array( 'start', 'center', 'end', 'space-between', 'space-around' ), 'start' );
