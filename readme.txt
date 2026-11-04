@@ -4,7 +4,7 @@ Tags: blocks, gutenberg blocks, block editor, page builder, landing page
 Requires at least: 6.5
 Tested up to: 7.1
 Requires PHP: 7.4
-Stable tag: 1.3.1
+Stable tag: 1.3.2
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -210,6 +210,10 @@ All JavaScript and CSS in the plugin is the original, human-readable source. The
 
 == Changelog ==
 
+= 1.3.2 =
+* Fixed: a mega menu closed when the pointer moved from the menu item down into the panel (modern dropdown style). The panel now stays open on the way down, also on a slightly diagonal path.
+* Improved: top-level dropdowns and mega menus stay open for a moment after the pointer leaves, and switch at once when another menu item is hovered.
+
 = 1.3.1 =
 * New: Nav Menu block – modern and simple dropdowns, hover or click, underline and pill styles, up to five levels, and a slide-in or drop-down mobile menu.
 * New: Mega menus – design them with blocks in Header & Footer and attach them to any top-level menu item, at auto or full width.
@@ -237,6 +241,9 @@ All JavaScript and CSS in the plugin is the original, human-readable source. The
 * First release with 25 blocks.
 
 == Upgrade Notice ==
+
+= 1.3.2 =
+Fixes mega menus closing before the pointer reaches the panel.
 
 = 1.3.1 =
 New Nav Menu block with mega menus, a simple Form builder, and a footer fix for classic themes.

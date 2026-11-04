@@ -242,8 +242,8 @@
 	position: absolute;
 	left: 0;
 	right: 0;
-	top: calc(-1 * (var(--mega-t, 0px) + 14px));
-	height: calc(var(--mega-t, 0px) + 14px);
+	top: calc(-1 * (var(--mega-t, 0px) + 16px));
+	height: calc(var(--mega-t, 0px) + 16px);
 }
 .babl-nav__sub .babl-nav__sub::before {
 	top: 0;
@@ -275,7 +275,9 @@
 .babl-nav:not(.babl-nav--click) .babl-nav__item:focus-within > .babl-nav__sub,
 .babl-nav:not(.babl-nav--click) .babl-nav__item:focus-within > .babl-nav__mega,
 .babl-nav__item.is-open > .babl-nav__sub,
-.babl-nav__item.is-open > .babl-nav__mega {
+.babl-nav__item.is-open > .babl-nav__mega,
+.babl-nav:not(.babl-nav--click) .babl-nav__item.is-hover > .babl-nav__sub,
+.babl-nav:not(.babl-nav--click) .babl-nav__item.is-hover > .babl-nav__mega {
 	display: block;
 }
 .babl-nav__item.is-closed > .babl-nav__sub,
@@ -333,8 +335,11 @@
 .babl-nav--drop-modern .babl-nav__sub .babl-nav__item:hover > .babl-nav__row > .babl-nav__link {
 	transform: translateX(3px);
 }
-.babl-nav--drop-modern .babl-nav__mega {
-	overflow: hidden;
+/* Round the content, not the panel: overflow on the panel itself would cut off
+   the hover bridge above it and the mega menu would close on the way down. */
+.babl-nav--drop-modern .babl-nav__mega-inner {
+	border-radius: inherit;
+	overflow: clip;
 }
 .babl-nav--drop-modern .babl-nav__mega--full {
 	margin-top: 0;

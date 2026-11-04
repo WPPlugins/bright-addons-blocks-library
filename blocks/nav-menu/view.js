@@ -230,6 +230,37 @@
 			} );
 		} );
 
+		// Hover grace: a top-level dropdown or mega menu stays open for a moment
+		// after the pointer leaves, so a slightly diagonal path into the panel
+		// does not close it. Moving onto another top-level item switches at once.
+		var hoverTimer = null;
+		function clearHover( except ) {
+			window.clearTimeout( hoverTimer );
+			nav.querySelectorAll( '.babl-nav__item--d0.is-hover' ).forEach( function ( other ) {
+				if ( other !== except ) {
+					other.classList.remove( 'is-hover' );
+				}
+			} );
+		}
+		nav.querySelectorAll( '.babl-nav__item--d0' ).forEach( function ( top ) {
+			top.addEventListener( 'mouseenter', function () {
+				clearHover( top );
+			} );
+			if ( ! top.classList.contains( 'has-mega' ) && ! top.classList.contains( 'has-children' ) ) {
+				return;
+			}
+			top.addEventListener( 'mouseleave', function () {
+				if ( isMobile( nav ) || nav.classList.contains( 'babl-nav--click' ) ) {
+					return;
+				}
+				clearHover( null );
+				top.classList.add( 'is-hover' );
+				hoverTimer = window.setTimeout( function () {
+					top.classList.remove( 'is-hover' );
+				}, 300 );
+			} );
+		} );
+
 		nav.querySelectorAll( '.babl-nav__item.has-mega, .babl-nav__item.has-children' ).forEach( function ( item ) {
 			item.addEventListener( 'mouseenter', function () {
 				if ( isMobile( nav ) ) {
