@@ -258,6 +258,21 @@
 		);
 	}
 
+	/**
+	 * A select with option groups: groups = [ { label, value } | { label, options: [ { value, label } ] } ].
+	 */
+	function GroupedSelect( props ) {
+		var children = props.groups.map( function ( g ) {
+			if ( g.options ) {
+				return el( 'optgroup', { key: g.label, label: g.label }, g.options.map( function ( o ) {
+					return el( 'option', { key: o.value, value: o.value }, o.label );
+				} ) );
+			}
+			return el( 'option', { key: 'v-' + g.value, value: g.value }, g.label );
+		} );
+		return el( c.SelectControl, Object.assign( {}, props.common, { value: props.value || '', onChange: props.onChange, __next40pxDefaultSize: true } ), children );
+	}
+
 	function GalleryControl( props ) {
 		var images = Array.isArray( props.value ) ? props.value : [];
 		return el(
@@ -537,7 +552,9 @@
 				field = el( c.ToggleControl, Object.assign( {}, common, { checked: !! value, onChange: onChange } ) );
 				break;
 			case 'select':
-				field = el( c.SelectControl, Object.assign( {}, common, { value: value, options: control.options, onChange: onChange, __next40pxDefaultSize: true } ) );
+				field = control.groups
+					? el( GroupedSelect, { common: common, groups: control.groups, value: value, onChange: onChange } )
+					: el( c.SelectControl, Object.assign( {}, common, { value: value, options: control.options, onChange: onChange, __next40pxDefaultSize: true } ) );
 				break;
 			case 'buttons':
 				field = el( SegmentedControl, { control: control, value: value, onChange: onChange } );

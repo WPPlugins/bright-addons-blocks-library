@@ -25,7 +25,7 @@ function babl_layout_register_assets() {
 	wp_register_script(
 		'babl-layout-editor',
 		BABL_URL . 'assets/js/layout-editor.js',
-		array( 'wp-blocks', 'wp-element', 'wp-block-editor', 'wp-components', 'wp-data', 'wp-i18n', 'wp-compose' ),
+		array( 'babl-blocks-config', 'wp-blocks', 'wp-element', 'wp-block-editor', 'wp-components', 'wp-data', 'wp-i18n', 'wp-compose' ),
 		BABL_VERSION,
 		true
 	);
@@ -241,12 +241,12 @@ function babl_layout_decor( $a, $prefix, &$vars, &$classes ) {
 		}
 	}
 
-	$anim = babl_choice( babl_attr( $a, 'animation', 'none' ), array( 'none', 'fade', 'fade-up', 'fade-down', 'fade-left', 'fade-right', 'zoom-in', 'zoom-out' ), 'none' );
-	if ( 'none' !== $anim ) {
-		$classes[]                 = 'babl-anim';
-		$classes[]                 = 'babl-anim--' . $anim;
-		$vars[ $prefix . '-delay' ] = (int) babl_layout_num( babl_attr( $a, 'animDelay', 0 ), 0, 5000 ) . 'ms';
-		$vars[ $prefix . '-dur' ]   = (int) babl_layout_num( babl_attr( $a, 'animDuration', 700 ), 100, 5000 ) . 'ms';
+	// Entrance animation: the same engine as every other block (includes/blocks/animations.php).
+	$anim = ( defined( 'REST_REQUEST' ) && REST_REQUEST ) ? null : babl_animations_args( babl_attr( $a, 'animation', '' ), babl_attr( $a, 'animDelay', 0 ), babl_attr( $a, 'animDuration', 1000 ) );
+	if ( $anim ) {
+		$classes                    = array_merge( $classes, $anim['classes'] );
+		$vars['--babl-anim-delay'] = (int) babl_layout_num( babl_attr( $a, 'animDelay', 0 ), 0, 5000 ) . 'ms';
+		$vars['--babl-anim-dur']   = (int) babl_layout_num( babl_attr( $a, 'animDuration', 1000 ), 100, 5000 ) . 'ms';
 	}
 
 	return '' !== $overlay;

@@ -2,7 +2,7 @@
 	"$schema": "https://schemas.wp.org/trunk/block.json",
 	"apiVersion": 3,
 	"name": "bright-addons/code-block",
-	"version": "1.5.0",
+	"version": "1.5.1",
 	"title": "Code Block",
 	"category": "bright-addons",
 	"icon": "editor-code",
@@ -99,7 +99,7 @@
 		},
 		"bablAnimDur": {
 			"type": "number",
-			"default": 700
+			"default": 1000
 		}
 	},
 	"supports": {

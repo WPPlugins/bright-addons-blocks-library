@@ -190,10 +190,7 @@
 				classes.push( 'babl-hide-' + key );
 			}
 		} );
-		var anim = choice( a.animation, [ 'none', 'fade', 'fade-up', 'fade-down', 'fade-left', 'fade-right', 'zoom-in', 'zoom-out' ], 'none' );
-		if ( anim !== 'none' ) {
-			classes.push( 'babl-anim', 'babl-anim--' + anim );
-		}
+		// The entrance animation only plays on the live page, never in the editor.
 		return overlay !== '';
 	}
 
@@ -389,6 +386,13 @@
 			),
 			props.help ? el( 'p', { className: 'babl-lay-help' }, props.help ) : null
 		);
+	}
+
+	// Saved animation value, with the names used before 1.5.1 mapped to the current ones.
+	function animName( v ) {
+		var old = { fade: 'fade-in', 'fade-up': 'fade-in-up', 'fade-down': 'fade-in-down', 'fade-left': 'fade-in-right', 'fade-right': 'fade-in-left', none: '' };
+		v = v || '';
+		return Object.prototype.hasOwnProperty.call( old, v ) ? old[ v ] : v;
 	}
 
 	function Select( props ) {
@@ -750,23 +754,26 @@
 		return el(
 			c.PanelBody,
 			{ title: __( 'Entrance animation', TD ), initialOpen: false },
-			el( Select, {
-				label: __( 'Animation', TD ),
-				value: a.animation || 'none',
-				onChange: attrSetter( set, 'animation' ),
-				help: __( 'Plays once when it scrolls into view. Visitors who prefer reduced motion see no animation.', TD ),
-				options: [
-					{ value: 'none', label: __( 'None', TD ) },
-					{ value: 'fade', label: __( 'Fade in', TD ) },
-					{ value: 'fade-up', label: __( 'Fade up', TD ) },
-					{ value: 'fade-down', label: __( 'Fade down', TD ) },
-					{ value: 'fade-left', label: __( 'Slide from right', TD ) },
-					{ value: 'fade-right', label: __( 'Slide from left', TD ) },
-					{ value: 'zoom-in', label: __( 'Zoom in', TD ) },
-					{ value: 'zoom-out', label: __( 'Zoom out', TD ) },
-				],
-			} ),
-			a.animation && a.animation !== 'none' ? el(
+			el( Field, null, el(
+				c.SelectControl,
+				{
+					label: __( 'Animation', TD ),
+					value: animName( a.animation ),
+					onChange: attrSetter( set, 'animation' ),
+					help: __( 'Plays once when it scrolls into view. Visitors who prefer reduced motion see no animation.', TD ),
+					__nextHasNoMarginBottom: true,
+					__next40pxDefaultSize: true,
+				},
+				( window.bablAnimations || [ { value: '', label: __( 'None', TD ) } ] ).map( function ( g ) {
+					if ( g.options ) {
+						return el( 'optgroup', { key: g.label, label: g.label }, g.options.map( function ( o ) {
+							return el( 'option', { key: o.value, value: o.value }, o.label );
+						} ) );
+					}
+					return el( 'option', { key: 'none', value: '' }, g.label );
+				} )
+			) ),
+			animName( a.animation ) ? el(
 				Fragment,
 				null,
 				el( Range, { label: __( 'Delay (ms)', TD ), value: a.animDelay, min: 0, max: 3000, step: 50, onChange: attrSetter( set, 'animDelay' ) } ),

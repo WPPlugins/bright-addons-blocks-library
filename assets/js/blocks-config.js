@@ -174,77 +174,316 @@
 							"key": "bablAnim",
 							"type": "select",
 							"label": __( "Animation", 'bright-addons-blocks-library' ),
-							"options": [
+							"groups": [
 								{
-									"value": "",
-									"label": __( "None", 'bright-addons-blocks-library' )
+									"label": __( "None", 'bright-addons-blocks-library' ),
+									"value": ""
 								},
 								{
-									"value": "fade",
-									"label": __( "Fade in", 'bright-addons-blocks-library' )
+									"label": __( "Fading", 'bright-addons-blocks-library' ),
+									"options": [
+										{
+											"value": "fade-in",
+											"label": __( "Fade In", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "fade-in-down",
+											"label": __( "Fade In Down", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "fade-in-left",
+											"label": __( "Fade In Left", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "fade-in-right",
+											"label": __( "Fade In Right", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "fade-in-up",
+											"label": __( "Fade In Up", 'bright-addons-blocks-library' )
+										}
+									]
 								},
 								{
-									"value": "fade-up",
-									"label": __( "Fade up", 'bright-addons-blocks-library' )
+									"label": __( "Zooming", 'bright-addons-blocks-library' ),
+									"options": [
+										{
+											"value": "zoom-in",
+											"label": __( "Zoom In", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "zoom-in-down",
+											"label": __( "Zoom In Down", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "zoom-in-left",
+											"label": __( "Zoom In Left", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "zoom-in-right",
+											"label": __( "Zoom In Right", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "zoom-in-up",
+											"label": __( "Zoom In Up", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "zoom-out",
+											"label": __( "Zoom Out", 'bright-addons-blocks-library' )
+										}
+									]
 								},
 								{
-									"value": "fade-down",
-									"label": __( "Fade down", 'bright-addons-blocks-library' )
+									"label": __( "Bouncing", 'bright-addons-blocks-library' ),
+									"options": [
+										{
+											"value": "bounce-in",
+											"label": __( "Bounce In", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "bounce-in-down",
+											"label": __( "Bounce In Down", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "bounce-in-left",
+											"label": __( "Bounce In Left", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "bounce-in-right",
+											"label": __( "Bounce In Right", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "bounce-in-up",
+											"label": __( "Bounce In Up", 'bright-addons-blocks-library' )
+										}
+									]
 								},
 								{
-									"value": "fade-left",
-									"label": __( "Fade from right", 'bright-addons-blocks-library' )
+									"label": __( "Sliding", 'bright-addons-blocks-library' ),
+									"options": [
+										{
+											"value": "slide-in-down",
+											"label": __( "Slide In Down", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "slide-in-left",
+											"label": __( "Slide In Left", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "slide-in-right",
+											"label": __( "Slide In Right", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "slide-in-up",
+											"label": __( "Slide In Up", 'bright-addons-blocks-library' )
+										}
+									]
 								},
 								{
-									"value": "fade-right",
-									"label": __( "Fade from left", 'bright-addons-blocks-library' )
+									"label": __( "Rotating", 'bright-addons-blocks-library' ),
+									"options": [
+										{
+											"value": "rotate-in",
+											"label": __( "Rotate In", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "rotate-in-down-left",
+											"label": __( "Rotate In Down Left", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "rotate-in-down-right",
+											"label": __( "Rotate In Down Right", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "rotate-in-up-left",
+											"label": __( "Rotate In Up Left", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "rotate-in-up-right",
+											"label": __( "Rotate In Up Right", 'bright-addons-blocks-library' )
+										}
+									]
 								},
 								{
-									"value": "zoom-in",
-									"label": __( "Zoom in", 'bright-addons-blocks-library' )
+									"label": __( "Attention seekers", 'bright-addons-blocks-library' ),
+									"options": [
+										{
+											"value": "bounce",
+											"label": __( "Bounce", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "flash",
+											"label": __( "Flash", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "pulse",
+											"label": __( "Pulse", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "rubber-band",
+											"label": __( "Rubber Band", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "shake",
+											"label": __( "Shake", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "head-shake",
+											"label": __( "Head Shake", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "swing",
+											"label": __( "Swing", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "tada",
+											"label": __( "Tada", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "wobble",
+											"label": __( "Wobble", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "jello",
+											"label": __( "Jello", 'bright-addons-blocks-library' )
+										}
+									]
 								},
 								{
-									"value": "zoom-out",
-									"label": __( "Zoom out", 'bright-addons-blocks-library' )
+									"label": __( "Light speed", 'bright-addons-blocks-library' ),
+									"options": [
+										{
+											"value": "light-speed-in-left",
+											"label": __( "Light Speed In Left", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "light-speed-in-right",
+											"label": __( "Light Speed In Right", 'bright-addons-blocks-library' )
+										}
+									]
+								},
+								{
+									"label": __( "Specials", 'bright-addons-blocks-library' ),
+									"options": [
+										{
+											"value": "roll-in",
+											"label": __( "Roll In", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "flip-in-x",
+											"label": __( "Flip In X", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "flip-in-y",
+											"label": __( "Flip In Y", 'bright-addons-blocks-library' )
+										}
+									]
 								}
 							],
 							"help": __( "Plays once when the block scrolls into view. Visitors who prefer reduced motion see no animation.", 'bright-addons-blocks-library' )
-						},
-						{
-							"key": "bablAnimDelay",
-							"type": "range",
-							"label": __( "Delay (ms)", 'bright-addons-blocks-library' ),
-							"min": 0,
-							"max": 2000,
-							"step": 50,
-							"show": {
-								"bablAnim": [
-									"fade",
-									"fade-up",
-									"fade-down",
-									"fade-left",
-									"fade-right",
-									"zoom-in",
-									"zoom-out"
-								]
-							}
 						},
 						{
 							"key": "bablAnimDur",
 							"type": "range",
 							"label": __( "Duration (ms)", 'bright-addons-blocks-library' ),
 							"min": 200,
-							"max": 2000,
+							"max": 3000,
+							"step": 50,
+							"help": __( "Slow 2000 · Normal 1000 · Fast 750", 'bright-addons-blocks-library' ),
+							"show": {
+								"bablAnim": [
+									"fade-in",
+									"fade-in-down",
+									"fade-in-left",
+									"fade-in-right",
+									"fade-in-up",
+									"zoom-in",
+									"zoom-in-down",
+									"zoom-in-left",
+									"zoom-in-right",
+									"zoom-in-up",
+									"zoom-out",
+									"bounce-in",
+									"bounce-in-down",
+									"bounce-in-left",
+									"bounce-in-right",
+									"bounce-in-up",
+									"slide-in-down",
+									"slide-in-left",
+									"slide-in-right",
+									"slide-in-up",
+									"rotate-in",
+									"rotate-in-down-left",
+									"rotate-in-down-right",
+									"rotate-in-up-left",
+									"rotate-in-up-right",
+									"bounce",
+									"flash",
+									"pulse",
+									"rubber-band",
+									"shake",
+									"head-shake",
+									"swing",
+									"tada",
+									"wobble",
+									"jello",
+									"light-speed-in-left",
+									"light-speed-in-right",
+									"roll-in",
+									"flip-in-x",
+									"flip-in-y"
+								]
+							}
+						},
+						{
+							"key": "bablAnimDelay",
+							"type": "range",
+							"label": __( "Delay (ms)", 'bright-addons-blocks-library' ),
+							"min": 0,
+							"max": 3000,
 							"step": 50,
 							"show": {
 								"bablAnim": [
-									"fade",
-									"fade-up",
-									"fade-down",
-									"fade-left",
-									"fade-right",
+									"fade-in",
+									"fade-in-down",
+									"fade-in-left",
+									"fade-in-right",
+									"fade-in-up",
 									"zoom-in",
-									"zoom-out"
+									"zoom-in-down",
+									"zoom-in-left",
+									"zoom-in-right",
+									"zoom-in-up",
+									"zoom-out",
+									"bounce-in",
+									"bounce-in-down",
+									"bounce-in-left",
+									"bounce-in-right",
+									"bounce-in-up",
+									"slide-in-down",
+									"slide-in-left",
+									"slide-in-right",
+									"slide-in-up",
+									"rotate-in",
+									"rotate-in-down-left",
+									"rotate-in-down-right",
+									"rotate-in-up-left",
+									"rotate-in-up-right",
+									"bounce",
+									"flash",
+									"pulse",
+									"rubber-band",
+									"shake",
+									"head-shake",
+									"swing",
+									"tada",
+									"wobble",
+									"jello",
+									"light-speed-in-left",
+									"light-speed-in-right",
+									"roll-in",
+									"flip-in-x",
+									"flip-in-y"
 								]
 							}
 						}
@@ -465,77 +704,316 @@
 							"key": "bablAnim",
 							"type": "select",
 							"label": __( "Animation", 'bright-addons-blocks-library' ),
-							"options": [
+							"groups": [
 								{
-									"value": "",
-									"label": __( "None", 'bright-addons-blocks-library' )
+									"label": __( "None", 'bright-addons-blocks-library' ),
+									"value": ""
 								},
 								{
-									"value": "fade",
-									"label": __( "Fade in", 'bright-addons-blocks-library' )
+									"label": __( "Fading", 'bright-addons-blocks-library' ),
+									"options": [
+										{
+											"value": "fade-in",
+											"label": __( "Fade In", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "fade-in-down",
+											"label": __( "Fade In Down", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "fade-in-left",
+											"label": __( "Fade In Left", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "fade-in-right",
+											"label": __( "Fade In Right", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "fade-in-up",
+											"label": __( "Fade In Up", 'bright-addons-blocks-library' )
+										}
+									]
 								},
 								{
-									"value": "fade-up",
-									"label": __( "Fade up", 'bright-addons-blocks-library' )
+									"label": __( "Zooming", 'bright-addons-blocks-library' ),
+									"options": [
+										{
+											"value": "zoom-in",
+											"label": __( "Zoom In", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "zoom-in-down",
+											"label": __( "Zoom In Down", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "zoom-in-left",
+											"label": __( "Zoom In Left", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "zoom-in-right",
+											"label": __( "Zoom In Right", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "zoom-in-up",
+											"label": __( "Zoom In Up", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "zoom-out",
+											"label": __( "Zoom Out", 'bright-addons-blocks-library' )
+										}
+									]
 								},
 								{
-									"value": "fade-down",
-									"label": __( "Fade down", 'bright-addons-blocks-library' )
+									"label": __( "Bouncing", 'bright-addons-blocks-library' ),
+									"options": [
+										{
+											"value": "bounce-in",
+											"label": __( "Bounce In", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "bounce-in-down",
+											"label": __( "Bounce In Down", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "bounce-in-left",
+											"label": __( "Bounce In Left", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "bounce-in-right",
+											"label": __( "Bounce In Right", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "bounce-in-up",
+											"label": __( "Bounce In Up", 'bright-addons-blocks-library' )
+										}
+									]
 								},
 								{
-									"value": "fade-left",
-									"label": __( "Fade from right", 'bright-addons-blocks-library' )
+									"label": __( "Sliding", 'bright-addons-blocks-library' ),
+									"options": [
+										{
+											"value": "slide-in-down",
+											"label": __( "Slide In Down", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "slide-in-left",
+											"label": __( "Slide In Left", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "slide-in-right",
+											"label": __( "Slide In Right", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "slide-in-up",
+											"label": __( "Slide In Up", 'bright-addons-blocks-library' )
+										}
+									]
 								},
 								{
-									"value": "fade-right",
-									"label": __( "Fade from left", 'bright-addons-blocks-library' )
+									"label": __( "Rotating", 'bright-addons-blocks-library' ),
+									"options": [
+										{
+											"value": "rotate-in",
+											"label": __( "Rotate In", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "rotate-in-down-left",
+											"label": __( "Rotate In Down Left", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "rotate-in-down-right",
+											"label": __( "Rotate In Down Right", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "rotate-in-up-left",
+											"label": __( "Rotate In Up Left", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "rotate-in-up-right",
+											"label": __( "Rotate In Up Right", 'bright-addons-blocks-library' )
+										}
+									]
 								},
 								{
-									"value": "zoom-in",
-									"label": __( "Zoom in", 'bright-addons-blocks-library' )
+									"label": __( "Attention seekers", 'bright-addons-blocks-library' ),
+									"options": [
+										{
+											"value": "bounce",
+											"label": __( "Bounce", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "flash",
+											"label": __( "Flash", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "pulse",
+											"label": __( "Pulse", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "rubber-band",
+											"label": __( "Rubber Band", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "shake",
+											"label": __( "Shake", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "head-shake",
+											"label": __( "Head Shake", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "swing",
+											"label": __( "Swing", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "tada",
+											"label": __( "Tada", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "wobble",
+											"label": __( "Wobble", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "jello",
+											"label": __( "Jello", 'bright-addons-blocks-library' )
+										}
+									]
 								},
 								{
-									"value": "zoom-out",
-									"label": __( "Zoom out", 'bright-addons-blocks-library' )
+									"label": __( "Light speed", 'bright-addons-blocks-library' ),
+									"options": [
+										{
+											"value": "light-speed-in-left",
+											"label": __( "Light Speed In Left", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "light-speed-in-right",
+											"label": __( "Light Speed In Right", 'bright-addons-blocks-library' )
+										}
+									]
+								},
+								{
+									"label": __( "Specials", 'bright-addons-blocks-library' ),
+									"options": [
+										{
+											"value": "roll-in",
+											"label": __( "Roll In", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "flip-in-x",
+											"label": __( "Flip In X", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "flip-in-y",
+											"label": __( "Flip In Y", 'bright-addons-blocks-library' )
+										}
+									]
 								}
 							],
 							"help": __( "Plays once when the block scrolls into view. Visitors who prefer reduced motion see no animation.", 'bright-addons-blocks-library' )
-						},
-						{
-							"key": "bablAnimDelay",
-							"type": "range",
-							"label": __( "Delay (ms)", 'bright-addons-blocks-library' ),
-							"min": 0,
-							"max": 2000,
-							"step": 50,
-							"show": {
-								"bablAnim": [
-									"fade",
-									"fade-up",
-									"fade-down",
-									"fade-left",
-									"fade-right",
-									"zoom-in",
-									"zoom-out"
-								]
-							}
 						},
 						{
 							"key": "bablAnimDur",
 							"type": "range",
 							"label": __( "Duration (ms)", 'bright-addons-blocks-library' ),
 							"min": 200,
-							"max": 2000,
+							"max": 3000,
+							"step": 50,
+							"help": __( "Slow 2000 · Normal 1000 · Fast 750", 'bright-addons-blocks-library' ),
+							"show": {
+								"bablAnim": [
+									"fade-in",
+									"fade-in-down",
+									"fade-in-left",
+									"fade-in-right",
+									"fade-in-up",
+									"zoom-in",
+									"zoom-in-down",
+									"zoom-in-left",
+									"zoom-in-right",
+									"zoom-in-up",
+									"zoom-out",
+									"bounce-in",
+									"bounce-in-down",
+									"bounce-in-left",
+									"bounce-in-right",
+									"bounce-in-up",
+									"slide-in-down",
+									"slide-in-left",
+									"slide-in-right",
+									"slide-in-up",
+									"rotate-in",
+									"rotate-in-down-left",
+									"rotate-in-down-right",
+									"rotate-in-up-left",
+									"rotate-in-up-right",
+									"bounce",
+									"flash",
+									"pulse",
+									"rubber-band",
+									"shake",
+									"head-shake",
+									"swing",
+									"tada",
+									"wobble",
+									"jello",
+									"light-speed-in-left",
+									"light-speed-in-right",
+									"roll-in",
+									"flip-in-x",
+									"flip-in-y"
+								]
+							}
+						},
+						{
+							"key": "bablAnimDelay",
+							"type": "range",
+							"label": __( "Delay (ms)", 'bright-addons-blocks-library' ),
+							"min": 0,
+							"max": 3000,
 							"step": 50,
 							"show": {
 								"bablAnim": [
-									"fade",
-									"fade-up",
-									"fade-down",
-									"fade-left",
-									"fade-right",
+									"fade-in",
+									"fade-in-down",
+									"fade-in-left",
+									"fade-in-right",
+									"fade-in-up",
 									"zoom-in",
-									"zoom-out"
+									"zoom-in-down",
+									"zoom-in-left",
+									"zoom-in-right",
+									"zoom-in-up",
+									"zoom-out",
+									"bounce-in",
+									"bounce-in-down",
+									"bounce-in-left",
+									"bounce-in-right",
+									"bounce-in-up",
+									"slide-in-down",
+									"slide-in-left",
+									"slide-in-right",
+									"slide-in-up",
+									"rotate-in",
+									"rotate-in-down-left",
+									"rotate-in-down-right",
+									"rotate-in-up-left",
+									"rotate-in-up-right",
+									"bounce",
+									"flash",
+									"pulse",
+									"rubber-band",
+									"shake",
+									"head-shake",
+									"swing",
+									"tada",
+									"wobble",
+									"jello",
+									"light-speed-in-left",
+									"light-speed-in-right",
+									"roll-in",
+									"flip-in-x",
+									"flip-in-y"
 								]
 							}
 						}
@@ -709,77 +1187,316 @@
 							"key": "bablAnim",
 							"type": "select",
 							"label": __( "Animation", 'bright-addons-blocks-library' ),
-							"options": [
+							"groups": [
 								{
-									"value": "",
-									"label": __( "None", 'bright-addons-blocks-library' )
+									"label": __( "None", 'bright-addons-blocks-library' ),
+									"value": ""
 								},
 								{
-									"value": "fade",
-									"label": __( "Fade in", 'bright-addons-blocks-library' )
+									"label": __( "Fading", 'bright-addons-blocks-library' ),
+									"options": [
+										{
+											"value": "fade-in",
+											"label": __( "Fade In", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "fade-in-down",
+											"label": __( "Fade In Down", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "fade-in-left",
+											"label": __( "Fade In Left", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "fade-in-right",
+											"label": __( "Fade In Right", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "fade-in-up",
+											"label": __( "Fade In Up", 'bright-addons-blocks-library' )
+										}
+									]
 								},
 								{
-									"value": "fade-up",
-									"label": __( "Fade up", 'bright-addons-blocks-library' )
+									"label": __( "Zooming", 'bright-addons-blocks-library' ),
+									"options": [
+										{
+											"value": "zoom-in",
+											"label": __( "Zoom In", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "zoom-in-down",
+											"label": __( "Zoom In Down", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "zoom-in-left",
+											"label": __( "Zoom In Left", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "zoom-in-right",
+											"label": __( "Zoom In Right", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "zoom-in-up",
+											"label": __( "Zoom In Up", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "zoom-out",
+											"label": __( "Zoom Out", 'bright-addons-blocks-library' )
+										}
+									]
 								},
 								{
-									"value": "fade-down",
-									"label": __( "Fade down", 'bright-addons-blocks-library' )
+									"label": __( "Bouncing", 'bright-addons-blocks-library' ),
+									"options": [
+										{
+											"value": "bounce-in",
+											"label": __( "Bounce In", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "bounce-in-down",
+											"label": __( "Bounce In Down", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "bounce-in-left",
+											"label": __( "Bounce In Left", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "bounce-in-right",
+											"label": __( "Bounce In Right", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "bounce-in-up",
+											"label": __( "Bounce In Up", 'bright-addons-blocks-library' )
+										}
+									]
 								},
 								{
-									"value": "fade-left",
-									"label": __( "Fade from right", 'bright-addons-blocks-library' )
+									"label": __( "Sliding", 'bright-addons-blocks-library' ),
+									"options": [
+										{
+											"value": "slide-in-down",
+											"label": __( "Slide In Down", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "slide-in-left",
+											"label": __( "Slide In Left", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "slide-in-right",
+											"label": __( "Slide In Right", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "slide-in-up",
+											"label": __( "Slide In Up", 'bright-addons-blocks-library' )
+										}
+									]
 								},
 								{
-									"value": "fade-right",
-									"label": __( "Fade from left", 'bright-addons-blocks-library' )
+									"label": __( "Rotating", 'bright-addons-blocks-library' ),
+									"options": [
+										{
+											"value": "rotate-in",
+											"label": __( "Rotate In", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "rotate-in-down-left",
+											"label": __( "Rotate In Down Left", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "rotate-in-down-right",
+											"label": __( "Rotate In Down Right", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "rotate-in-up-left",
+											"label": __( "Rotate In Up Left", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "rotate-in-up-right",
+											"label": __( "Rotate In Up Right", 'bright-addons-blocks-library' )
+										}
+									]
 								},
 								{
-									"value": "zoom-in",
-									"label": __( "Zoom in", 'bright-addons-blocks-library' )
+									"label": __( "Attention seekers", 'bright-addons-blocks-library' ),
+									"options": [
+										{
+											"value": "bounce",
+											"label": __( "Bounce", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "flash",
+											"label": __( "Flash", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "pulse",
+											"label": __( "Pulse", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "rubber-band",
+											"label": __( "Rubber Band", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "shake",
+											"label": __( "Shake", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "head-shake",
+											"label": __( "Head Shake", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "swing",
+											"label": __( "Swing", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "tada",
+											"label": __( "Tada", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "wobble",
+											"label": __( "Wobble", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "jello",
+											"label": __( "Jello", 'bright-addons-blocks-library' )
+										}
+									]
 								},
 								{
-									"value": "zoom-out",
-									"label": __( "Zoom out", 'bright-addons-blocks-library' )
+									"label": __( "Light speed", 'bright-addons-blocks-library' ),
+									"options": [
+										{
+											"value": "light-speed-in-left",
+											"label": __( "Light Speed In Left", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "light-speed-in-right",
+											"label": __( "Light Speed In Right", 'bright-addons-blocks-library' )
+										}
+									]
+								},
+								{
+									"label": __( "Specials", 'bright-addons-blocks-library' ),
+									"options": [
+										{
+											"value": "roll-in",
+											"label": __( "Roll In", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "flip-in-x",
+											"label": __( "Flip In X", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "flip-in-y",
+											"label": __( "Flip In Y", 'bright-addons-blocks-library' )
+										}
+									]
 								}
 							],
 							"help": __( "Plays once when the block scrolls into view. Visitors who prefer reduced motion see no animation.", 'bright-addons-blocks-library' )
-						},
-						{
-							"key": "bablAnimDelay",
-							"type": "range",
-							"label": __( "Delay (ms)", 'bright-addons-blocks-library' ),
-							"min": 0,
-							"max": 2000,
-							"step": 50,
-							"show": {
-								"bablAnim": [
-									"fade",
-									"fade-up",
-									"fade-down",
-									"fade-left",
-									"fade-right",
-									"zoom-in",
-									"zoom-out"
-								]
-							}
 						},
 						{
 							"key": "bablAnimDur",
 							"type": "range",
 							"label": __( "Duration (ms)", 'bright-addons-blocks-library' ),
 							"min": 200,
-							"max": 2000,
+							"max": 3000,
+							"step": 50,
+							"help": __( "Slow 2000 · Normal 1000 · Fast 750", 'bright-addons-blocks-library' ),
+							"show": {
+								"bablAnim": [
+									"fade-in",
+									"fade-in-down",
+									"fade-in-left",
+									"fade-in-right",
+									"fade-in-up",
+									"zoom-in",
+									"zoom-in-down",
+									"zoom-in-left",
+									"zoom-in-right",
+									"zoom-in-up",
+									"zoom-out",
+									"bounce-in",
+									"bounce-in-down",
+									"bounce-in-left",
+									"bounce-in-right",
+									"bounce-in-up",
+									"slide-in-down",
+									"slide-in-left",
+									"slide-in-right",
+									"slide-in-up",
+									"rotate-in",
+									"rotate-in-down-left",
+									"rotate-in-down-right",
+									"rotate-in-up-left",
+									"rotate-in-up-right",
+									"bounce",
+									"flash",
+									"pulse",
+									"rubber-band",
+									"shake",
+									"head-shake",
+									"swing",
+									"tada",
+									"wobble",
+									"jello",
+									"light-speed-in-left",
+									"light-speed-in-right",
+									"roll-in",
+									"flip-in-x",
+									"flip-in-y"
+								]
+							}
+						},
+						{
+							"key": "bablAnimDelay",
+							"type": "range",
+							"label": __( "Delay (ms)", 'bright-addons-blocks-library' ),
+							"min": 0,
+							"max": 3000,
 							"step": 50,
 							"show": {
 								"bablAnim": [
-									"fade",
-									"fade-up",
-									"fade-down",
-									"fade-left",
-									"fade-right",
+									"fade-in",
+									"fade-in-down",
+									"fade-in-left",
+									"fade-in-right",
+									"fade-in-up",
 									"zoom-in",
-									"zoom-out"
+									"zoom-in-down",
+									"zoom-in-left",
+									"zoom-in-right",
+									"zoom-in-up",
+									"zoom-out",
+									"bounce-in",
+									"bounce-in-down",
+									"bounce-in-left",
+									"bounce-in-right",
+									"bounce-in-up",
+									"slide-in-down",
+									"slide-in-left",
+									"slide-in-right",
+									"slide-in-up",
+									"rotate-in",
+									"rotate-in-down-left",
+									"rotate-in-down-right",
+									"rotate-in-up-left",
+									"rotate-in-up-right",
+									"bounce",
+									"flash",
+									"pulse",
+									"rubber-band",
+									"shake",
+									"head-shake",
+									"swing",
+									"tada",
+									"wobble",
+									"jello",
+									"light-speed-in-left",
+									"light-speed-in-right",
+									"roll-in",
+									"flip-in-x",
+									"flip-in-y"
 								]
 							}
 						}
@@ -928,77 +1645,316 @@
 							"key": "bablAnim",
 							"type": "select",
 							"label": __( "Animation", 'bright-addons-blocks-library' ),
-							"options": [
+							"groups": [
 								{
-									"value": "",
-									"label": __( "None", 'bright-addons-blocks-library' )
+									"label": __( "None", 'bright-addons-blocks-library' ),
+									"value": ""
 								},
 								{
-									"value": "fade",
-									"label": __( "Fade in", 'bright-addons-blocks-library' )
+									"label": __( "Fading", 'bright-addons-blocks-library' ),
+									"options": [
+										{
+											"value": "fade-in",
+											"label": __( "Fade In", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "fade-in-down",
+											"label": __( "Fade In Down", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "fade-in-left",
+											"label": __( "Fade In Left", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "fade-in-right",
+											"label": __( "Fade In Right", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "fade-in-up",
+											"label": __( "Fade In Up", 'bright-addons-blocks-library' )
+										}
+									]
 								},
 								{
-									"value": "fade-up",
-									"label": __( "Fade up", 'bright-addons-blocks-library' )
+									"label": __( "Zooming", 'bright-addons-blocks-library' ),
+									"options": [
+										{
+											"value": "zoom-in",
+											"label": __( "Zoom In", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "zoom-in-down",
+											"label": __( "Zoom In Down", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "zoom-in-left",
+											"label": __( "Zoom In Left", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "zoom-in-right",
+											"label": __( "Zoom In Right", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "zoom-in-up",
+											"label": __( "Zoom In Up", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "zoom-out",
+											"label": __( "Zoom Out", 'bright-addons-blocks-library' )
+										}
+									]
 								},
 								{
-									"value": "fade-down",
-									"label": __( "Fade down", 'bright-addons-blocks-library' )
+									"label": __( "Bouncing", 'bright-addons-blocks-library' ),
+									"options": [
+										{
+											"value": "bounce-in",
+											"label": __( "Bounce In", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "bounce-in-down",
+											"label": __( "Bounce In Down", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "bounce-in-left",
+											"label": __( "Bounce In Left", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "bounce-in-right",
+											"label": __( "Bounce In Right", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "bounce-in-up",
+											"label": __( "Bounce In Up", 'bright-addons-blocks-library' )
+										}
+									]
 								},
 								{
-									"value": "fade-left",
-									"label": __( "Fade from right", 'bright-addons-blocks-library' )
+									"label": __( "Sliding", 'bright-addons-blocks-library' ),
+									"options": [
+										{
+											"value": "slide-in-down",
+											"label": __( "Slide In Down", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "slide-in-left",
+											"label": __( "Slide In Left", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "slide-in-right",
+											"label": __( "Slide In Right", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "slide-in-up",
+											"label": __( "Slide In Up", 'bright-addons-blocks-library' )
+										}
+									]
 								},
 								{
-									"value": "fade-right",
-									"label": __( "Fade from left", 'bright-addons-blocks-library' )
+									"label": __( "Rotating", 'bright-addons-blocks-library' ),
+									"options": [
+										{
+											"value": "rotate-in",
+											"label": __( "Rotate In", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "rotate-in-down-left",
+											"label": __( "Rotate In Down Left", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "rotate-in-down-right",
+											"label": __( "Rotate In Down Right", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "rotate-in-up-left",
+											"label": __( "Rotate In Up Left", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "rotate-in-up-right",
+											"label": __( "Rotate In Up Right", 'bright-addons-blocks-library' )
+										}
+									]
 								},
 								{
-									"value": "zoom-in",
-									"label": __( "Zoom in", 'bright-addons-blocks-library' )
+									"label": __( "Attention seekers", 'bright-addons-blocks-library' ),
+									"options": [
+										{
+											"value": "bounce",
+											"label": __( "Bounce", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "flash",
+											"label": __( "Flash", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "pulse",
+											"label": __( "Pulse", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "rubber-band",
+											"label": __( "Rubber Band", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "shake",
+											"label": __( "Shake", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "head-shake",
+											"label": __( "Head Shake", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "swing",
+											"label": __( "Swing", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "tada",
+											"label": __( "Tada", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "wobble",
+											"label": __( "Wobble", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "jello",
+											"label": __( "Jello", 'bright-addons-blocks-library' )
+										}
+									]
 								},
 								{
-									"value": "zoom-out",
-									"label": __( "Zoom out", 'bright-addons-blocks-library' )
+									"label": __( "Light speed", 'bright-addons-blocks-library' ),
+									"options": [
+										{
+											"value": "light-speed-in-left",
+											"label": __( "Light Speed In Left", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "light-speed-in-right",
+											"label": __( "Light Speed In Right", 'bright-addons-blocks-library' )
+										}
+									]
+								},
+								{
+									"label": __( "Specials", 'bright-addons-blocks-library' ),
+									"options": [
+										{
+											"value": "roll-in",
+											"label": __( "Roll In", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "flip-in-x",
+											"label": __( "Flip In X", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "flip-in-y",
+											"label": __( "Flip In Y", 'bright-addons-blocks-library' )
+										}
+									]
 								}
 							],
 							"help": __( "Plays once when the block scrolls into view. Visitors who prefer reduced motion see no animation.", 'bright-addons-blocks-library' )
-						},
-						{
-							"key": "bablAnimDelay",
-							"type": "range",
-							"label": __( "Delay (ms)", 'bright-addons-blocks-library' ),
-							"min": 0,
-							"max": 2000,
-							"step": 50,
-							"show": {
-								"bablAnim": [
-									"fade",
-									"fade-up",
-									"fade-down",
-									"fade-left",
-									"fade-right",
-									"zoom-in",
-									"zoom-out"
-								]
-							}
 						},
 						{
 							"key": "bablAnimDur",
 							"type": "range",
 							"label": __( "Duration (ms)", 'bright-addons-blocks-library' ),
 							"min": 200,
-							"max": 2000,
+							"max": 3000,
+							"step": 50,
+							"help": __( "Slow 2000 · Normal 1000 · Fast 750", 'bright-addons-blocks-library' ),
+							"show": {
+								"bablAnim": [
+									"fade-in",
+									"fade-in-down",
+									"fade-in-left",
+									"fade-in-right",
+									"fade-in-up",
+									"zoom-in",
+									"zoom-in-down",
+									"zoom-in-left",
+									"zoom-in-right",
+									"zoom-in-up",
+									"zoom-out",
+									"bounce-in",
+									"bounce-in-down",
+									"bounce-in-left",
+									"bounce-in-right",
+									"bounce-in-up",
+									"slide-in-down",
+									"slide-in-left",
+									"slide-in-right",
+									"slide-in-up",
+									"rotate-in",
+									"rotate-in-down-left",
+									"rotate-in-down-right",
+									"rotate-in-up-left",
+									"rotate-in-up-right",
+									"bounce",
+									"flash",
+									"pulse",
+									"rubber-band",
+									"shake",
+									"head-shake",
+									"swing",
+									"tada",
+									"wobble",
+									"jello",
+									"light-speed-in-left",
+									"light-speed-in-right",
+									"roll-in",
+									"flip-in-x",
+									"flip-in-y"
+								]
+							}
+						},
+						{
+							"key": "bablAnimDelay",
+							"type": "range",
+							"label": __( "Delay (ms)", 'bright-addons-blocks-library' ),
+							"min": 0,
+							"max": 3000,
 							"step": 50,
 							"show": {
 								"bablAnim": [
-									"fade",
-									"fade-up",
-									"fade-down",
-									"fade-left",
-									"fade-right",
+									"fade-in",
+									"fade-in-down",
+									"fade-in-left",
+									"fade-in-right",
+									"fade-in-up",
 									"zoom-in",
-									"zoom-out"
+									"zoom-in-down",
+									"zoom-in-left",
+									"zoom-in-right",
+									"zoom-in-up",
+									"zoom-out",
+									"bounce-in",
+									"bounce-in-down",
+									"bounce-in-left",
+									"bounce-in-right",
+									"bounce-in-up",
+									"slide-in-down",
+									"slide-in-left",
+									"slide-in-right",
+									"slide-in-up",
+									"rotate-in",
+									"rotate-in-down-left",
+									"rotate-in-down-right",
+									"rotate-in-up-left",
+									"rotate-in-up-right",
+									"bounce",
+									"flash",
+									"pulse",
+									"rubber-band",
+									"shake",
+									"head-shake",
+									"swing",
+									"tada",
+									"wobble",
+									"jello",
+									"light-speed-in-left",
+									"light-speed-in-right",
+									"roll-in",
+									"flip-in-x",
+									"flip-in-y"
 								]
 							}
 						}
@@ -1175,77 +2131,316 @@
 							"key": "bablAnim",
 							"type": "select",
 							"label": __( "Animation", 'bright-addons-blocks-library' ),
-							"options": [
+							"groups": [
 								{
-									"value": "",
-									"label": __( "None", 'bright-addons-blocks-library' )
+									"label": __( "None", 'bright-addons-blocks-library' ),
+									"value": ""
 								},
 								{
-									"value": "fade",
-									"label": __( "Fade in", 'bright-addons-blocks-library' )
+									"label": __( "Fading", 'bright-addons-blocks-library' ),
+									"options": [
+										{
+											"value": "fade-in",
+											"label": __( "Fade In", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "fade-in-down",
+											"label": __( "Fade In Down", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "fade-in-left",
+											"label": __( "Fade In Left", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "fade-in-right",
+											"label": __( "Fade In Right", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "fade-in-up",
+											"label": __( "Fade In Up", 'bright-addons-blocks-library' )
+										}
+									]
 								},
 								{
-									"value": "fade-up",
-									"label": __( "Fade up", 'bright-addons-blocks-library' )
+									"label": __( "Zooming", 'bright-addons-blocks-library' ),
+									"options": [
+										{
+											"value": "zoom-in",
+											"label": __( "Zoom In", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "zoom-in-down",
+											"label": __( "Zoom In Down", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "zoom-in-left",
+											"label": __( "Zoom In Left", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "zoom-in-right",
+											"label": __( "Zoom In Right", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "zoom-in-up",
+											"label": __( "Zoom In Up", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "zoom-out",
+											"label": __( "Zoom Out", 'bright-addons-blocks-library' )
+										}
+									]
 								},
 								{
-									"value": "fade-down",
-									"label": __( "Fade down", 'bright-addons-blocks-library' )
+									"label": __( "Bouncing", 'bright-addons-blocks-library' ),
+									"options": [
+										{
+											"value": "bounce-in",
+											"label": __( "Bounce In", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "bounce-in-down",
+											"label": __( "Bounce In Down", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "bounce-in-left",
+											"label": __( "Bounce In Left", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "bounce-in-right",
+											"label": __( "Bounce In Right", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "bounce-in-up",
+											"label": __( "Bounce In Up", 'bright-addons-blocks-library' )
+										}
+									]
 								},
 								{
-									"value": "fade-left",
-									"label": __( "Fade from right", 'bright-addons-blocks-library' )
+									"label": __( "Sliding", 'bright-addons-blocks-library' ),
+									"options": [
+										{
+											"value": "slide-in-down",
+											"label": __( "Slide In Down", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "slide-in-left",
+											"label": __( "Slide In Left", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "slide-in-right",
+											"label": __( "Slide In Right", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "slide-in-up",
+											"label": __( "Slide In Up", 'bright-addons-blocks-library' )
+										}
+									]
 								},
 								{
-									"value": "fade-right",
-									"label": __( "Fade from left", 'bright-addons-blocks-library' )
+									"label": __( "Rotating", 'bright-addons-blocks-library' ),
+									"options": [
+										{
+											"value": "rotate-in",
+											"label": __( "Rotate In", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "rotate-in-down-left",
+											"label": __( "Rotate In Down Left", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "rotate-in-down-right",
+											"label": __( "Rotate In Down Right", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "rotate-in-up-left",
+											"label": __( "Rotate In Up Left", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "rotate-in-up-right",
+											"label": __( "Rotate In Up Right", 'bright-addons-blocks-library' )
+										}
+									]
 								},
 								{
-									"value": "zoom-in",
-									"label": __( "Zoom in", 'bright-addons-blocks-library' )
+									"label": __( "Attention seekers", 'bright-addons-blocks-library' ),
+									"options": [
+										{
+											"value": "bounce",
+											"label": __( "Bounce", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "flash",
+											"label": __( "Flash", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "pulse",
+											"label": __( "Pulse", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "rubber-band",
+											"label": __( "Rubber Band", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "shake",
+											"label": __( "Shake", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "head-shake",
+											"label": __( "Head Shake", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "swing",
+											"label": __( "Swing", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "tada",
+											"label": __( "Tada", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "wobble",
+											"label": __( "Wobble", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "jello",
+											"label": __( "Jello", 'bright-addons-blocks-library' )
+										}
+									]
 								},
 								{
-									"value": "zoom-out",
-									"label": __( "Zoom out", 'bright-addons-blocks-library' )
+									"label": __( "Light speed", 'bright-addons-blocks-library' ),
+									"options": [
+										{
+											"value": "light-speed-in-left",
+											"label": __( "Light Speed In Left", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "light-speed-in-right",
+											"label": __( "Light Speed In Right", 'bright-addons-blocks-library' )
+										}
+									]
+								},
+								{
+									"label": __( "Specials", 'bright-addons-blocks-library' ),
+									"options": [
+										{
+											"value": "roll-in",
+											"label": __( "Roll In", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "flip-in-x",
+											"label": __( "Flip In X", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "flip-in-y",
+											"label": __( "Flip In Y", 'bright-addons-blocks-library' )
+										}
+									]
 								}
 							],
 							"help": __( "Plays once when the block scrolls into view. Visitors who prefer reduced motion see no animation.", 'bright-addons-blocks-library' )
-						},
-						{
-							"key": "bablAnimDelay",
-							"type": "range",
-							"label": __( "Delay (ms)", 'bright-addons-blocks-library' ),
-							"min": 0,
-							"max": 2000,
-							"step": 50,
-							"show": {
-								"bablAnim": [
-									"fade",
-									"fade-up",
-									"fade-down",
-									"fade-left",
-									"fade-right",
-									"zoom-in",
-									"zoom-out"
-								]
-							}
 						},
 						{
 							"key": "bablAnimDur",
 							"type": "range",
 							"label": __( "Duration (ms)", 'bright-addons-blocks-library' ),
 							"min": 200,
-							"max": 2000,
+							"max": 3000,
+							"step": 50,
+							"help": __( "Slow 2000 · Normal 1000 · Fast 750", 'bright-addons-blocks-library' ),
+							"show": {
+								"bablAnim": [
+									"fade-in",
+									"fade-in-down",
+									"fade-in-left",
+									"fade-in-right",
+									"fade-in-up",
+									"zoom-in",
+									"zoom-in-down",
+									"zoom-in-left",
+									"zoom-in-right",
+									"zoom-in-up",
+									"zoom-out",
+									"bounce-in",
+									"bounce-in-down",
+									"bounce-in-left",
+									"bounce-in-right",
+									"bounce-in-up",
+									"slide-in-down",
+									"slide-in-left",
+									"slide-in-right",
+									"slide-in-up",
+									"rotate-in",
+									"rotate-in-down-left",
+									"rotate-in-down-right",
+									"rotate-in-up-left",
+									"rotate-in-up-right",
+									"bounce",
+									"flash",
+									"pulse",
+									"rubber-band",
+									"shake",
+									"head-shake",
+									"swing",
+									"tada",
+									"wobble",
+									"jello",
+									"light-speed-in-left",
+									"light-speed-in-right",
+									"roll-in",
+									"flip-in-x",
+									"flip-in-y"
+								]
+							}
+						},
+						{
+							"key": "bablAnimDelay",
+							"type": "range",
+							"label": __( "Delay (ms)", 'bright-addons-blocks-library' ),
+							"min": 0,
+							"max": 3000,
 							"step": 50,
 							"show": {
 								"bablAnim": [
-									"fade",
-									"fade-up",
-									"fade-down",
-									"fade-left",
-									"fade-right",
+									"fade-in",
+									"fade-in-down",
+									"fade-in-left",
+									"fade-in-right",
+									"fade-in-up",
 									"zoom-in",
-									"zoom-out"
+									"zoom-in-down",
+									"zoom-in-left",
+									"zoom-in-right",
+									"zoom-in-up",
+									"zoom-out",
+									"bounce-in",
+									"bounce-in-down",
+									"bounce-in-left",
+									"bounce-in-right",
+									"bounce-in-up",
+									"slide-in-down",
+									"slide-in-left",
+									"slide-in-right",
+									"slide-in-up",
+									"rotate-in",
+									"rotate-in-down-left",
+									"rotate-in-down-right",
+									"rotate-in-up-left",
+									"rotate-in-up-right",
+									"bounce",
+									"flash",
+									"pulse",
+									"rubber-band",
+									"shake",
+									"head-shake",
+									"swing",
+									"tada",
+									"wobble",
+									"jello",
+									"light-speed-in-left",
+									"light-speed-in-right",
+									"roll-in",
+									"flip-in-x",
+									"flip-in-y"
 								]
 							}
 						}
@@ -1374,77 +2569,316 @@
 							"key": "bablAnim",
 							"type": "select",
 							"label": __( "Animation", 'bright-addons-blocks-library' ),
-							"options": [
+							"groups": [
 								{
-									"value": "",
-									"label": __( "None", 'bright-addons-blocks-library' )
+									"label": __( "None", 'bright-addons-blocks-library' ),
+									"value": ""
 								},
 								{
-									"value": "fade",
-									"label": __( "Fade in", 'bright-addons-blocks-library' )
+									"label": __( "Fading", 'bright-addons-blocks-library' ),
+									"options": [
+										{
+											"value": "fade-in",
+											"label": __( "Fade In", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "fade-in-down",
+											"label": __( "Fade In Down", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "fade-in-left",
+											"label": __( "Fade In Left", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "fade-in-right",
+											"label": __( "Fade In Right", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "fade-in-up",
+											"label": __( "Fade In Up", 'bright-addons-blocks-library' )
+										}
+									]
 								},
 								{
-									"value": "fade-up",
-									"label": __( "Fade up", 'bright-addons-blocks-library' )
+									"label": __( "Zooming", 'bright-addons-blocks-library' ),
+									"options": [
+										{
+											"value": "zoom-in",
+											"label": __( "Zoom In", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "zoom-in-down",
+											"label": __( "Zoom In Down", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "zoom-in-left",
+											"label": __( "Zoom In Left", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "zoom-in-right",
+											"label": __( "Zoom In Right", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "zoom-in-up",
+											"label": __( "Zoom In Up", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "zoom-out",
+											"label": __( "Zoom Out", 'bright-addons-blocks-library' )
+										}
+									]
 								},
 								{
-									"value": "fade-down",
-									"label": __( "Fade down", 'bright-addons-blocks-library' )
+									"label": __( "Bouncing", 'bright-addons-blocks-library' ),
+									"options": [
+										{
+											"value": "bounce-in",
+											"label": __( "Bounce In", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "bounce-in-down",
+											"label": __( "Bounce In Down", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "bounce-in-left",
+											"label": __( "Bounce In Left", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "bounce-in-right",
+											"label": __( "Bounce In Right", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "bounce-in-up",
+											"label": __( "Bounce In Up", 'bright-addons-blocks-library' )
+										}
+									]
 								},
 								{
-									"value": "fade-left",
-									"label": __( "Fade from right", 'bright-addons-blocks-library' )
+									"label": __( "Sliding", 'bright-addons-blocks-library' ),
+									"options": [
+										{
+											"value": "slide-in-down",
+											"label": __( "Slide In Down", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "slide-in-left",
+											"label": __( "Slide In Left", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "slide-in-right",
+											"label": __( "Slide In Right", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "slide-in-up",
+											"label": __( "Slide In Up", 'bright-addons-blocks-library' )
+										}
+									]
 								},
 								{
-									"value": "fade-right",
-									"label": __( "Fade from left", 'bright-addons-blocks-library' )
+									"label": __( "Rotating", 'bright-addons-blocks-library' ),
+									"options": [
+										{
+											"value": "rotate-in",
+											"label": __( "Rotate In", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "rotate-in-down-left",
+											"label": __( "Rotate In Down Left", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "rotate-in-down-right",
+											"label": __( "Rotate In Down Right", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "rotate-in-up-left",
+											"label": __( "Rotate In Up Left", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "rotate-in-up-right",
+											"label": __( "Rotate In Up Right", 'bright-addons-blocks-library' )
+										}
+									]
 								},
 								{
-									"value": "zoom-in",
-									"label": __( "Zoom in", 'bright-addons-blocks-library' )
+									"label": __( "Attention seekers", 'bright-addons-blocks-library' ),
+									"options": [
+										{
+											"value": "bounce",
+											"label": __( "Bounce", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "flash",
+											"label": __( "Flash", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "pulse",
+											"label": __( "Pulse", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "rubber-band",
+											"label": __( "Rubber Band", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "shake",
+											"label": __( "Shake", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "head-shake",
+											"label": __( "Head Shake", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "swing",
+											"label": __( "Swing", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "tada",
+											"label": __( "Tada", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "wobble",
+											"label": __( "Wobble", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "jello",
+											"label": __( "Jello", 'bright-addons-blocks-library' )
+										}
+									]
 								},
 								{
-									"value": "zoom-out",
-									"label": __( "Zoom out", 'bright-addons-blocks-library' )
+									"label": __( "Light speed", 'bright-addons-blocks-library' ),
+									"options": [
+										{
+											"value": "light-speed-in-left",
+											"label": __( "Light Speed In Left", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "light-speed-in-right",
+											"label": __( "Light Speed In Right", 'bright-addons-blocks-library' )
+										}
+									]
+								},
+								{
+									"label": __( "Specials", 'bright-addons-blocks-library' ),
+									"options": [
+										{
+											"value": "roll-in",
+											"label": __( "Roll In", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "flip-in-x",
+											"label": __( "Flip In X", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "flip-in-y",
+											"label": __( "Flip In Y", 'bright-addons-blocks-library' )
+										}
+									]
 								}
 							],
 							"help": __( "Plays once when the block scrolls into view. Visitors who prefer reduced motion see no animation.", 'bright-addons-blocks-library' )
-						},
-						{
-							"key": "bablAnimDelay",
-							"type": "range",
-							"label": __( "Delay (ms)", 'bright-addons-blocks-library' ),
-							"min": 0,
-							"max": 2000,
-							"step": 50,
-							"show": {
-								"bablAnim": [
-									"fade",
-									"fade-up",
-									"fade-down",
-									"fade-left",
-									"fade-right",
-									"zoom-in",
-									"zoom-out"
-								]
-							}
 						},
 						{
 							"key": "bablAnimDur",
 							"type": "range",
 							"label": __( "Duration (ms)", 'bright-addons-blocks-library' ),
 							"min": 200,
-							"max": 2000,
+							"max": 3000,
+							"step": 50,
+							"help": __( "Slow 2000 · Normal 1000 · Fast 750", 'bright-addons-blocks-library' ),
+							"show": {
+								"bablAnim": [
+									"fade-in",
+									"fade-in-down",
+									"fade-in-left",
+									"fade-in-right",
+									"fade-in-up",
+									"zoom-in",
+									"zoom-in-down",
+									"zoom-in-left",
+									"zoom-in-right",
+									"zoom-in-up",
+									"zoom-out",
+									"bounce-in",
+									"bounce-in-down",
+									"bounce-in-left",
+									"bounce-in-right",
+									"bounce-in-up",
+									"slide-in-down",
+									"slide-in-left",
+									"slide-in-right",
+									"slide-in-up",
+									"rotate-in",
+									"rotate-in-down-left",
+									"rotate-in-down-right",
+									"rotate-in-up-left",
+									"rotate-in-up-right",
+									"bounce",
+									"flash",
+									"pulse",
+									"rubber-band",
+									"shake",
+									"head-shake",
+									"swing",
+									"tada",
+									"wobble",
+									"jello",
+									"light-speed-in-left",
+									"light-speed-in-right",
+									"roll-in",
+									"flip-in-x",
+									"flip-in-y"
+								]
+							}
+						},
+						{
+							"key": "bablAnimDelay",
+							"type": "range",
+							"label": __( "Delay (ms)", 'bright-addons-blocks-library' ),
+							"min": 0,
+							"max": 3000,
 							"step": 50,
 							"show": {
 								"bablAnim": [
-									"fade",
-									"fade-up",
-									"fade-down",
-									"fade-left",
-									"fade-right",
+									"fade-in",
+									"fade-in-down",
+									"fade-in-left",
+									"fade-in-right",
+									"fade-in-up",
 									"zoom-in",
-									"zoom-out"
+									"zoom-in-down",
+									"zoom-in-left",
+									"zoom-in-right",
+									"zoom-in-up",
+									"zoom-out",
+									"bounce-in",
+									"bounce-in-down",
+									"bounce-in-left",
+									"bounce-in-right",
+									"bounce-in-up",
+									"slide-in-down",
+									"slide-in-left",
+									"slide-in-right",
+									"slide-in-up",
+									"rotate-in",
+									"rotate-in-down-left",
+									"rotate-in-down-right",
+									"rotate-in-up-left",
+									"rotate-in-up-right",
+									"bounce",
+									"flash",
+									"pulse",
+									"rubber-band",
+									"shake",
+									"head-shake",
+									"swing",
+									"tada",
+									"wobble",
+									"jello",
+									"light-speed-in-left",
+									"light-speed-in-right",
+									"roll-in",
+									"flip-in-x",
+									"flip-in-y"
 								]
 							}
 						}
@@ -1544,77 +2978,316 @@
 							"key": "bablAnim",
 							"type": "select",
 							"label": __( "Animation", 'bright-addons-blocks-library' ),
-							"options": [
+							"groups": [
 								{
-									"value": "",
-									"label": __( "None", 'bright-addons-blocks-library' )
+									"label": __( "None", 'bright-addons-blocks-library' ),
+									"value": ""
 								},
 								{
-									"value": "fade",
-									"label": __( "Fade in", 'bright-addons-blocks-library' )
+									"label": __( "Fading", 'bright-addons-blocks-library' ),
+									"options": [
+										{
+											"value": "fade-in",
+											"label": __( "Fade In", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "fade-in-down",
+											"label": __( "Fade In Down", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "fade-in-left",
+											"label": __( "Fade In Left", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "fade-in-right",
+											"label": __( "Fade In Right", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "fade-in-up",
+											"label": __( "Fade In Up", 'bright-addons-blocks-library' )
+										}
+									]
 								},
 								{
-									"value": "fade-up",
-									"label": __( "Fade up", 'bright-addons-blocks-library' )
+									"label": __( "Zooming", 'bright-addons-blocks-library' ),
+									"options": [
+										{
+											"value": "zoom-in",
+											"label": __( "Zoom In", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "zoom-in-down",
+											"label": __( "Zoom In Down", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "zoom-in-left",
+											"label": __( "Zoom In Left", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "zoom-in-right",
+											"label": __( "Zoom In Right", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "zoom-in-up",
+											"label": __( "Zoom In Up", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "zoom-out",
+											"label": __( "Zoom Out", 'bright-addons-blocks-library' )
+										}
+									]
 								},
 								{
-									"value": "fade-down",
-									"label": __( "Fade down", 'bright-addons-blocks-library' )
+									"label": __( "Bouncing", 'bright-addons-blocks-library' ),
+									"options": [
+										{
+											"value": "bounce-in",
+											"label": __( "Bounce In", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "bounce-in-down",
+											"label": __( "Bounce In Down", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "bounce-in-left",
+											"label": __( "Bounce In Left", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "bounce-in-right",
+											"label": __( "Bounce In Right", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "bounce-in-up",
+											"label": __( "Bounce In Up", 'bright-addons-blocks-library' )
+										}
+									]
 								},
 								{
-									"value": "fade-left",
-									"label": __( "Fade from right", 'bright-addons-blocks-library' )
+									"label": __( "Sliding", 'bright-addons-blocks-library' ),
+									"options": [
+										{
+											"value": "slide-in-down",
+											"label": __( "Slide In Down", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "slide-in-left",
+											"label": __( "Slide In Left", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "slide-in-right",
+											"label": __( "Slide In Right", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "slide-in-up",
+											"label": __( "Slide In Up", 'bright-addons-blocks-library' )
+										}
+									]
 								},
 								{
-									"value": "fade-right",
-									"label": __( "Fade from left", 'bright-addons-blocks-library' )
+									"label": __( "Rotating", 'bright-addons-blocks-library' ),
+									"options": [
+										{
+											"value": "rotate-in",
+											"label": __( "Rotate In", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "rotate-in-down-left",
+											"label": __( "Rotate In Down Left", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "rotate-in-down-right",
+											"label": __( "Rotate In Down Right", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "rotate-in-up-left",
+											"label": __( "Rotate In Up Left", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "rotate-in-up-right",
+											"label": __( "Rotate In Up Right", 'bright-addons-blocks-library' )
+										}
+									]
 								},
 								{
-									"value": "zoom-in",
-									"label": __( "Zoom in", 'bright-addons-blocks-library' )
+									"label": __( "Attention seekers", 'bright-addons-blocks-library' ),
+									"options": [
+										{
+											"value": "bounce",
+											"label": __( "Bounce", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "flash",
+											"label": __( "Flash", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "pulse",
+											"label": __( "Pulse", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "rubber-band",
+											"label": __( "Rubber Band", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "shake",
+											"label": __( "Shake", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "head-shake",
+											"label": __( "Head Shake", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "swing",
+											"label": __( "Swing", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "tada",
+											"label": __( "Tada", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "wobble",
+											"label": __( "Wobble", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "jello",
+											"label": __( "Jello", 'bright-addons-blocks-library' )
+										}
+									]
 								},
 								{
-									"value": "zoom-out",
-									"label": __( "Zoom out", 'bright-addons-blocks-library' )
+									"label": __( "Light speed", 'bright-addons-blocks-library' ),
+									"options": [
+										{
+											"value": "light-speed-in-left",
+											"label": __( "Light Speed In Left", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "light-speed-in-right",
+											"label": __( "Light Speed In Right", 'bright-addons-blocks-library' )
+										}
+									]
+								},
+								{
+									"label": __( "Specials", 'bright-addons-blocks-library' ),
+									"options": [
+										{
+											"value": "roll-in",
+											"label": __( "Roll In", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "flip-in-x",
+											"label": __( "Flip In X", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "flip-in-y",
+											"label": __( "Flip In Y", 'bright-addons-blocks-library' )
+										}
+									]
 								}
 							],
 							"help": __( "Plays once when the block scrolls into view. Visitors who prefer reduced motion see no animation.", 'bright-addons-blocks-library' )
-						},
-						{
-							"key": "bablAnimDelay",
-							"type": "range",
-							"label": __( "Delay (ms)", 'bright-addons-blocks-library' ),
-							"min": 0,
-							"max": 2000,
-							"step": 50,
-							"show": {
-								"bablAnim": [
-									"fade",
-									"fade-up",
-									"fade-down",
-									"fade-left",
-									"fade-right",
-									"zoom-in",
-									"zoom-out"
-								]
-							}
 						},
 						{
 							"key": "bablAnimDur",
 							"type": "range",
 							"label": __( "Duration (ms)", 'bright-addons-blocks-library' ),
 							"min": 200,
-							"max": 2000,
+							"max": 3000,
+							"step": 50,
+							"help": __( "Slow 2000 · Normal 1000 · Fast 750", 'bright-addons-blocks-library' ),
+							"show": {
+								"bablAnim": [
+									"fade-in",
+									"fade-in-down",
+									"fade-in-left",
+									"fade-in-right",
+									"fade-in-up",
+									"zoom-in",
+									"zoom-in-down",
+									"zoom-in-left",
+									"zoom-in-right",
+									"zoom-in-up",
+									"zoom-out",
+									"bounce-in",
+									"bounce-in-down",
+									"bounce-in-left",
+									"bounce-in-right",
+									"bounce-in-up",
+									"slide-in-down",
+									"slide-in-left",
+									"slide-in-right",
+									"slide-in-up",
+									"rotate-in",
+									"rotate-in-down-left",
+									"rotate-in-down-right",
+									"rotate-in-up-left",
+									"rotate-in-up-right",
+									"bounce",
+									"flash",
+									"pulse",
+									"rubber-band",
+									"shake",
+									"head-shake",
+									"swing",
+									"tada",
+									"wobble",
+									"jello",
+									"light-speed-in-left",
+									"light-speed-in-right",
+									"roll-in",
+									"flip-in-x",
+									"flip-in-y"
+								]
+							}
+						},
+						{
+							"key": "bablAnimDelay",
+							"type": "range",
+							"label": __( "Delay (ms)", 'bright-addons-blocks-library' ),
+							"min": 0,
+							"max": 3000,
 							"step": 50,
 							"show": {
 								"bablAnim": [
-									"fade",
-									"fade-up",
-									"fade-down",
-									"fade-left",
-									"fade-right",
+									"fade-in",
+									"fade-in-down",
+									"fade-in-left",
+									"fade-in-right",
+									"fade-in-up",
 									"zoom-in",
-									"zoom-out"
+									"zoom-in-down",
+									"zoom-in-left",
+									"zoom-in-right",
+									"zoom-in-up",
+									"zoom-out",
+									"bounce-in",
+									"bounce-in-down",
+									"bounce-in-left",
+									"bounce-in-right",
+									"bounce-in-up",
+									"slide-in-down",
+									"slide-in-left",
+									"slide-in-right",
+									"slide-in-up",
+									"rotate-in",
+									"rotate-in-down-left",
+									"rotate-in-down-right",
+									"rotate-in-up-left",
+									"rotate-in-up-right",
+									"bounce",
+									"flash",
+									"pulse",
+									"rubber-band",
+									"shake",
+									"head-shake",
+									"swing",
+									"tada",
+									"wobble",
+									"jello",
+									"light-speed-in-left",
+									"light-speed-in-right",
+									"roll-in",
+									"flip-in-x",
+									"flip-in-y"
 								]
 							}
 						}
@@ -1774,77 +3447,316 @@
 							"key": "bablAnim",
 							"type": "select",
 							"label": __( "Animation", 'bright-addons-blocks-library' ),
-							"options": [
+							"groups": [
 								{
-									"value": "",
-									"label": __( "None", 'bright-addons-blocks-library' )
+									"label": __( "None", 'bright-addons-blocks-library' ),
+									"value": ""
 								},
 								{
-									"value": "fade",
-									"label": __( "Fade in", 'bright-addons-blocks-library' )
+									"label": __( "Fading", 'bright-addons-blocks-library' ),
+									"options": [
+										{
+											"value": "fade-in",
+											"label": __( "Fade In", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "fade-in-down",
+											"label": __( "Fade In Down", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "fade-in-left",
+											"label": __( "Fade In Left", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "fade-in-right",
+											"label": __( "Fade In Right", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "fade-in-up",
+											"label": __( "Fade In Up", 'bright-addons-blocks-library' )
+										}
+									]
 								},
 								{
-									"value": "fade-up",
-									"label": __( "Fade up", 'bright-addons-blocks-library' )
+									"label": __( "Zooming", 'bright-addons-blocks-library' ),
+									"options": [
+										{
+											"value": "zoom-in",
+											"label": __( "Zoom In", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "zoom-in-down",
+											"label": __( "Zoom In Down", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "zoom-in-left",
+											"label": __( "Zoom In Left", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "zoom-in-right",
+											"label": __( "Zoom In Right", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "zoom-in-up",
+											"label": __( "Zoom In Up", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "zoom-out",
+											"label": __( "Zoom Out", 'bright-addons-blocks-library' )
+										}
+									]
 								},
 								{
-									"value": "fade-down",
-									"label": __( "Fade down", 'bright-addons-blocks-library' )
+									"label": __( "Bouncing", 'bright-addons-blocks-library' ),
+									"options": [
+										{
+											"value": "bounce-in",
+											"label": __( "Bounce In", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "bounce-in-down",
+											"label": __( "Bounce In Down", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "bounce-in-left",
+											"label": __( "Bounce In Left", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "bounce-in-right",
+											"label": __( "Bounce In Right", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "bounce-in-up",
+											"label": __( "Bounce In Up", 'bright-addons-blocks-library' )
+										}
+									]
 								},
 								{
-									"value": "fade-left",
-									"label": __( "Fade from right", 'bright-addons-blocks-library' )
+									"label": __( "Sliding", 'bright-addons-blocks-library' ),
+									"options": [
+										{
+											"value": "slide-in-down",
+											"label": __( "Slide In Down", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "slide-in-left",
+											"label": __( "Slide In Left", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "slide-in-right",
+											"label": __( "Slide In Right", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "slide-in-up",
+											"label": __( "Slide In Up", 'bright-addons-blocks-library' )
+										}
+									]
 								},
 								{
-									"value": "fade-right",
-									"label": __( "Fade from left", 'bright-addons-blocks-library' )
+									"label": __( "Rotating", 'bright-addons-blocks-library' ),
+									"options": [
+										{
+											"value": "rotate-in",
+											"label": __( "Rotate In", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "rotate-in-down-left",
+											"label": __( "Rotate In Down Left", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "rotate-in-down-right",
+											"label": __( "Rotate In Down Right", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "rotate-in-up-left",
+											"label": __( "Rotate In Up Left", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "rotate-in-up-right",
+											"label": __( "Rotate In Up Right", 'bright-addons-blocks-library' )
+										}
+									]
 								},
 								{
-									"value": "zoom-in",
-									"label": __( "Zoom in", 'bright-addons-blocks-library' )
+									"label": __( "Attention seekers", 'bright-addons-blocks-library' ),
+									"options": [
+										{
+											"value": "bounce",
+											"label": __( "Bounce", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "flash",
+											"label": __( "Flash", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "pulse",
+											"label": __( "Pulse", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "rubber-band",
+											"label": __( "Rubber Band", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "shake",
+											"label": __( "Shake", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "head-shake",
+											"label": __( "Head Shake", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "swing",
+											"label": __( "Swing", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "tada",
+											"label": __( "Tada", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "wobble",
+											"label": __( "Wobble", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "jello",
+											"label": __( "Jello", 'bright-addons-blocks-library' )
+										}
+									]
 								},
 								{
-									"value": "zoom-out",
-									"label": __( "Zoom out", 'bright-addons-blocks-library' )
+									"label": __( "Light speed", 'bright-addons-blocks-library' ),
+									"options": [
+										{
+											"value": "light-speed-in-left",
+											"label": __( "Light Speed In Left", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "light-speed-in-right",
+											"label": __( "Light Speed In Right", 'bright-addons-blocks-library' )
+										}
+									]
+								},
+								{
+									"label": __( "Specials", 'bright-addons-blocks-library' ),
+									"options": [
+										{
+											"value": "roll-in",
+											"label": __( "Roll In", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "flip-in-x",
+											"label": __( "Flip In X", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "flip-in-y",
+											"label": __( "Flip In Y", 'bright-addons-blocks-library' )
+										}
+									]
 								}
 							],
 							"help": __( "Plays once when the block scrolls into view. Visitors who prefer reduced motion see no animation.", 'bright-addons-blocks-library' )
-						},
-						{
-							"key": "bablAnimDelay",
-							"type": "range",
-							"label": __( "Delay (ms)", 'bright-addons-blocks-library' ),
-							"min": 0,
-							"max": 2000,
-							"step": 50,
-							"show": {
-								"bablAnim": [
-									"fade",
-									"fade-up",
-									"fade-down",
-									"fade-left",
-									"fade-right",
-									"zoom-in",
-									"zoom-out"
-								]
-							}
 						},
 						{
 							"key": "bablAnimDur",
 							"type": "range",
 							"label": __( "Duration (ms)", 'bright-addons-blocks-library' ),
 							"min": 200,
-							"max": 2000,
+							"max": 3000,
+							"step": 50,
+							"help": __( "Slow 2000 · Normal 1000 · Fast 750", 'bright-addons-blocks-library' ),
+							"show": {
+								"bablAnim": [
+									"fade-in",
+									"fade-in-down",
+									"fade-in-left",
+									"fade-in-right",
+									"fade-in-up",
+									"zoom-in",
+									"zoom-in-down",
+									"zoom-in-left",
+									"zoom-in-right",
+									"zoom-in-up",
+									"zoom-out",
+									"bounce-in",
+									"bounce-in-down",
+									"bounce-in-left",
+									"bounce-in-right",
+									"bounce-in-up",
+									"slide-in-down",
+									"slide-in-left",
+									"slide-in-right",
+									"slide-in-up",
+									"rotate-in",
+									"rotate-in-down-left",
+									"rotate-in-down-right",
+									"rotate-in-up-left",
+									"rotate-in-up-right",
+									"bounce",
+									"flash",
+									"pulse",
+									"rubber-band",
+									"shake",
+									"head-shake",
+									"swing",
+									"tada",
+									"wobble",
+									"jello",
+									"light-speed-in-left",
+									"light-speed-in-right",
+									"roll-in",
+									"flip-in-x",
+									"flip-in-y"
+								]
+							}
+						},
+						{
+							"key": "bablAnimDelay",
+							"type": "range",
+							"label": __( "Delay (ms)", 'bright-addons-blocks-library' ),
+							"min": 0,
+							"max": 3000,
 							"step": 50,
 							"show": {
 								"bablAnim": [
-									"fade",
-									"fade-up",
-									"fade-down",
-									"fade-left",
-									"fade-right",
+									"fade-in",
+									"fade-in-down",
+									"fade-in-left",
+									"fade-in-right",
+									"fade-in-up",
 									"zoom-in",
-									"zoom-out"
+									"zoom-in-down",
+									"zoom-in-left",
+									"zoom-in-right",
+									"zoom-in-up",
+									"zoom-out",
+									"bounce-in",
+									"bounce-in-down",
+									"bounce-in-left",
+									"bounce-in-right",
+									"bounce-in-up",
+									"slide-in-down",
+									"slide-in-left",
+									"slide-in-right",
+									"slide-in-up",
+									"rotate-in",
+									"rotate-in-down-left",
+									"rotate-in-down-right",
+									"rotate-in-up-left",
+									"rotate-in-up-right",
+									"bounce",
+									"flash",
+									"pulse",
+									"rubber-band",
+									"shake",
+									"head-shake",
+									"swing",
+									"tada",
+									"wobble",
+									"jello",
+									"light-speed-in-left",
+									"light-speed-in-right",
+									"roll-in",
+									"flip-in-x",
+									"flip-in-y"
 								]
 							}
 						}
@@ -2009,77 +3921,316 @@
 							"key": "bablAnim",
 							"type": "select",
 							"label": __( "Animation", 'bright-addons-blocks-library' ),
-							"options": [
+							"groups": [
 								{
-									"value": "",
-									"label": __( "None", 'bright-addons-blocks-library' )
+									"label": __( "None", 'bright-addons-blocks-library' ),
+									"value": ""
 								},
 								{
-									"value": "fade",
-									"label": __( "Fade in", 'bright-addons-blocks-library' )
+									"label": __( "Fading", 'bright-addons-blocks-library' ),
+									"options": [
+										{
+											"value": "fade-in",
+											"label": __( "Fade In", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "fade-in-down",
+											"label": __( "Fade In Down", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "fade-in-left",
+											"label": __( "Fade In Left", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "fade-in-right",
+											"label": __( "Fade In Right", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "fade-in-up",
+											"label": __( "Fade In Up", 'bright-addons-blocks-library' )
+										}
+									]
 								},
 								{
-									"value": "fade-up",
-									"label": __( "Fade up", 'bright-addons-blocks-library' )
+									"label": __( "Zooming", 'bright-addons-blocks-library' ),
+									"options": [
+										{
+											"value": "zoom-in",
+											"label": __( "Zoom In", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "zoom-in-down",
+											"label": __( "Zoom In Down", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "zoom-in-left",
+											"label": __( "Zoom In Left", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "zoom-in-right",
+											"label": __( "Zoom In Right", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "zoom-in-up",
+											"label": __( "Zoom In Up", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "zoom-out",
+											"label": __( "Zoom Out", 'bright-addons-blocks-library' )
+										}
+									]
 								},
 								{
-									"value": "fade-down",
-									"label": __( "Fade down", 'bright-addons-blocks-library' )
+									"label": __( "Bouncing", 'bright-addons-blocks-library' ),
+									"options": [
+										{
+											"value": "bounce-in",
+											"label": __( "Bounce In", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "bounce-in-down",
+											"label": __( "Bounce In Down", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "bounce-in-left",
+											"label": __( "Bounce In Left", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "bounce-in-right",
+											"label": __( "Bounce In Right", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "bounce-in-up",
+											"label": __( "Bounce In Up", 'bright-addons-blocks-library' )
+										}
+									]
 								},
 								{
-									"value": "fade-left",
-									"label": __( "Fade from right", 'bright-addons-blocks-library' )
+									"label": __( "Sliding", 'bright-addons-blocks-library' ),
+									"options": [
+										{
+											"value": "slide-in-down",
+											"label": __( "Slide In Down", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "slide-in-left",
+											"label": __( "Slide In Left", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "slide-in-right",
+											"label": __( "Slide In Right", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "slide-in-up",
+											"label": __( "Slide In Up", 'bright-addons-blocks-library' )
+										}
+									]
 								},
 								{
-									"value": "fade-right",
-									"label": __( "Fade from left", 'bright-addons-blocks-library' )
+									"label": __( "Rotating", 'bright-addons-blocks-library' ),
+									"options": [
+										{
+											"value": "rotate-in",
+											"label": __( "Rotate In", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "rotate-in-down-left",
+											"label": __( "Rotate In Down Left", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "rotate-in-down-right",
+											"label": __( "Rotate In Down Right", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "rotate-in-up-left",
+											"label": __( "Rotate In Up Left", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "rotate-in-up-right",
+											"label": __( "Rotate In Up Right", 'bright-addons-blocks-library' )
+										}
+									]
 								},
 								{
-									"value": "zoom-in",
-									"label": __( "Zoom in", 'bright-addons-blocks-library' )
+									"label": __( "Attention seekers", 'bright-addons-blocks-library' ),
+									"options": [
+										{
+											"value": "bounce",
+											"label": __( "Bounce", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "flash",
+											"label": __( "Flash", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "pulse",
+											"label": __( "Pulse", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "rubber-band",
+											"label": __( "Rubber Band", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "shake",
+											"label": __( "Shake", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "head-shake",
+											"label": __( "Head Shake", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "swing",
+											"label": __( "Swing", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "tada",
+											"label": __( "Tada", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "wobble",
+											"label": __( "Wobble", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "jello",
+											"label": __( "Jello", 'bright-addons-blocks-library' )
+										}
+									]
 								},
 								{
-									"value": "zoom-out",
-									"label": __( "Zoom out", 'bright-addons-blocks-library' )
+									"label": __( "Light speed", 'bright-addons-blocks-library' ),
+									"options": [
+										{
+											"value": "light-speed-in-left",
+											"label": __( "Light Speed In Left", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "light-speed-in-right",
+											"label": __( "Light Speed In Right", 'bright-addons-blocks-library' )
+										}
+									]
+								},
+								{
+									"label": __( "Specials", 'bright-addons-blocks-library' ),
+									"options": [
+										{
+											"value": "roll-in",
+											"label": __( "Roll In", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "flip-in-x",
+											"label": __( "Flip In X", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "flip-in-y",
+											"label": __( "Flip In Y", 'bright-addons-blocks-library' )
+										}
+									]
 								}
 							],
 							"help": __( "Plays once when the block scrolls into view. Visitors who prefer reduced motion see no animation.", 'bright-addons-blocks-library' )
-						},
-						{
-							"key": "bablAnimDelay",
-							"type": "range",
-							"label": __( "Delay (ms)", 'bright-addons-blocks-library' ),
-							"min": 0,
-							"max": 2000,
-							"step": 50,
-							"show": {
-								"bablAnim": [
-									"fade",
-									"fade-up",
-									"fade-down",
-									"fade-left",
-									"fade-right",
-									"zoom-in",
-									"zoom-out"
-								]
-							}
 						},
 						{
 							"key": "bablAnimDur",
 							"type": "range",
 							"label": __( "Duration (ms)", 'bright-addons-blocks-library' ),
 							"min": 200,
-							"max": 2000,
+							"max": 3000,
+							"step": 50,
+							"help": __( "Slow 2000 · Normal 1000 · Fast 750", 'bright-addons-blocks-library' ),
+							"show": {
+								"bablAnim": [
+									"fade-in",
+									"fade-in-down",
+									"fade-in-left",
+									"fade-in-right",
+									"fade-in-up",
+									"zoom-in",
+									"zoom-in-down",
+									"zoom-in-left",
+									"zoom-in-right",
+									"zoom-in-up",
+									"zoom-out",
+									"bounce-in",
+									"bounce-in-down",
+									"bounce-in-left",
+									"bounce-in-right",
+									"bounce-in-up",
+									"slide-in-down",
+									"slide-in-left",
+									"slide-in-right",
+									"slide-in-up",
+									"rotate-in",
+									"rotate-in-down-left",
+									"rotate-in-down-right",
+									"rotate-in-up-left",
+									"rotate-in-up-right",
+									"bounce",
+									"flash",
+									"pulse",
+									"rubber-band",
+									"shake",
+									"head-shake",
+									"swing",
+									"tada",
+									"wobble",
+									"jello",
+									"light-speed-in-left",
+									"light-speed-in-right",
+									"roll-in",
+									"flip-in-x",
+									"flip-in-y"
+								]
+							}
+						},
+						{
+							"key": "bablAnimDelay",
+							"type": "range",
+							"label": __( "Delay (ms)", 'bright-addons-blocks-library' ),
+							"min": 0,
+							"max": 3000,
 							"step": 50,
 							"show": {
 								"bablAnim": [
-									"fade",
-									"fade-up",
-									"fade-down",
-									"fade-left",
-									"fade-right",
+									"fade-in",
+									"fade-in-down",
+									"fade-in-left",
+									"fade-in-right",
+									"fade-in-up",
 									"zoom-in",
-									"zoom-out"
+									"zoom-in-down",
+									"zoom-in-left",
+									"zoom-in-right",
+									"zoom-in-up",
+									"zoom-out",
+									"bounce-in",
+									"bounce-in-down",
+									"bounce-in-left",
+									"bounce-in-right",
+									"bounce-in-up",
+									"slide-in-down",
+									"slide-in-left",
+									"slide-in-right",
+									"slide-in-up",
+									"rotate-in",
+									"rotate-in-down-left",
+									"rotate-in-down-right",
+									"rotate-in-up-left",
+									"rotate-in-up-right",
+									"bounce",
+									"flash",
+									"pulse",
+									"rubber-band",
+									"shake",
+									"head-shake",
+									"swing",
+									"tada",
+									"wobble",
+									"jello",
+									"light-speed-in-left",
+									"light-speed-in-right",
+									"roll-in",
+									"flip-in-x",
+									"flip-in-y"
 								]
 							}
 						}
@@ -2204,77 +4355,316 @@
 							"key": "bablAnim",
 							"type": "select",
 							"label": __( "Animation", 'bright-addons-blocks-library' ),
-							"options": [
+							"groups": [
 								{
-									"value": "",
-									"label": __( "None", 'bright-addons-blocks-library' )
+									"label": __( "None", 'bright-addons-blocks-library' ),
+									"value": ""
 								},
 								{
-									"value": "fade",
-									"label": __( "Fade in", 'bright-addons-blocks-library' )
+									"label": __( "Fading", 'bright-addons-blocks-library' ),
+									"options": [
+										{
+											"value": "fade-in",
+											"label": __( "Fade In", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "fade-in-down",
+											"label": __( "Fade In Down", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "fade-in-left",
+											"label": __( "Fade In Left", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "fade-in-right",
+											"label": __( "Fade In Right", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "fade-in-up",
+											"label": __( "Fade In Up", 'bright-addons-blocks-library' )
+										}
+									]
 								},
 								{
-									"value": "fade-up",
-									"label": __( "Fade up", 'bright-addons-blocks-library' )
+									"label": __( "Zooming", 'bright-addons-blocks-library' ),
+									"options": [
+										{
+											"value": "zoom-in",
+											"label": __( "Zoom In", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "zoom-in-down",
+											"label": __( "Zoom In Down", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "zoom-in-left",
+											"label": __( "Zoom In Left", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "zoom-in-right",
+											"label": __( "Zoom In Right", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "zoom-in-up",
+											"label": __( "Zoom In Up", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "zoom-out",
+											"label": __( "Zoom Out", 'bright-addons-blocks-library' )
+										}
+									]
 								},
 								{
-									"value": "fade-down",
-									"label": __( "Fade down", 'bright-addons-blocks-library' )
+									"label": __( "Bouncing", 'bright-addons-blocks-library' ),
+									"options": [
+										{
+											"value": "bounce-in",
+											"label": __( "Bounce In", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "bounce-in-down",
+											"label": __( "Bounce In Down", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "bounce-in-left",
+											"label": __( "Bounce In Left", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "bounce-in-right",
+											"label": __( "Bounce In Right", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "bounce-in-up",
+											"label": __( "Bounce In Up", 'bright-addons-blocks-library' )
+										}
+									]
 								},
 								{
-									"value": "fade-left",
-									"label": __( "Fade from right", 'bright-addons-blocks-library' )
+									"label": __( "Sliding", 'bright-addons-blocks-library' ),
+									"options": [
+										{
+											"value": "slide-in-down",
+											"label": __( "Slide In Down", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "slide-in-left",
+											"label": __( "Slide In Left", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "slide-in-right",
+											"label": __( "Slide In Right", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "slide-in-up",
+											"label": __( "Slide In Up", 'bright-addons-blocks-library' )
+										}
+									]
 								},
 								{
-									"value": "fade-right",
-									"label": __( "Fade from left", 'bright-addons-blocks-library' )
+									"label": __( "Rotating", 'bright-addons-blocks-library' ),
+									"options": [
+										{
+											"value": "rotate-in",
+											"label": __( "Rotate In", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "rotate-in-down-left",
+											"label": __( "Rotate In Down Left", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "rotate-in-down-right",
+											"label": __( "Rotate In Down Right", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "rotate-in-up-left",
+											"label": __( "Rotate In Up Left", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "rotate-in-up-right",
+											"label": __( "Rotate In Up Right", 'bright-addons-blocks-library' )
+										}
+									]
 								},
 								{
-									"value": "zoom-in",
-									"label": __( "Zoom in", 'bright-addons-blocks-library' )
+									"label": __( "Attention seekers", 'bright-addons-blocks-library' ),
+									"options": [
+										{
+											"value": "bounce",
+											"label": __( "Bounce", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "flash",
+											"label": __( "Flash", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "pulse",
+											"label": __( "Pulse", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "rubber-band",
+											"label": __( "Rubber Band", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "shake",
+											"label": __( "Shake", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "head-shake",
+											"label": __( "Head Shake", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "swing",
+											"label": __( "Swing", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "tada",
+											"label": __( "Tada", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "wobble",
+											"label": __( "Wobble", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "jello",
+											"label": __( "Jello", 'bright-addons-blocks-library' )
+										}
+									]
 								},
 								{
-									"value": "zoom-out",
-									"label": __( "Zoom out", 'bright-addons-blocks-library' )
+									"label": __( "Light speed", 'bright-addons-blocks-library' ),
+									"options": [
+										{
+											"value": "light-speed-in-left",
+											"label": __( "Light Speed In Left", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "light-speed-in-right",
+											"label": __( "Light Speed In Right", 'bright-addons-blocks-library' )
+										}
+									]
+								},
+								{
+									"label": __( "Specials", 'bright-addons-blocks-library' ),
+									"options": [
+										{
+											"value": "roll-in",
+											"label": __( "Roll In", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "flip-in-x",
+											"label": __( "Flip In X", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "flip-in-y",
+											"label": __( "Flip In Y", 'bright-addons-blocks-library' )
+										}
+									]
 								}
 							],
 							"help": __( "Plays once when the block scrolls into view. Visitors who prefer reduced motion see no animation.", 'bright-addons-blocks-library' )
-						},
-						{
-							"key": "bablAnimDelay",
-							"type": "range",
-							"label": __( "Delay (ms)", 'bright-addons-blocks-library' ),
-							"min": 0,
-							"max": 2000,
-							"step": 50,
-							"show": {
-								"bablAnim": [
-									"fade",
-									"fade-up",
-									"fade-down",
-									"fade-left",
-									"fade-right",
-									"zoom-in",
-									"zoom-out"
-								]
-							}
 						},
 						{
 							"key": "bablAnimDur",
 							"type": "range",
 							"label": __( "Duration (ms)", 'bright-addons-blocks-library' ),
 							"min": 200,
-							"max": 2000,
+							"max": 3000,
+							"step": 50,
+							"help": __( "Slow 2000 · Normal 1000 · Fast 750", 'bright-addons-blocks-library' ),
+							"show": {
+								"bablAnim": [
+									"fade-in",
+									"fade-in-down",
+									"fade-in-left",
+									"fade-in-right",
+									"fade-in-up",
+									"zoom-in",
+									"zoom-in-down",
+									"zoom-in-left",
+									"zoom-in-right",
+									"zoom-in-up",
+									"zoom-out",
+									"bounce-in",
+									"bounce-in-down",
+									"bounce-in-left",
+									"bounce-in-right",
+									"bounce-in-up",
+									"slide-in-down",
+									"slide-in-left",
+									"slide-in-right",
+									"slide-in-up",
+									"rotate-in",
+									"rotate-in-down-left",
+									"rotate-in-down-right",
+									"rotate-in-up-left",
+									"rotate-in-up-right",
+									"bounce",
+									"flash",
+									"pulse",
+									"rubber-band",
+									"shake",
+									"head-shake",
+									"swing",
+									"tada",
+									"wobble",
+									"jello",
+									"light-speed-in-left",
+									"light-speed-in-right",
+									"roll-in",
+									"flip-in-x",
+									"flip-in-y"
+								]
+							}
+						},
+						{
+							"key": "bablAnimDelay",
+							"type": "range",
+							"label": __( "Delay (ms)", 'bright-addons-blocks-library' ),
+							"min": 0,
+							"max": 3000,
 							"step": 50,
 							"show": {
 								"bablAnim": [
-									"fade",
-									"fade-up",
-									"fade-down",
-									"fade-left",
-									"fade-right",
+									"fade-in",
+									"fade-in-down",
+									"fade-in-left",
+									"fade-in-right",
+									"fade-in-up",
 									"zoom-in",
-									"zoom-out"
+									"zoom-in-down",
+									"zoom-in-left",
+									"zoom-in-right",
+									"zoom-in-up",
+									"zoom-out",
+									"bounce-in",
+									"bounce-in-down",
+									"bounce-in-left",
+									"bounce-in-right",
+									"bounce-in-up",
+									"slide-in-down",
+									"slide-in-left",
+									"slide-in-right",
+									"slide-in-up",
+									"rotate-in",
+									"rotate-in-down-left",
+									"rotate-in-down-right",
+									"rotate-in-up-left",
+									"rotate-in-up-right",
+									"bounce",
+									"flash",
+									"pulse",
+									"rubber-band",
+									"shake",
+									"head-shake",
+									"swing",
+									"tada",
+									"wobble",
+									"jello",
+									"light-speed-in-left",
+									"light-speed-in-right",
+									"roll-in",
+									"flip-in-x",
+									"flip-in-y"
 								]
 							}
 						}
@@ -2435,77 +4825,316 @@
 							"key": "bablAnim",
 							"type": "select",
 							"label": __( "Animation", 'bright-addons-blocks-library' ),
-							"options": [
+							"groups": [
 								{
-									"value": "",
-									"label": __( "None", 'bright-addons-blocks-library' )
+									"label": __( "None", 'bright-addons-blocks-library' ),
+									"value": ""
 								},
 								{
-									"value": "fade",
-									"label": __( "Fade in", 'bright-addons-blocks-library' )
+									"label": __( "Fading", 'bright-addons-blocks-library' ),
+									"options": [
+										{
+											"value": "fade-in",
+											"label": __( "Fade In", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "fade-in-down",
+											"label": __( "Fade In Down", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "fade-in-left",
+											"label": __( "Fade In Left", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "fade-in-right",
+											"label": __( "Fade In Right", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "fade-in-up",
+											"label": __( "Fade In Up", 'bright-addons-blocks-library' )
+										}
+									]
 								},
 								{
-									"value": "fade-up",
-									"label": __( "Fade up", 'bright-addons-blocks-library' )
+									"label": __( "Zooming", 'bright-addons-blocks-library' ),
+									"options": [
+										{
+											"value": "zoom-in",
+											"label": __( "Zoom In", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "zoom-in-down",
+											"label": __( "Zoom In Down", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "zoom-in-left",
+											"label": __( "Zoom In Left", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "zoom-in-right",
+											"label": __( "Zoom In Right", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "zoom-in-up",
+											"label": __( "Zoom In Up", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "zoom-out",
+											"label": __( "Zoom Out", 'bright-addons-blocks-library' )
+										}
+									]
 								},
 								{
-									"value": "fade-down",
-									"label": __( "Fade down", 'bright-addons-blocks-library' )
+									"label": __( "Bouncing", 'bright-addons-blocks-library' ),
+									"options": [
+										{
+											"value": "bounce-in",
+											"label": __( "Bounce In", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "bounce-in-down",
+											"label": __( "Bounce In Down", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "bounce-in-left",
+											"label": __( "Bounce In Left", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "bounce-in-right",
+											"label": __( "Bounce In Right", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "bounce-in-up",
+											"label": __( "Bounce In Up", 'bright-addons-blocks-library' )
+										}
+									]
 								},
 								{
-									"value": "fade-left",
-									"label": __( "Fade from right", 'bright-addons-blocks-library' )
+									"label": __( "Sliding", 'bright-addons-blocks-library' ),
+									"options": [
+										{
+											"value": "slide-in-down",
+											"label": __( "Slide In Down", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "slide-in-left",
+											"label": __( "Slide In Left", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "slide-in-right",
+											"label": __( "Slide In Right", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "slide-in-up",
+											"label": __( "Slide In Up", 'bright-addons-blocks-library' )
+										}
+									]
 								},
 								{
-									"value": "fade-right",
-									"label": __( "Fade from left", 'bright-addons-blocks-library' )
+									"label": __( "Rotating", 'bright-addons-blocks-library' ),
+									"options": [
+										{
+											"value": "rotate-in",
+											"label": __( "Rotate In", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "rotate-in-down-left",
+											"label": __( "Rotate In Down Left", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "rotate-in-down-right",
+											"label": __( "Rotate In Down Right", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "rotate-in-up-left",
+											"label": __( "Rotate In Up Left", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "rotate-in-up-right",
+											"label": __( "Rotate In Up Right", 'bright-addons-blocks-library' )
+										}
+									]
 								},
 								{
-									"value": "zoom-in",
-									"label": __( "Zoom in", 'bright-addons-blocks-library' )
+									"label": __( "Attention seekers", 'bright-addons-blocks-library' ),
+									"options": [
+										{
+											"value": "bounce",
+											"label": __( "Bounce", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "flash",
+											"label": __( "Flash", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "pulse",
+											"label": __( "Pulse", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "rubber-band",
+											"label": __( "Rubber Band", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "shake",
+											"label": __( "Shake", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "head-shake",
+											"label": __( "Head Shake", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "swing",
+											"label": __( "Swing", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "tada",
+											"label": __( "Tada", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "wobble",
+											"label": __( "Wobble", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "jello",
+											"label": __( "Jello", 'bright-addons-blocks-library' )
+										}
+									]
 								},
 								{
-									"value": "zoom-out",
-									"label": __( "Zoom out", 'bright-addons-blocks-library' )
+									"label": __( "Light speed", 'bright-addons-blocks-library' ),
+									"options": [
+										{
+											"value": "light-speed-in-left",
+											"label": __( "Light Speed In Left", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "light-speed-in-right",
+											"label": __( "Light Speed In Right", 'bright-addons-blocks-library' )
+										}
+									]
+								},
+								{
+									"label": __( "Specials", 'bright-addons-blocks-library' ),
+									"options": [
+										{
+											"value": "roll-in",
+											"label": __( "Roll In", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "flip-in-x",
+											"label": __( "Flip In X", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "flip-in-y",
+											"label": __( "Flip In Y", 'bright-addons-blocks-library' )
+										}
+									]
 								}
 							],
 							"help": __( "Plays once when the block scrolls into view. Visitors who prefer reduced motion see no animation.", 'bright-addons-blocks-library' )
-						},
-						{
-							"key": "bablAnimDelay",
-							"type": "range",
-							"label": __( "Delay (ms)", 'bright-addons-blocks-library' ),
-							"min": 0,
-							"max": 2000,
-							"step": 50,
-							"show": {
-								"bablAnim": [
-									"fade",
-									"fade-up",
-									"fade-down",
-									"fade-left",
-									"fade-right",
-									"zoom-in",
-									"zoom-out"
-								]
-							}
 						},
 						{
 							"key": "bablAnimDur",
 							"type": "range",
 							"label": __( "Duration (ms)", 'bright-addons-blocks-library' ),
 							"min": 200,
-							"max": 2000,
+							"max": 3000,
+							"step": 50,
+							"help": __( "Slow 2000 · Normal 1000 · Fast 750", 'bright-addons-blocks-library' ),
+							"show": {
+								"bablAnim": [
+									"fade-in",
+									"fade-in-down",
+									"fade-in-left",
+									"fade-in-right",
+									"fade-in-up",
+									"zoom-in",
+									"zoom-in-down",
+									"zoom-in-left",
+									"zoom-in-right",
+									"zoom-in-up",
+									"zoom-out",
+									"bounce-in",
+									"bounce-in-down",
+									"bounce-in-left",
+									"bounce-in-right",
+									"bounce-in-up",
+									"slide-in-down",
+									"slide-in-left",
+									"slide-in-right",
+									"slide-in-up",
+									"rotate-in",
+									"rotate-in-down-left",
+									"rotate-in-down-right",
+									"rotate-in-up-left",
+									"rotate-in-up-right",
+									"bounce",
+									"flash",
+									"pulse",
+									"rubber-band",
+									"shake",
+									"head-shake",
+									"swing",
+									"tada",
+									"wobble",
+									"jello",
+									"light-speed-in-left",
+									"light-speed-in-right",
+									"roll-in",
+									"flip-in-x",
+									"flip-in-y"
+								]
+							}
+						},
+						{
+							"key": "bablAnimDelay",
+							"type": "range",
+							"label": __( "Delay (ms)", 'bright-addons-blocks-library' ),
+							"min": 0,
+							"max": 3000,
 							"step": 50,
 							"show": {
 								"bablAnim": [
-									"fade",
-									"fade-up",
-									"fade-down",
-									"fade-left",
-									"fade-right",
+									"fade-in",
+									"fade-in-down",
+									"fade-in-left",
+									"fade-in-right",
+									"fade-in-up",
 									"zoom-in",
-									"zoom-out"
+									"zoom-in-down",
+									"zoom-in-left",
+									"zoom-in-right",
+									"zoom-in-up",
+									"zoom-out",
+									"bounce-in",
+									"bounce-in-down",
+									"bounce-in-left",
+									"bounce-in-right",
+									"bounce-in-up",
+									"slide-in-down",
+									"slide-in-left",
+									"slide-in-right",
+									"slide-in-up",
+									"rotate-in",
+									"rotate-in-down-left",
+									"rotate-in-down-right",
+									"rotate-in-up-left",
+									"rotate-in-up-right",
+									"bounce",
+									"flash",
+									"pulse",
+									"rubber-band",
+									"shake",
+									"head-shake",
+									"swing",
+									"tada",
+									"wobble",
+									"jello",
+									"light-speed-in-left",
+									"light-speed-in-right",
+									"roll-in",
+									"flip-in-x",
+									"flip-in-y"
 								]
 							}
 						}
@@ -2590,77 +5219,316 @@
 							"key": "bablAnim",
 							"type": "select",
 							"label": __( "Animation", 'bright-addons-blocks-library' ),
-							"options": [
+							"groups": [
 								{
-									"value": "",
-									"label": __( "None", 'bright-addons-blocks-library' )
+									"label": __( "None", 'bright-addons-blocks-library' ),
+									"value": ""
 								},
 								{
-									"value": "fade",
-									"label": __( "Fade in", 'bright-addons-blocks-library' )
+									"label": __( "Fading", 'bright-addons-blocks-library' ),
+									"options": [
+										{
+											"value": "fade-in",
+											"label": __( "Fade In", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "fade-in-down",
+											"label": __( "Fade In Down", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "fade-in-left",
+											"label": __( "Fade In Left", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "fade-in-right",
+											"label": __( "Fade In Right", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "fade-in-up",
+											"label": __( "Fade In Up", 'bright-addons-blocks-library' )
+										}
+									]
 								},
 								{
-									"value": "fade-up",
-									"label": __( "Fade up", 'bright-addons-blocks-library' )
+									"label": __( "Zooming", 'bright-addons-blocks-library' ),
+									"options": [
+										{
+											"value": "zoom-in",
+											"label": __( "Zoom In", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "zoom-in-down",
+											"label": __( "Zoom In Down", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "zoom-in-left",
+											"label": __( "Zoom In Left", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "zoom-in-right",
+											"label": __( "Zoom In Right", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "zoom-in-up",
+											"label": __( "Zoom In Up", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "zoom-out",
+											"label": __( "Zoom Out", 'bright-addons-blocks-library' )
+										}
+									]
 								},
 								{
-									"value": "fade-down",
-									"label": __( "Fade down", 'bright-addons-blocks-library' )
+									"label": __( "Bouncing", 'bright-addons-blocks-library' ),
+									"options": [
+										{
+											"value": "bounce-in",
+											"label": __( "Bounce In", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "bounce-in-down",
+											"label": __( "Bounce In Down", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "bounce-in-left",
+											"label": __( "Bounce In Left", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "bounce-in-right",
+											"label": __( "Bounce In Right", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "bounce-in-up",
+											"label": __( "Bounce In Up", 'bright-addons-blocks-library' )
+										}
+									]
 								},
 								{
-									"value": "fade-left",
-									"label": __( "Fade from right", 'bright-addons-blocks-library' )
+									"label": __( "Sliding", 'bright-addons-blocks-library' ),
+									"options": [
+										{
+											"value": "slide-in-down",
+											"label": __( "Slide In Down", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "slide-in-left",
+											"label": __( "Slide In Left", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "slide-in-right",
+											"label": __( "Slide In Right", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "slide-in-up",
+											"label": __( "Slide In Up", 'bright-addons-blocks-library' )
+										}
+									]
 								},
 								{
-									"value": "fade-right",
-									"label": __( "Fade from left", 'bright-addons-blocks-library' )
+									"label": __( "Rotating", 'bright-addons-blocks-library' ),
+									"options": [
+										{
+											"value": "rotate-in",
+											"label": __( "Rotate In", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "rotate-in-down-left",
+											"label": __( "Rotate In Down Left", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "rotate-in-down-right",
+											"label": __( "Rotate In Down Right", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "rotate-in-up-left",
+											"label": __( "Rotate In Up Left", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "rotate-in-up-right",
+											"label": __( "Rotate In Up Right", 'bright-addons-blocks-library' )
+										}
+									]
 								},
 								{
-									"value": "zoom-in",
-									"label": __( "Zoom in", 'bright-addons-blocks-library' )
+									"label": __( "Attention seekers", 'bright-addons-blocks-library' ),
+									"options": [
+										{
+											"value": "bounce",
+											"label": __( "Bounce", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "flash",
+											"label": __( "Flash", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "pulse",
+											"label": __( "Pulse", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "rubber-band",
+											"label": __( "Rubber Band", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "shake",
+											"label": __( "Shake", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "head-shake",
+											"label": __( "Head Shake", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "swing",
+											"label": __( "Swing", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "tada",
+											"label": __( "Tada", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "wobble",
+											"label": __( "Wobble", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "jello",
+											"label": __( "Jello", 'bright-addons-blocks-library' )
+										}
+									]
 								},
 								{
-									"value": "zoom-out",
-									"label": __( "Zoom out", 'bright-addons-blocks-library' )
+									"label": __( "Light speed", 'bright-addons-blocks-library' ),
+									"options": [
+										{
+											"value": "light-speed-in-left",
+											"label": __( "Light Speed In Left", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "light-speed-in-right",
+											"label": __( "Light Speed In Right", 'bright-addons-blocks-library' )
+										}
+									]
+								},
+								{
+									"label": __( "Specials", 'bright-addons-blocks-library' ),
+									"options": [
+										{
+											"value": "roll-in",
+											"label": __( "Roll In", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "flip-in-x",
+											"label": __( "Flip In X", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "flip-in-y",
+											"label": __( "Flip In Y", 'bright-addons-blocks-library' )
+										}
+									]
 								}
 							],
 							"help": __( "Plays once when the block scrolls into view. Visitors who prefer reduced motion see no animation.", 'bright-addons-blocks-library' )
-						},
-						{
-							"key": "bablAnimDelay",
-							"type": "range",
-							"label": __( "Delay (ms)", 'bright-addons-blocks-library' ),
-							"min": 0,
-							"max": 2000,
-							"step": 50,
-							"show": {
-								"bablAnim": [
-									"fade",
-									"fade-up",
-									"fade-down",
-									"fade-left",
-									"fade-right",
-									"zoom-in",
-									"zoom-out"
-								]
-							}
 						},
 						{
 							"key": "bablAnimDur",
 							"type": "range",
 							"label": __( "Duration (ms)", 'bright-addons-blocks-library' ),
 							"min": 200,
-							"max": 2000,
+							"max": 3000,
+							"step": 50,
+							"help": __( "Slow 2000 · Normal 1000 · Fast 750", 'bright-addons-blocks-library' ),
+							"show": {
+								"bablAnim": [
+									"fade-in",
+									"fade-in-down",
+									"fade-in-left",
+									"fade-in-right",
+									"fade-in-up",
+									"zoom-in",
+									"zoom-in-down",
+									"zoom-in-left",
+									"zoom-in-right",
+									"zoom-in-up",
+									"zoom-out",
+									"bounce-in",
+									"bounce-in-down",
+									"bounce-in-left",
+									"bounce-in-right",
+									"bounce-in-up",
+									"slide-in-down",
+									"slide-in-left",
+									"slide-in-right",
+									"slide-in-up",
+									"rotate-in",
+									"rotate-in-down-left",
+									"rotate-in-down-right",
+									"rotate-in-up-left",
+									"rotate-in-up-right",
+									"bounce",
+									"flash",
+									"pulse",
+									"rubber-band",
+									"shake",
+									"head-shake",
+									"swing",
+									"tada",
+									"wobble",
+									"jello",
+									"light-speed-in-left",
+									"light-speed-in-right",
+									"roll-in",
+									"flip-in-x",
+									"flip-in-y"
+								]
+							}
+						},
+						{
+							"key": "bablAnimDelay",
+							"type": "range",
+							"label": __( "Delay (ms)", 'bright-addons-blocks-library' ),
+							"min": 0,
+							"max": 3000,
 							"step": 50,
 							"show": {
 								"bablAnim": [
-									"fade",
-									"fade-up",
-									"fade-down",
-									"fade-left",
-									"fade-right",
+									"fade-in",
+									"fade-in-down",
+									"fade-in-left",
+									"fade-in-right",
+									"fade-in-up",
 									"zoom-in",
-									"zoom-out"
+									"zoom-in-down",
+									"zoom-in-left",
+									"zoom-in-right",
+									"zoom-in-up",
+									"zoom-out",
+									"bounce-in",
+									"bounce-in-down",
+									"bounce-in-left",
+									"bounce-in-right",
+									"bounce-in-up",
+									"slide-in-down",
+									"slide-in-left",
+									"slide-in-right",
+									"slide-in-up",
+									"rotate-in",
+									"rotate-in-down-left",
+									"rotate-in-down-right",
+									"rotate-in-up-left",
+									"rotate-in-up-right",
+									"bounce",
+									"flash",
+									"pulse",
+									"rubber-band",
+									"shake",
+									"head-shake",
+									"swing",
+									"tada",
+									"wobble",
+									"jello",
+									"light-speed-in-left",
+									"light-speed-in-right",
+									"roll-in",
+									"flip-in-x",
+									"flip-in-y"
 								]
 							}
 						}
@@ -2760,77 +5628,316 @@
 							"key": "bablAnim",
 							"type": "select",
 							"label": __( "Animation", 'bright-addons-blocks-library' ),
-							"options": [
+							"groups": [
 								{
-									"value": "",
-									"label": __( "None", 'bright-addons-blocks-library' )
+									"label": __( "None", 'bright-addons-blocks-library' ),
+									"value": ""
 								},
 								{
-									"value": "fade",
-									"label": __( "Fade in", 'bright-addons-blocks-library' )
+									"label": __( "Fading", 'bright-addons-blocks-library' ),
+									"options": [
+										{
+											"value": "fade-in",
+											"label": __( "Fade In", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "fade-in-down",
+											"label": __( "Fade In Down", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "fade-in-left",
+											"label": __( "Fade In Left", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "fade-in-right",
+											"label": __( "Fade In Right", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "fade-in-up",
+											"label": __( "Fade In Up", 'bright-addons-blocks-library' )
+										}
+									]
 								},
 								{
-									"value": "fade-up",
-									"label": __( "Fade up", 'bright-addons-blocks-library' )
+									"label": __( "Zooming", 'bright-addons-blocks-library' ),
+									"options": [
+										{
+											"value": "zoom-in",
+											"label": __( "Zoom In", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "zoom-in-down",
+											"label": __( "Zoom In Down", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "zoom-in-left",
+											"label": __( "Zoom In Left", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "zoom-in-right",
+											"label": __( "Zoom In Right", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "zoom-in-up",
+											"label": __( "Zoom In Up", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "zoom-out",
+											"label": __( "Zoom Out", 'bright-addons-blocks-library' )
+										}
+									]
 								},
 								{
-									"value": "fade-down",
-									"label": __( "Fade down", 'bright-addons-blocks-library' )
+									"label": __( "Bouncing", 'bright-addons-blocks-library' ),
+									"options": [
+										{
+											"value": "bounce-in",
+											"label": __( "Bounce In", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "bounce-in-down",
+											"label": __( "Bounce In Down", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "bounce-in-left",
+											"label": __( "Bounce In Left", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "bounce-in-right",
+											"label": __( "Bounce In Right", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "bounce-in-up",
+											"label": __( "Bounce In Up", 'bright-addons-blocks-library' )
+										}
+									]
 								},
 								{
-									"value": "fade-left",
-									"label": __( "Fade from right", 'bright-addons-blocks-library' )
+									"label": __( "Sliding", 'bright-addons-blocks-library' ),
+									"options": [
+										{
+											"value": "slide-in-down",
+											"label": __( "Slide In Down", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "slide-in-left",
+											"label": __( "Slide In Left", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "slide-in-right",
+											"label": __( "Slide In Right", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "slide-in-up",
+											"label": __( "Slide In Up", 'bright-addons-blocks-library' )
+										}
+									]
 								},
 								{
-									"value": "fade-right",
-									"label": __( "Fade from left", 'bright-addons-blocks-library' )
+									"label": __( "Rotating", 'bright-addons-blocks-library' ),
+									"options": [
+										{
+											"value": "rotate-in",
+											"label": __( "Rotate In", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "rotate-in-down-left",
+											"label": __( "Rotate In Down Left", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "rotate-in-down-right",
+											"label": __( "Rotate In Down Right", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "rotate-in-up-left",
+											"label": __( "Rotate In Up Left", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "rotate-in-up-right",
+											"label": __( "Rotate In Up Right", 'bright-addons-blocks-library' )
+										}
+									]
 								},
 								{
-									"value": "zoom-in",
-									"label": __( "Zoom in", 'bright-addons-blocks-library' )
+									"label": __( "Attention seekers", 'bright-addons-blocks-library' ),
+									"options": [
+										{
+											"value": "bounce",
+											"label": __( "Bounce", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "flash",
+											"label": __( "Flash", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "pulse",
+											"label": __( "Pulse", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "rubber-band",
+											"label": __( "Rubber Band", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "shake",
+											"label": __( "Shake", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "head-shake",
+											"label": __( "Head Shake", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "swing",
+											"label": __( "Swing", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "tada",
+											"label": __( "Tada", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "wobble",
+											"label": __( "Wobble", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "jello",
+											"label": __( "Jello", 'bright-addons-blocks-library' )
+										}
+									]
 								},
 								{
-									"value": "zoom-out",
-									"label": __( "Zoom out", 'bright-addons-blocks-library' )
+									"label": __( "Light speed", 'bright-addons-blocks-library' ),
+									"options": [
+										{
+											"value": "light-speed-in-left",
+											"label": __( "Light Speed In Left", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "light-speed-in-right",
+											"label": __( "Light Speed In Right", 'bright-addons-blocks-library' )
+										}
+									]
+								},
+								{
+									"label": __( "Specials", 'bright-addons-blocks-library' ),
+									"options": [
+										{
+											"value": "roll-in",
+											"label": __( "Roll In", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "flip-in-x",
+											"label": __( "Flip In X", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "flip-in-y",
+											"label": __( "Flip In Y", 'bright-addons-blocks-library' )
+										}
+									]
 								}
 							],
 							"help": __( "Plays once when the block scrolls into view. Visitors who prefer reduced motion see no animation.", 'bright-addons-blocks-library' )
-						},
-						{
-							"key": "bablAnimDelay",
-							"type": "range",
-							"label": __( "Delay (ms)", 'bright-addons-blocks-library' ),
-							"min": 0,
-							"max": 2000,
-							"step": 50,
-							"show": {
-								"bablAnim": [
-									"fade",
-									"fade-up",
-									"fade-down",
-									"fade-left",
-									"fade-right",
-									"zoom-in",
-									"zoom-out"
-								]
-							}
 						},
 						{
 							"key": "bablAnimDur",
 							"type": "range",
 							"label": __( "Duration (ms)", 'bright-addons-blocks-library' ),
 							"min": 200,
-							"max": 2000,
+							"max": 3000,
+							"step": 50,
+							"help": __( "Slow 2000 · Normal 1000 · Fast 750", 'bright-addons-blocks-library' ),
+							"show": {
+								"bablAnim": [
+									"fade-in",
+									"fade-in-down",
+									"fade-in-left",
+									"fade-in-right",
+									"fade-in-up",
+									"zoom-in",
+									"zoom-in-down",
+									"zoom-in-left",
+									"zoom-in-right",
+									"zoom-in-up",
+									"zoom-out",
+									"bounce-in",
+									"bounce-in-down",
+									"bounce-in-left",
+									"bounce-in-right",
+									"bounce-in-up",
+									"slide-in-down",
+									"slide-in-left",
+									"slide-in-right",
+									"slide-in-up",
+									"rotate-in",
+									"rotate-in-down-left",
+									"rotate-in-down-right",
+									"rotate-in-up-left",
+									"rotate-in-up-right",
+									"bounce",
+									"flash",
+									"pulse",
+									"rubber-band",
+									"shake",
+									"head-shake",
+									"swing",
+									"tada",
+									"wobble",
+									"jello",
+									"light-speed-in-left",
+									"light-speed-in-right",
+									"roll-in",
+									"flip-in-x",
+									"flip-in-y"
+								]
+							}
+						},
+						{
+							"key": "bablAnimDelay",
+							"type": "range",
+							"label": __( "Delay (ms)", 'bright-addons-blocks-library' ),
+							"min": 0,
+							"max": 3000,
 							"step": 50,
 							"show": {
 								"bablAnim": [
-									"fade",
-									"fade-up",
-									"fade-down",
-									"fade-left",
-									"fade-right",
+									"fade-in",
+									"fade-in-down",
+									"fade-in-left",
+									"fade-in-right",
+									"fade-in-up",
 									"zoom-in",
-									"zoom-out"
+									"zoom-in-down",
+									"zoom-in-left",
+									"zoom-in-right",
+									"zoom-in-up",
+									"zoom-out",
+									"bounce-in",
+									"bounce-in-down",
+									"bounce-in-left",
+									"bounce-in-right",
+									"bounce-in-up",
+									"slide-in-down",
+									"slide-in-left",
+									"slide-in-right",
+									"slide-in-up",
+									"rotate-in",
+									"rotate-in-down-left",
+									"rotate-in-down-right",
+									"rotate-in-up-left",
+									"rotate-in-up-right",
+									"bounce",
+									"flash",
+									"pulse",
+									"rubber-band",
+									"shake",
+									"head-shake",
+									"swing",
+									"tada",
+									"wobble",
+									"jello",
+									"light-speed-in-left",
+									"light-speed-in-right",
+									"roll-in",
+									"flip-in-x",
+									"flip-in-y"
 								]
 							}
 						}
@@ -2981,77 +6088,316 @@
 							"key": "bablAnim",
 							"type": "select",
 							"label": __( "Animation", 'bright-addons-blocks-library' ),
-							"options": [
+							"groups": [
 								{
-									"value": "",
-									"label": __( "None", 'bright-addons-blocks-library' )
+									"label": __( "None", 'bright-addons-blocks-library' ),
+									"value": ""
 								},
 								{
-									"value": "fade",
-									"label": __( "Fade in", 'bright-addons-blocks-library' )
+									"label": __( "Fading", 'bright-addons-blocks-library' ),
+									"options": [
+										{
+											"value": "fade-in",
+											"label": __( "Fade In", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "fade-in-down",
+											"label": __( "Fade In Down", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "fade-in-left",
+											"label": __( "Fade In Left", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "fade-in-right",
+											"label": __( "Fade In Right", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "fade-in-up",
+											"label": __( "Fade In Up", 'bright-addons-blocks-library' )
+										}
+									]
 								},
 								{
-									"value": "fade-up",
-									"label": __( "Fade up", 'bright-addons-blocks-library' )
+									"label": __( "Zooming", 'bright-addons-blocks-library' ),
+									"options": [
+										{
+											"value": "zoom-in",
+											"label": __( "Zoom In", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "zoom-in-down",
+											"label": __( "Zoom In Down", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "zoom-in-left",
+											"label": __( "Zoom In Left", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "zoom-in-right",
+											"label": __( "Zoom In Right", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "zoom-in-up",
+											"label": __( "Zoom In Up", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "zoom-out",
+											"label": __( "Zoom Out", 'bright-addons-blocks-library' )
+										}
+									]
 								},
 								{
-									"value": "fade-down",
-									"label": __( "Fade down", 'bright-addons-blocks-library' )
+									"label": __( "Bouncing", 'bright-addons-blocks-library' ),
+									"options": [
+										{
+											"value": "bounce-in",
+											"label": __( "Bounce In", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "bounce-in-down",
+											"label": __( "Bounce In Down", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "bounce-in-left",
+											"label": __( "Bounce In Left", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "bounce-in-right",
+											"label": __( "Bounce In Right", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "bounce-in-up",
+											"label": __( "Bounce In Up", 'bright-addons-blocks-library' )
+										}
+									]
 								},
 								{
-									"value": "fade-left",
-									"label": __( "Fade from right", 'bright-addons-blocks-library' )
+									"label": __( "Sliding", 'bright-addons-blocks-library' ),
+									"options": [
+										{
+											"value": "slide-in-down",
+											"label": __( "Slide In Down", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "slide-in-left",
+											"label": __( "Slide In Left", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "slide-in-right",
+											"label": __( "Slide In Right", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "slide-in-up",
+											"label": __( "Slide In Up", 'bright-addons-blocks-library' )
+										}
+									]
 								},
 								{
-									"value": "fade-right",
-									"label": __( "Fade from left", 'bright-addons-blocks-library' )
+									"label": __( "Rotating", 'bright-addons-blocks-library' ),
+									"options": [
+										{
+											"value": "rotate-in",
+											"label": __( "Rotate In", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "rotate-in-down-left",
+											"label": __( "Rotate In Down Left", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "rotate-in-down-right",
+											"label": __( "Rotate In Down Right", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "rotate-in-up-left",
+											"label": __( "Rotate In Up Left", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "rotate-in-up-right",
+											"label": __( "Rotate In Up Right", 'bright-addons-blocks-library' )
+										}
+									]
 								},
 								{
-									"value": "zoom-in",
-									"label": __( "Zoom in", 'bright-addons-blocks-library' )
+									"label": __( "Attention seekers", 'bright-addons-blocks-library' ),
+									"options": [
+										{
+											"value": "bounce",
+											"label": __( "Bounce", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "flash",
+											"label": __( "Flash", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "pulse",
+											"label": __( "Pulse", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "rubber-band",
+											"label": __( "Rubber Band", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "shake",
+											"label": __( "Shake", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "head-shake",
+											"label": __( "Head Shake", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "swing",
+											"label": __( "Swing", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "tada",
+											"label": __( "Tada", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "wobble",
+											"label": __( "Wobble", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "jello",
+											"label": __( "Jello", 'bright-addons-blocks-library' )
+										}
+									]
 								},
 								{
-									"value": "zoom-out",
-									"label": __( "Zoom out", 'bright-addons-blocks-library' )
+									"label": __( "Light speed", 'bright-addons-blocks-library' ),
+									"options": [
+										{
+											"value": "light-speed-in-left",
+											"label": __( "Light Speed In Left", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "light-speed-in-right",
+											"label": __( "Light Speed In Right", 'bright-addons-blocks-library' )
+										}
+									]
+								},
+								{
+									"label": __( "Specials", 'bright-addons-blocks-library' ),
+									"options": [
+										{
+											"value": "roll-in",
+											"label": __( "Roll In", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "flip-in-x",
+											"label": __( "Flip In X", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "flip-in-y",
+											"label": __( "Flip In Y", 'bright-addons-blocks-library' )
+										}
+									]
 								}
 							],
 							"help": __( "Plays once when the block scrolls into view. Visitors who prefer reduced motion see no animation.", 'bright-addons-blocks-library' )
-						},
-						{
-							"key": "bablAnimDelay",
-							"type": "range",
-							"label": __( "Delay (ms)", 'bright-addons-blocks-library' ),
-							"min": 0,
-							"max": 2000,
-							"step": 50,
-							"show": {
-								"bablAnim": [
-									"fade",
-									"fade-up",
-									"fade-down",
-									"fade-left",
-									"fade-right",
-									"zoom-in",
-									"zoom-out"
-								]
-							}
 						},
 						{
 							"key": "bablAnimDur",
 							"type": "range",
 							"label": __( "Duration (ms)", 'bright-addons-blocks-library' ),
 							"min": 200,
-							"max": 2000,
+							"max": 3000,
+							"step": 50,
+							"help": __( "Slow 2000 · Normal 1000 · Fast 750", 'bright-addons-blocks-library' ),
+							"show": {
+								"bablAnim": [
+									"fade-in",
+									"fade-in-down",
+									"fade-in-left",
+									"fade-in-right",
+									"fade-in-up",
+									"zoom-in",
+									"zoom-in-down",
+									"zoom-in-left",
+									"zoom-in-right",
+									"zoom-in-up",
+									"zoom-out",
+									"bounce-in",
+									"bounce-in-down",
+									"bounce-in-left",
+									"bounce-in-right",
+									"bounce-in-up",
+									"slide-in-down",
+									"slide-in-left",
+									"slide-in-right",
+									"slide-in-up",
+									"rotate-in",
+									"rotate-in-down-left",
+									"rotate-in-down-right",
+									"rotate-in-up-left",
+									"rotate-in-up-right",
+									"bounce",
+									"flash",
+									"pulse",
+									"rubber-band",
+									"shake",
+									"head-shake",
+									"swing",
+									"tada",
+									"wobble",
+									"jello",
+									"light-speed-in-left",
+									"light-speed-in-right",
+									"roll-in",
+									"flip-in-x",
+									"flip-in-y"
+								]
+							}
+						},
+						{
+							"key": "bablAnimDelay",
+							"type": "range",
+							"label": __( "Delay (ms)", 'bright-addons-blocks-library' ),
+							"min": 0,
+							"max": 3000,
 							"step": 50,
 							"show": {
 								"bablAnim": [
-									"fade",
-									"fade-up",
-									"fade-down",
-									"fade-left",
-									"fade-right",
+									"fade-in",
+									"fade-in-down",
+									"fade-in-left",
+									"fade-in-right",
+									"fade-in-up",
 									"zoom-in",
-									"zoom-out"
+									"zoom-in-down",
+									"zoom-in-left",
+									"zoom-in-right",
+									"zoom-in-up",
+									"zoom-out",
+									"bounce-in",
+									"bounce-in-down",
+									"bounce-in-left",
+									"bounce-in-right",
+									"bounce-in-up",
+									"slide-in-down",
+									"slide-in-left",
+									"slide-in-right",
+									"slide-in-up",
+									"rotate-in",
+									"rotate-in-down-left",
+									"rotate-in-down-right",
+									"rotate-in-up-left",
+									"rotate-in-up-right",
+									"bounce",
+									"flash",
+									"pulse",
+									"rubber-band",
+									"shake",
+									"head-shake",
+									"swing",
+									"tada",
+									"wobble",
+									"jello",
+									"light-speed-in-left",
+									"light-speed-in-right",
+									"roll-in",
+									"flip-in-x",
+									"flip-in-y"
 								]
 							}
 						}
@@ -3195,77 +6541,316 @@
 							"key": "bablAnim",
 							"type": "select",
 							"label": __( "Animation", 'bright-addons-blocks-library' ),
-							"options": [
+							"groups": [
 								{
-									"value": "",
-									"label": __( "None", 'bright-addons-blocks-library' )
+									"label": __( "None", 'bright-addons-blocks-library' ),
+									"value": ""
 								},
 								{
-									"value": "fade",
-									"label": __( "Fade in", 'bright-addons-blocks-library' )
+									"label": __( "Fading", 'bright-addons-blocks-library' ),
+									"options": [
+										{
+											"value": "fade-in",
+											"label": __( "Fade In", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "fade-in-down",
+											"label": __( "Fade In Down", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "fade-in-left",
+											"label": __( "Fade In Left", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "fade-in-right",
+											"label": __( "Fade In Right", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "fade-in-up",
+											"label": __( "Fade In Up", 'bright-addons-blocks-library' )
+										}
+									]
 								},
 								{
-									"value": "fade-up",
-									"label": __( "Fade up", 'bright-addons-blocks-library' )
+									"label": __( "Zooming", 'bright-addons-blocks-library' ),
+									"options": [
+										{
+											"value": "zoom-in",
+											"label": __( "Zoom In", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "zoom-in-down",
+											"label": __( "Zoom In Down", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "zoom-in-left",
+											"label": __( "Zoom In Left", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "zoom-in-right",
+											"label": __( "Zoom In Right", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "zoom-in-up",
+											"label": __( "Zoom In Up", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "zoom-out",
+											"label": __( "Zoom Out", 'bright-addons-blocks-library' )
+										}
+									]
 								},
 								{
-									"value": "fade-down",
-									"label": __( "Fade down", 'bright-addons-blocks-library' )
+									"label": __( "Bouncing", 'bright-addons-blocks-library' ),
+									"options": [
+										{
+											"value": "bounce-in",
+											"label": __( "Bounce In", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "bounce-in-down",
+											"label": __( "Bounce In Down", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "bounce-in-left",
+											"label": __( "Bounce In Left", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "bounce-in-right",
+											"label": __( "Bounce In Right", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "bounce-in-up",
+											"label": __( "Bounce In Up", 'bright-addons-blocks-library' )
+										}
+									]
 								},
 								{
-									"value": "fade-left",
-									"label": __( "Fade from right", 'bright-addons-blocks-library' )
+									"label": __( "Sliding", 'bright-addons-blocks-library' ),
+									"options": [
+										{
+											"value": "slide-in-down",
+											"label": __( "Slide In Down", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "slide-in-left",
+											"label": __( "Slide In Left", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "slide-in-right",
+											"label": __( "Slide In Right", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "slide-in-up",
+											"label": __( "Slide In Up", 'bright-addons-blocks-library' )
+										}
+									]
 								},
 								{
-									"value": "fade-right",
-									"label": __( "Fade from left", 'bright-addons-blocks-library' )
+									"label": __( "Rotating", 'bright-addons-blocks-library' ),
+									"options": [
+										{
+											"value": "rotate-in",
+											"label": __( "Rotate In", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "rotate-in-down-left",
+											"label": __( "Rotate In Down Left", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "rotate-in-down-right",
+											"label": __( "Rotate In Down Right", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "rotate-in-up-left",
+											"label": __( "Rotate In Up Left", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "rotate-in-up-right",
+											"label": __( "Rotate In Up Right", 'bright-addons-blocks-library' )
+										}
+									]
 								},
 								{
-									"value": "zoom-in",
-									"label": __( "Zoom in", 'bright-addons-blocks-library' )
+									"label": __( "Attention seekers", 'bright-addons-blocks-library' ),
+									"options": [
+										{
+											"value": "bounce",
+											"label": __( "Bounce", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "flash",
+											"label": __( "Flash", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "pulse",
+											"label": __( "Pulse", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "rubber-band",
+											"label": __( "Rubber Band", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "shake",
+											"label": __( "Shake", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "head-shake",
+											"label": __( "Head Shake", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "swing",
+											"label": __( "Swing", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "tada",
+											"label": __( "Tada", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "wobble",
+											"label": __( "Wobble", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "jello",
+											"label": __( "Jello", 'bright-addons-blocks-library' )
+										}
+									]
 								},
 								{
-									"value": "zoom-out",
-									"label": __( "Zoom out", 'bright-addons-blocks-library' )
+									"label": __( "Light speed", 'bright-addons-blocks-library' ),
+									"options": [
+										{
+											"value": "light-speed-in-left",
+											"label": __( "Light Speed In Left", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "light-speed-in-right",
+											"label": __( "Light Speed In Right", 'bright-addons-blocks-library' )
+										}
+									]
+								},
+								{
+									"label": __( "Specials", 'bright-addons-blocks-library' ),
+									"options": [
+										{
+											"value": "roll-in",
+											"label": __( "Roll In", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "flip-in-x",
+											"label": __( "Flip In X", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "flip-in-y",
+											"label": __( "Flip In Y", 'bright-addons-blocks-library' )
+										}
+									]
 								}
 							],
 							"help": __( "Plays once when the block scrolls into view. Visitors who prefer reduced motion see no animation.", 'bright-addons-blocks-library' )
-						},
-						{
-							"key": "bablAnimDelay",
-							"type": "range",
-							"label": __( "Delay (ms)", 'bright-addons-blocks-library' ),
-							"min": 0,
-							"max": 2000,
-							"step": 50,
-							"show": {
-								"bablAnim": [
-									"fade",
-									"fade-up",
-									"fade-down",
-									"fade-left",
-									"fade-right",
-									"zoom-in",
-									"zoom-out"
-								]
-							}
 						},
 						{
 							"key": "bablAnimDur",
 							"type": "range",
 							"label": __( "Duration (ms)", 'bright-addons-blocks-library' ),
 							"min": 200,
-							"max": 2000,
+							"max": 3000,
+							"step": 50,
+							"help": __( "Slow 2000 · Normal 1000 · Fast 750", 'bright-addons-blocks-library' ),
+							"show": {
+								"bablAnim": [
+									"fade-in",
+									"fade-in-down",
+									"fade-in-left",
+									"fade-in-right",
+									"fade-in-up",
+									"zoom-in",
+									"zoom-in-down",
+									"zoom-in-left",
+									"zoom-in-right",
+									"zoom-in-up",
+									"zoom-out",
+									"bounce-in",
+									"bounce-in-down",
+									"bounce-in-left",
+									"bounce-in-right",
+									"bounce-in-up",
+									"slide-in-down",
+									"slide-in-left",
+									"slide-in-right",
+									"slide-in-up",
+									"rotate-in",
+									"rotate-in-down-left",
+									"rotate-in-down-right",
+									"rotate-in-up-left",
+									"rotate-in-up-right",
+									"bounce",
+									"flash",
+									"pulse",
+									"rubber-band",
+									"shake",
+									"head-shake",
+									"swing",
+									"tada",
+									"wobble",
+									"jello",
+									"light-speed-in-left",
+									"light-speed-in-right",
+									"roll-in",
+									"flip-in-x",
+									"flip-in-y"
+								]
+							}
+						},
+						{
+							"key": "bablAnimDelay",
+							"type": "range",
+							"label": __( "Delay (ms)", 'bright-addons-blocks-library' ),
+							"min": 0,
+							"max": 3000,
 							"step": 50,
 							"show": {
 								"bablAnim": [
-									"fade",
-									"fade-up",
-									"fade-down",
-									"fade-left",
-									"fade-right",
+									"fade-in",
+									"fade-in-down",
+									"fade-in-left",
+									"fade-in-right",
+									"fade-in-up",
 									"zoom-in",
-									"zoom-out"
+									"zoom-in-down",
+									"zoom-in-left",
+									"zoom-in-right",
+									"zoom-in-up",
+									"zoom-out",
+									"bounce-in",
+									"bounce-in-down",
+									"bounce-in-left",
+									"bounce-in-right",
+									"bounce-in-up",
+									"slide-in-down",
+									"slide-in-left",
+									"slide-in-right",
+									"slide-in-up",
+									"rotate-in",
+									"rotate-in-down-left",
+									"rotate-in-down-right",
+									"rotate-in-up-left",
+									"rotate-in-up-right",
+									"bounce",
+									"flash",
+									"pulse",
+									"rubber-band",
+									"shake",
+									"head-shake",
+									"swing",
+									"tada",
+									"wobble",
+									"jello",
+									"light-speed-in-left",
+									"light-speed-in-right",
+									"roll-in",
+									"flip-in-x",
+									"flip-in-y"
 								]
 							}
 						}
@@ -3408,77 +6993,316 @@
 							"key": "bablAnim",
 							"type": "select",
 							"label": __( "Animation", 'bright-addons-blocks-library' ),
-							"options": [
+							"groups": [
 								{
-									"value": "",
-									"label": __( "None", 'bright-addons-blocks-library' )
+									"label": __( "None", 'bright-addons-blocks-library' ),
+									"value": ""
 								},
 								{
-									"value": "fade",
-									"label": __( "Fade in", 'bright-addons-blocks-library' )
+									"label": __( "Fading", 'bright-addons-blocks-library' ),
+									"options": [
+										{
+											"value": "fade-in",
+											"label": __( "Fade In", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "fade-in-down",
+											"label": __( "Fade In Down", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "fade-in-left",
+											"label": __( "Fade In Left", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "fade-in-right",
+											"label": __( "Fade In Right", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "fade-in-up",
+											"label": __( "Fade In Up", 'bright-addons-blocks-library' )
+										}
+									]
 								},
 								{
-									"value": "fade-up",
-									"label": __( "Fade up", 'bright-addons-blocks-library' )
+									"label": __( "Zooming", 'bright-addons-blocks-library' ),
+									"options": [
+										{
+											"value": "zoom-in",
+											"label": __( "Zoom In", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "zoom-in-down",
+											"label": __( "Zoom In Down", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "zoom-in-left",
+											"label": __( "Zoom In Left", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "zoom-in-right",
+											"label": __( "Zoom In Right", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "zoom-in-up",
+											"label": __( "Zoom In Up", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "zoom-out",
+											"label": __( "Zoom Out", 'bright-addons-blocks-library' )
+										}
+									]
 								},
 								{
-									"value": "fade-down",
-									"label": __( "Fade down", 'bright-addons-blocks-library' )
+									"label": __( "Bouncing", 'bright-addons-blocks-library' ),
+									"options": [
+										{
+											"value": "bounce-in",
+											"label": __( "Bounce In", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "bounce-in-down",
+											"label": __( "Bounce In Down", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "bounce-in-left",
+											"label": __( "Bounce In Left", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "bounce-in-right",
+											"label": __( "Bounce In Right", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "bounce-in-up",
+											"label": __( "Bounce In Up", 'bright-addons-blocks-library' )
+										}
+									]
 								},
 								{
-									"value": "fade-left",
-									"label": __( "Fade from right", 'bright-addons-blocks-library' )
+									"label": __( "Sliding", 'bright-addons-blocks-library' ),
+									"options": [
+										{
+											"value": "slide-in-down",
+											"label": __( "Slide In Down", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "slide-in-left",
+											"label": __( "Slide In Left", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "slide-in-right",
+											"label": __( "Slide In Right", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "slide-in-up",
+											"label": __( "Slide In Up", 'bright-addons-blocks-library' )
+										}
+									]
 								},
 								{
-									"value": "fade-right",
-									"label": __( "Fade from left", 'bright-addons-blocks-library' )
+									"label": __( "Rotating", 'bright-addons-blocks-library' ),
+									"options": [
+										{
+											"value": "rotate-in",
+											"label": __( "Rotate In", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "rotate-in-down-left",
+											"label": __( "Rotate In Down Left", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "rotate-in-down-right",
+											"label": __( "Rotate In Down Right", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "rotate-in-up-left",
+											"label": __( "Rotate In Up Left", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "rotate-in-up-right",
+											"label": __( "Rotate In Up Right", 'bright-addons-blocks-library' )
+										}
+									]
 								},
 								{
-									"value": "zoom-in",
-									"label": __( "Zoom in", 'bright-addons-blocks-library' )
+									"label": __( "Attention seekers", 'bright-addons-blocks-library' ),
+									"options": [
+										{
+											"value": "bounce",
+											"label": __( "Bounce", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "flash",
+											"label": __( "Flash", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "pulse",
+											"label": __( "Pulse", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "rubber-band",
+											"label": __( "Rubber Band", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "shake",
+											"label": __( "Shake", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "head-shake",
+											"label": __( "Head Shake", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "swing",
+											"label": __( "Swing", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "tada",
+											"label": __( "Tada", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "wobble",
+											"label": __( "Wobble", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "jello",
+											"label": __( "Jello", 'bright-addons-blocks-library' )
+										}
+									]
 								},
 								{
-									"value": "zoom-out",
-									"label": __( "Zoom out", 'bright-addons-blocks-library' )
+									"label": __( "Light speed", 'bright-addons-blocks-library' ),
+									"options": [
+										{
+											"value": "light-speed-in-left",
+											"label": __( "Light Speed In Left", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "light-speed-in-right",
+											"label": __( "Light Speed In Right", 'bright-addons-blocks-library' )
+										}
+									]
+								},
+								{
+									"label": __( "Specials", 'bright-addons-blocks-library' ),
+									"options": [
+										{
+											"value": "roll-in",
+											"label": __( "Roll In", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "flip-in-x",
+											"label": __( "Flip In X", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "flip-in-y",
+											"label": __( "Flip In Y", 'bright-addons-blocks-library' )
+										}
+									]
 								}
 							],
 							"help": __( "Plays once when the block scrolls into view. Visitors who prefer reduced motion see no animation.", 'bright-addons-blocks-library' )
-						},
-						{
-							"key": "bablAnimDelay",
-							"type": "range",
-							"label": __( "Delay (ms)", 'bright-addons-blocks-library' ),
-							"min": 0,
-							"max": 2000,
-							"step": 50,
-							"show": {
-								"bablAnim": [
-									"fade",
-									"fade-up",
-									"fade-down",
-									"fade-left",
-									"fade-right",
-									"zoom-in",
-									"zoom-out"
-								]
-							}
 						},
 						{
 							"key": "bablAnimDur",
 							"type": "range",
 							"label": __( "Duration (ms)", 'bright-addons-blocks-library' ),
 							"min": 200,
-							"max": 2000,
+							"max": 3000,
+							"step": 50,
+							"help": __( "Slow 2000 · Normal 1000 · Fast 750", 'bright-addons-blocks-library' ),
+							"show": {
+								"bablAnim": [
+									"fade-in",
+									"fade-in-down",
+									"fade-in-left",
+									"fade-in-right",
+									"fade-in-up",
+									"zoom-in",
+									"zoom-in-down",
+									"zoom-in-left",
+									"zoom-in-right",
+									"zoom-in-up",
+									"zoom-out",
+									"bounce-in",
+									"bounce-in-down",
+									"bounce-in-left",
+									"bounce-in-right",
+									"bounce-in-up",
+									"slide-in-down",
+									"slide-in-left",
+									"slide-in-right",
+									"slide-in-up",
+									"rotate-in",
+									"rotate-in-down-left",
+									"rotate-in-down-right",
+									"rotate-in-up-left",
+									"rotate-in-up-right",
+									"bounce",
+									"flash",
+									"pulse",
+									"rubber-band",
+									"shake",
+									"head-shake",
+									"swing",
+									"tada",
+									"wobble",
+									"jello",
+									"light-speed-in-left",
+									"light-speed-in-right",
+									"roll-in",
+									"flip-in-x",
+									"flip-in-y"
+								]
+							}
+						},
+						{
+							"key": "bablAnimDelay",
+							"type": "range",
+							"label": __( "Delay (ms)", 'bright-addons-blocks-library' ),
+							"min": 0,
+							"max": 3000,
 							"step": 50,
 							"show": {
 								"bablAnim": [
-									"fade",
-									"fade-up",
-									"fade-down",
-									"fade-left",
-									"fade-right",
+									"fade-in",
+									"fade-in-down",
+									"fade-in-left",
+									"fade-in-right",
+									"fade-in-up",
 									"zoom-in",
-									"zoom-out"
+									"zoom-in-down",
+									"zoom-in-left",
+									"zoom-in-right",
+									"zoom-in-up",
+									"zoom-out",
+									"bounce-in",
+									"bounce-in-down",
+									"bounce-in-left",
+									"bounce-in-right",
+									"bounce-in-up",
+									"slide-in-down",
+									"slide-in-left",
+									"slide-in-right",
+									"slide-in-up",
+									"rotate-in",
+									"rotate-in-down-left",
+									"rotate-in-down-right",
+									"rotate-in-up-left",
+									"rotate-in-up-right",
+									"bounce",
+									"flash",
+									"pulse",
+									"rubber-band",
+									"shake",
+									"head-shake",
+									"swing",
+									"tada",
+									"wobble",
+									"jello",
+									"light-speed-in-left",
+									"light-speed-in-right",
+									"roll-in",
+									"flip-in-x",
+									"flip-in-y"
 								]
 							}
 						}
@@ -3657,77 +7481,316 @@
 							"key": "bablAnim",
 							"type": "select",
 							"label": __( "Animation", 'bright-addons-blocks-library' ),
-							"options": [
+							"groups": [
 								{
-									"value": "",
-									"label": __( "None", 'bright-addons-blocks-library' )
+									"label": __( "None", 'bright-addons-blocks-library' ),
+									"value": ""
 								},
 								{
-									"value": "fade",
-									"label": __( "Fade in", 'bright-addons-blocks-library' )
+									"label": __( "Fading", 'bright-addons-blocks-library' ),
+									"options": [
+										{
+											"value": "fade-in",
+											"label": __( "Fade In", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "fade-in-down",
+											"label": __( "Fade In Down", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "fade-in-left",
+											"label": __( "Fade In Left", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "fade-in-right",
+											"label": __( "Fade In Right", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "fade-in-up",
+											"label": __( "Fade In Up", 'bright-addons-blocks-library' )
+										}
+									]
 								},
 								{
-									"value": "fade-up",
-									"label": __( "Fade up", 'bright-addons-blocks-library' )
+									"label": __( "Zooming", 'bright-addons-blocks-library' ),
+									"options": [
+										{
+											"value": "zoom-in",
+											"label": __( "Zoom In", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "zoom-in-down",
+											"label": __( "Zoom In Down", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "zoom-in-left",
+											"label": __( "Zoom In Left", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "zoom-in-right",
+											"label": __( "Zoom In Right", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "zoom-in-up",
+											"label": __( "Zoom In Up", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "zoom-out",
+											"label": __( "Zoom Out", 'bright-addons-blocks-library' )
+										}
+									]
 								},
 								{
-									"value": "fade-down",
-									"label": __( "Fade down", 'bright-addons-blocks-library' )
+									"label": __( "Bouncing", 'bright-addons-blocks-library' ),
+									"options": [
+										{
+											"value": "bounce-in",
+											"label": __( "Bounce In", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "bounce-in-down",
+											"label": __( "Bounce In Down", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "bounce-in-left",
+											"label": __( "Bounce In Left", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "bounce-in-right",
+											"label": __( "Bounce In Right", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "bounce-in-up",
+											"label": __( "Bounce In Up", 'bright-addons-blocks-library' )
+										}
+									]
 								},
 								{
-									"value": "fade-left",
-									"label": __( "Fade from right", 'bright-addons-blocks-library' )
+									"label": __( "Sliding", 'bright-addons-blocks-library' ),
+									"options": [
+										{
+											"value": "slide-in-down",
+											"label": __( "Slide In Down", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "slide-in-left",
+											"label": __( "Slide In Left", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "slide-in-right",
+											"label": __( "Slide In Right", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "slide-in-up",
+											"label": __( "Slide In Up", 'bright-addons-blocks-library' )
+										}
+									]
 								},
 								{
-									"value": "fade-right",
-									"label": __( "Fade from left", 'bright-addons-blocks-library' )
+									"label": __( "Rotating", 'bright-addons-blocks-library' ),
+									"options": [
+										{
+											"value": "rotate-in",
+											"label": __( "Rotate In", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "rotate-in-down-left",
+											"label": __( "Rotate In Down Left", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "rotate-in-down-right",
+											"label": __( "Rotate In Down Right", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "rotate-in-up-left",
+											"label": __( "Rotate In Up Left", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "rotate-in-up-right",
+											"label": __( "Rotate In Up Right", 'bright-addons-blocks-library' )
+										}
+									]
 								},
 								{
-									"value": "zoom-in",
-									"label": __( "Zoom in", 'bright-addons-blocks-library' )
+									"label": __( "Attention seekers", 'bright-addons-blocks-library' ),
+									"options": [
+										{
+											"value": "bounce",
+											"label": __( "Bounce", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "flash",
+											"label": __( "Flash", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "pulse",
+											"label": __( "Pulse", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "rubber-band",
+											"label": __( "Rubber Band", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "shake",
+											"label": __( "Shake", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "head-shake",
+											"label": __( "Head Shake", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "swing",
+											"label": __( "Swing", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "tada",
+											"label": __( "Tada", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "wobble",
+											"label": __( "Wobble", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "jello",
+											"label": __( "Jello", 'bright-addons-blocks-library' )
+										}
+									]
 								},
 								{
-									"value": "zoom-out",
-									"label": __( "Zoom out", 'bright-addons-blocks-library' )
+									"label": __( "Light speed", 'bright-addons-blocks-library' ),
+									"options": [
+										{
+											"value": "light-speed-in-left",
+											"label": __( "Light Speed In Left", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "light-speed-in-right",
+											"label": __( "Light Speed In Right", 'bright-addons-blocks-library' )
+										}
+									]
+								},
+								{
+									"label": __( "Specials", 'bright-addons-blocks-library' ),
+									"options": [
+										{
+											"value": "roll-in",
+											"label": __( "Roll In", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "flip-in-x",
+											"label": __( "Flip In X", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "flip-in-y",
+											"label": __( "Flip In Y", 'bright-addons-blocks-library' )
+										}
+									]
 								}
 							],
 							"help": __( "Plays once when the block scrolls into view. Visitors who prefer reduced motion see no animation.", 'bright-addons-blocks-library' )
-						},
-						{
-							"key": "bablAnimDelay",
-							"type": "range",
-							"label": __( "Delay (ms)", 'bright-addons-blocks-library' ),
-							"min": 0,
-							"max": 2000,
-							"step": 50,
-							"show": {
-								"bablAnim": [
-									"fade",
-									"fade-up",
-									"fade-down",
-									"fade-left",
-									"fade-right",
-									"zoom-in",
-									"zoom-out"
-								]
-							}
 						},
 						{
 							"key": "bablAnimDur",
 							"type": "range",
 							"label": __( "Duration (ms)", 'bright-addons-blocks-library' ),
 							"min": 200,
-							"max": 2000,
+							"max": 3000,
+							"step": 50,
+							"help": __( "Slow 2000 · Normal 1000 · Fast 750", 'bright-addons-blocks-library' ),
+							"show": {
+								"bablAnim": [
+									"fade-in",
+									"fade-in-down",
+									"fade-in-left",
+									"fade-in-right",
+									"fade-in-up",
+									"zoom-in",
+									"zoom-in-down",
+									"zoom-in-left",
+									"zoom-in-right",
+									"zoom-in-up",
+									"zoom-out",
+									"bounce-in",
+									"bounce-in-down",
+									"bounce-in-left",
+									"bounce-in-right",
+									"bounce-in-up",
+									"slide-in-down",
+									"slide-in-left",
+									"slide-in-right",
+									"slide-in-up",
+									"rotate-in",
+									"rotate-in-down-left",
+									"rotate-in-down-right",
+									"rotate-in-up-left",
+									"rotate-in-up-right",
+									"bounce",
+									"flash",
+									"pulse",
+									"rubber-band",
+									"shake",
+									"head-shake",
+									"swing",
+									"tada",
+									"wobble",
+									"jello",
+									"light-speed-in-left",
+									"light-speed-in-right",
+									"roll-in",
+									"flip-in-x",
+									"flip-in-y"
+								]
+							}
+						},
+						{
+							"key": "bablAnimDelay",
+							"type": "range",
+							"label": __( "Delay (ms)", 'bright-addons-blocks-library' ),
+							"min": 0,
+							"max": 3000,
 							"step": 50,
 							"show": {
 								"bablAnim": [
-									"fade",
-									"fade-up",
-									"fade-down",
-									"fade-left",
-									"fade-right",
+									"fade-in",
+									"fade-in-down",
+									"fade-in-left",
+									"fade-in-right",
+									"fade-in-up",
 									"zoom-in",
-									"zoom-out"
+									"zoom-in-down",
+									"zoom-in-left",
+									"zoom-in-right",
+									"zoom-in-up",
+									"zoom-out",
+									"bounce-in",
+									"bounce-in-down",
+									"bounce-in-left",
+									"bounce-in-right",
+									"bounce-in-up",
+									"slide-in-down",
+									"slide-in-left",
+									"slide-in-right",
+									"slide-in-up",
+									"rotate-in",
+									"rotate-in-down-left",
+									"rotate-in-down-right",
+									"rotate-in-up-left",
+									"rotate-in-up-right",
+									"bounce",
+									"flash",
+									"pulse",
+									"rubber-band",
+									"shake",
+									"head-shake",
+									"swing",
+									"tada",
+									"wobble",
+									"jello",
+									"light-speed-in-left",
+									"light-speed-in-right",
+									"roll-in",
+									"flip-in-x",
+									"flip-in-y"
 								]
 							}
 						}
@@ -3808,77 +7871,316 @@
 							"key": "bablAnim",
 							"type": "select",
 							"label": __( "Animation", 'bright-addons-blocks-library' ),
-							"options": [
+							"groups": [
 								{
-									"value": "",
-									"label": __( "None", 'bright-addons-blocks-library' )
+									"label": __( "None", 'bright-addons-blocks-library' ),
+									"value": ""
 								},
 								{
-									"value": "fade",
-									"label": __( "Fade in", 'bright-addons-blocks-library' )
+									"label": __( "Fading", 'bright-addons-blocks-library' ),
+									"options": [
+										{
+											"value": "fade-in",
+											"label": __( "Fade In", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "fade-in-down",
+											"label": __( "Fade In Down", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "fade-in-left",
+											"label": __( "Fade In Left", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "fade-in-right",
+											"label": __( "Fade In Right", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "fade-in-up",
+											"label": __( "Fade In Up", 'bright-addons-blocks-library' )
+										}
+									]
 								},
 								{
-									"value": "fade-up",
-									"label": __( "Fade up", 'bright-addons-blocks-library' )
+									"label": __( "Zooming", 'bright-addons-blocks-library' ),
+									"options": [
+										{
+											"value": "zoom-in",
+											"label": __( "Zoom In", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "zoom-in-down",
+											"label": __( "Zoom In Down", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "zoom-in-left",
+											"label": __( "Zoom In Left", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "zoom-in-right",
+											"label": __( "Zoom In Right", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "zoom-in-up",
+											"label": __( "Zoom In Up", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "zoom-out",
+											"label": __( "Zoom Out", 'bright-addons-blocks-library' )
+										}
+									]
 								},
 								{
-									"value": "fade-down",
-									"label": __( "Fade down", 'bright-addons-blocks-library' )
+									"label": __( "Bouncing", 'bright-addons-blocks-library' ),
+									"options": [
+										{
+											"value": "bounce-in",
+											"label": __( "Bounce In", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "bounce-in-down",
+											"label": __( "Bounce In Down", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "bounce-in-left",
+											"label": __( "Bounce In Left", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "bounce-in-right",
+											"label": __( "Bounce In Right", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "bounce-in-up",
+											"label": __( "Bounce In Up", 'bright-addons-blocks-library' )
+										}
+									]
 								},
 								{
-									"value": "fade-left",
-									"label": __( "Fade from right", 'bright-addons-blocks-library' )
+									"label": __( "Sliding", 'bright-addons-blocks-library' ),
+									"options": [
+										{
+											"value": "slide-in-down",
+											"label": __( "Slide In Down", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "slide-in-left",
+											"label": __( "Slide In Left", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "slide-in-right",
+											"label": __( "Slide In Right", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "slide-in-up",
+											"label": __( "Slide In Up", 'bright-addons-blocks-library' )
+										}
+									]
 								},
 								{
-									"value": "fade-right",
-									"label": __( "Fade from left", 'bright-addons-blocks-library' )
+									"label": __( "Rotating", 'bright-addons-blocks-library' ),
+									"options": [
+										{
+											"value": "rotate-in",
+											"label": __( "Rotate In", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "rotate-in-down-left",
+											"label": __( "Rotate In Down Left", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "rotate-in-down-right",
+											"label": __( "Rotate In Down Right", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "rotate-in-up-left",
+											"label": __( "Rotate In Up Left", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "rotate-in-up-right",
+											"label": __( "Rotate In Up Right", 'bright-addons-blocks-library' )
+										}
+									]
 								},
 								{
-									"value": "zoom-in",
-									"label": __( "Zoom in", 'bright-addons-blocks-library' )
+									"label": __( "Attention seekers", 'bright-addons-blocks-library' ),
+									"options": [
+										{
+											"value": "bounce",
+											"label": __( "Bounce", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "flash",
+											"label": __( "Flash", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "pulse",
+											"label": __( "Pulse", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "rubber-band",
+											"label": __( "Rubber Band", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "shake",
+											"label": __( "Shake", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "head-shake",
+											"label": __( "Head Shake", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "swing",
+											"label": __( "Swing", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "tada",
+											"label": __( "Tada", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "wobble",
+											"label": __( "Wobble", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "jello",
+											"label": __( "Jello", 'bright-addons-blocks-library' )
+										}
+									]
 								},
 								{
-									"value": "zoom-out",
-									"label": __( "Zoom out", 'bright-addons-blocks-library' )
+									"label": __( "Light speed", 'bright-addons-blocks-library' ),
+									"options": [
+										{
+											"value": "light-speed-in-left",
+											"label": __( "Light Speed In Left", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "light-speed-in-right",
+											"label": __( "Light Speed In Right", 'bright-addons-blocks-library' )
+										}
+									]
+								},
+								{
+									"label": __( "Specials", 'bright-addons-blocks-library' ),
+									"options": [
+										{
+											"value": "roll-in",
+											"label": __( "Roll In", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "flip-in-x",
+											"label": __( "Flip In X", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "flip-in-y",
+											"label": __( "Flip In Y", 'bright-addons-blocks-library' )
+										}
+									]
 								}
 							],
 							"help": __( "Plays once when the block scrolls into view. Visitors who prefer reduced motion see no animation.", 'bright-addons-blocks-library' )
-						},
-						{
-							"key": "bablAnimDelay",
-							"type": "range",
-							"label": __( "Delay (ms)", 'bright-addons-blocks-library' ),
-							"min": 0,
-							"max": 2000,
-							"step": 50,
-							"show": {
-								"bablAnim": [
-									"fade",
-									"fade-up",
-									"fade-down",
-									"fade-left",
-									"fade-right",
-									"zoom-in",
-									"zoom-out"
-								]
-							}
 						},
 						{
 							"key": "bablAnimDur",
 							"type": "range",
 							"label": __( "Duration (ms)", 'bright-addons-blocks-library' ),
 							"min": 200,
-							"max": 2000,
+							"max": 3000,
+							"step": 50,
+							"help": __( "Slow 2000 · Normal 1000 · Fast 750", 'bright-addons-blocks-library' ),
+							"show": {
+								"bablAnim": [
+									"fade-in",
+									"fade-in-down",
+									"fade-in-left",
+									"fade-in-right",
+									"fade-in-up",
+									"zoom-in",
+									"zoom-in-down",
+									"zoom-in-left",
+									"zoom-in-right",
+									"zoom-in-up",
+									"zoom-out",
+									"bounce-in",
+									"bounce-in-down",
+									"bounce-in-left",
+									"bounce-in-right",
+									"bounce-in-up",
+									"slide-in-down",
+									"slide-in-left",
+									"slide-in-right",
+									"slide-in-up",
+									"rotate-in",
+									"rotate-in-down-left",
+									"rotate-in-down-right",
+									"rotate-in-up-left",
+									"rotate-in-up-right",
+									"bounce",
+									"flash",
+									"pulse",
+									"rubber-band",
+									"shake",
+									"head-shake",
+									"swing",
+									"tada",
+									"wobble",
+									"jello",
+									"light-speed-in-left",
+									"light-speed-in-right",
+									"roll-in",
+									"flip-in-x",
+									"flip-in-y"
+								]
+							}
+						},
+						{
+							"key": "bablAnimDelay",
+							"type": "range",
+							"label": __( "Delay (ms)", 'bright-addons-blocks-library' ),
+							"min": 0,
+							"max": 3000,
 							"step": 50,
 							"show": {
 								"bablAnim": [
-									"fade",
-									"fade-up",
-									"fade-down",
-									"fade-left",
-									"fade-right",
+									"fade-in",
+									"fade-in-down",
+									"fade-in-left",
+									"fade-in-right",
+									"fade-in-up",
 									"zoom-in",
-									"zoom-out"
+									"zoom-in-down",
+									"zoom-in-left",
+									"zoom-in-right",
+									"zoom-in-up",
+									"zoom-out",
+									"bounce-in",
+									"bounce-in-down",
+									"bounce-in-left",
+									"bounce-in-right",
+									"bounce-in-up",
+									"slide-in-down",
+									"slide-in-left",
+									"slide-in-right",
+									"slide-in-up",
+									"rotate-in",
+									"rotate-in-down-left",
+									"rotate-in-down-right",
+									"rotate-in-up-left",
+									"rotate-in-up-right",
+									"bounce",
+									"flash",
+									"pulse",
+									"rubber-band",
+									"shake",
+									"head-shake",
+									"swing",
+									"tada",
+									"wobble",
+									"jello",
+									"light-speed-in-left",
+									"light-speed-in-right",
+									"roll-in",
+									"flip-in-x",
+									"flip-in-y"
 								]
 							}
 						}
@@ -3973,77 +8275,316 @@
 							"key": "bablAnim",
 							"type": "select",
 							"label": __( "Animation", 'bright-addons-blocks-library' ),
-							"options": [
+							"groups": [
 								{
-									"value": "",
-									"label": __( "None", 'bright-addons-blocks-library' )
+									"label": __( "None", 'bright-addons-blocks-library' ),
+									"value": ""
 								},
 								{
-									"value": "fade",
-									"label": __( "Fade in", 'bright-addons-blocks-library' )
+									"label": __( "Fading", 'bright-addons-blocks-library' ),
+									"options": [
+										{
+											"value": "fade-in",
+											"label": __( "Fade In", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "fade-in-down",
+											"label": __( "Fade In Down", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "fade-in-left",
+											"label": __( "Fade In Left", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "fade-in-right",
+											"label": __( "Fade In Right", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "fade-in-up",
+											"label": __( "Fade In Up", 'bright-addons-blocks-library' )
+										}
+									]
 								},
 								{
-									"value": "fade-up",
-									"label": __( "Fade up", 'bright-addons-blocks-library' )
+									"label": __( "Zooming", 'bright-addons-blocks-library' ),
+									"options": [
+										{
+											"value": "zoom-in",
+											"label": __( "Zoom In", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "zoom-in-down",
+											"label": __( "Zoom In Down", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "zoom-in-left",
+											"label": __( "Zoom In Left", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "zoom-in-right",
+											"label": __( "Zoom In Right", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "zoom-in-up",
+											"label": __( "Zoom In Up", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "zoom-out",
+											"label": __( "Zoom Out", 'bright-addons-blocks-library' )
+										}
+									]
 								},
 								{
-									"value": "fade-down",
-									"label": __( "Fade down", 'bright-addons-blocks-library' )
+									"label": __( "Bouncing", 'bright-addons-blocks-library' ),
+									"options": [
+										{
+											"value": "bounce-in",
+											"label": __( "Bounce In", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "bounce-in-down",
+											"label": __( "Bounce In Down", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "bounce-in-left",
+											"label": __( "Bounce In Left", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "bounce-in-right",
+											"label": __( "Bounce In Right", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "bounce-in-up",
+											"label": __( "Bounce In Up", 'bright-addons-blocks-library' )
+										}
+									]
 								},
 								{
-									"value": "fade-left",
-									"label": __( "Fade from right", 'bright-addons-blocks-library' )
+									"label": __( "Sliding", 'bright-addons-blocks-library' ),
+									"options": [
+										{
+											"value": "slide-in-down",
+											"label": __( "Slide In Down", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "slide-in-left",
+											"label": __( "Slide In Left", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "slide-in-right",
+											"label": __( "Slide In Right", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "slide-in-up",
+											"label": __( "Slide In Up", 'bright-addons-blocks-library' )
+										}
+									]
 								},
 								{
-									"value": "fade-right",
-									"label": __( "Fade from left", 'bright-addons-blocks-library' )
+									"label": __( "Rotating", 'bright-addons-blocks-library' ),
+									"options": [
+										{
+											"value": "rotate-in",
+											"label": __( "Rotate In", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "rotate-in-down-left",
+											"label": __( "Rotate In Down Left", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "rotate-in-down-right",
+											"label": __( "Rotate In Down Right", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "rotate-in-up-left",
+											"label": __( "Rotate In Up Left", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "rotate-in-up-right",
+											"label": __( "Rotate In Up Right", 'bright-addons-blocks-library' )
+										}
+									]
 								},
 								{
-									"value": "zoom-in",
-									"label": __( "Zoom in", 'bright-addons-blocks-library' )
+									"label": __( "Attention seekers", 'bright-addons-blocks-library' ),
+									"options": [
+										{
+											"value": "bounce",
+											"label": __( "Bounce", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "flash",
+											"label": __( "Flash", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "pulse",
+											"label": __( "Pulse", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "rubber-band",
+											"label": __( "Rubber Band", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "shake",
+											"label": __( "Shake", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "head-shake",
+											"label": __( "Head Shake", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "swing",
+											"label": __( "Swing", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "tada",
+											"label": __( "Tada", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "wobble",
+											"label": __( "Wobble", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "jello",
+											"label": __( "Jello", 'bright-addons-blocks-library' )
+										}
+									]
 								},
 								{
-									"value": "zoom-out",
-									"label": __( "Zoom out", 'bright-addons-blocks-library' )
+									"label": __( "Light speed", 'bright-addons-blocks-library' ),
+									"options": [
+										{
+											"value": "light-speed-in-left",
+											"label": __( "Light Speed In Left", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "light-speed-in-right",
+											"label": __( "Light Speed In Right", 'bright-addons-blocks-library' )
+										}
+									]
+								},
+								{
+									"label": __( "Specials", 'bright-addons-blocks-library' ),
+									"options": [
+										{
+											"value": "roll-in",
+											"label": __( "Roll In", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "flip-in-x",
+											"label": __( "Flip In X", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "flip-in-y",
+											"label": __( "Flip In Y", 'bright-addons-blocks-library' )
+										}
+									]
 								}
 							],
 							"help": __( "Plays once when the block scrolls into view. Visitors who prefer reduced motion see no animation.", 'bright-addons-blocks-library' )
-						},
-						{
-							"key": "bablAnimDelay",
-							"type": "range",
-							"label": __( "Delay (ms)", 'bright-addons-blocks-library' ),
-							"min": 0,
-							"max": 2000,
-							"step": 50,
-							"show": {
-								"bablAnim": [
-									"fade",
-									"fade-up",
-									"fade-down",
-									"fade-left",
-									"fade-right",
-									"zoom-in",
-									"zoom-out"
-								]
-							}
 						},
 						{
 							"key": "bablAnimDur",
 							"type": "range",
 							"label": __( "Duration (ms)", 'bright-addons-blocks-library' ),
 							"min": 200,
-							"max": 2000,
+							"max": 3000,
+							"step": 50,
+							"help": __( "Slow 2000 · Normal 1000 · Fast 750", 'bright-addons-blocks-library' ),
+							"show": {
+								"bablAnim": [
+									"fade-in",
+									"fade-in-down",
+									"fade-in-left",
+									"fade-in-right",
+									"fade-in-up",
+									"zoom-in",
+									"zoom-in-down",
+									"zoom-in-left",
+									"zoom-in-right",
+									"zoom-in-up",
+									"zoom-out",
+									"bounce-in",
+									"bounce-in-down",
+									"bounce-in-left",
+									"bounce-in-right",
+									"bounce-in-up",
+									"slide-in-down",
+									"slide-in-left",
+									"slide-in-right",
+									"slide-in-up",
+									"rotate-in",
+									"rotate-in-down-left",
+									"rotate-in-down-right",
+									"rotate-in-up-left",
+									"rotate-in-up-right",
+									"bounce",
+									"flash",
+									"pulse",
+									"rubber-band",
+									"shake",
+									"head-shake",
+									"swing",
+									"tada",
+									"wobble",
+									"jello",
+									"light-speed-in-left",
+									"light-speed-in-right",
+									"roll-in",
+									"flip-in-x",
+									"flip-in-y"
+								]
+							}
+						},
+						{
+							"key": "bablAnimDelay",
+							"type": "range",
+							"label": __( "Delay (ms)", 'bright-addons-blocks-library' ),
+							"min": 0,
+							"max": 3000,
 							"step": 50,
 							"show": {
 								"bablAnim": [
-									"fade",
-									"fade-up",
-									"fade-down",
-									"fade-left",
-									"fade-right",
+									"fade-in",
+									"fade-in-down",
+									"fade-in-left",
+									"fade-in-right",
+									"fade-in-up",
 									"zoom-in",
-									"zoom-out"
+									"zoom-in-down",
+									"zoom-in-left",
+									"zoom-in-right",
+									"zoom-in-up",
+									"zoom-out",
+									"bounce-in",
+									"bounce-in-down",
+									"bounce-in-left",
+									"bounce-in-right",
+									"bounce-in-up",
+									"slide-in-down",
+									"slide-in-left",
+									"slide-in-right",
+									"slide-in-up",
+									"rotate-in",
+									"rotate-in-down-left",
+									"rotate-in-down-right",
+									"rotate-in-up-left",
+									"rotate-in-up-right",
+									"bounce",
+									"flash",
+									"pulse",
+									"rubber-band",
+									"shake",
+									"head-shake",
+									"swing",
+									"tada",
+									"wobble",
+									"jello",
+									"light-speed-in-left",
+									"light-speed-in-right",
+									"roll-in",
+									"flip-in-x",
+									"flip-in-y"
 								]
 							}
 						}
@@ -4123,77 +8664,316 @@
 							"key": "bablAnim",
 							"type": "select",
 							"label": __( "Animation", 'bright-addons-blocks-library' ),
-							"options": [
+							"groups": [
 								{
-									"value": "",
-									"label": __( "None", 'bright-addons-blocks-library' )
+									"label": __( "None", 'bright-addons-blocks-library' ),
+									"value": ""
 								},
 								{
-									"value": "fade",
-									"label": __( "Fade in", 'bright-addons-blocks-library' )
+									"label": __( "Fading", 'bright-addons-blocks-library' ),
+									"options": [
+										{
+											"value": "fade-in",
+											"label": __( "Fade In", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "fade-in-down",
+											"label": __( "Fade In Down", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "fade-in-left",
+											"label": __( "Fade In Left", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "fade-in-right",
+											"label": __( "Fade In Right", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "fade-in-up",
+											"label": __( "Fade In Up", 'bright-addons-blocks-library' )
+										}
+									]
 								},
 								{
-									"value": "fade-up",
-									"label": __( "Fade up", 'bright-addons-blocks-library' )
+									"label": __( "Zooming", 'bright-addons-blocks-library' ),
+									"options": [
+										{
+											"value": "zoom-in",
+											"label": __( "Zoom In", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "zoom-in-down",
+											"label": __( "Zoom In Down", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "zoom-in-left",
+											"label": __( "Zoom In Left", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "zoom-in-right",
+											"label": __( "Zoom In Right", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "zoom-in-up",
+											"label": __( "Zoom In Up", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "zoom-out",
+											"label": __( "Zoom Out", 'bright-addons-blocks-library' )
+										}
+									]
 								},
 								{
-									"value": "fade-down",
-									"label": __( "Fade down", 'bright-addons-blocks-library' )
+									"label": __( "Bouncing", 'bright-addons-blocks-library' ),
+									"options": [
+										{
+											"value": "bounce-in",
+											"label": __( "Bounce In", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "bounce-in-down",
+											"label": __( "Bounce In Down", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "bounce-in-left",
+											"label": __( "Bounce In Left", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "bounce-in-right",
+											"label": __( "Bounce In Right", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "bounce-in-up",
+											"label": __( "Bounce In Up", 'bright-addons-blocks-library' )
+										}
+									]
 								},
 								{
-									"value": "fade-left",
-									"label": __( "Fade from right", 'bright-addons-blocks-library' )
+									"label": __( "Sliding", 'bright-addons-blocks-library' ),
+									"options": [
+										{
+											"value": "slide-in-down",
+											"label": __( "Slide In Down", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "slide-in-left",
+											"label": __( "Slide In Left", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "slide-in-right",
+											"label": __( "Slide In Right", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "slide-in-up",
+											"label": __( "Slide In Up", 'bright-addons-blocks-library' )
+										}
+									]
 								},
 								{
-									"value": "fade-right",
-									"label": __( "Fade from left", 'bright-addons-blocks-library' )
+									"label": __( "Rotating", 'bright-addons-blocks-library' ),
+									"options": [
+										{
+											"value": "rotate-in",
+											"label": __( "Rotate In", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "rotate-in-down-left",
+											"label": __( "Rotate In Down Left", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "rotate-in-down-right",
+											"label": __( "Rotate In Down Right", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "rotate-in-up-left",
+											"label": __( "Rotate In Up Left", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "rotate-in-up-right",
+											"label": __( "Rotate In Up Right", 'bright-addons-blocks-library' )
+										}
+									]
 								},
 								{
-									"value": "zoom-in",
-									"label": __( "Zoom in", 'bright-addons-blocks-library' )
+									"label": __( "Attention seekers", 'bright-addons-blocks-library' ),
+									"options": [
+										{
+											"value": "bounce",
+											"label": __( "Bounce", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "flash",
+											"label": __( "Flash", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "pulse",
+											"label": __( "Pulse", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "rubber-band",
+											"label": __( "Rubber Band", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "shake",
+											"label": __( "Shake", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "head-shake",
+											"label": __( "Head Shake", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "swing",
+											"label": __( "Swing", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "tada",
+											"label": __( "Tada", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "wobble",
+											"label": __( "Wobble", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "jello",
+											"label": __( "Jello", 'bright-addons-blocks-library' )
+										}
+									]
 								},
 								{
-									"value": "zoom-out",
-									"label": __( "Zoom out", 'bright-addons-blocks-library' )
+									"label": __( "Light speed", 'bright-addons-blocks-library' ),
+									"options": [
+										{
+											"value": "light-speed-in-left",
+											"label": __( "Light Speed In Left", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "light-speed-in-right",
+											"label": __( "Light Speed In Right", 'bright-addons-blocks-library' )
+										}
+									]
+								},
+								{
+									"label": __( "Specials", 'bright-addons-blocks-library' ),
+									"options": [
+										{
+											"value": "roll-in",
+											"label": __( "Roll In", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "flip-in-x",
+											"label": __( "Flip In X", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "flip-in-y",
+											"label": __( "Flip In Y", 'bright-addons-blocks-library' )
+										}
+									]
 								}
 							],
 							"help": __( "Plays once when the block scrolls into view. Visitors who prefer reduced motion see no animation.", 'bright-addons-blocks-library' )
-						},
-						{
-							"key": "bablAnimDelay",
-							"type": "range",
-							"label": __( "Delay (ms)", 'bright-addons-blocks-library' ),
-							"min": 0,
-							"max": 2000,
-							"step": 50,
-							"show": {
-								"bablAnim": [
-									"fade",
-									"fade-up",
-									"fade-down",
-									"fade-left",
-									"fade-right",
-									"zoom-in",
-									"zoom-out"
-								]
-							}
 						},
 						{
 							"key": "bablAnimDur",
 							"type": "range",
 							"label": __( "Duration (ms)", 'bright-addons-blocks-library' ),
 							"min": 200,
-							"max": 2000,
+							"max": 3000,
+							"step": 50,
+							"help": __( "Slow 2000 · Normal 1000 · Fast 750", 'bright-addons-blocks-library' ),
+							"show": {
+								"bablAnim": [
+									"fade-in",
+									"fade-in-down",
+									"fade-in-left",
+									"fade-in-right",
+									"fade-in-up",
+									"zoom-in",
+									"zoom-in-down",
+									"zoom-in-left",
+									"zoom-in-right",
+									"zoom-in-up",
+									"zoom-out",
+									"bounce-in",
+									"bounce-in-down",
+									"bounce-in-left",
+									"bounce-in-right",
+									"bounce-in-up",
+									"slide-in-down",
+									"slide-in-left",
+									"slide-in-right",
+									"slide-in-up",
+									"rotate-in",
+									"rotate-in-down-left",
+									"rotate-in-down-right",
+									"rotate-in-up-left",
+									"rotate-in-up-right",
+									"bounce",
+									"flash",
+									"pulse",
+									"rubber-band",
+									"shake",
+									"head-shake",
+									"swing",
+									"tada",
+									"wobble",
+									"jello",
+									"light-speed-in-left",
+									"light-speed-in-right",
+									"roll-in",
+									"flip-in-x",
+									"flip-in-y"
+								]
+							}
+						},
+						{
+							"key": "bablAnimDelay",
+							"type": "range",
+							"label": __( "Delay (ms)", 'bright-addons-blocks-library' ),
+							"min": 0,
+							"max": 3000,
 							"step": 50,
 							"show": {
 								"bablAnim": [
-									"fade",
-									"fade-up",
-									"fade-down",
-									"fade-left",
-									"fade-right",
+									"fade-in",
+									"fade-in-down",
+									"fade-in-left",
+									"fade-in-right",
+									"fade-in-up",
 									"zoom-in",
-									"zoom-out"
+									"zoom-in-down",
+									"zoom-in-left",
+									"zoom-in-right",
+									"zoom-in-up",
+									"zoom-out",
+									"bounce-in",
+									"bounce-in-down",
+									"bounce-in-left",
+									"bounce-in-right",
+									"bounce-in-up",
+									"slide-in-down",
+									"slide-in-left",
+									"slide-in-right",
+									"slide-in-up",
+									"rotate-in",
+									"rotate-in-down-left",
+									"rotate-in-down-right",
+									"rotate-in-up-left",
+									"rotate-in-up-right",
+									"bounce",
+									"flash",
+									"pulse",
+									"rubber-band",
+									"shake",
+									"head-shake",
+									"swing",
+									"tada",
+									"wobble",
+									"jello",
+									"light-speed-in-left",
+									"light-speed-in-right",
+									"roll-in",
+									"flip-in-x",
+									"flip-in-y"
 								]
 							}
 						}
@@ -4287,77 +9067,316 @@
 							"key": "bablAnim",
 							"type": "select",
 							"label": __( "Animation", 'bright-addons-blocks-library' ),
-							"options": [
+							"groups": [
 								{
-									"value": "",
-									"label": __( "None", 'bright-addons-blocks-library' )
+									"label": __( "None", 'bright-addons-blocks-library' ),
+									"value": ""
 								},
 								{
-									"value": "fade",
-									"label": __( "Fade in", 'bright-addons-blocks-library' )
+									"label": __( "Fading", 'bright-addons-blocks-library' ),
+									"options": [
+										{
+											"value": "fade-in",
+											"label": __( "Fade In", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "fade-in-down",
+											"label": __( "Fade In Down", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "fade-in-left",
+											"label": __( "Fade In Left", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "fade-in-right",
+											"label": __( "Fade In Right", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "fade-in-up",
+											"label": __( "Fade In Up", 'bright-addons-blocks-library' )
+										}
+									]
 								},
 								{
-									"value": "fade-up",
-									"label": __( "Fade up", 'bright-addons-blocks-library' )
+									"label": __( "Zooming", 'bright-addons-blocks-library' ),
+									"options": [
+										{
+											"value": "zoom-in",
+											"label": __( "Zoom In", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "zoom-in-down",
+											"label": __( "Zoom In Down", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "zoom-in-left",
+											"label": __( "Zoom In Left", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "zoom-in-right",
+											"label": __( "Zoom In Right", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "zoom-in-up",
+											"label": __( "Zoom In Up", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "zoom-out",
+											"label": __( "Zoom Out", 'bright-addons-blocks-library' )
+										}
+									]
 								},
 								{
-									"value": "fade-down",
-									"label": __( "Fade down", 'bright-addons-blocks-library' )
+									"label": __( "Bouncing", 'bright-addons-blocks-library' ),
+									"options": [
+										{
+											"value": "bounce-in",
+											"label": __( "Bounce In", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "bounce-in-down",
+											"label": __( "Bounce In Down", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "bounce-in-left",
+											"label": __( "Bounce In Left", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "bounce-in-right",
+											"label": __( "Bounce In Right", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "bounce-in-up",
+											"label": __( "Bounce In Up", 'bright-addons-blocks-library' )
+										}
+									]
 								},
 								{
-									"value": "fade-left",
-									"label": __( "Fade from right", 'bright-addons-blocks-library' )
+									"label": __( "Sliding", 'bright-addons-blocks-library' ),
+									"options": [
+										{
+											"value": "slide-in-down",
+											"label": __( "Slide In Down", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "slide-in-left",
+											"label": __( "Slide In Left", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "slide-in-right",
+											"label": __( "Slide In Right", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "slide-in-up",
+											"label": __( "Slide In Up", 'bright-addons-blocks-library' )
+										}
+									]
 								},
 								{
-									"value": "fade-right",
-									"label": __( "Fade from left", 'bright-addons-blocks-library' )
+									"label": __( "Rotating", 'bright-addons-blocks-library' ),
+									"options": [
+										{
+											"value": "rotate-in",
+											"label": __( "Rotate In", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "rotate-in-down-left",
+											"label": __( "Rotate In Down Left", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "rotate-in-down-right",
+											"label": __( "Rotate In Down Right", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "rotate-in-up-left",
+											"label": __( "Rotate In Up Left", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "rotate-in-up-right",
+											"label": __( "Rotate In Up Right", 'bright-addons-blocks-library' )
+										}
+									]
 								},
 								{
-									"value": "zoom-in",
-									"label": __( "Zoom in", 'bright-addons-blocks-library' )
+									"label": __( "Attention seekers", 'bright-addons-blocks-library' ),
+									"options": [
+										{
+											"value": "bounce",
+											"label": __( "Bounce", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "flash",
+											"label": __( "Flash", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "pulse",
+											"label": __( "Pulse", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "rubber-band",
+											"label": __( "Rubber Band", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "shake",
+											"label": __( "Shake", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "head-shake",
+											"label": __( "Head Shake", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "swing",
+											"label": __( "Swing", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "tada",
+											"label": __( "Tada", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "wobble",
+											"label": __( "Wobble", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "jello",
+											"label": __( "Jello", 'bright-addons-blocks-library' )
+										}
+									]
 								},
 								{
-									"value": "zoom-out",
-									"label": __( "Zoom out", 'bright-addons-blocks-library' )
+									"label": __( "Light speed", 'bright-addons-blocks-library' ),
+									"options": [
+										{
+											"value": "light-speed-in-left",
+											"label": __( "Light Speed In Left", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "light-speed-in-right",
+											"label": __( "Light Speed In Right", 'bright-addons-blocks-library' )
+										}
+									]
+								},
+								{
+									"label": __( "Specials", 'bright-addons-blocks-library' ),
+									"options": [
+										{
+											"value": "roll-in",
+											"label": __( "Roll In", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "flip-in-x",
+											"label": __( "Flip In X", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "flip-in-y",
+											"label": __( "Flip In Y", 'bright-addons-blocks-library' )
+										}
+									]
 								}
 							],
 							"help": __( "Plays once when the block scrolls into view. Visitors who prefer reduced motion see no animation.", 'bright-addons-blocks-library' )
-						},
-						{
-							"key": "bablAnimDelay",
-							"type": "range",
-							"label": __( "Delay (ms)", 'bright-addons-blocks-library' ),
-							"min": 0,
-							"max": 2000,
-							"step": 50,
-							"show": {
-								"bablAnim": [
-									"fade",
-									"fade-up",
-									"fade-down",
-									"fade-left",
-									"fade-right",
-									"zoom-in",
-									"zoom-out"
-								]
-							}
 						},
 						{
 							"key": "bablAnimDur",
 							"type": "range",
 							"label": __( "Duration (ms)", 'bright-addons-blocks-library' ),
 							"min": 200,
-							"max": 2000,
+							"max": 3000,
+							"step": 50,
+							"help": __( "Slow 2000 · Normal 1000 · Fast 750", 'bright-addons-blocks-library' ),
+							"show": {
+								"bablAnim": [
+									"fade-in",
+									"fade-in-down",
+									"fade-in-left",
+									"fade-in-right",
+									"fade-in-up",
+									"zoom-in",
+									"zoom-in-down",
+									"zoom-in-left",
+									"zoom-in-right",
+									"zoom-in-up",
+									"zoom-out",
+									"bounce-in",
+									"bounce-in-down",
+									"bounce-in-left",
+									"bounce-in-right",
+									"bounce-in-up",
+									"slide-in-down",
+									"slide-in-left",
+									"slide-in-right",
+									"slide-in-up",
+									"rotate-in",
+									"rotate-in-down-left",
+									"rotate-in-down-right",
+									"rotate-in-up-left",
+									"rotate-in-up-right",
+									"bounce",
+									"flash",
+									"pulse",
+									"rubber-band",
+									"shake",
+									"head-shake",
+									"swing",
+									"tada",
+									"wobble",
+									"jello",
+									"light-speed-in-left",
+									"light-speed-in-right",
+									"roll-in",
+									"flip-in-x",
+									"flip-in-y"
+								]
+							}
+						},
+						{
+							"key": "bablAnimDelay",
+							"type": "range",
+							"label": __( "Delay (ms)", 'bright-addons-blocks-library' ),
+							"min": 0,
+							"max": 3000,
 							"step": 50,
 							"show": {
 								"bablAnim": [
-									"fade",
-									"fade-up",
-									"fade-down",
-									"fade-left",
-									"fade-right",
+									"fade-in",
+									"fade-in-down",
+									"fade-in-left",
+									"fade-in-right",
+									"fade-in-up",
 									"zoom-in",
-									"zoom-out"
+									"zoom-in-down",
+									"zoom-in-left",
+									"zoom-in-right",
+									"zoom-in-up",
+									"zoom-out",
+									"bounce-in",
+									"bounce-in-down",
+									"bounce-in-left",
+									"bounce-in-right",
+									"bounce-in-up",
+									"slide-in-down",
+									"slide-in-left",
+									"slide-in-right",
+									"slide-in-up",
+									"rotate-in",
+									"rotate-in-down-left",
+									"rotate-in-down-right",
+									"rotate-in-up-left",
+									"rotate-in-up-right",
+									"bounce",
+									"flash",
+									"pulse",
+									"rubber-band",
+									"shake",
+									"head-shake",
+									"swing",
+									"tada",
+									"wobble",
+									"jello",
+									"light-speed-in-left",
+									"light-speed-in-right",
+									"roll-in",
+									"flip-in-x",
+									"flip-in-y"
 								]
 							}
 						}
@@ -4459,77 +9478,316 @@
 							"key": "bablAnim",
 							"type": "select",
 							"label": __( "Animation", 'bright-addons-blocks-library' ),
-							"options": [
+							"groups": [
 								{
-									"value": "",
-									"label": __( "None", 'bright-addons-blocks-library' )
+									"label": __( "None", 'bright-addons-blocks-library' ),
+									"value": ""
 								},
 								{
-									"value": "fade",
-									"label": __( "Fade in", 'bright-addons-blocks-library' )
+									"label": __( "Fading", 'bright-addons-blocks-library' ),
+									"options": [
+										{
+											"value": "fade-in",
+											"label": __( "Fade In", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "fade-in-down",
+											"label": __( "Fade In Down", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "fade-in-left",
+											"label": __( "Fade In Left", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "fade-in-right",
+											"label": __( "Fade In Right", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "fade-in-up",
+											"label": __( "Fade In Up", 'bright-addons-blocks-library' )
+										}
+									]
 								},
 								{
-									"value": "fade-up",
-									"label": __( "Fade up", 'bright-addons-blocks-library' )
+									"label": __( "Zooming", 'bright-addons-blocks-library' ),
+									"options": [
+										{
+											"value": "zoom-in",
+											"label": __( "Zoom In", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "zoom-in-down",
+											"label": __( "Zoom In Down", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "zoom-in-left",
+											"label": __( "Zoom In Left", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "zoom-in-right",
+											"label": __( "Zoom In Right", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "zoom-in-up",
+											"label": __( "Zoom In Up", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "zoom-out",
+											"label": __( "Zoom Out", 'bright-addons-blocks-library' )
+										}
+									]
 								},
 								{
-									"value": "fade-down",
-									"label": __( "Fade down", 'bright-addons-blocks-library' )
+									"label": __( "Bouncing", 'bright-addons-blocks-library' ),
+									"options": [
+										{
+											"value": "bounce-in",
+											"label": __( "Bounce In", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "bounce-in-down",
+											"label": __( "Bounce In Down", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "bounce-in-left",
+											"label": __( "Bounce In Left", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "bounce-in-right",
+											"label": __( "Bounce In Right", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "bounce-in-up",
+											"label": __( "Bounce In Up", 'bright-addons-blocks-library' )
+										}
+									]
 								},
 								{
-									"value": "fade-left",
-									"label": __( "Fade from right", 'bright-addons-blocks-library' )
+									"label": __( "Sliding", 'bright-addons-blocks-library' ),
+									"options": [
+										{
+											"value": "slide-in-down",
+											"label": __( "Slide In Down", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "slide-in-left",
+											"label": __( "Slide In Left", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "slide-in-right",
+											"label": __( "Slide In Right", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "slide-in-up",
+											"label": __( "Slide In Up", 'bright-addons-blocks-library' )
+										}
+									]
 								},
 								{
-									"value": "fade-right",
-									"label": __( "Fade from left", 'bright-addons-blocks-library' )
+									"label": __( "Rotating", 'bright-addons-blocks-library' ),
+									"options": [
+										{
+											"value": "rotate-in",
+											"label": __( "Rotate In", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "rotate-in-down-left",
+											"label": __( "Rotate In Down Left", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "rotate-in-down-right",
+											"label": __( "Rotate In Down Right", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "rotate-in-up-left",
+											"label": __( "Rotate In Up Left", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "rotate-in-up-right",
+											"label": __( "Rotate In Up Right", 'bright-addons-blocks-library' )
+										}
+									]
 								},
 								{
-									"value": "zoom-in",
-									"label": __( "Zoom in", 'bright-addons-blocks-library' )
+									"label": __( "Attention seekers", 'bright-addons-blocks-library' ),
+									"options": [
+										{
+											"value": "bounce",
+											"label": __( "Bounce", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "flash",
+											"label": __( "Flash", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "pulse",
+											"label": __( "Pulse", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "rubber-band",
+											"label": __( "Rubber Band", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "shake",
+											"label": __( "Shake", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "head-shake",
+											"label": __( "Head Shake", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "swing",
+											"label": __( "Swing", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "tada",
+											"label": __( "Tada", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "wobble",
+											"label": __( "Wobble", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "jello",
+											"label": __( "Jello", 'bright-addons-blocks-library' )
+										}
+									]
 								},
 								{
-									"value": "zoom-out",
-									"label": __( "Zoom out", 'bright-addons-blocks-library' )
+									"label": __( "Light speed", 'bright-addons-blocks-library' ),
+									"options": [
+										{
+											"value": "light-speed-in-left",
+											"label": __( "Light Speed In Left", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "light-speed-in-right",
+											"label": __( "Light Speed In Right", 'bright-addons-blocks-library' )
+										}
+									]
+								},
+								{
+									"label": __( "Specials", 'bright-addons-blocks-library' ),
+									"options": [
+										{
+											"value": "roll-in",
+											"label": __( "Roll In", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "flip-in-x",
+											"label": __( "Flip In X", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "flip-in-y",
+											"label": __( "Flip In Y", 'bright-addons-blocks-library' )
+										}
+									]
 								}
 							],
 							"help": __( "Plays once when the block scrolls into view. Visitors who prefer reduced motion see no animation.", 'bright-addons-blocks-library' )
-						},
-						{
-							"key": "bablAnimDelay",
-							"type": "range",
-							"label": __( "Delay (ms)", 'bright-addons-blocks-library' ),
-							"min": 0,
-							"max": 2000,
-							"step": 50,
-							"show": {
-								"bablAnim": [
-									"fade",
-									"fade-up",
-									"fade-down",
-									"fade-left",
-									"fade-right",
-									"zoom-in",
-									"zoom-out"
-								]
-							}
 						},
 						{
 							"key": "bablAnimDur",
 							"type": "range",
 							"label": __( "Duration (ms)", 'bright-addons-blocks-library' ),
 							"min": 200,
-							"max": 2000,
+							"max": 3000,
+							"step": 50,
+							"help": __( "Slow 2000 · Normal 1000 · Fast 750", 'bright-addons-blocks-library' ),
+							"show": {
+								"bablAnim": [
+									"fade-in",
+									"fade-in-down",
+									"fade-in-left",
+									"fade-in-right",
+									"fade-in-up",
+									"zoom-in",
+									"zoom-in-down",
+									"zoom-in-left",
+									"zoom-in-right",
+									"zoom-in-up",
+									"zoom-out",
+									"bounce-in",
+									"bounce-in-down",
+									"bounce-in-left",
+									"bounce-in-right",
+									"bounce-in-up",
+									"slide-in-down",
+									"slide-in-left",
+									"slide-in-right",
+									"slide-in-up",
+									"rotate-in",
+									"rotate-in-down-left",
+									"rotate-in-down-right",
+									"rotate-in-up-left",
+									"rotate-in-up-right",
+									"bounce",
+									"flash",
+									"pulse",
+									"rubber-band",
+									"shake",
+									"head-shake",
+									"swing",
+									"tada",
+									"wobble",
+									"jello",
+									"light-speed-in-left",
+									"light-speed-in-right",
+									"roll-in",
+									"flip-in-x",
+									"flip-in-y"
+								]
+							}
+						},
+						{
+							"key": "bablAnimDelay",
+							"type": "range",
+							"label": __( "Delay (ms)", 'bright-addons-blocks-library' ),
+							"min": 0,
+							"max": 3000,
 							"step": 50,
 							"show": {
 								"bablAnim": [
-									"fade",
-									"fade-up",
-									"fade-down",
-									"fade-left",
-									"fade-right",
+									"fade-in",
+									"fade-in-down",
+									"fade-in-left",
+									"fade-in-right",
+									"fade-in-up",
 									"zoom-in",
-									"zoom-out"
+									"zoom-in-down",
+									"zoom-in-left",
+									"zoom-in-right",
+									"zoom-in-up",
+									"zoom-out",
+									"bounce-in",
+									"bounce-in-down",
+									"bounce-in-left",
+									"bounce-in-right",
+									"bounce-in-up",
+									"slide-in-down",
+									"slide-in-left",
+									"slide-in-right",
+									"slide-in-up",
+									"rotate-in",
+									"rotate-in-down-left",
+									"rotate-in-down-right",
+									"rotate-in-up-left",
+									"rotate-in-up-right",
+									"bounce",
+									"flash",
+									"pulse",
+									"rubber-band",
+									"shake",
+									"head-shake",
+									"swing",
+									"tada",
+									"wobble",
+									"jello",
+									"light-speed-in-left",
+									"light-speed-in-right",
+									"roll-in",
+									"flip-in-x",
+									"flip-in-y"
 								]
 							}
 						}
@@ -4619,77 +9877,316 @@
 							"key": "bablAnim",
 							"type": "select",
 							"label": __( "Animation", 'bright-addons-blocks-library' ),
-							"options": [
+							"groups": [
 								{
-									"value": "",
-									"label": __( "None", 'bright-addons-blocks-library' )
+									"label": __( "None", 'bright-addons-blocks-library' ),
+									"value": ""
 								},
 								{
-									"value": "fade",
-									"label": __( "Fade in", 'bright-addons-blocks-library' )
+									"label": __( "Fading", 'bright-addons-blocks-library' ),
+									"options": [
+										{
+											"value": "fade-in",
+											"label": __( "Fade In", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "fade-in-down",
+											"label": __( "Fade In Down", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "fade-in-left",
+											"label": __( "Fade In Left", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "fade-in-right",
+											"label": __( "Fade In Right", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "fade-in-up",
+											"label": __( "Fade In Up", 'bright-addons-blocks-library' )
+										}
+									]
 								},
 								{
-									"value": "fade-up",
-									"label": __( "Fade up", 'bright-addons-blocks-library' )
+									"label": __( "Zooming", 'bright-addons-blocks-library' ),
+									"options": [
+										{
+											"value": "zoom-in",
+											"label": __( "Zoom In", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "zoom-in-down",
+											"label": __( "Zoom In Down", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "zoom-in-left",
+											"label": __( "Zoom In Left", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "zoom-in-right",
+											"label": __( "Zoom In Right", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "zoom-in-up",
+											"label": __( "Zoom In Up", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "zoom-out",
+											"label": __( "Zoom Out", 'bright-addons-blocks-library' )
+										}
+									]
 								},
 								{
-									"value": "fade-down",
-									"label": __( "Fade down", 'bright-addons-blocks-library' )
+									"label": __( "Bouncing", 'bright-addons-blocks-library' ),
+									"options": [
+										{
+											"value": "bounce-in",
+											"label": __( "Bounce In", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "bounce-in-down",
+											"label": __( "Bounce In Down", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "bounce-in-left",
+											"label": __( "Bounce In Left", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "bounce-in-right",
+											"label": __( "Bounce In Right", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "bounce-in-up",
+											"label": __( "Bounce In Up", 'bright-addons-blocks-library' )
+										}
+									]
 								},
 								{
-									"value": "fade-left",
-									"label": __( "Fade from right", 'bright-addons-blocks-library' )
+									"label": __( "Sliding", 'bright-addons-blocks-library' ),
+									"options": [
+										{
+											"value": "slide-in-down",
+											"label": __( "Slide In Down", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "slide-in-left",
+											"label": __( "Slide In Left", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "slide-in-right",
+											"label": __( "Slide In Right", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "slide-in-up",
+											"label": __( "Slide In Up", 'bright-addons-blocks-library' )
+										}
+									]
 								},
 								{
-									"value": "fade-right",
-									"label": __( "Fade from left", 'bright-addons-blocks-library' )
+									"label": __( "Rotating", 'bright-addons-blocks-library' ),
+									"options": [
+										{
+											"value": "rotate-in",
+											"label": __( "Rotate In", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "rotate-in-down-left",
+											"label": __( "Rotate In Down Left", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "rotate-in-down-right",
+											"label": __( "Rotate In Down Right", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "rotate-in-up-left",
+											"label": __( "Rotate In Up Left", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "rotate-in-up-right",
+											"label": __( "Rotate In Up Right", 'bright-addons-blocks-library' )
+										}
+									]
 								},
 								{
-									"value": "zoom-in",
-									"label": __( "Zoom in", 'bright-addons-blocks-library' )
+									"label": __( "Attention seekers", 'bright-addons-blocks-library' ),
+									"options": [
+										{
+											"value": "bounce",
+											"label": __( "Bounce", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "flash",
+											"label": __( "Flash", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "pulse",
+											"label": __( "Pulse", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "rubber-band",
+											"label": __( "Rubber Band", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "shake",
+											"label": __( "Shake", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "head-shake",
+											"label": __( "Head Shake", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "swing",
+											"label": __( "Swing", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "tada",
+											"label": __( "Tada", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "wobble",
+											"label": __( "Wobble", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "jello",
+											"label": __( "Jello", 'bright-addons-blocks-library' )
+										}
+									]
 								},
 								{
-									"value": "zoom-out",
-									"label": __( "Zoom out", 'bright-addons-blocks-library' )
+									"label": __( "Light speed", 'bright-addons-blocks-library' ),
+									"options": [
+										{
+											"value": "light-speed-in-left",
+											"label": __( "Light Speed In Left", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "light-speed-in-right",
+											"label": __( "Light Speed In Right", 'bright-addons-blocks-library' )
+										}
+									]
+								},
+								{
+									"label": __( "Specials", 'bright-addons-blocks-library' ),
+									"options": [
+										{
+											"value": "roll-in",
+											"label": __( "Roll In", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "flip-in-x",
+											"label": __( "Flip In X", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "flip-in-y",
+											"label": __( "Flip In Y", 'bright-addons-blocks-library' )
+										}
+									]
 								}
 							],
 							"help": __( "Plays once when the block scrolls into view. Visitors who prefer reduced motion see no animation.", 'bright-addons-blocks-library' )
-						},
-						{
-							"key": "bablAnimDelay",
-							"type": "range",
-							"label": __( "Delay (ms)", 'bright-addons-blocks-library' ),
-							"min": 0,
-							"max": 2000,
-							"step": 50,
-							"show": {
-								"bablAnim": [
-									"fade",
-									"fade-up",
-									"fade-down",
-									"fade-left",
-									"fade-right",
-									"zoom-in",
-									"zoom-out"
-								]
-							}
 						},
 						{
 							"key": "bablAnimDur",
 							"type": "range",
 							"label": __( "Duration (ms)", 'bright-addons-blocks-library' ),
 							"min": 200,
-							"max": 2000,
+							"max": 3000,
+							"step": 50,
+							"help": __( "Slow 2000 · Normal 1000 · Fast 750", 'bright-addons-blocks-library' ),
+							"show": {
+								"bablAnim": [
+									"fade-in",
+									"fade-in-down",
+									"fade-in-left",
+									"fade-in-right",
+									"fade-in-up",
+									"zoom-in",
+									"zoom-in-down",
+									"zoom-in-left",
+									"zoom-in-right",
+									"zoom-in-up",
+									"zoom-out",
+									"bounce-in",
+									"bounce-in-down",
+									"bounce-in-left",
+									"bounce-in-right",
+									"bounce-in-up",
+									"slide-in-down",
+									"slide-in-left",
+									"slide-in-right",
+									"slide-in-up",
+									"rotate-in",
+									"rotate-in-down-left",
+									"rotate-in-down-right",
+									"rotate-in-up-left",
+									"rotate-in-up-right",
+									"bounce",
+									"flash",
+									"pulse",
+									"rubber-band",
+									"shake",
+									"head-shake",
+									"swing",
+									"tada",
+									"wobble",
+									"jello",
+									"light-speed-in-left",
+									"light-speed-in-right",
+									"roll-in",
+									"flip-in-x",
+									"flip-in-y"
+								]
+							}
+						},
+						{
+							"key": "bablAnimDelay",
+							"type": "range",
+							"label": __( "Delay (ms)", 'bright-addons-blocks-library' ),
+							"min": 0,
+							"max": 3000,
 							"step": 50,
 							"show": {
 								"bablAnim": [
-									"fade",
-									"fade-up",
-									"fade-down",
-									"fade-left",
-									"fade-right",
+									"fade-in",
+									"fade-in-down",
+									"fade-in-left",
+									"fade-in-right",
+									"fade-in-up",
 									"zoom-in",
-									"zoom-out"
+									"zoom-in-down",
+									"zoom-in-left",
+									"zoom-in-right",
+									"zoom-in-up",
+									"zoom-out",
+									"bounce-in",
+									"bounce-in-down",
+									"bounce-in-left",
+									"bounce-in-right",
+									"bounce-in-up",
+									"slide-in-down",
+									"slide-in-left",
+									"slide-in-right",
+									"slide-in-up",
+									"rotate-in",
+									"rotate-in-down-left",
+									"rotate-in-down-right",
+									"rotate-in-up-left",
+									"rotate-in-up-right",
+									"bounce",
+									"flash",
+									"pulse",
+									"rubber-band",
+									"shake",
+									"head-shake",
+									"swing",
+									"tada",
+									"wobble",
+									"jello",
+									"light-speed-in-left",
+									"light-speed-in-right",
+									"roll-in",
+									"flip-in-x",
+									"flip-in-y"
 								]
 							}
 						}
@@ -4798,77 +10295,316 @@
 							"key": "bablAnim",
 							"type": "select",
 							"label": __( "Animation", 'bright-addons-blocks-library' ),
-							"options": [
+							"groups": [
 								{
-									"value": "",
-									"label": __( "None", 'bright-addons-blocks-library' )
+									"label": __( "None", 'bright-addons-blocks-library' ),
+									"value": ""
 								},
 								{
-									"value": "fade",
-									"label": __( "Fade in", 'bright-addons-blocks-library' )
+									"label": __( "Fading", 'bright-addons-blocks-library' ),
+									"options": [
+										{
+											"value": "fade-in",
+											"label": __( "Fade In", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "fade-in-down",
+											"label": __( "Fade In Down", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "fade-in-left",
+											"label": __( "Fade In Left", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "fade-in-right",
+											"label": __( "Fade In Right", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "fade-in-up",
+											"label": __( "Fade In Up", 'bright-addons-blocks-library' )
+										}
+									]
 								},
 								{
-									"value": "fade-up",
-									"label": __( "Fade up", 'bright-addons-blocks-library' )
+									"label": __( "Zooming", 'bright-addons-blocks-library' ),
+									"options": [
+										{
+											"value": "zoom-in",
+											"label": __( "Zoom In", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "zoom-in-down",
+											"label": __( "Zoom In Down", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "zoom-in-left",
+											"label": __( "Zoom In Left", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "zoom-in-right",
+											"label": __( "Zoom In Right", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "zoom-in-up",
+											"label": __( "Zoom In Up", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "zoom-out",
+											"label": __( "Zoom Out", 'bright-addons-blocks-library' )
+										}
+									]
 								},
 								{
-									"value": "fade-down",
-									"label": __( "Fade down", 'bright-addons-blocks-library' )
+									"label": __( "Bouncing", 'bright-addons-blocks-library' ),
+									"options": [
+										{
+											"value": "bounce-in",
+											"label": __( "Bounce In", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "bounce-in-down",
+											"label": __( "Bounce In Down", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "bounce-in-left",
+											"label": __( "Bounce In Left", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "bounce-in-right",
+											"label": __( "Bounce In Right", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "bounce-in-up",
+											"label": __( "Bounce In Up", 'bright-addons-blocks-library' )
+										}
+									]
 								},
 								{
-									"value": "fade-left",
-									"label": __( "Fade from right", 'bright-addons-blocks-library' )
+									"label": __( "Sliding", 'bright-addons-blocks-library' ),
+									"options": [
+										{
+											"value": "slide-in-down",
+											"label": __( "Slide In Down", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "slide-in-left",
+											"label": __( "Slide In Left", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "slide-in-right",
+											"label": __( "Slide In Right", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "slide-in-up",
+											"label": __( "Slide In Up", 'bright-addons-blocks-library' )
+										}
+									]
 								},
 								{
-									"value": "fade-right",
-									"label": __( "Fade from left", 'bright-addons-blocks-library' )
+									"label": __( "Rotating", 'bright-addons-blocks-library' ),
+									"options": [
+										{
+											"value": "rotate-in",
+											"label": __( "Rotate In", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "rotate-in-down-left",
+											"label": __( "Rotate In Down Left", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "rotate-in-down-right",
+											"label": __( "Rotate In Down Right", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "rotate-in-up-left",
+											"label": __( "Rotate In Up Left", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "rotate-in-up-right",
+											"label": __( "Rotate In Up Right", 'bright-addons-blocks-library' )
+										}
+									]
 								},
 								{
-									"value": "zoom-in",
-									"label": __( "Zoom in", 'bright-addons-blocks-library' )
+									"label": __( "Attention seekers", 'bright-addons-blocks-library' ),
+									"options": [
+										{
+											"value": "bounce",
+											"label": __( "Bounce", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "flash",
+											"label": __( "Flash", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "pulse",
+											"label": __( "Pulse", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "rubber-band",
+											"label": __( "Rubber Band", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "shake",
+											"label": __( "Shake", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "head-shake",
+											"label": __( "Head Shake", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "swing",
+											"label": __( "Swing", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "tada",
+											"label": __( "Tada", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "wobble",
+											"label": __( "Wobble", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "jello",
+											"label": __( "Jello", 'bright-addons-blocks-library' )
+										}
+									]
 								},
 								{
-									"value": "zoom-out",
-									"label": __( "Zoom out", 'bright-addons-blocks-library' )
+									"label": __( "Light speed", 'bright-addons-blocks-library' ),
+									"options": [
+										{
+											"value": "light-speed-in-left",
+											"label": __( "Light Speed In Left", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "light-speed-in-right",
+											"label": __( "Light Speed In Right", 'bright-addons-blocks-library' )
+										}
+									]
+								},
+								{
+									"label": __( "Specials", 'bright-addons-blocks-library' ),
+									"options": [
+										{
+											"value": "roll-in",
+											"label": __( "Roll In", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "flip-in-x",
+											"label": __( "Flip In X", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "flip-in-y",
+											"label": __( "Flip In Y", 'bright-addons-blocks-library' )
+										}
+									]
 								}
 							],
 							"help": __( "Plays once when the block scrolls into view. Visitors who prefer reduced motion see no animation.", 'bright-addons-blocks-library' )
-						},
-						{
-							"key": "bablAnimDelay",
-							"type": "range",
-							"label": __( "Delay (ms)", 'bright-addons-blocks-library' ),
-							"min": 0,
-							"max": 2000,
-							"step": 50,
-							"show": {
-								"bablAnim": [
-									"fade",
-									"fade-up",
-									"fade-down",
-									"fade-left",
-									"fade-right",
-									"zoom-in",
-									"zoom-out"
-								]
-							}
 						},
 						{
 							"key": "bablAnimDur",
 							"type": "range",
 							"label": __( "Duration (ms)", 'bright-addons-blocks-library' ),
 							"min": 200,
-							"max": 2000,
+							"max": 3000,
+							"step": 50,
+							"help": __( "Slow 2000 · Normal 1000 · Fast 750", 'bright-addons-blocks-library' ),
+							"show": {
+								"bablAnim": [
+									"fade-in",
+									"fade-in-down",
+									"fade-in-left",
+									"fade-in-right",
+									"fade-in-up",
+									"zoom-in",
+									"zoom-in-down",
+									"zoom-in-left",
+									"zoom-in-right",
+									"zoom-in-up",
+									"zoom-out",
+									"bounce-in",
+									"bounce-in-down",
+									"bounce-in-left",
+									"bounce-in-right",
+									"bounce-in-up",
+									"slide-in-down",
+									"slide-in-left",
+									"slide-in-right",
+									"slide-in-up",
+									"rotate-in",
+									"rotate-in-down-left",
+									"rotate-in-down-right",
+									"rotate-in-up-left",
+									"rotate-in-up-right",
+									"bounce",
+									"flash",
+									"pulse",
+									"rubber-band",
+									"shake",
+									"head-shake",
+									"swing",
+									"tada",
+									"wobble",
+									"jello",
+									"light-speed-in-left",
+									"light-speed-in-right",
+									"roll-in",
+									"flip-in-x",
+									"flip-in-y"
+								]
+							}
+						},
+						{
+							"key": "bablAnimDelay",
+							"type": "range",
+							"label": __( "Delay (ms)", 'bright-addons-blocks-library' ),
+							"min": 0,
+							"max": 3000,
 							"step": 50,
 							"show": {
 								"bablAnim": [
-									"fade",
-									"fade-up",
-									"fade-down",
-									"fade-left",
-									"fade-right",
+									"fade-in",
+									"fade-in-down",
+									"fade-in-left",
+									"fade-in-right",
+									"fade-in-up",
 									"zoom-in",
-									"zoom-out"
+									"zoom-in-down",
+									"zoom-in-left",
+									"zoom-in-right",
+									"zoom-in-up",
+									"zoom-out",
+									"bounce-in",
+									"bounce-in-down",
+									"bounce-in-left",
+									"bounce-in-right",
+									"bounce-in-up",
+									"slide-in-down",
+									"slide-in-left",
+									"slide-in-right",
+									"slide-in-up",
+									"rotate-in",
+									"rotate-in-down-left",
+									"rotate-in-down-right",
+									"rotate-in-up-left",
+									"rotate-in-up-right",
+									"bounce",
+									"flash",
+									"pulse",
+									"rubber-band",
+									"shake",
+									"head-shake",
+									"swing",
+									"tada",
+									"wobble",
+									"jello",
+									"light-speed-in-left",
+									"light-speed-in-right",
+									"roll-in",
+									"flip-in-x",
+									"flip-in-y"
 								]
 							}
 						}
@@ -5069,77 +10805,316 @@
 							"key": "bablAnim",
 							"type": "select",
 							"label": __( "Animation", 'bright-addons-blocks-library' ),
-							"options": [
+							"groups": [
 								{
-									"value": "",
-									"label": __( "None", 'bright-addons-blocks-library' )
+									"label": __( "None", 'bright-addons-blocks-library' ),
+									"value": ""
 								},
 								{
-									"value": "fade",
-									"label": __( "Fade in", 'bright-addons-blocks-library' )
+									"label": __( "Fading", 'bright-addons-blocks-library' ),
+									"options": [
+										{
+											"value": "fade-in",
+											"label": __( "Fade In", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "fade-in-down",
+											"label": __( "Fade In Down", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "fade-in-left",
+											"label": __( "Fade In Left", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "fade-in-right",
+											"label": __( "Fade In Right", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "fade-in-up",
+											"label": __( "Fade In Up", 'bright-addons-blocks-library' )
+										}
+									]
 								},
 								{
-									"value": "fade-up",
-									"label": __( "Fade up", 'bright-addons-blocks-library' )
+									"label": __( "Zooming", 'bright-addons-blocks-library' ),
+									"options": [
+										{
+											"value": "zoom-in",
+											"label": __( "Zoom In", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "zoom-in-down",
+											"label": __( "Zoom In Down", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "zoom-in-left",
+											"label": __( "Zoom In Left", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "zoom-in-right",
+											"label": __( "Zoom In Right", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "zoom-in-up",
+											"label": __( "Zoom In Up", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "zoom-out",
+											"label": __( "Zoom Out", 'bright-addons-blocks-library' )
+										}
+									]
 								},
 								{
-									"value": "fade-down",
-									"label": __( "Fade down", 'bright-addons-blocks-library' )
+									"label": __( "Bouncing", 'bright-addons-blocks-library' ),
+									"options": [
+										{
+											"value": "bounce-in",
+											"label": __( "Bounce In", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "bounce-in-down",
+											"label": __( "Bounce In Down", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "bounce-in-left",
+											"label": __( "Bounce In Left", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "bounce-in-right",
+											"label": __( "Bounce In Right", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "bounce-in-up",
+											"label": __( "Bounce In Up", 'bright-addons-blocks-library' )
+										}
+									]
 								},
 								{
-									"value": "fade-left",
-									"label": __( "Fade from right", 'bright-addons-blocks-library' )
+									"label": __( "Sliding", 'bright-addons-blocks-library' ),
+									"options": [
+										{
+											"value": "slide-in-down",
+											"label": __( "Slide In Down", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "slide-in-left",
+											"label": __( "Slide In Left", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "slide-in-right",
+											"label": __( "Slide In Right", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "slide-in-up",
+											"label": __( "Slide In Up", 'bright-addons-blocks-library' )
+										}
+									]
 								},
 								{
-									"value": "fade-right",
-									"label": __( "Fade from left", 'bright-addons-blocks-library' )
+									"label": __( "Rotating", 'bright-addons-blocks-library' ),
+									"options": [
+										{
+											"value": "rotate-in",
+											"label": __( "Rotate In", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "rotate-in-down-left",
+											"label": __( "Rotate In Down Left", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "rotate-in-down-right",
+											"label": __( "Rotate In Down Right", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "rotate-in-up-left",
+											"label": __( "Rotate In Up Left", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "rotate-in-up-right",
+											"label": __( "Rotate In Up Right", 'bright-addons-blocks-library' )
+										}
+									]
 								},
 								{
-									"value": "zoom-in",
-									"label": __( "Zoom in", 'bright-addons-blocks-library' )
+									"label": __( "Attention seekers", 'bright-addons-blocks-library' ),
+									"options": [
+										{
+											"value": "bounce",
+											"label": __( "Bounce", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "flash",
+											"label": __( "Flash", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "pulse",
+											"label": __( "Pulse", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "rubber-band",
+											"label": __( "Rubber Band", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "shake",
+											"label": __( "Shake", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "head-shake",
+											"label": __( "Head Shake", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "swing",
+											"label": __( "Swing", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "tada",
+											"label": __( "Tada", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "wobble",
+											"label": __( "Wobble", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "jello",
+											"label": __( "Jello", 'bright-addons-blocks-library' )
+										}
+									]
 								},
 								{
-									"value": "zoom-out",
-									"label": __( "Zoom out", 'bright-addons-blocks-library' )
+									"label": __( "Light speed", 'bright-addons-blocks-library' ),
+									"options": [
+										{
+											"value": "light-speed-in-left",
+											"label": __( "Light Speed In Left", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "light-speed-in-right",
+											"label": __( "Light Speed In Right", 'bright-addons-blocks-library' )
+										}
+									]
+								},
+								{
+									"label": __( "Specials", 'bright-addons-blocks-library' ),
+									"options": [
+										{
+											"value": "roll-in",
+											"label": __( "Roll In", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "flip-in-x",
+											"label": __( "Flip In X", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "flip-in-y",
+											"label": __( "Flip In Y", 'bright-addons-blocks-library' )
+										}
+									]
 								}
 							],
 							"help": __( "Plays once when the block scrolls into view. Visitors who prefer reduced motion see no animation.", 'bright-addons-blocks-library' )
-						},
-						{
-							"key": "bablAnimDelay",
-							"type": "range",
-							"label": __( "Delay (ms)", 'bright-addons-blocks-library' ),
-							"min": 0,
-							"max": 2000,
-							"step": 50,
-							"show": {
-								"bablAnim": [
-									"fade",
-									"fade-up",
-									"fade-down",
-									"fade-left",
-									"fade-right",
-									"zoom-in",
-									"zoom-out"
-								]
-							}
 						},
 						{
 							"key": "bablAnimDur",
 							"type": "range",
 							"label": __( "Duration (ms)", 'bright-addons-blocks-library' ),
 							"min": 200,
-							"max": 2000,
+							"max": 3000,
+							"step": 50,
+							"help": __( "Slow 2000 · Normal 1000 · Fast 750", 'bright-addons-blocks-library' ),
+							"show": {
+								"bablAnim": [
+									"fade-in",
+									"fade-in-down",
+									"fade-in-left",
+									"fade-in-right",
+									"fade-in-up",
+									"zoom-in",
+									"zoom-in-down",
+									"zoom-in-left",
+									"zoom-in-right",
+									"zoom-in-up",
+									"zoom-out",
+									"bounce-in",
+									"bounce-in-down",
+									"bounce-in-left",
+									"bounce-in-right",
+									"bounce-in-up",
+									"slide-in-down",
+									"slide-in-left",
+									"slide-in-right",
+									"slide-in-up",
+									"rotate-in",
+									"rotate-in-down-left",
+									"rotate-in-down-right",
+									"rotate-in-up-left",
+									"rotate-in-up-right",
+									"bounce",
+									"flash",
+									"pulse",
+									"rubber-band",
+									"shake",
+									"head-shake",
+									"swing",
+									"tada",
+									"wobble",
+									"jello",
+									"light-speed-in-left",
+									"light-speed-in-right",
+									"roll-in",
+									"flip-in-x",
+									"flip-in-y"
+								]
+							}
+						},
+						{
+							"key": "bablAnimDelay",
+							"type": "range",
+							"label": __( "Delay (ms)", 'bright-addons-blocks-library' ),
+							"min": 0,
+							"max": 3000,
 							"step": 50,
 							"show": {
 								"bablAnim": [
-									"fade",
-									"fade-up",
-									"fade-down",
-									"fade-left",
-									"fade-right",
+									"fade-in",
+									"fade-in-down",
+									"fade-in-left",
+									"fade-in-right",
+									"fade-in-up",
 									"zoom-in",
-									"zoom-out"
+									"zoom-in-down",
+									"zoom-in-left",
+									"zoom-in-right",
+									"zoom-in-up",
+									"zoom-out",
+									"bounce-in",
+									"bounce-in-down",
+									"bounce-in-left",
+									"bounce-in-right",
+									"bounce-in-up",
+									"slide-in-down",
+									"slide-in-left",
+									"slide-in-right",
+									"slide-in-up",
+									"rotate-in",
+									"rotate-in-down-left",
+									"rotate-in-down-right",
+									"rotate-in-up-left",
+									"rotate-in-up-right",
+									"bounce",
+									"flash",
+									"pulse",
+									"rubber-band",
+									"shake",
+									"head-shake",
+									"swing",
+									"tada",
+									"wobble",
+									"jello",
+									"light-speed-in-left",
+									"light-speed-in-right",
+									"roll-in",
+									"flip-in-x",
+									"flip-in-y"
 								]
 							}
 						}
@@ -5453,77 +11428,316 @@
 							"key": "bablAnim",
 							"type": "select",
 							"label": __( "Animation", 'bright-addons-blocks-library' ),
-							"options": [
+							"groups": [
 								{
-									"value": "",
-									"label": __( "None", 'bright-addons-blocks-library' )
+									"label": __( "None", 'bright-addons-blocks-library' ),
+									"value": ""
 								},
 								{
-									"value": "fade",
-									"label": __( "Fade in", 'bright-addons-blocks-library' )
+									"label": __( "Fading", 'bright-addons-blocks-library' ),
+									"options": [
+										{
+											"value": "fade-in",
+											"label": __( "Fade In", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "fade-in-down",
+											"label": __( "Fade In Down", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "fade-in-left",
+											"label": __( "Fade In Left", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "fade-in-right",
+											"label": __( "Fade In Right", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "fade-in-up",
+											"label": __( "Fade In Up", 'bright-addons-blocks-library' )
+										}
+									]
 								},
 								{
-									"value": "fade-up",
-									"label": __( "Fade up", 'bright-addons-blocks-library' )
+									"label": __( "Zooming", 'bright-addons-blocks-library' ),
+									"options": [
+										{
+											"value": "zoom-in",
+											"label": __( "Zoom In", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "zoom-in-down",
+											"label": __( "Zoom In Down", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "zoom-in-left",
+											"label": __( "Zoom In Left", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "zoom-in-right",
+											"label": __( "Zoom In Right", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "zoom-in-up",
+											"label": __( "Zoom In Up", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "zoom-out",
+											"label": __( "Zoom Out", 'bright-addons-blocks-library' )
+										}
+									]
 								},
 								{
-									"value": "fade-down",
-									"label": __( "Fade down", 'bright-addons-blocks-library' )
+									"label": __( "Bouncing", 'bright-addons-blocks-library' ),
+									"options": [
+										{
+											"value": "bounce-in",
+											"label": __( "Bounce In", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "bounce-in-down",
+											"label": __( "Bounce In Down", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "bounce-in-left",
+											"label": __( "Bounce In Left", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "bounce-in-right",
+											"label": __( "Bounce In Right", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "bounce-in-up",
+											"label": __( "Bounce In Up", 'bright-addons-blocks-library' )
+										}
+									]
 								},
 								{
-									"value": "fade-left",
-									"label": __( "Fade from right", 'bright-addons-blocks-library' )
+									"label": __( "Sliding", 'bright-addons-blocks-library' ),
+									"options": [
+										{
+											"value": "slide-in-down",
+											"label": __( "Slide In Down", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "slide-in-left",
+											"label": __( "Slide In Left", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "slide-in-right",
+											"label": __( "Slide In Right", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "slide-in-up",
+											"label": __( "Slide In Up", 'bright-addons-blocks-library' )
+										}
+									]
 								},
 								{
-									"value": "fade-right",
-									"label": __( "Fade from left", 'bright-addons-blocks-library' )
+									"label": __( "Rotating", 'bright-addons-blocks-library' ),
+									"options": [
+										{
+											"value": "rotate-in",
+											"label": __( "Rotate In", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "rotate-in-down-left",
+											"label": __( "Rotate In Down Left", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "rotate-in-down-right",
+											"label": __( "Rotate In Down Right", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "rotate-in-up-left",
+											"label": __( "Rotate In Up Left", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "rotate-in-up-right",
+											"label": __( "Rotate In Up Right", 'bright-addons-blocks-library' )
+										}
+									]
 								},
 								{
-									"value": "zoom-in",
-									"label": __( "Zoom in", 'bright-addons-blocks-library' )
+									"label": __( "Attention seekers", 'bright-addons-blocks-library' ),
+									"options": [
+										{
+											"value": "bounce",
+											"label": __( "Bounce", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "flash",
+											"label": __( "Flash", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "pulse",
+											"label": __( "Pulse", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "rubber-band",
+											"label": __( "Rubber Band", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "shake",
+											"label": __( "Shake", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "head-shake",
+											"label": __( "Head Shake", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "swing",
+											"label": __( "Swing", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "tada",
+											"label": __( "Tada", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "wobble",
+											"label": __( "Wobble", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "jello",
+											"label": __( "Jello", 'bright-addons-blocks-library' )
+										}
+									]
 								},
 								{
-									"value": "zoom-out",
-									"label": __( "Zoom out", 'bright-addons-blocks-library' )
+									"label": __( "Light speed", 'bright-addons-blocks-library' ),
+									"options": [
+										{
+											"value": "light-speed-in-left",
+											"label": __( "Light Speed In Left", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "light-speed-in-right",
+											"label": __( "Light Speed In Right", 'bright-addons-blocks-library' )
+										}
+									]
+								},
+								{
+									"label": __( "Specials", 'bright-addons-blocks-library' ),
+									"options": [
+										{
+											"value": "roll-in",
+											"label": __( "Roll In", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "flip-in-x",
+											"label": __( "Flip In X", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "flip-in-y",
+											"label": __( "Flip In Y", 'bright-addons-blocks-library' )
+										}
+									]
 								}
 							],
 							"help": __( "Plays once when the block scrolls into view. Visitors who prefer reduced motion see no animation.", 'bright-addons-blocks-library' )
-						},
-						{
-							"key": "bablAnimDelay",
-							"type": "range",
-							"label": __( "Delay (ms)", 'bright-addons-blocks-library' ),
-							"min": 0,
-							"max": 2000,
-							"step": 50,
-							"show": {
-								"bablAnim": [
-									"fade",
-									"fade-up",
-									"fade-down",
-									"fade-left",
-									"fade-right",
-									"zoom-in",
-									"zoom-out"
-								]
-							}
 						},
 						{
 							"key": "bablAnimDur",
 							"type": "range",
 							"label": __( "Duration (ms)", 'bright-addons-blocks-library' ),
 							"min": 200,
-							"max": 2000,
+							"max": 3000,
+							"step": 50,
+							"help": __( "Slow 2000 · Normal 1000 · Fast 750", 'bright-addons-blocks-library' ),
+							"show": {
+								"bablAnim": [
+									"fade-in",
+									"fade-in-down",
+									"fade-in-left",
+									"fade-in-right",
+									"fade-in-up",
+									"zoom-in",
+									"zoom-in-down",
+									"zoom-in-left",
+									"zoom-in-right",
+									"zoom-in-up",
+									"zoom-out",
+									"bounce-in",
+									"bounce-in-down",
+									"bounce-in-left",
+									"bounce-in-right",
+									"bounce-in-up",
+									"slide-in-down",
+									"slide-in-left",
+									"slide-in-right",
+									"slide-in-up",
+									"rotate-in",
+									"rotate-in-down-left",
+									"rotate-in-down-right",
+									"rotate-in-up-left",
+									"rotate-in-up-right",
+									"bounce",
+									"flash",
+									"pulse",
+									"rubber-band",
+									"shake",
+									"head-shake",
+									"swing",
+									"tada",
+									"wobble",
+									"jello",
+									"light-speed-in-left",
+									"light-speed-in-right",
+									"roll-in",
+									"flip-in-x",
+									"flip-in-y"
+								]
+							}
+						},
+						{
+							"key": "bablAnimDelay",
+							"type": "range",
+							"label": __( "Delay (ms)", 'bright-addons-blocks-library' ),
+							"min": 0,
+							"max": 3000,
 							"step": 50,
 							"show": {
 								"bablAnim": [
-									"fade",
-									"fade-up",
-									"fade-down",
-									"fade-left",
-									"fade-right",
+									"fade-in",
+									"fade-in-down",
+									"fade-in-left",
+									"fade-in-right",
+									"fade-in-up",
 									"zoom-in",
-									"zoom-out"
+									"zoom-in-down",
+									"zoom-in-left",
+									"zoom-in-right",
+									"zoom-in-up",
+									"zoom-out",
+									"bounce-in",
+									"bounce-in-down",
+									"bounce-in-left",
+									"bounce-in-right",
+									"bounce-in-up",
+									"slide-in-down",
+									"slide-in-left",
+									"slide-in-right",
+									"slide-in-up",
+									"rotate-in",
+									"rotate-in-down-left",
+									"rotate-in-down-right",
+									"rotate-in-up-left",
+									"rotate-in-up-right",
+									"bounce",
+									"flash",
+									"pulse",
+									"rubber-band",
+									"shake",
+									"head-shake",
+									"swing",
+									"tada",
+									"wobble",
+									"jello",
+									"light-speed-in-left",
+									"light-speed-in-right",
+									"roll-in",
+									"flip-in-x",
+									"flip-in-y"
 								]
 							}
 						}
@@ -5700,77 +11914,316 @@
 							"key": "bablAnim",
 							"type": "select",
 							"label": __( "Animation", 'bright-addons-blocks-library' ),
-							"options": [
+							"groups": [
 								{
-									"value": "",
-									"label": __( "None", 'bright-addons-blocks-library' )
+									"label": __( "None", 'bright-addons-blocks-library' ),
+									"value": ""
 								},
 								{
-									"value": "fade",
-									"label": __( "Fade in", 'bright-addons-blocks-library' )
+									"label": __( "Fading", 'bright-addons-blocks-library' ),
+									"options": [
+										{
+											"value": "fade-in",
+											"label": __( "Fade In", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "fade-in-down",
+											"label": __( "Fade In Down", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "fade-in-left",
+											"label": __( "Fade In Left", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "fade-in-right",
+											"label": __( "Fade In Right", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "fade-in-up",
+											"label": __( "Fade In Up", 'bright-addons-blocks-library' )
+										}
+									]
 								},
 								{
-									"value": "fade-up",
-									"label": __( "Fade up", 'bright-addons-blocks-library' )
+									"label": __( "Zooming", 'bright-addons-blocks-library' ),
+									"options": [
+										{
+											"value": "zoom-in",
+											"label": __( "Zoom In", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "zoom-in-down",
+											"label": __( "Zoom In Down", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "zoom-in-left",
+											"label": __( "Zoom In Left", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "zoom-in-right",
+											"label": __( "Zoom In Right", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "zoom-in-up",
+											"label": __( "Zoom In Up", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "zoom-out",
+											"label": __( "Zoom Out", 'bright-addons-blocks-library' )
+										}
+									]
 								},
 								{
-									"value": "fade-down",
-									"label": __( "Fade down", 'bright-addons-blocks-library' )
+									"label": __( "Bouncing", 'bright-addons-blocks-library' ),
+									"options": [
+										{
+											"value": "bounce-in",
+											"label": __( "Bounce In", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "bounce-in-down",
+											"label": __( "Bounce In Down", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "bounce-in-left",
+											"label": __( "Bounce In Left", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "bounce-in-right",
+											"label": __( "Bounce In Right", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "bounce-in-up",
+											"label": __( "Bounce In Up", 'bright-addons-blocks-library' )
+										}
+									]
 								},
 								{
-									"value": "fade-left",
-									"label": __( "Fade from right", 'bright-addons-blocks-library' )
+									"label": __( "Sliding", 'bright-addons-blocks-library' ),
+									"options": [
+										{
+											"value": "slide-in-down",
+											"label": __( "Slide In Down", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "slide-in-left",
+											"label": __( "Slide In Left", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "slide-in-right",
+											"label": __( "Slide In Right", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "slide-in-up",
+											"label": __( "Slide In Up", 'bright-addons-blocks-library' )
+										}
+									]
 								},
 								{
-									"value": "fade-right",
-									"label": __( "Fade from left", 'bright-addons-blocks-library' )
+									"label": __( "Rotating", 'bright-addons-blocks-library' ),
+									"options": [
+										{
+											"value": "rotate-in",
+											"label": __( "Rotate In", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "rotate-in-down-left",
+											"label": __( "Rotate In Down Left", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "rotate-in-down-right",
+											"label": __( "Rotate In Down Right", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "rotate-in-up-left",
+											"label": __( "Rotate In Up Left", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "rotate-in-up-right",
+											"label": __( "Rotate In Up Right", 'bright-addons-blocks-library' )
+										}
+									]
 								},
 								{
-									"value": "zoom-in",
-									"label": __( "Zoom in", 'bright-addons-blocks-library' )
+									"label": __( "Attention seekers", 'bright-addons-blocks-library' ),
+									"options": [
+										{
+											"value": "bounce",
+											"label": __( "Bounce", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "flash",
+											"label": __( "Flash", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "pulse",
+											"label": __( "Pulse", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "rubber-band",
+											"label": __( "Rubber Band", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "shake",
+											"label": __( "Shake", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "head-shake",
+											"label": __( "Head Shake", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "swing",
+											"label": __( "Swing", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "tada",
+											"label": __( "Tada", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "wobble",
+											"label": __( "Wobble", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "jello",
+											"label": __( "Jello", 'bright-addons-blocks-library' )
+										}
+									]
 								},
 								{
-									"value": "zoom-out",
-									"label": __( "Zoom out", 'bright-addons-blocks-library' )
+									"label": __( "Light speed", 'bright-addons-blocks-library' ),
+									"options": [
+										{
+											"value": "light-speed-in-left",
+											"label": __( "Light Speed In Left", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "light-speed-in-right",
+											"label": __( "Light Speed In Right", 'bright-addons-blocks-library' )
+										}
+									]
+								},
+								{
+									"label": __( "Specials", 'bright-addons-blocks-library' ),
+									"options": [
+										{
+											"value": "roll-in",
+											"label": __( "Roll In", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "flip-in-x",
+											"label": __( "Flip In X", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "flip-in-y",
+											"label": __( "Flip In Y", 'bright-addons-blocks-library' )
+										}
+									]
 								}
 							],
 							"help": __( "Plays once when the block scrolls into view. Visitors who prefer reduced motion see no animation.", 'bright-addons-blocks-library' )
-						},
-						{
-							"key": "bablAnimDelay",
-							"type": "range",
-							"label": __( "Delay (ms)", 'bright-addons-blocks-library' ),
-							"min": 0,
-							"max": 2000,
-							"step": 50,
-							"show": {
-								"bablAnim": [
-									"fade",
-									"fade-up",
-									"fade-down",
-									"fade-left",
-									"fade-right",
-									"zoom-in",
-									"zoom-out"
-								]
-							}
 						},
 						{
 							"key": "bablAnimDur",
 							"type": "range",
 							"label": __( "Duration (ms)", 'bright-addons-blocks-library' ),
 							"min": 200,
-							"max": 2000,
+							"max": 3000,
+							"step": 50,
+							"help": __( "Slow 2000 · Normal 1000 · Fast 750", 'bright-addons-blocks-library' ),
+							"show": {
+								"bablAnim": [
+									"fade-in",
+									"fade-in-down",
+									"fade-in-left",
+									"fade-in-right",
+									"fade-in-up",
+									"zoom-in",
+									"zoom-in-down",
+									"zoom-in-left",
+									"zoom-in-right",
+									"zoom-in-up",
+									"zoom-out",
+									"bounce-in",
+									"bounce-in-down",
+									"bounce-in-left",
+									"bounce-in-right",
+									"bounce-in-up",
+									"slide-in-down",
+									"slide-in-left",
+									"slide-in-right",
+									"slide-in-up",
+									"rotate-in",
+									"rotate-in-down-left",
+									"rotate-in-down-right",
+									"rotate-in-up-left",
+									"rotate-in-up-right",
+									"bounce",
+									"flash",
+									"pulse",
+									"rubber-band",
+									"shake",
+									"head-shake",
+									"swing",
+									"tada",
+									"wobble",
+									"jello",
+									"light-speed-in-left",
+									"light-speed-in-right",
+									"roll-in",
+									"flip-in-x",
+									"flip-in-y"
+								]
+							}
+						},
+						{
+							"key": "bablAnimDelay",
+							"type": "range",
+							"label": __( "Delay (ms)", 'bright-addons-blocks-library' ),
+							"min": 0,
+							"max": 3000,
 							"step": 50,
 							"show": {
 								"bablAnim": [
-									"fade",
-									"fade-up",
-									"fade-down",
-									"fade-left",
-									"fade-right",
+									"fade-in",
+									"fade-in-down",
+									"fade-in-left",
+									"fade-in-right",
+									"fade-in-up",
 									"zoom-in",
-									"zoom-out"
+									"zoom-in-down",
+									"zoom-in-left",
+									"zoom-in-right",
+									"zoom-in-up",
+									"zoom-out",
+									"bounce-in",
+									"bounce-in-down",
+									"bounce-in-left",
+									"bounce-in-right",
+									"bounce-in-up",
+									"slide-in-down",
+									"slide-in-left",
+									"slide-in-right",
+									"slide-in-up",
+									"rotate-in",
+									"rotate-in-down-left",
+									"rotate-in-down-right",
+									"rotate-in-up-left",
+									"rotate-in-up-right",
+									"bounce",
+									"flash",
+									"pulse",
+									"rubber-band",
+									"shake",
+									"head-shake",
+									"swing",
+									"tada",
+									"wobble",
+									"jello",
+									"light-speed-in-left",
+									"light-speed-in-right",
+									"roll-in",
+									"flip-in-x",
+									"flip-in-y"
 								]
 							}
 						}
@@ -5945,77 +12398,316 @@
 							"key": "bablAnim",
 							"type": "select",
 							"label": __( "Animation", 'bright-addons-blocks-library' ),
-							"options": [
+							"groups": [
 								{
-									"value": "",
-									"label": __( "None", 'bright-addons-blocks-library' )
+									"label": __( "None", 'bright-addons-blocks-library' ),
+									"value": ""
 								},
 								{
-									"value": "fade",
-									"label": __( "Fade in", 'bright-addons-blocks-library' )
+									"label": __( "Fading", 'bright-addons-blocks-library' ),
+									"options": [
+										{
+											"value": "fade-in",
+											"label": __( "Fade In", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "fade-in-down",
+											"label": __( "Fade In Down", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "fade-in-left",
+											"label": __( "Fade In Left", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "fade-in-right",
+											"label": __( "Fade In Right", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "fade-in-up",
+											"label": __( "Fade In Up", 'bright-addons-blocks-library' )
+										}
+									]
 								},
 								{
-									"value": "fade-up",
-									"label": __( "Fade up", 'bright-addons-blocks-library' )
+									"label": __( "Zooming", 'bright-addons-blocks-library' ),
+									"options": [
+										{
+											"value": "zoom-in",
+											"label": __( "Zoom In", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "zoom-in-down",
+											"label": __( "Zoom In Down", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "zoom-in-left",
+											"label": __( "Zoom In Left", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "zoom-in-right",
+											"label": __( "Zoom In Right", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "zoom-in-up",
+											"label": __( "Zoom In Up", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "zoom-out",
+											"label": __( "Zoom Out", 'bright-addons-blocks-library' )
+										}
+									]
 								},
 								{
-									"value": "fade-down",
-									"label": __( "Fade down", 'bright-addons-blocks-library' )
+									"label": __( "Bouncing", 'bright-addons-blocks-library' ),
+									"options": [
+										{
+											"value": "bounce-in",
+											"label": __( "Bounce In", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "bounce-in-down",
+											"label": __( "Bounce In Down", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "bounce-in-left",
+											"label": __( "Bounce In Left", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "bounce-in-right",
+											"label": __( "Bounce In Right", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "bounce-in-up",
+											"label": __( "Bounce In Up", 'bright-addons-blocks-library' )
+										}
+									]
 								},
 								{
-									"value": "fade-left",
-									"label": __( "Fade from right", 'bright-addons-blocks-library' )
+									"label": __( "Sliding", 'bright-addons-blocks-library' ),
+									"options": [
+										{
+											"value": "slide-in-down",
+											"label": __( "Slide In Down", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "slide-in-left",
+											"label": __( "Slide In Left", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "slide-in-right",
+											"label": __( "Slide In Right", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "slide-in-up",
+											"label": __( "Slide In Up", 'bright-addons-blocks-library' )
+										}
+									]
 								},
 								{
-									"value": "fade-right",
-									"label": __( "Fade from left", 'bright-addons-blocks-library' )
+									"label": __( "Rotating", 'bright-addons-blocks-library' ),
+									"options": [
+										{
+											"value": "rotate-in",
+											"label": __( "Rotate In", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "rotate-in-down-left",
+											"label": __( "Rotate In Down Left", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "rotate-in-down-right",
+											"label": __( "Rotate In Down Right", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "rotate-in-up-left",
+											"label": __( "Rotate In Up Left", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "rotate-in-up-right",
+											"label": __( "Rotate In Up Right", 'bright-addons-blocks-library' )
+										}
+									]
 								},
 								{
-									"value": "zoom-in",
-									"label": __( "Zoom in", 'bright-addons-blocks-library' )
+									"label": __( "Attention seekers", 'bright-addons-blocks-library' ),
+									"options": [
+										{
+											"value": "bounce",
+											"label": __( "Bounce", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "flash",
+											"label": __( "Flash", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "pulse",
+											"label": __( "Pulse", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "rubber-band",
+											"label": __( "Rubber Band", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "shake",
+											"label": __( "Shake", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "head-shake",
+											"label": __( "Head Shake", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "swing",
+											"label": __( "Swing", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "tada",
+											"label": __( "Tada", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "wobble",
+											"label": __( "Wobble", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "jello",
+											"label": __( "Jello", 'bright-addons-blocks-library' )
+										}
+									]
 								},
 								{
-									"value": "zoom-out",
-									"label": __( "Zoom out", 'bright-addons-blocks-library' )
+									"label": __( "Light speed", 'bright-addons-blocks-library' ),
+									"options": [
+										{
+											"value": "light-speed-in-left",
+											"label": __( "Light Speed In Left", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "light-speed-in-right",
+											"label": __( "Light Speed In Right", 'bright-addons-blocks-library' )
+										}
+									]
+								},
+								{
+									"label": __( "Specials", 'bright-addons-blocks-library' ),
+									"options": [
+										{
+											"value": "roll-in",
+											"label": __( "Roll In", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "flip-in-x",
+											"label": __( "Flip In X", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "flip-in-y",
+											"label": __( "Flip In Y", 'bright-addons-blocks-library' )
+										}
+									]
 								}
 							],
 							"help": __( "Plays once when the block scrolls into view. Visitors who prefer reduced motion see no animation.", 'bright-addons-blocks-library' )
-						},
-						{
-							"key": "bablAnimDelay",
-							"type": "range",
-							"label": __( "Delay (ms)", 'bright-addons-blocks-library' ),
-							"min": 0,
-							"max": 2000,
-							"step": 50,
-							"show": {
-								"bablAnim": [
-									"fade",
-									"fade-up",
-									"fade-down",
-									"fade-left",
-									"fade-right",
-									"zoom-in",
-									"zoom-out"
-								]
-							}
 						},
 						{
 							"key": "bablAnimDur",
 							"type": "range",
 							"label": __( "Duration (ms)", 'bright-addons-blocks-library' ),
 							"min": 200,
-							"max": 2000,
+							"max": 3000,
+							"step": 50,
+							"help": __( "Slow 2000 · Normal 1000 · Fast 750", 'bright-addons-blocks-library' ),
+							"show": {
+								"bablAnim": [
+									"fade-in",
+									"fade-in-down",
+									"fade-in-left",
+									"fade-in-right",
+									"fade-in-up",
+									"zoom-in",
+									"zoom-in-down",
+									"zoom-in-left",
+									"zoom-in-right",
+									"zoom-in-up",
+									"zoom-out",
+									"bounce-in",
+									"bounce-in-down",
+									"bounce-in-left",
+									"bounce-in-right",
+									"bounce-in-up",
+									"slide-in-down",
+									"slide-in-left",
+									"slide-in-right",
+									"slide-in-up",
+									"rotate-in",
+									"rotate-in-down-left",
+									"rotate-in-down-right",
+									"rotate-in-up-left",
+									"rotate-in-up-right",
+									"bounce",
+									"flash",
+									"pulse",
+									"rubber-band",
+									"shake",
+									"head-shake",
+									"swing",
+									"tada",
+									"wobble",
+									"jello",
+									"light-speed-in-left",
+									"light-speed-in-right",
+									"roll-in",
+									"flip-in-x",
+									"flip-in-y"
+								]
+							}
+						},
+						{
+							"key": "bablAnimDelay",
+							"type": "range",
+							"label": __( "Delay (ms)", 'bright-addons-blocks-library' ),
+							"min": 0,
+							"max": 3000,
 							"step": 50,
 							"show": {
 								"bablAnim": [
-									"fade",
-									"fade-up",
-									"fade-down",
-									"fade-left",
-									"fade-right",
+									"fade-in",
+									"fade-in-down",
+									"fade-in-left",
+									"fade-in-right",
+									"fade-in-up",
 									"zoom-in",
-									"zoom-out"
+									"zoom-in-down",
+									"zoom-in-left",
+									"zoom-in-right",
+									"zoom-in-up",
+									"zoom-out",
+									"bounce-in",
+									"bounce-in-down",
+									"bounce-in-left",
+									"bounce-in-right",
+									"bounce-in-up",
+									"slide-in-down",
+									"slide-in-left",
+									"slide-in-right",
+									"slide-in-up",
+									"rotate-in",
+									"rotate-in-down-left",
+									"rotate-in-down-right",
+									"rotate-in-up-left",
+									"rotate-in-up-right",
+									"bounce",
+									"flash",
+									"pulse",
+									"rubber-band",
+									"shake",
+									"head-shake",
+									"swing",
+									"tada",
+									"wobble",
+									"jello",
+									"light-speed-in-left",
+									"light-speed-in-right",
+									"roll-in",
+									"flip-in-x",
+									"flip-in-y"
 								]
 							}
 						}
@@ -6174,77 +12866,316 @@
 							"key": "bablAnim",
 							"type": "select",
 							"label": __( "Animation", 'bright-addons-blocks-library' ),
-							"options": [
+							"groups": [
 								{
-									"value": "",
-									"label": __( "None", 'bright-addons-blocks-library' )
+									"label": __( "None", 'bright-addons-blocks-library' ),
+									"value": ""
 								},
 								{
-									"value": "fade",
-									"label": __( "Fade in", 'bright-addons-blocks-library' )
+									"label": __( "Fading", 'bright-addons-blocks-library' ),
+									"options": [
+										{
+											"value": "fade-in",
+											"label": __( "Fade In", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "fade-in-down",
+											"label": __( "Fade In Down", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "fade-in-left",
+											"label": __( "Fade In Left", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "fade-in-right",
+											"label": __( "Fade In Right", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "fade-in-up",
+											"label": __( "Fade In Up", 'bright-addons-blocks-library' )
+										}
+									]
 								},
 								{
-									"value": "fade-up",
-									"label": __( "Fade up", 'bright-addons-blocks-library' )
+									"label": __( "Zooming", 'bright-addons-blocks-library' ),
+									"options": [
+										{
+											"value": "zoom-in",
+											"label": __( "Zoom In", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "zoom-in-down",
+											"label": __( "Zoom In Down", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "zoom-in-left",
+											"label": __( "Zoom In Left", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "zoom-in-right",
+											"label": __( "Zoom In Right", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "zoom-in-up",
+											"label": __( "Zoom In Up", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "zoom-out",
+											"label": __( "Zoom Out", 'bright-addons-blocks-library' )
+										}
+									]
 								},
 								{
-									"value": "fade-down",
-									"label": __( "Fade down", 'bright-addons-blocks-library' )
+									"label": __( "Bouncing", 'bright-addons-blocks-library' ),
+									"options": [
+										{
+											"value": "bounce-in",
+											"label": __( "Bounce In", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "bounce-in-down",
+											"label": __( "Bounce In Down", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "bounce-in-left",
+											"label": __( "Bounce In Left", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "bounce-in-right",
+											"label": __( "Bounce In Right", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "bounce-in-up",
+											"label": __( "Bounce In Up", 'bright-addons-blocks-library' )
+										}
+									]
 								},
 								{
-									"value": "fade-left",
-									"label": __( "Fade from right", 'bright-addons-blocks-library' )
+									"label": __( "Sliding", 'bright-addons-blocks-library' ),
+									"options": [
+										{
+											"value": "slide-in-down",
+											"label": __( "Slide In Down", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "slide-in-left",
+											"label": __( "Slide In Left", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "slide-in-right",
+											"label": __( "Slide In Right", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "slide-in-up",
+											"label": __( "Slide In Up", 'bright-addons-blocks-library' )
+										}
+									]
 								},
 								{
-									"value": "fade-right",
-									"label": __( "Fade from left", 'bright-addons-blocks-library' )
+									"label": __( "Rotating", 'bright-addons-blocks-library' ),
+									"options": [
+										{
+											"value": "rotate-in",
+											"label": __( "Rotate In", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "rotate-in-down-left",
+											"label": __( "Rotate In Down Left", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "rotate-in-down-right",
+											"label": __( "Rotate In Down Right", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "rotate-in-up-left",
+											"label": __( "Rotate In Up Left", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "rotate-in-up-right",
+											"label": __( "Rotate In Up Right", 'bright-addons-blocks-library' )
+										}
+									]
 								},
 								{
-									"value": "zoom-in",
-									"label": __( "Zoom in", 'bright-addons-blocks-library' )
+									"label": __( "Attention seekers", 'bright-addons-blocks-library' ),
+									"options": [
+										{
+											"value": "bounce",
+											"label": __( "Bounce", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "flash",
+											"label": __( "Flash", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "pulse",
+											"label": __( "Pulse", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "rubber-band",
+											"label": __( "Rubber Band", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "shake",
+											"label": __( "Shake", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "head-shake",
+											"label": __( "Head Shake", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "swing",
+											"label": __( "Swing", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "tada",
+											"label": __( "Tada", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "wobble",
+											"label": __( "Wobble", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "jello",
+											"label": __( "Jello", 'bright-addons-blocks-library' )
+										}
+									]
 								},
 								{
-									"value": "zoom-out",
-									"label": __( "Zoom out", 'bright-addons-blocks-library' )
+									"label": __( "Light speed", 'bright-addons-blocks-library' ),
+									"options": [
+										{
+											"value": "light-speed-in-left",
+											"label": __( "Light Speed In Left", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "light-speed-in-right",
+											"label": __( "Light Speed In Right", 'bright-addons-blocks-library' )
+										}
+									]
+								},
+								{
+									"label": __( "Specials", 'bright-addons-blocks-library' ),
+									"options": [
+										{
+											"value": "roll-in",
+											"label": __( "Roll In", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "flip-in-x",
+											"label": __( "Flip In X", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "flip-in-y",
+											"label": __( "Flip In Y", 'bright-addons-blocks-library' )
+										}
+									]
 								}
 							],
 							"help": __( "Plays once when the block scrolls into view. Visitors who prefer reduced motion see no animation.", 'bright-addons-blocks-library' )
-						},
-						{
-							"key": "bablAnimDelay",
-							"type": "range",
-							"label": __( "Delay (ms)", 'bright-addons-blocks-library' ),
-							"min": 0,
-							"max": 2000,
-							"step": 50,
-							"show": {
-								"bablAnim": [
-									"fade",
-									"fade-up",
-									"fade-down",
-									"fade-left",
-									"fade-right",
-									"zoom-in",
-									"zoom-out"
-								]
-							}
 						},
 						{
 							"key": "bablAnimDur",
 							"type": "range",
 							"label": __( "Duration (ms)", 'bright-addons-blocks-library' ),
 							"min": 200,
-							"max": 2000,
+							"max": 3000,
+							"step": 50,
+							"help": __( "Slow 2000 · Normal 1000 · Fast 750", 'bright-addons-blocks-library' ),
+							"show": {
+								"bablAnim": [
+									"fade-in",
+									"fade-in-down",
+									"fade-in-left",
+									"fade-in-right",
+									"fade-in-up",
+									"zoom-in",
+									"zoom-in-down",
+									"zoom-in-left",
+									"zoom-in-right",
+									"zoom-in-up",
+									"zoom-out",
+									"bounce-in",
+									"bounce-in-down",
+									"bounce-in-left",
+									"bounce-in-right",
+									"bounce-in-up",
+									"slide-in-down",
+									"slide-in-left",
+									"slide-in-right",
+									"slide-in-up",
+									"rotate-in",
+									"rotate-in-down-left",
+									"rotate-in-down-right",
+									"rotate-in-up-left",
+									"rotate-in-up-right",
+									"bounce",
+									"flash",
+									"pulse",
+									"rubber-band",
+									"shake",
+									"head-shake",
+									"swing",
+									"tada",
+									"wobble",
+									"jello",
+									"light-speed-in-left",
+									"light-speed-in-right",
+									"roll-in",
+									"flip-in-x",
+									"flip-in-y"
+								]
+							}
+						},
+						{
+							"key": "bablAnimDelay",
+							"type": "range",
+							"label": __( "Delay (ms)", 'bright-addons-blocks-library' ),
+							"min": 0,
+							"max": 3000,
 							"step": 50,
 							"show": {
 								"bablAnim": [
-									"fade",
-									"fade-up",
-									"fade-down",
-									"fade-left",
-									"fade-right",
+									"fade-in",
+									"fade-in-down",
+									"fade-in-left",
+									"fade-in-right",
+									"fade-in-up",
 									"zoom-in",
-									"zoom-out"
+									"zoom-in-down",
+									"zoom-in-left",
+									"zoom-in-right",
+									"zoom-in-up",
+									"zoom-out",
+									"bounce-in",
+									"bounce-in-down",
+									"bounce-in-left",
+									"bounce-in-right",
+									"bounce-in-up",
+									"slide-in-down",
+									"slide-in-left",
+									"slide-in-right",
+									"slide-in-up",
+									"rotate-in",
+									"rotate-in-down-left",
+									"rotate-in-down-right",
+									"rotate-in-up-left",
+									"rotate-in-up-right",
+									"bounce",
+									"flash",
+									"pulse",
+									"rubber-band",
+									"shake",
+									"head-shake",
+									"swing",
+									"tada",
+									"wobble",
+									"jello",
+									"light-speed-in-left",
+									"light-speed-in-right",
+									"roll-in",
+									"flip-in-x",
+									"flip-in-y"
 								]
 							}
 						}
@@ -6521,77 +13452,316 @@
 							"key": "bablAnim",
 							"type": "select",
 							"label": __( "Animation", 'bright-addons-blocks-library' ),
-							"options": [
+							"groups": [
 								{
-									"value": "",
-									"label": __( "None", 'bright-addons-blocks-library' )
+									"label": __( "None", 'bright-addons-blocks-library' ),
+									"value": ""
 								},
 								{
-									"value": "fade",
-									"label": __( "Fade in", 'bright-addons-blocks-library' )
+									"label": __( "Fading", 'bright-addons-blocks-library' ),
+									"options": [
+										{
+											"value": "fade-in",
+											"label": __( "Fade In", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "fade-in-down",
+											"label": __( "Fade In Down", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "fade-in-left",
+											"label": __( "Fade In Left", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "fade-in-right",
+											"label": __( "Fade In Right", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "fade-in-up",
+											"label": __( "Fade In Up", 'bright-addons-blocks-library' )
+										}
+									]
 								},
 								{
-									"value": "fade-up",
-									"label": __( "Fade up", 'bright-addons-blocks-library' )
+									"label": __( "Zooming", 'bright-addons-blocks-library' ),
+									"options": [
+										{
+											"value": "zoom-in",
+											"label": __( "Zoom In", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "zoom-in-down",
+											"label": __( "Zoom In Down", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "zoom-in-left",
+											"label": __( "Zoom In Left", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "zoom-in-right",
+											"label": __( "Zoom In Right", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "zoom-in-up",
+											"label": __( "Zoom In Up", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "zoom-out",
+											"label": __( "Zoom Out", 'bright-addons-blocks-library' )
+										}
+									]
 								},
 								{
-									"value": "fade-down",
-									"label": __( "Fade down", 'bright-addons-blocks-library' )
+									"label": __( "Bouncing", 'bright-addons-blocks-library' ),
+									"options": [
+										{
+											"value": "bounce-in",
+											"label": __( "Bounce In", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "bounce-in-down",
+											"label": __( "Bounce In Down", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "bounce-in-left",
+											"label": __( "Bounce In Left", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "bounce-in-right",
+											"label": __( "Bounce In Right", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "bounce-in-up",
+											"label": __( "Bounce In Up", 'bright-addons-blocks-library' )
+										}
+									]
 								},
 								{
-									"value": "fade-left",
-									"label": __( "Fade from right", 'bright-addons-blocks-library' )
+									"label": __( "Sliding", 'bright-addons-blocks-library' ),
+									"options": [
+										{
+											"value": "slide-in-down",
+											"label": __( "Slide In Down", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "slide-in-left",
+											"label": __( "Slide In Left", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "slide-in-right",
+											"label": __( "Slide In Right", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "slide-in-up",
+											"label": __( "Slide In Up", 'bright-addons-blocks-library' )
+										}
+									]
 								},
 								{
-									"value": "fade-right",
-									"label": __( "Fade from left", 'bright-addons-blocks-library' )
+									"label": __( "Rotating", 'bright-addons-blocks-library' ),
+									"options": [
+										{
+											"value": "rotate-in",
+											"label": __( "Rotate In", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "rotate-in-down-left",
+											"label": __( "Rotate In Down Left", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "rotate-in-down-right",
+											"label": __( "Rotate In Down Right", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "rotate-in-up-left",
+											"label": __( "Rotate In Up Left", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "rotate-in-up-right",
+											"label": __( "Rotate In Up Right", 'bright-addons-blocks-library' )
+										}
+									]
 								},
 								{
-									"value": "zoom-in",
-									"label": __( "Zoom in", 'bright-addons-blocks-library' )
+									"label": __( "Attention seekers", 'bright-addons-blocks-library' ),
+									"options": [
+										{
+											"value": "bounce",
+											"label": __( "Bounce", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "flash",
+											"label": __( "Flash", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "pulse",
+											"label": __( "Pulse", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "rubber-band",
+											"label": __( "Rubber Band", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "shake",
+											"label": __( "Shake", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "head-shake",
+											"label": __( "Head Shake", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "swing",
+											"label": __( "Swing", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "tada",
+											"label": __( "Tada", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "wobble",
+											"label": __( "Wobble", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "jello",
+											"label": __( "Jello", 'bright-addons-blocks-library' )
+										}
+									]
 								},
 								{
-									"value": "zoom-out",
-									"label": __( "Zoom out", 'bright-addons-blocks-library' )
+									"label": __( "Light speed", 'bright-addons-blocks-library' ),
+									"options": [
+										{
+											"value": "light-speed-in-left",
+											"label": __( "Light Speed In Left", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "light-speed-in-right",
+											"label": __( "Light Speed In Right", 'bright-addons-blocks-library' )
+										}
+									]
+								},
+								{
+									"label": __( "Specials", 'bright-addons-blocks-library' ),
+									"options": [
+										{
+											"value": "roll-in",
+											"label": __( "Roll In", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "flip-in-x",
+											"label": __( "Flip In X", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "flip-in-y",
+											"label": __( "Flip In Y", 'bright-addons-blocks-library' )
+										}
+									]
 								}
 							],
 							"help": __( "Plays once when the block scrolls into view. Visitors who prefer reduced motion see no animation.", 'bright-addons-blocks-library' )
-						},
-						{
-							"key": "bablAnimDelay",
-							"type": "range",
-							"label": __( "Delay (ms)", 'bright-addons-blocks-library' ),
-							"min": 0,
-							"max": 2000,
-							"step": 50,
-							"show": {
-								"bablAnim": [
-									"fade",
-									"fade-up",
-									"fade-down",
-									"fade-left",
-									"fade-right",
-									"zoom-in",
-									"zoom-out"
-								]
-							}
 						},
 						{
 							"key": "bablAnimDur",
 							"type": "range",
 							"label": __( "Duration (ms)", 'bright-addons-blocks-library' ),
 							"min": 200,
-							"max": 2000,
+							"max": 3000,
+							"step": 50,
+							"help": __( "Slow 2000 · Normal 1000 · Fast 750", 'bright-addons-blocks-library' ),
+							"show": {
+								"bablAnim": [
+									"fade-in",
+									"fade-in-down",
+									"fade-in-left",
+									"fade-in-right",
+									"fade-in-up",
+									"zoom-in",
+									"zoom-in-down",
+									"zoom-in-left",
+									"zoom-in-right",
+									"zoom-in-up",
+									"zoom-out",
+									"bounce-in",
+									"bounce-in-down",
+									"bounce-in-left",
+									"bounce-in-right",
+									"bounce-in-up",
+									"slide-in-down",
+									"slide-in-left",
+									"slide-in-right",
+									"slide-in-up",
+									"rotate-in",
+									"rotate-in-down-left",
+									"rotate-in-down-right",
+									"rotate-in-up-left",
+									"rotate-in-up-right",
+									"bounce",
+									"flash",
+									"pulse",
+									"rubber-band",
+									"shake",
+									"head-shake",
+									"swing",
+									"tada",
+									"wobble",
+									"jello",
+									"light-speed-in-left",
+									"light-speed-in-right",
+									"roll-in",
+									"flip-in-x",
+									"flip-in-y"
+								]
+							}
+						},
+						{
+							"key": "bablAnimDelay",
+							"type": "range",
+							"label": __( "Delay (ms)", 'bright-addons-blocks-library' ),
+							"min": 0,
+							"max": 3000,
 							"step": 50,
 							"show": {
 								"bablAnim": [
-									"fade",
-									"fade-up",
-									"fade-down",
-									"fade-left",
-									"fade-right",
+									"fade-in",
+									"fade-in-down",
+									"fade-in-left",
+									"fade-in-right",
+									"fade-in-up",
 									"zoom-in",
-									"zoom-out"
+									"zoom-in-down",
+									"zoom-in-left",
+									"zoom-in-right",
+									"zoom-in-up",
+									"zoom-out",
+									"bounce-in",
+									"bounce-in-down",
+									"bounce-in-left",
+									"bounce-in-right",
+									"bounce-in-up",
+									"slide-in-down",
+									"slide-in-left",
+									"slide-in-right",
+									"slide-in-up",
+									"rotate-in",
+									"rotate-in-down-left",
+									"rotate-in-down-right",
+									"rotate-in-up-left",
+									"rotate-in-up-right",
+									"bounce",
+									"flash",
+									"pulse",
+									"rubber-band",
+									"shake",
+									"head-shake",
+									"swing",
+									"tada",
+									"wobble",
+									"jello",
+									"light-speed-in-left",
+									"light-speed-in-right",
+									"roll-in",
+									"flip-in-x",
+									"flip-in-y"
 								]
 							}
 						}
@@ -6824,77 +13994,316 @@
 							"key": "bablAnim",
 							"type": "select",
 							"label": __( "Animation", 'bright-addons-blocks-library' ),
-							"options": [
+							"groups": [
 								{
-									"value": "",
-									"label": __( "None", 'bright-addons-blocks-library' )
+									"label": __( "None", 'bright-addons-blocks-library' ),
+									"value": ""
 								},
 								{
-									"value": "fade",
-									"label": __( "Fade in", 'bright-addons-blocks-library' )
+									"label": __( "Fading", 'bright-addons-blocks-library' ),
+									"options": [
+										{
+											"value": "fade-in",
+											"label": __( "Fade In", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "fade-in-down",
+											"label": __( "Fade In Down", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "fade-in-left",
+											"label": __( "Fade In Left", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "fade-in-right",
+											"label": __( "Fade In Right", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "fade-in-up",
+											"label": __( "Fade In Up", 'bright-addons-blocks-library' )
+										}
+									]
 								},
 								{
-									"value": "fade-up",
-									"label": __( "Fade up", 'bright-addons-blocks-library' )
+									"label": __( "Zooming", 'bright-addons-blocks-library' ),
+									"options": [
+										{
+											"value": "zoom-in",
+											"label": __( "Zoom In", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "zoom-in-down",
+											"label": __( "Zoom In Down", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "zoom-in-left",
+											"label": __( "Zoom In Left", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "zoom-in-right",
+											"label": __( "Zoom In Right", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "zoom-in-up",
+											"label": __( "Zoom In Up", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "zoom-out",
+											"label": __( "Zoom Out", 'bright-addons-blocks-library' )
+										}
+									]
 								},
 								{
-									"value": "fade-down",
-									"label": __( "Fade down", 'bright-addons-blocks-library' )
+									"label": __( "Bouncing", 'bright-addons-blocks-library' ),
+									"options": [
+										{
+											"value": "bounce-in",
+											"label": __( "Bounce In", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "bounce-in-down",
+											"label": __( "Bounce In Down", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "bounce-in-left",
+											"label": __( "Bounce In Left", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "bounce-in-right",
+											"label": __( "Bounce In Right", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "bounce-in-up",
+											"label": __( "Bounce In Up", 'bright-addons-blocks-library' )
+										}
+									]
 								},
 								{
-									"value": "fade-left",
-									"label": __( "Fade from right", 'bright-addons-blocks-library' )
+									"label": __( "Sliding", 'bright-addons-blocks-library' ),
+									"options": [
+										{
+											"value": "slide-in-down",
+											"label": __( "Slide In Down", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "slide-in-left",
+											"label": __( "Slide In Left", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "slide-in-right",
+											"label": __( "Slide In Right", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "slide-in-up",
+											"label": __( "Slide In Up", 'bright-addons-blocks-library' )
+										}
+									]
 								},
 								{
-									"value": "fade-right",
-									"label": __( "Fade from left", 'bright-addons-blocks-library' )
+									"label": __( "Rotating", 'bright-addons-blocks-library' ),
+									"options": [
+										{
+											"value": "rotate-in",
+											"label": __( "Rotate In", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "rotate-in-down-left",
+											"label": __( "Rotate In Down Left", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "rotate-in-down-right",
+											"label": __( "Rotate In Down Right", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "rotate-in-up-left",
+											"label": __( "Rotate In Up Left", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "rotate-in-up-right",
+											"label": __( "Rotate In Up Right", 'bright-addons-blocks-library' )
+										}
+									]
 								},
 								{
-									"value": "zoom-in",
-									"label": __( "Zoom in", 'bright-addons-blocks-library' )
+									"label": __( "Attention seekers", 'bright-addons-blocks-library' ),
+									"options": [
+										{
+											"value": "bounce",
+											"label": __( "Bounce", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "flash",
+											"label": __( "Flash", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "pulse",
+											"label": __( "Pulse", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "rubber-band",
+											"label": __( "Rubber Band", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "shake",
+											"label": __( "Shake", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "head-shake",
+											"label": __( "Head Shake", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "swing",
+											"label": __( "Swing", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "tada",
+											"label": __( "Tada", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "wobble",
+											"label": __( "Wobble", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "jello",
+											"label": __( "Jello", 'bright-addons-blocks-library' )
+										}
+									]
 								},
 								{
-									"value": "zoom-out",
-									"label": __( "Zoom out", 'bright-addons-blocks-library' )
+									"label": __( "Light speed", 'bright-addons-blocks-library' ),
+									"options": [
+										{
+											"value": "light-speed-in-left",
+											"label": __( "Light Speed In Left", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "light-speed-in-right",
+											"label": __( "Light Speed In Right", 'bright-addons-blocks-library' )
+										}
+									]
+								},
+								{
+									"label": __( "Specials", 'bright-addons-blocks-library' ),
+									"options": [
+										{
+											"value": "roll-in",
+											"label": __( "Roll In", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "flip-in-x",
+											"label": __( "Flip In X", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "flip-in-y",
+											"label": __( "Flip In Y", 'bright-addons-blocks-library' )
+										}
+									]
 								}
 							],
 							"help": __( "Plays once when the block scrolls into view. Visitors who prefer reduced motion see no animation.", 'bright-addons-blocks-library' )
-						},
-						{
-							"key": "bablAnimDelay",
-							"type": "range",
-							"label": __( "Delay (ms)", 'bright-addons-blocks-library' ),
-							"min": 0,
-							"max": 2000,
-							"step": 50,
-							"show": {
-								"bablAnim": [
-									"fade",
-									"fade-up",
-									"fade-down",
-									"fade-left",
-									"fade-right",
-									"zoom-in",
-									"zoom-out"
-								]
-							}
 						},
 						{
 							"key": "bablAnimDur",
 							"type": "range",
 							"label": __( "Duration (ms)", 'bright-addons-blocks-library' ),
 							"min": 200,
-							"max": 2000,
+							"max": 3000,
+							"step": 50,
+							"help": __( "Slow 2000 · Normal 1000 · Fast 750", 'bright-addons-blocks-library' ),
+							"show": {
+								"bablAnim": [
+									"fade-in",
+									"fade-in-down",
+									"fade-in-left",
+									"fade-in-right",
+									"fade-in-up",
+									"zoom-in",
+									"zoom-in-down",
+									"zoom-in-left",
+									"zoom-in-right",
+									"zoom-in-up",
+									"zoom-out",
+									"bounce-in",
+									"bounce-in-down",
+									"bounce-in-left",
+									"bounce-in-right",
+									"bounce-in-up",
+									"slide-in-down",
+									"slide-in-left",
+									"slide-in-right",
+									"slide-in-up",
+									"rotate-in",
+									"rotate-in-down-left",
+									"rotate-in-down-right",
+									"rotate-in-up-left",
+									"rotate-in-up-right",
+									"bounce",
+									"flash",
+									"pulse",
+									"rubber-band",
+									"shake",
+									"head-shake",
+									"swing",
+									"tada",
+									"wobble",
+									"jello",
+									"light-speed-in-left",
+									"light-speed-in-right",
+									"roll-in",
+									"flip-in-x",
+									"flip-in-y"
+								]
+							}
+						},
+						{
+							"key": "bablAnimDelay",
+							"type": "range",
+							"label": __( "Delay (ms)", 'bright-addons-blocks-library' ),
+							"min": 0,
+							"max": 3000,
 							"step": 50,
 							"show": {
 								"bablAnim": [
-									"fade",
-									"fade-up",
-									"fade-down",
-									"fade-left",
-									"fade-right",
+									"fade-in",
+									"fade-in-down",
+									"fade-in-left",
+									"fade-in-right",
+									"fade-in-up",
 									"zoom-in",
-									"zoom-out"
+									"zoom-in-down",
+									"zoom-in-left",
+									"zoom-in-right",
+									"zoom-in-up",
+									"zoom-out",
+									"bounce-in",
+									"bounce-in-down",
+									"bounce-in-left",
+									"bounce-in-right",
+									"bounce-in-up",
+									"slide-in-down",
+									"slide-in-left",
+									"slide-in-right",
+									"slide-in-up",
+									"rotate-in",
+									"rotate-in-down-left",
+									"rotate-in-down-right",
+									"rotate-in-up-left",
+									"rotate-in-up-right",
+									"bounce",
+									"flash",
+									"pulse",
+									"rubber-band",
+									"shake",
+									"head-shake",
+									"swing",
+									"tada",
+									"wobble",
+									"jello",
+									"light-speed-in-left",
+									"light-speed-in-right",
+									"roll-in",
+									"flip-in-x",
+									"flip-in-y"
 								]
 							}
 						}
@@ -7050,77 +14459,316 @@
 							"key": "bablAnim",
 							"type": "select",
 							"label": __( "Animation", 'bright-addons-blocks-library' ),
-							"options": [
+							"groups": [
 								{
-									"value": "",
-									"label": __( "None", 'bright-addons-blocks-library' )
+									"label": __( "None", 'bright-addons-blocks-library' ),
+									"value": ""
 								},
 								{
-									"value": "fade",
-									"label": __( "Fade in", 'bright-addons-blocks-library' )
+									"label": __( "Fading", 'bright-addons-blocks-library' ),
+									"options": [
+										{
+											"value": "fade-in",
+											"label": __( "Fade In", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "fade-in-down",
+											"label": __( "Fade In Down", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "fade-in-left",
+											"label": __( "Fade In Left", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "fade-in-right",
+											"label": __( "Fade In Right", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "fade-in-up",
+											"label": __( "Fade In Up", 'bright-addons-blocks-library' )
+										}
+									]
 								},
 								{
-									"value": "fade-up",
-									"label": __( "Fade up", 'bright-addons-blocks-library' )
+									"label": __( "Zooming", 'bright-addons-blocks-library' ),
+									"options": [
+										{
+											"value": "zoom-in",
+											"label": __( "Zoom In", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "zoom-in-down",
+											"label": __( "Zoom In Down", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "zoom-in-left",
+											"label": __( "Zoom In Left", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "zoom-in-right",
+											"label": __( "Zoom In Right", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "zoom-in-up",
+											"label": __( "Zoom In Up", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "zoom-out",
+											"label": __( "Zoom Out", 'bright-addons-blocks-library' )
+										}
+									]
 								},
 								{
-									"value": "fade-down",
-									"label": __( "Fade down", 'bright-addons-blocks-library' )
+									"label": __( "Bouncing", 'bright-addons-blocks-library' ),
+									"options": [
+										{
+											"value": "bounce-in",
+											"label": __( "Bounce In", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "bounce-in-down",
+											"label": __( "Bounce In Down", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "bounce-in-left",
+											"label": __( "Bounce In Left", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "bounce-in-right",
+											"label": __( "Bounce In Right", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "bounce-in-up",
+											"label": __( "Bounce In Up", 'bright-addons-blocks-library' )
+										}
+									]
 								},
 								{
-									"value": "fade-left",
-									"label": __( "Fade from right", 'bright-addons-blocks-library' )
+									"label": __( "Sliding", 'bright-addons-blocks-library' ),
+									"options": [
+										{
+											"value": "slide-in-down",
+											"label": __( "Slide In Down", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "slide-in-left",
+											"label": __( "Slide In Left", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "slide-in-right",
+											"label": __( "Slide In Right", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "slide-in-up",
+											"label": __( "Slide In Up", 'bright-addons-blocks-library' )
+										}
+									]
 								},
 								{
-									"value": "fade-right",
-									"label": __( "Fade from left", 'bright-addons-blocks-library' )
+									"label": __( "Rotating", 'bright-addons-blocks-library' ),
+									"options": [
+										{
+											"value": "rotate-in",
+											"label": __( "Rotate In", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "rotate-in-down-left",
+											"label": __( "Rotate In Down Left", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "rotate-in-down-right",
+											"label": __( "Rotate In Down Right", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "rotate-in-up-left",
+											"label": __( "Rotate In Up Left", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "rotate-in-up-right",
+											"label": __( "Rotate In Up Right", 'bright-addons-blocks-library' )
+										}
+									]
 								},
 								{
-									"value": "zoom-in",
-									"label": __( "Zoom in", 'bright-addons-blocks-library' )
+									"label": __( "Attention seekers", 'bright-addons-blocks-library' ),
+									"options": [
+										{
+											"value": "bounce",
+											"label": __( "Bounce", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "flash",
+											"label": __( "Flash", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "pulse",
+											"label": __( "Pulse", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "rubber-band",
+											"label": __( "Rubber Band", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "shake",
+											"label": __( "Shake", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "head-shake",
+											"label": __( "Head Shake", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "swing",
+											"label": __( "Swing", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "tada",
+											"label": __( "Tada", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "wobble",
+											"label": __( "Wobble", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "jello",
+											"label": __( "Jello", 'bright-addons-blocks-library' )
+										}
+									]
 								},
 								{
-									"value": "zoom-out",
-									"label": __( "Zoom out", 'bright-addons-blocks-library' )
+									"label": __( "Light speed", 'bright-addons-blocks-library' ),
+									"options": [
+										{
+											"value": "light-speed-in-left",
+											"label": __( "Light Speed In Left", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "light-speed-in-right",
+											"label": __( "Light Speed In Right", 'bright-addons-blocks-library' )
+										}
+									]
+								},
+								{
+									"label": __( "Specials", 'bright-addons-blocks-library' ),
+									"options": [
+										{
+											"value": "roll-in",
+											"label": __( "Roll In", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "flip-in-x",
+											"label": __( "Flip In X", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "flip-in-y",
+											"label": __( "Flip In Y", 'bright-addons-blocks-library' )
+										}
+									]
 								}
 							],
 							"help": __( "Plays once when the block scrolls into view. Visitors who prefer reduced motion see no animation.", 'bright-addons-blocks-library' )
-						},
-						{
-							"key": "bablAnimDelay",
-							"type": "range",
-							"label": __( "Delay (ms)", 'bright-addons-blocks-library' ),
-							"min": 0,
-							"max": 2000,
-							"step": 50,
-							"show": {
-								"bablAnim": [
-									"fade",
-									"fade-up",
-									"fade-down",
-									"fade-left",
-									"fade-right",
-									"zoom-in",
-									"zoom-out"
-								]
-							}
 						},
 						{
 							"key": "bablAnimDur",
 							"type": "range",
 							"label": __( "Duration (ms)", 'bright-addons-blocks-library' ),
 							"min": 200,
-							"max": 2000,
+							"max": 3000,
+							"step": 50,
+							"help": __( "Slow 2000 · Normal 1000 · Fast 750", 'bright-addons-blocks-library' ),
+							"show": {
+								"bablAnim": [
+									"fade-in",
+									"fade-in-down",
+									"fade-in-left",
+									"fade-in-right",
+									"fade-in-up",
+									"zoom-in",
+									"zoom-in-down",
+									"zoom-in-left",
+									"zoom-in-right",
+									"zoom-in-up",
+									"zoom-out",
+									"bounce-in",
+									"bounce-in-down",
+									"bounce-in-left",
+									"bounce-in-right",
+									"bounce-in-up",
+									"slide-in-down",
+									"slide-in-left",
+									"slide-in-right",
+									"slide-in-up",
+									"rotate-in",
+									"rotate-in-down-left",
+									"rotate-in-down-right",
+									"rotate-in-up-left",
+									"rotate-in-up-right",
+									"bounce",
+									"flash",
+									"pulse",
+									"rubber-band",
+									"shake",
+									"head-shake",
+									"swing",
+									"tada",
+									"wobble",
+									"jello",
+									"light-speed-in-left",
+									"light-speed-in-right",
+									"roll-in",
+									"flip-in-x",
+									"flip-in-y"
+								]
+							}
+						},
+						{
+							"key": "bablAnimDelay",
+							"type": "range",
+							"label": __( "Delay (ms)", 'bright-addons-blocks-library' ),
+							"min": 0,
+							"max": 3000,
 							"step": 50,
 							"show": {
 								"bablAnim": [
-									"fade",
-									"fade-up",
-									"fade-down",
-									"fade-left",
-									"fade-right",
+									"fade-in",
+									"fade-in-down",
+									"fade-in-left",
+									"fade-in-right",
+									"fade-in-up",
 									"zoom-in",
-									"zoom-out"
+									"zoom-in-down",
+									"zoom-in-left",
+									"zoom-in-right",
+									"zoom-in-up",
+									"zoom-out",
+									"bounce-in",
+									"bounce-in-down",
+									"bounce-in-left",
+									"bounce-in-right",
+									"bounce-in-up",
+									"slide-in-down",
+									"slide-in-left",
+									"slide-in-right",
+									"slide-in-up",
+									"rotate-in",
+									"rotate-in-down-left",
+									"rotate-in-down-right",
+									"rotate-in-up-left",
+									"rotate-in-up-right",
+									"bounce",
+									"flash",
+									"pulse",
+									"rubber-band",
+									"shake",
+									"head-shake",
+									"swing",
+									"tada",
+									"wobble",
+									"jello",
+									"light-speed-in-left",
+									"light-speed-in-right",
+									"roll-in",
+									"flip-in-x",
+									"flip-in-y"
 								]
 							}
 						}
@@ -7356,77 +15004,316 @@
 							"key": "bablAnim",
 							"type": "select",
 							"label": __( "Animation", 'bright-addons-blocks-library' ),
-							"options": [
+							"groups": [
 								{
-									"value": "",
-									"label": __( "None", 'bright-addons-blocks-library' )
+									"label": __( "None", 'bright-addons-blocks-library' ),
+									"value": ""
 								},
 								{
-									"value": "fade",
-									"label": __( "Fade in", 'bright-addons-blocks-library' )
+									"label": __( "Fading", 'bright-addons-blocks-library' ),
+									"options": [
+										{
+											"value": "fade-in",
+											"label": __( "Fade In", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "fade-in-down",
+											"label": __( "Fade In Down", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "fade-in-left",
+											"label": __( "Fade In Left", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "fade-in-right",
+											"label": __( "Fade In Right", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "fade-in-up",
+											"label": __( "Fade In Up", 'bright-addons-blocks-library' )
+										}
+									]
 								},
 								{
-									"value": "fade-up",
-									"label": __( "Fade up", 'bright-addons-blocks-library' )
+									"label": __( "Zooming", 'bright-addons-blocks-library' ),
+									"options": [
+										{
+											"value": "zoom-in",
+											"label": __( "Zoom In", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "zoom-in-down",
+											"label": __( "Zoom In Down", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "zoom-in-left",
+											"label": __( "Zoom In Left", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "zoom-in-right",
+											"label": __( "Zoom In Right", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "zoom-in-up",
+											"label": __( "Zoom In Up", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "zoom-out",
+											"label": __( "Zoom Out", 'bright-addons-blocks-library' )
+										}
+									]
 								},
 								{
-									"value": "fade-down",
-									"label": __( "Fade down", 'bright-addons-blocks-library' )
+									"label": __( "Bouncing", 'bright-addons-blocks-library' ),
+									"options": [
+										{
+											"value": "bounce-in",
+											"label": __( "Bounce In", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "bounce-in-down",
+											"label": __( "Bounce In Down", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "bounce-in-left",
+											"label": __( "Bounce In Left", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "bounce-in-right",
+											"label": __( "Bounce In Right", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "bounce-in-up",
+											"label": __( "Bounce In Up", 'bright-addons-blocks-library' )
+										}
+									]
 								},
 								{
-									"value": "fade-left",
-									"label": __( "Fade from right", 'bright-addons-blocks-library' )
+									"label": __( "Sliding", 'bright-addons-blocks-library' ),
+									"options": [
+										{
+											"value": "slide-in-down",
+											"label": __( "Slide In Down", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "slide-in-left",
+											"label": __( "Slide In Left", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "slide-in-right",
+											"label": __( "Slide In Right", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "slide-in-up",
+											"label": __( "Slide In Up", 'bright-addons-blocks-library' )
+										}
+									]
 								},
 								{
-									"value": "fade-right",
-									"label": __( "Fade from left", 'bright-addons-blocks-library' )
+									"label": __( "Rotating", 'bright-addons-blocks-library' ),
+									"options": [
+										{
+											"value": "rotate-in",
+											"label": __( "Rotate In", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "rotate-in-down-left",
+											"label": __( "Rotate In Down Left", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "rotate-in-down-right",
+											"label": __( "Rotate In Down Right", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "rotate-in-up-left",
+											"label": __( "Rotate In Up Left", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "rotate-in-up-right",
+											"label": __( "Rotate In Up Right", 'bright-addons-blocks-library' )
+										}
+									]
 								},
 								{
-									"value": "zoom-in",
-									"label": __( "Zoom in", 'bright-addons-blocks-library' )
+									"label": __( "Attention seekers", 'bright-addons-blocks-library' ),
+									"options": [
+										{
+											"value": "bounce",
+											"label": __( "Bounce", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "flash",
+											"label": __( "Flash", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "pulse",
+											"label": __( "Pulse", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "rubber-band",
+											"label": __( "Rubber Band", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "shake",
+											"label": __( "Shake", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "head-shake",
+											"label": __( "Head Shake", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "swing",
+											"label": __( "Swing", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "tada",
+											"label": __( "Tada", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "wobble",
+											"label": __( "Wobble", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "jello",
+											"label": __( "Jello", 'bright-addons-blocks-library' )
+										}
+									]
 								},
 								{
-									"value": "zoom-out",
-									"label": __( "Zoom out", 'bright-addons-blocks-library' )
+									"label": __( "Light speed", 'bright-addons-blocks-library' ),
+									"options": [
+										{
+											"value": "light-speed-in-left",
+											"label": __( "Light Speed In Left", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "light-speed-in-right",
+											"label": __( "Light Speed In Right", 'bright-addons-blocks-library' )
+										}
+									]
+								},
+								{
+									"label": __( "Specials", 'bright-addons-blocks-library' ),
+									"options": [
+										{
+											"value": "roll-in",
+											"label": __( "Roll In", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "flip-in-x",
+											"label": __( "Flip In X", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "flip-in-y",
+											"label": __( "Flip In Y", 'bright-addons-blocks-library' )
+										}
+									]
 								}
 							],
 							"help": __( "Plays once when the block scrolls into view. Visitors who prefer reduced motion see no animation.", 'bright-addons-blocks-library' )
-						},
-						{
-							"key": "bablAnimDelay",
-							"type": "range",
-							"label": __( "Delay (ms)", 'bright-addons-blocks-library' ),
-							"min": 0,
-							"max": 2000,
-							"step": 50,
-							"show": {
-								"bablAnim": [
-									"fade",
-									"fade-up",
-									"fade-down",
-									"fade-left",
-									"fade-right",
-									"zoom-in",
-									"zoom-out"
-								]
-							}
 						},
 						{
 							"key": "bablAnimDur",
 							"type": "range",
 							"label": __( "Duration (ms)", 'bright-addons-blocks-library' ),
 							"min": 200,
-							"max": 2000,
+							"max": 3000,
+							"step": 50,
+							"help": __( "Slow 2000 · Normal 1000 · Fast 750", 'bright-addons-blocks-library' ),
+							"show": {
+								"bablAnim": [
+									"fade-in",
+									"fade-in-down",
+									"fade-in-left",
+									"fade-in-right",
+									"fade-in-up",
+									"zoom-in",
+									"zoom-in-down",
+									"zoom-in-left",
+									"zoom-in-right",
+									"zoom-in-up",
+									"zoom-out",
+									"bounce-in",
+									"bounce-in-down",
+									"bounce-in-left",
+									"bounce-in-right",
+									"bounce-in-up",
+									"slide-in-down",
+									"slide-in-left",
+									"slide-in-right",
+									"slide-in-up",
+									"rotate-in",
+									"rotate-in-down-left",
+									"rotate-in-down-right",
+									"rotate-in-up-left",
+									"rotate-in-up-right",
+									"bounce",
+									"flash",
+									"pulse",
+									"rubber-band",
+									"shake",
+									"head-shake",
+									"swing",
+									"tada",
+									"wobble",
+									"jello",
+									"light-speed-in-left",
+									"light-speed-in-right",
+									"roll-in",
+									"flip-in-x",
+									"flip-in-y"
+								]
+							}
+						},
+						{
+							"key": "bablAnimDelay",
+							"type": "range",
+							"label": __( "Delay (ms)", 'bright-addons-blocks-library' ),
+							"min": 0,
+							"max": 3000,
 							"step": 50,
 							"show": {
 								"bablAnim": [
-									"fade",
-									"fade-up",
-									"fade-down",
-									"fade-left",
-									"fade-right",
+									"fade-in",
+									"fade-in-down",
+									"fade-in-left",
+									"fade-in-right",
+									"fade-in-up",
 									"zoom-in",
-									"zoom-out"
+									"zoom-in-down",
+									"zoom-in-left",
+									"zoom-in-right",
+									"zoom-in-up",
+									"zoom-out",
+									"bounce-in",
+									"bounce-in-down",
+									"bounce-in-left",
+									"bounce-in-right",
+									"bounce-in-up",
+									"slide-in-down",
+									"slide-in-left",
+									"slide-in-right",
+									"slide-in-up",
+									"rotate-in",
+									"rotate-in-down-left",
+									"rotate-in-down-right",
+									"rotate-in-up-left",
+									"rotate-in-up-right",
+									"bounce",
+									"flash",
+									"pulse",
+									"rubber-band",
+									"shake",
+									"head-shake",
+									"swing",
+									"tada",
+									"wobble",
+									"jello",
+									"light-speed-in-left",
+									"light-speed-in-right",
+									"roll-in",
+									"flip-in-x",
+									"flip-in-y"
 								]
 							}
 						}
@@ -7850,77 +15737,316 @@
 							"key": "bablAnim",
 							"type": "select",
 							"label": __( "Animation", 'bright-addons-blocks-library' ),
-							"options": [
+							"groups": [
 								{
-									"value": "",
-									"label": __( "None", 'bright-addons-blocks-library' )
+									"label": __( "None", 'bright-addons-blocks-library' ),
+									"value": ""
 								},
 								{
-									"value": "fade",
-									"label": __( "Fade in", 'bright-addons-blocks-library' )
+									"label": __( "Fading", 'bright-addons-blocks-library' ),
+									"options": [
+										{
+											"value": "fade-in",
+											"label": __( "Fade In", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "fade-in-down",
+											"label": __( "Fade In Down", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "fade-in-left",
+											"label": __( "Fade In Left", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "fade-in-right",
+											"label": __( "Fade In Right", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "fade-in-up",
+											"label": __( "Fade In Up", 'bright-addons-blocks-library' )
+										}
+									]
 								},
 								{
-									"value": "fade-up",
-									"label": __( "Fade up", 'bright-addons-blocks-library' )
+									"label": __( "Zooming", 'bright-addons-blocks-library' ),
+									"options": [
+										{
+											"value": "zoom-in",
+											"label": __( "Zoom In", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "zoom-in-down",
+											"label": __( "Zoom In Down", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "zoom-in-left",
+											"label": __( "Zoom In Left", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "zoom-in-right",
+											"label": __( "Zoom In Right", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "zoom-in-up",
+											"label": __( "Zoom In Up", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "zoom-out",
+											"label": __( "Zoom Out", 'bright-addons-blocks-library' )
+										}
+									]
 								},
 								{
-									"value": "fade-down",
-									"label": __( "Fade down", 'bright-addons-blocks-library' )
+									"label": __( "Bouncing", 'bright-addons-blocks-library' ),
+									"options": [
+										{
+											"value": "bounce-in",
+											"label": __( "Bounce In", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "bounce-in-down",
+											"label": __( "Bounce In Down", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "bounce-in-left",
+											"label": __( "Bounce In Left", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "bounce-in-right",
+											"label": __( "Bounce In Right", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "bounce-in-up",
+											"label": __( "Bounce In Up", 'bright-addons-blocks-library' )
+										}
+									]
 								},
 								{
-									"value": "fade-left",
-									"label": __( "Fade from right", 'bright-addons-blocks-library' )
+									"label": __( "Sliding", 'bright-addons-blocks-library' ),
+									"options": [
+										{
+											"value": "slide-in-down",
+											"label": __( "Slide In Down", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "slide-in-left",
+											"label": __( "Slide In Left", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "slide-in-right",
+											"label": __( "Slide In Right", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "slide-in-up",
+											"label": __( "Slide In Up", 'bright-addons-blocks-library' )
+										}
+									]
 								},
 								{
-									"value": "fade-right",
-									"label": __( "Fade from left", 'bright-addons-blocks-library' )
+									"label": __( "Rotating", 'bright-addons-blocks-library' ),
+									"options": [
+										{
+											"value": "rotate-in",
+											"label": __( "Rotate In", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "rotate-in-down-left",
+											"label": __( "Rotate In Down Left", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "rotate-in-down-right",
+											"label": __( "Rotate In Down Right", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "rotate-in-up-left",
+											"label": __( "Rotate In Up Left", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "rotate-in-up-right",
+											"label": __( "Rotate In Up Right", 'bright-addons-blocks-library' )
+										}
+									]
 								},
 								{
-									"value": "zoom-in",
-									"label": __( "Zoom in", 'bright-addons-blocks-library' )
+									"label": __( "Attention seekers", 'bright-addons-blocks-library' ),
+									"options": [
+										{
+											"value": "bounce",
+											"label": __( "Bounce", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "flash",
+											"label": __( "Flash", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "pulse",
+											"label": __( "Pulse", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "rubber-band",
+											"label": __( "Rubber Band", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "shake",
+											"label": __( "Shake", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "head-shake",
+											"label": __( "Head Shake", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "swing",
+											"label": __( "Swing", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "tada",
+											"label": __( "Tada", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "wobble",
+											"label": __( "Wobble", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "jello",
+											"label": __( "Jello", 'bright-addons-blocks-library' )
+										}
+									]
 								},
 								{
-									"value": "zoom-out",
-									"label": __( "Zoom out", 'bright-addons-blocks-library' )
+									"label": __( "Light speed", 'bright-addons-blocks-library' ),
+									"options": [
+										{
+											"value": "light-speed-in-left",
+											"label": __( "Light Speed In Left", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "light-speed-in-right",
+											"label": __( "Light Speed In Right", 'bright-addons-blocks-library' )
+										}
+									]
+								},
+								{
+									"label": __( "Specials", 'bright-addons-blocks-library' ),
+									"options": [
+										{
+											"value": "roll-in",
+											"label": __( "Roll In", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "flip-in-x",
+											"label": __( "Flip In X", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "flip-in-y",
+											"label": __( "Flip In Y", 'bright-addons-blocks-library' )
+										}
+									]
 								}
 							],
 							"help": __( "Plays once when the block scrolls into view. Visitors who prefer reduced motion see no animation.", 'bright-addons-blocks-library' )
-						},
-						{
-							"key": "bablAnimDelay",
-							"type": "range",
-							"label": __( "Delay (ms)", 'bright-addons-blocks-library' ),
-							"min": 0,
-							"max": 2000,
-							"step": 50,
-							"show": {
-								"bablAnim": [
-									"fade",
-									"fade-up",
-									"fade-down",
-									"fade-left",
-									"fade-right",
-									"zoom-in",
-									"zoom-out"
-								]
-							}
 						},
 						{
 							"key": "bablAnimDur",
 							"type": "range",
 							"label": __( "Duration (ms)", 'bright-addons-blocks-library' ),
 							"min": 200,
-							"max": 2000,
+							"max": 3000,
+							"step": 50,
+							"help": __( "Slow 2000 · Normal 1000 · Fast 750", 'bright-addons-blocks-library' ),
+							"show": {
+								"bablAnim": [
+									"fade-in",
+									"fade-in-down",
+									"fade-in-left",
+									"fade-in-right",
+									"fade-in-up",
+									"zoom-in",
+									"zoom-in-down",
+									"zoom-in-left",
+									"zoom-in-right",
+									"zoom-in-up",
+									"zoom-out",
+									"bounce-in",
+									"bounce-in-down",
+									"bounce-in-left",
+									"bounce-in-right",
+									"bounce-in-up",
+									"slide-in-down",
+									"slide-in-left",
+									"slide-in-right",
+									"slide-in-up",
+									"rotate-in",
+									"rotate-in-down-left",
+									"rotate-in-down-right",
+									"rotate-in-up-left",
+									"rotate-in-up-right",
+									"bounce",
+									"flash",
+									"pulse",
+									"rubber-band",
+									"shake",
+									"head-shake",
+									"swing",
+									"tada",
+									"wobble",
+									"jello",
+									"light-speed-in-left",
+									"light-speed-in-right",
+									"roll-in",
+									"flip-in-x",
+									"flip-in-y"
+								]
+							}
+						},
+						{
+							"key": "bablAnimDelay",
+							"type": "range",
+							"label": __( "Delay (ms)", 'bright-addons-blocks-library' ),
+							"min": 0,
+							"max": 3000,
 							"step": 50,
 							"show": {
 								"bablAnim": [
-									"fade",
-									"fade-up",
-									"fade-down",
-									"fade-left",
-									"fade-right",
+									"fade-in",
+									"fade-in-down",
+									"fade-in-left",
+									"fade-in-right",
+									"fade-in-up",
 									"zoom-in",
-									"zoom-out"
+									"zoom-in-down",
+									"zoom-in-left",
+									"zoom-in-right",
+									"zoom-in-up",
+									"zoom-out",
+									"bounce-in",
+									"bounce-in-down",
+									"bounce-in-left",
+									"bounce-in-right",
+									"bounce-in-up",
+									"slide-in-down",
+									"slide-in-left",
+									"slide-in-right",
+									"slide-in-up",
+									"rotate-in",
+									"rotate-in-down-left",
+									"rotate-in-down-right",
+									"rotate-in-up-left",
+									"rotate-in-up-right",
+									"bounce",
+									"flash",
+									"pulse",
+									"rubber-band",
+									"shake",
+									"head-shake",
+									"swing",
+									"tada",
+									"wobble",
+									"jello",
+									"light-speed-in-left",
+									"light-speed-in-right",
+									"roll-in",
+									"flip-in-x",
+									"flip-in-y"
 								]
 							}
 						}
@@ -8328,77 +16454,316 @@
 							"key": "bablAnim",
 							"type": "select",
 							"label": __( "Animation", 'bright-addons-blocks-library' ),
-							"options": [
+							"groups": [
 								{
-									"value": "",
-									"label": __( "None", 'bright-addons-blocks-library' )
+									"label": __( "None", 'bright-addons-blocks-library' ),
+									"value": ""
 								},
 								{
-									"value": "fade",
-									"label": __( "Fade in", 'bright-addons-blocks-library' )
+									"label": __( "Fading", 'bright-addons-blocks-library' ),
+									"options": [
+										{
+											"value": "fade-in",
+											"label": __( "Fade In", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "fade-in-down",
+											"label": __( "Fade In Down", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "fade-in-left",
+											"label": __( "Fade In Left", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "fade-in-right",
+											"label": __( "Fade In Right", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "fade-in-up",
+											"label": __( "Fade In Up", 'bright-addons-blocks-library' )
+										}
+									]
 								},
 								{
-									"value": "fade-up",
-									"label": __( "Fade up", 'bright-addons-blocks-library' )
+									"label": __( "Zooming", 'bright-addons-blocks-library' ),
+									"options": [
+										{
+											"value": "zoom-in",
+											"label": __( "Zoom In", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "zoom-in-down",
+											"label": __( "Zoom In Down", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "zoom-in-left",
+											"label": __( "Zoom In Left", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "zoom-in-right",
+											"label": __( "Zoom In Right", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "zoom-in-up",
+											"label": __( "Zoom In Up", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "zoom-out",
+											"label": __( "Zoom Out", 'bright-addons-blocks-library' )
+										}
+									]
 								},
 								{
-									"value": "fade-down",
-									"label": __( "Fade down", 'bright-addons-blocks-library' )
+									"label": __( "Bouncing", 'bright-addons-blocks-library' ),
+									"options": [
+										{
+											"value": "bounce-in",
+											"label": __( "Bounce In", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "bounce-in-down",
+											"label": __( "Bounce In Down", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "bounce-in-left",
+											"label": __( "Bounce In Left", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "bounce-in-right",
+											"label": __( "Bounce In Right", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "bounce-in-up",
+											"label": __( "Bounce In Up", 'bright-addons-blocks-library' )
+										}
+									]
 								},
 								{
-									"value": "fade-left",
-									"label": __( "Fade from right", 'bright-addons-blocks-library' )
+									"label": __( "Sliding", 'bright-addons-blocks-library' ),
+									"options": [
+										{
+											"value": "slide-in-down",
+											"label": __( "Slide In Down", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "slide-in-left",
+											"label": __( "Slide In Left", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "slide-in-right",
+											"label": __( "Slide In Right", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "slide-in-up",
+											"label": __( "Slide In Up", 'bright-addons-blocks-library' )
+										}
+									]
 								},
 								{
-									"value": "fade-right",
-									"label": __( "Fade from left", 'bright-addons-blocks-library' )
+									"label": __( "Rotating", 'bright-addons-blocks-library' ),
+									"options": [
+										{
+											"value": "rotate-in",
+											"label": __( "Rotate In", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "rotate-in-down-left",
+											"label": __( "Rotate In Down Left", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "rotate-in-down-right",
+											"label": __( "Rotate In Down Right", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "rotate-in-up-left",
+											"label": __( "Rotate In Up Left", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "rotate-in-up-right",
+											"label": __( "Rotate In Up Right", 'bright-addons-blocks-library' )
+										}
+									]
 								},
 								{
-									"value": "zoom-in",
-									"label": __( "Zoom in", 'bright-addons-blocks-library' )
+									"label": __( "Attention seekers", 'bright-addons-blocks-library' ),
+									"options": [
+										{
+											"value": "bounce",
+											"label": __( "Bounce", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "flash",
+											"label": __( "Flash", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "pulse",
+											"label": __( "Pulse", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "rubber-band",
+											"label": __( "Rubber Band", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "shake",
+											"label": __( "Shake", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "head-shake",
+											"label": __( "Head Shake", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "swing",
+											"label": __( "Swing", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "tada",
+											"label": __( "Tada", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "wobble",
+											"label": __( "Wobble", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "jello",
+											"label": __( "Jello", 'bright-addons-blocks-library' )
+										}
+									]
 								},
 								{
-									"value": "zoom-out",
-									"label": __( "Zoom out", 'bright-addons-blocks-library' )
+									"label": __( "Light speed", 'bright-addons-blocks-library' ),
+									"options": [
+										{
+											"value": "light-speed-in-left",
+											"label": __( "Light Speed In Left", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "light-speed-in-right",
+											"label": __( "Light Speed In Right", 'bright-addons-blocks-library' )
+										}
+									]
+								},
+								{
+									"label": __( "Specials", 'bright-addons-blocks-library' ),
+									"options": [
+										{
+											"value": "roll-in",
+											"label": __( "Roll In", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "flip-in-x",
+											"label": __( "Flip In X", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "flip-in-y",
+											"label": __( "Flip In Y", 'bright-addons-blocks-library' )
+										}
+									]
 								}
 							],
 							"help": __( "Plays once when the block scrolls into view. Visitors who prefer reduced motion see no animation.", 'bright-addons-blocks-library' )
-						},
-						{
-							"key": "bablAnimDelay",
-							"type": "range",
-							"label": __( "Delay (ms)", 'bright-addons-blocks-library' ),
-							"min": 0,
-							"max": 2000,
-							"step": 50,
-							"show": {
-								"bablAnim": [
-									"fade",
-									"fade-up",
-									"fade-down",
-									"fade-left",
-									"fade-right",
-									"zoom-in",
-									"zoom-out"
-								]
-							}
 						},
 						{
 							"key": "bablAnimDur",
 							"type": "range",
 							"label": __( "Duration (ms)", 'bright-addons-blocks-library' ),
 							"min": 200,
-							"max": 2000,
+							"max": 3000,
+							"step": 50,
+							"help": __( "Slow 2000 · Normal 1000 · Fast 750", 'bright-addons-blocks-library' ),
+							"show": {
+								"bablAnim": [
+									"fade-in",
+									"fade-in-down",
+									"fade-in-left",
+									"fade-in-right",
+									"fade-in-up",
+									"zoom-in",
+									"zoom-in-down",
+									"zoom-in-left",
+									"zoom-in-right",
+									"zoom-in-up",
+									"zoom-out",
+									"bounce-in",
+									"bounce-in-down",
+									"bounce-in-left",
+									"bounce-in-right",
+									"bounce-in-up",
+									"slide-in-down",
+									"slide-in-left",
+									"slide-in-right",
+									"slide-in-up",
+									"rotate-in",
+									"rotate-in-down-left",
+									"rotate-in-down-right",
+									"rotate-in-up-left",
+									"rotate-in-up-right",
+									"bounce",
+									"flash",
+									"pulse",
+									"rubber-band",
+									"shake",
+									"head-shake",
+									"swing",
+									"tada",
+									"wobble",
+									"jello",
+									"light-speed-in-left",
+									"light-speed-in-right",
+									"roll-in",
+									"flip-in-x",
+									"flip-in-y"
+								]
+							}
+						},
+						{
+							"key": "bablAnimDelay",
+							"type": "range",
+							"label": __( "Delay (ms)", 'bright-addons-blocks-library' ),
+							"min": 0,
+							"max": 3000,
 							"step": 50,
 							"show": {
 								"bablAnim": [
-									"fade",
-									"fade-up",
-									"fade-down",
-									"fade-left",
-									"fade-right",
+									"fade-in",
+									"fade-in-down",
+									"fade-in-left",
+									"fade-in-right",
+									"fade-in-up",
 									"zoom-in",
-									"zoom-out"
+									"zoom-in-down",
+									"zoom-in-left",
+									"zoom-in-right",
+									"zoom-in-up",
+									"zoom-out",
+									"bounce-in",
+									"bounce-in-down",
+									"bounce-in-left",
+									"bounce-in-right",
+									"bounce-in-up",
+									"slide-in-down",
+									"slide-in-left",
+									"slide-in-right",
+									"slide-in-up",
+									"rotate-in",
+									"rotate-in-down-left",
+									"rotate-in-down-right",
+									"rotate-in-up-left",
+									"rotate-in-up-right",
+									"bounce",
+									"flash",
+									"pulse",
+									"rubber-band",
+									"shake",
+									"head-shake",
+									"swing",
+									"tada",
+									"wobble",
+									"jello",
+									"light-speed-in-left",
+									"light-speed-in-right",
+									"roll-in",
+									"flip-in-x",
+									"flip-in-y"
 								]
 							}
 						}
@@ -8592,77 +16957,316 @@
 							"key": "bablAnim",
 							"type": "select",
 							"label": __( "Animation", 'bright-addons-blocks-library' ),
-							"options": [
+							"groups": [
 								{
-									"value": "",
-									"label": __( "None", 'bright-addons-blocks-library' )
+									"label": __( "None", 'bright-addons-blocks-library' ),
+									"value": ""
 								},
 								{
-									"value": "fade",
-									"label": __( "Fade in", 'bright-addons-blocks-library' )
+									"label": __( "Fading", 'bright-addons-blocks-library' ),
+									"options": [
+										{
+											"value": "fade-in",
+											"label": __( "Fade In", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "fade-in-down",
+											"label": __( "Fade In Down", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "fade-in-left",
+											"label": __( "Fade In Left", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "fade-in-right",
+											"label": __( "Fade In Right", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "fade-in-up",
+											"label": __( "Fade In Up", 'bright-addons-blocks-library' )
+										}
+									]
 								},
 								{
-									"value": "fade-up",
-									"label": __( "Fade up", 'bright-addons-blocks-library' )
+									"label": __( "Zooming", 'bright-addons-blocks-library' ),
+									"options": [
+										{
+											"value": "zoom-in",
+											"label": __( "Zoom In", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "zoom-in-down",
+											"label": __( "Zoom In Down", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "zoom-in-left",
+											"label": __( "Zoom In Left", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "zoom-in-right",
+											"label": __( "Zoom In Right", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "zoom-in-up",
+											"label": __( "Zoom In Up", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "zoom-out",
+											"label": __( "Zoom Out", 'bright-addons-blocks-library' )
+										}
+									]
 								},
 								{
-									"value": "fade-down",
-									"label": __( "Fade down", 'bright-addons-blocks-library' )
+									"label": __( "Bouncing", 'bright-addons-blocks-library' ),
+									"options": [
+										{
+											"value": "bounce-in",
+											"label": __( "Bounce In", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "bounce-in-down",
+											"label": __( "Bounce In Down", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "bounce-in-left",
+											"label": __( "Bounce In Left", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "bounce-in-right",
+											"label": __( "Bounce In Right", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "bounce-in-up",
+											"label": __( "Bounce In Up", 'bright-addons-blocks-library' )
+										}
+									]
 								},
 								{
-									"value": "fade-left",
-									"label": __( "Fade from right", 'bright-addons-blocks-library' )
+									"label": __( "Sliding", 'bright-addons-blocks-library' ),
+									"options": [
+										{
+											"value": "slide-in-down",
+											"label": __( "Slide In Down", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "slide-in-left",
+											"label": __( "Slide In Left", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "slide-in-right",
+											"label": __( "Slide In Right", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "slide-in-up",
+											"label": __( "Slide In Up", 'bright-addons-blocks-library' )
+										}
+									]
 								},
 								{
-									"value": "fade-right",
-									"label": __( "Fade from left", 'bright-addons-blocks-library' )
+									"label": __( "Rotating", 'bright-addons-blocks-library' ),
+									"options": [
+										{
+											"value": "rotate-in",
+											"label": __( "Rotate In", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "rotate-in-down-left",
+											"label": __( "Rotate In Down Left", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "rotate-in-down-right",
+											"label": __( "Rotate In Down Right", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "rotate-in-up-left",
+											"label": __( "Rotate In Up Left", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "rotate-in-up-right",
+											"label": __( "Rotate In Up Right", 'bright-addons-blocks-library' )
+										}
+									]
 								},
 								{
-									"value": "zoom-in",
-									"label": __( "Zoom in", 'bright-addons-blocks-library' )
+									"label": __( "Attention seekers", 'bright-addons-blocks-library' ),
+									"options": [
+										{
+											"value": "bounce",
+											"label": __( "Bounce", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "flash",
+											"label": __( "Flash", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "pulse",
+											"label": __( "Pulse", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "rubber-band",
+											"label": __( "Rubber Band", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "shake",
+											"label": __( "Shake", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "head-shake",
+											"label": __( "Head Shake", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "swing",
+											"label": __( "Swing", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "tada",
+											"label": __( "Tada", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "wobble",
+											"label": __( "Wobble", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "jello",
+											"label": __( "Jello", 'bright-addons-blocks-library' )
+										}
+									]
 								},
 								{
-									"value": "zoom-out",
-									"label": __( "Zoom out", 'bright-addons-blocks-library' )
+									"label": __( "Light speed", 'bright-addons-blocks-library' ),
+									"options": [
+										{
+											"value": "light-speed-in-left",
+											"label": __( "Light Speed In Left", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "light-speed-in-right",
+											"label": __( "Light Speed In Right", 'bright-addons-blocks-library' )
+										}
+									]
+								},
+								{
+									"label": __( "Specials", 'bright-addons-blocks-library' ),
+									"options": [
+										{
+											"value": "roll-in",
+											"label": __( "Roll In", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "flip-in-x",
+											"label": __( "Flip In X", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "flip-in-y",
+											"label": __( "Flip In Y", 'bright-addons-blocks-library' )
+										}
+									]
 								}
 							],
 							"help": __( "Plays once when the block scrolls into view. Visitors who prefer reduced motion see no animation.", 'bright-addons-blocks-library' )
-						},
-						{
-							"key": "bablAnimDelay",
-							"type": "range",
-							"label": __( "Delay (ms)", 'bright-addons-blocks-library' ),
-							"min": 0,
-							"max": 2000,
-							"step": 50,
-							"show": {
-								"bablAnim": [
-									"fade",
-									"fade-up",
-									"fade-down",
-									"fade-left",
-									"fade-right",
-									"zoom-in",
-									"zoom-out"
-								]
-							}
 						},
 						{
 							"key": "bablAnimDur",
 							"type": "range",
 							"label": __( "Duration (ms)", 'bright-addons-blocks-library' ),
 							"min": 200,
-							"max": 2000,
+							"max": 3000,
+							"step": 50,
+							"help": __( "Slow 2000 · Normal 1000 · Fast 750", 'bright-addons-blocks-library' ),
+							"show": {
+								"bablAnim": [
+									"fade-in",
+									"fade-in-down",
+									"fade-in-left",
+									"fade-in-right",
+									"fade-in-up",
+									"zoom-in",
+									"zoom-in-down",
+									"zoom-in-left",
+									"zoom-in-right",
+									"zoom-in-up",
+									"zoom-out",
+									"bounce-in",
+									"bounce-in-down",
+									"bounce-in-left",
+									"bounce-in-right",
+									"bounce-in-up",
+									"slide-in-down",
+									"slide-in-left",
+									"slide-in-right",
+									"slide-in-up",
+									"rotate-in",
+									"rotate-in-down-left",
+									"rotate-in-down-right",
+									"rotate-in-up-left",
+									"rotate-in-up-right",
+									"bounce",
+									"flash",
+									"pulse",
+									"rubber-band",
+									"shake",
+									"head-shake",
+									"swing",
+									"tada",
+									"wobble",
+									"jello",
+									"light-speed-in-left",
+									"light-speed-in-right",
+									"roll-in",
+									"flip-in-x",
+									"flip-in-y"
+								]
+							}
+						},
+						{
+							"key": "bablAnimDelay",
+							"type": "range",
+							"label": __( "Delay (ms)", 'bright-addons-blocks-library' ),
+							"min": 0,
+							"max": 3000,
 							"step": 50,
 							"show": {
 								"bablAnim": [
-									"fade",
-									"fade-up",
-									"fade-down",
-									"fade-left",
-									"fade-right",
+									"fade-in",
+									"fade-in-down",
+									"fade-in-left",
+									"fade-in-right",
+									"fade-in-up",
 									"zoom-in",
-									"zoom-out"
+									"zoom-in-down",
+									"zoom-in-left",
+									"zoom-in-right",
+									"zoom-in-up",
+									"zoom-out",
+									"bounce-in",
+									"bounce-in-down",
+									"bounce-in-left",
+									"bounce-in-right",
+									"bounce-in-up",
+									"slide-in-down",
+									"slide-in-left",
+									"slide-in-right",
+									"slide-in-up",
+									"rotate-in",
+									"rotate-in-down-left",
+									"rotate-in-down-right",
+									"rotate-in-up-left",
+									"rotate-in-up-right",
+									"bounce",
+									"flash",
+									"pulse",
+									"rubber-band",
+									"shake",
+									"head-shake",
+									"swing",
+									"tada",
+									"wobble",
+									"jello",
+									"light-speed-in-left",
+									"light-speed-in-right",
+									"roll-in",
+									"flip-in-x",
+									"flip-in-y"
 								]
 							}
 						}
@@ -9022,77 +17626,316 @@
 							"key": "bablAnim",
 							"type": "select",
 							"label": __( "Animation", 'bright-addons-blocks-library' ),
-							"options": [
+							"groups": [
 								{
-									"value": "",
-									"label": __( "None", 'bright-addons-blocks-library' )
+									"label": __( "None", 'bright-addons-blocks-library' ),
+									"value": ""
 								},
 								{
-									"value": "fade",
-									"label": __( "Fade in", 'bright-addons-blocks-library' )
+									"label": __( "Fading", 'bright-addons-blocks-library' ),
+									"options": [
+										{
+											"value": "fade-in",
+											"label": __( "Fade In", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "fade-in-down",
+											"label": __( "Fade In Down", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "fade-in-left",
+											"label": __( "Fade In Left", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "fade-in-right",
+											"label": __( "Fade In Right", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "fade-in-up",
+											"label": __( "Fade In Up", 'bright-addons-blocks-library' )
+										}
+									]
 								},
 								{
-									"value": "fade-up",
-									"label": __( "Fade up", 'bright-addons-blocks-library' )
+									"label": __( "Zooming", 'bright-addons-blocks-library' ),
+									"options": [
+										{
+											"value": "zoom-in",
+											"label": __( "Zoom In", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "zoom-in-down",
+											"label": __( "Zoom In Down", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "zoom-in-left",
+											"label": __( "Zoom In Left", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "zoom-in-right",
+											"label": __( "Zoom In Right", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "zoom-in-up",
+											"label": __( "Zoom In Up", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "zoom-out",
+											"label": __( "Zoom Out", 'bright-addons-blocks-library' )
+										}
+									]
 								},
 								{
-									"value": "fade-down",
-									"label": __( "Fade down", 'bright-addons-blocks-library' )
+									"label": __( "Bouncing", 'bright-addons-blocks-library' ),
+									"options": [
+										{
+											"value": "bounce-in",
+											"label": __( "Bounce In", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "bounce-in-down",
+											"label": __( "Bounce In Down", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "bounce-in-left",
+											"label": __( "Bounce In Left", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "bounce-in-right",
+											"label": __( "Bounce In Right", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "bounce-in-up",
+											"label": __( "Bounce In Up", 'bright-addons-blocks-library' )
+										}
+									]
 								},
 								{
-									"value": "fade-left",
-									"label": __( "Fade from right", 'bright-addons-blocks-library' )
+									"label": __( "Sliding", 'bright-addons-blocks-library' ),
+									"options": [
+										{
+											"value": "slide-in-down",
+											"label": __( "Slide In Down", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "slide-in-left",
+											"label": __( "Slide In Left", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "slide-in-right",
+											"label": __( "Slide In Right", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "slide-in-up",
+											"label": __( "Slide In Up", 'bright-addons-blocks-library' )
+										}
+									]
 								},
 								{
-									"value": "fade-right",
-									"label": __( "Fade from left", 'bright-addons-blocks-library' )
+									"label": __( "Rotating", 'bright-addons-blocks-library' ),
+									"options": [
+										{
+											"value": "rotate-in",
+											"label": __( "Rotate In", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "rotate-in-down-left",
+											"label": __( "Rotate In Down Left", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "rotate-in-down-right",
+											"label": __( "Rotate In Down Right", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "rotate-in-up-left",
+											"label": __( "Rotate In Up Left", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "rotate-in-up-right",
+											"label": __( "Rotate In Up Right", 'bright-addons-blocks-library' )
+										}
+									]
 								},
 								{
-									"value": "zoom-in",
-									"label": __( "Zoom in", 'bright-addons-blocks-library' )
+									"label": __( "Attention seekers", 'bright-addons-blocks-library' ),
+									"options": [
+										{
+											"value": "bounce",
+											"label": __( "Bounce", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "flash",
+											"label": __( "Flash", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "pulse",
+											"label": __( "Pulse", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "rubber-band",
+											"label": __( "Rubber Band", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "shake",
+											"label": __( "Shake", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "head-shake",
+											"label": __( "Head Shake", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "swing",
+											"label": __( "Swing", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "tada",
+											"label": __( "Tada", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "wobble",
+											"label": __( "Wobble", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "jello",
+											"label": __( "Jello", 'bright-addons-blocks-library' )
+										}
+									]
 								},
 								{
-									"value": "zoom-out",
-									"label": __( "Zoom out", 'bright-addons-blocks-library' )
+									"label": __( "Light speed", 'bright-addons-blocks-library' ),
+									"options": [
+										{
+											"value": "light-speed-in-left",
+											"label": __( "Light Speed In Left", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "light-speed-in-right",
+											"label": __( "Light Speed In Right", 'bright-addons-blocks-library' )
+										}
+									]
+								},
+								{
+									"label": __( "Specials", 'bright-addons-blocks-library' ),
+									"options": [
+										{
+											"value": "roll-in",
+											"label": __( "Roll In", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "flip-in-x",
+											"label": __( "Flip In X", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "flip-in-y",
+											"label": __( "Flip In Y", 'bright-addons-blocks-library' )
+										}
+									]
 								}
 							],
 							"help": __( "Plays once when the block scrolls into view. Visitors who prefer reduced motion see no animation.", 'bright-addons-blocks-library' )
-						},
-						{
-							"key": "bablAnimDelay",
-							"type": "range",
-							"label": __( "Delay (ms)", 'bright-addons-blocks-library' ),
-							"min": 0,
-							"max": 2000,
-							"step": 50,
-							"show": {
-								"bablAnim": [
-									"fade",
-									"fade-up",
-									"fade-down",
-									"fade-left",
-									"fade-right",
-									"zoom-in",
-									"zoom-out"
-								]
-							}
 						},
 						{
 							"key": "bablAnimDur",
 							"type": "range",
 							"label": __( "Duration (ms)", 'bright-addons-blocks-library' ),
 							"min": 200,
-							"max": 2000,
+							"max": 3000,
+							"step": 50,
+							"help": __( "Slow 2000 · Normal 1000 · Fast 750", 'bright-addons-blocks-library' ),
+							"show": {
+								"bablAnim": [
+									"fade-in",
+									"fade-in-down",
+									"fade-in-left",
+									"fade-in-right",
+									"fade-in-up",
+									"zoom-in",
+									"zoom-in-down",
+									"zoom-in-left",
+									"zoom-in-right",
+									"zoom-in-up",
+									"zoom-out",
+									"bounce-in",
+									"bounce-in-down",
+									"bounce-in-left",
+									"bounce-in-right",
+									"bounce-in-up",
+									"slide-in-down",
+									"slide-in-left",
+									"slide-in-right",
+									"slide-in-up",
+									"rotate-in",
+									"rotate-in-down-left",
+									"rotate-in-down-right",
+									"rotate-in-up-left",
+									"rotate-in-up-right",
+									"bounce",
+									"flash",
+									"pulse",
+									"rubber-band",
+									"shake",
+									"head-shake",
+									"swing",
+									"tada",
+									"wobble",
+									"jello",
+									"light-speed-in-left",
+									"light-speed-in-right",
+									"roll-in",
+									"flip-in-x",
+									"flip-in-y"
+								]
+							}
+						},
+						{
+							"key": "bablAnimDelay",
+							"type": "range",
+							"label": __( "Delay (ms)", 'bright-addons-blocks-library' ),
+							"min": 0,
+							"max": 3000,
 							"step": 50,
 							"show": {
 								"bablAnim": [
-									"fade",
-									"fade-up",
-									"fade-down",
-									"fade-left",
-									"fade-right",
+									"fade-in",
+									"fade-in-down",
+									"fade-in-left",
+									"fade-in-right",
+									"fade-in-up",
 									"zoom-in",
-									"zoom-out"
+									"zoom-in-down",
+									"zoom-in-left",
+									"zoom-in-right",
+									"zoom-in-up",
+									"zoom-out",
+									"bounce-in",
+									"bounce-in-down",
+									"bounce-in-left",
+									"bounce-in-right",
+									"bounce-in-up",
+									"slide-in-down",
+									"slide-in-left",
+									"slide-in-right",
+									"slide-in-up",
+									"rotate-in",
+									"rotate-in-down-left",
+									"rotate-in-down-right",
+									"rotate-in-up-left",
+									"rotate-in-up-right",
+									"bounce",
+									"flash",
+									"pulse",
+									"rubber-band",
+									"shake",
+									"head-shake",
+									"swing",
+									"tada",
+									"wobble",
+									"jello",
+									"light-speed-in-left",
+									"light-speed-in-right",
+									"roll-in",
+									"flip-in-x",
+									"flip-in-y"
 								]
 							}
 						}
@@ -9427,77 +18270,316 @@
 							"key": "bablAnim",
 							"type": "select",
 							"label": __( "Animation", 'bright-addons-blocks-library' ),
-							"options": [
+							"groups": [
 								{
-									"value": "",
-									"label": __( "None", 'bright-addons-blocks-library' )
+									"label": __( "None", 'bright-addons-blocks-library' ),
+									"value": ""
 								},
 								{
-									"value": "fade",
-									"label": __( "Fade in", 'bright-addons-blocks-library' )
+									"label": __( "Fading", 'bright-addons-blocks-library' ),
+									"options": [
+										{
+											"value": "fade-in",
+											"label": __( "Fade In", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "fade-in-down",
+											"label": __( "Fade In Down", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "fade-in-left",
+											"label": __( "Fade In Left", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "fade-in-right",
+											"label": __( "Fade In Right", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "fade-in-up",
+											"label": __( "Fade In Up", 'bright-addons-blocks-library' )
+										}
+									]
 								},
 								{
-									"value": "fade-up",
-									"label": __( "Fade up", 'bright-addons-blocks-library' )
+									"label": __( "Zooming", 'bright-addons-blocks-library' ),
+									"options": [
+										{
+											"value": "zoom-in",
+											"label": __( "Zoom In", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "zoom-in-down",
+											"label": __( "Zoom In Down", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "zoom-in-left",
+											"label": __( "Zoom In Left", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "zoom-in-right",
+											"label": __( "Zoom In Right", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "zoom-in-up",
+											"label": __( "Zoom In Up", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "zoom-out",
+											"label": __( "Zoom Out", 'bright-addons-blocks-library' )
+										}
+									]
 								},
 								{
-									"value": "fade-down",
-									"label": __( "Fade down", 'bright-addons-blocks-library' )
+									"label": __( "Bouncing", 'bright-addons-blocks-library' ),
+									"options": [
+										{
+											"value": "bounce-in",
+											"label": __( "Bounce In", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "bounce-in-down",
+											"label": __( "Bounce In Down", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "bounce-in-left",
+											"label": __( "Bounce In Left", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "bounce-in-right",
+											"label": __( "Bounce In Right", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "bounce-in-up",
+											"label": __( "Bounce In Up", 'bright-addons-blocks-library' )
+										}
+									]
 								},
 								{
-									"value": "fade-left",
-									"label": __( "Fade from right", 'bright-addons-blocks-library' )
+									"label": __( "Sliding", 'bright-addons-blocks-library' ),
+									"options": [
+										{
+											"value": "slide-in-down",
+											"label": __( "Slide In Down", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "slide-in-left",
+											"label": __( "Slide In Left", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "slide-in-right",
+											"label": __( "Slide In Right", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "slide-in-up",
+											"label": __( "Slide In Up", 'bright-addons-blocks-library' )
+										}
+									]
 								},
 								{
-									"value": "fade-right",
-									"label": __( "Fade from left", 'bright-addons-blocks-library' )
+									"label": __( "Rotating", 'bright-addons-blocks-library' ),
+									"options": [
+										{
+											"value": "rotate-in",
+											"label": __( "Rotate In", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "rotate-in-down-left",
+											"label": __( "Rotate In Down Left", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "rotate-in-down-right",
+											"label": __( "Rotate In Down Right", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "rotate-in-up-left",
+											"label": __( "Rotate In Up Left", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "rotate-in-up-right",
+											"label": __( "Rotate In Up Right", 'bright-addons-blocks-library' )
+										}
+									]
 								},
 								{
-									"value": "zoom-in",
-									"label": __( "Zoom in", 'bright-addons-blocks-library' )
+									"label": __( "Attention seekers", 'bright-addons-blocks-library' ),
+									"options": [
+										{
+											"value": "bounce",
+											"label": __( "Bounce", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "flash",
+											"label": __( "Flash", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "pulse",
+											"label": __( "Pulse", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "rubber-band",
+											"label": __( "Rubber Band", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "shake",
+											"label": __( "Shake", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "head-shake",
+											"label": __( "Head Shake", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "swing",
+											"label": __( "Swing", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "tada",
+											"label": __( "Tada", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "wobble",
+											"label": __( "Wobble", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "jello",
+											"label": __( "Jello", 'bright-addons-blocks-library' )
+										}
+									]
 								},
 								{
-									"value": "zoom-out",
-									"label": __( "Zoom out", 'bright-addons-blocks-library' )
+									"label": __( "Light speed", 'bright-addons-blocks-library' ),
+									"options": [
+										{
+											"value": "light-speed-in-left",
+											"label": __( "Light Speed In Left", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "light-speed-in-right",
+											"label": __( "Light Speed In Right", 'bright-addons-blocks-library' )
+										}
+									]
+								},
+								{
+									"label": __( "Specials", 'bright-addons-blocks-library' ),
+									"options": [
+										{
+											"value": "roll-in",
+											"label": __( "Roll In", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "flip-in-x",
+											"label": __( "Flip In X", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "flip-in-y",
+											"label": __( "Flip In Y", 'bright-addons-blocks-library' )
+										}
+									]
 								}
 							],
 							"help": __( "Plays once when the block scrolls into view. Visitors who prefer reduced motion see no animation.", 'bright-addons-blocks-library' )
-						},
-						{
-							"key": "bablAnimDelay",
-							"type": "range",
-							"label": __( "Delay (ms)", 'bright-addons-blocks-library' ),
-							"min": 0,
-							"max": 2000,
-							"step": 50,
-							"show": {
-								"bablAnim": [
-									"fade",
-									"fade-up",
-									"fade-down",
-									"fade-left",
-									"fade-right",
-									"zoom-in",
-									"zoom-out"
-								]
-							}
 						},
 						{
 							"key": "bablAnimDur",
 							"type": "range",
 							"label": __( "Duration (ms)", 'bright-addons-blocks-library' ),
 							"min": 200,
-							"max": 2000,
+							"max": 3000,
+							"step": 50,
+							"help": __( "Slow 2000 · Normal 1000 · Fast 750", 'bright-addons-blocks-library' ),
+							"show": {
+								"bablAnim": [
+									"fade-in",
+									"fade-in-down",
+									"fade-in-left",
+									"fade-in-right",
+									"fade-in-up",
+									"zoom-in",
+									"zoom-in-down",
+									"zoom-in-left",
+									"zoom-in-right",
+									"zoom-in-up",
+									"zoom-out",
+									"bounce-in",
+									"bounce-in-down",
+									"bounce-in-left",
+									"bounce-in-right",
+									"bounce-in-up",
+									"slide-in-down",
+									"slide-in-left",
+									"slide-in-right",
+									"slide-in-up",
+									"rotate-in",
+									"rotate-in-down-left",
+									"rotate-in-down-right",
+									"rotate-in-up-left",
+									"rotate-in-up-right",
+									"bounce",
+									"flash",
+									"pulse",
+									"rubber-band",
+									"shake",
+									"head-shake",
+									"swing",
+									"tada",
+									"wobble",
+									"jello",
+									"light-speed-in-left",
+									"light-speed-in-right",
+									"roll-in",
+									"flip-in-x",
+									"flip-in-y"
+								]
+							}
+						},
+						{
+							"key": "bablAnimDelay",
+							"type": "range",
+							"label": __( "Delay (ms)", 'bright-addons-blocks-library' ),
+							"min": 0,
+							"max": 3000,
 							"step": 50,
 							"show": {
 								"bablAnim": [
-									"fade",
-									"fade-up",
-									"fade-down",
-									"fade-left",
-									"fade-right",
+									"fade-in",
+									"fade-in-down",
+									"fade-in-left",
+									"fade-in-right",
+									"fade-in-up",
 									"zoom-in",
-									"zoom-out"
+									"zoom-in-down",
+									"zoom-in-left",
+									"zoom-in-right",
+									"zoom-in-up",
+									"zoom-out",
+									"bounce-in",
+									"bounce-in-down",
+									"bounce-in-left",
+									"bounce-in-right",
+									"bounce-in-up",
+									"slide-in-down",
+									"slide-in-left",
+									"slide-in-right",
+									"slide-in-up",
+									"rotate-in",
+									"rotate-in-down-left",
+									"rotate-in-down-right",
+									"rotate-in-up-left",
+									"rotate-in-up-right",
+									"bounce",
+									"flash",
+									"pulse",
+									"rubber-band",
+									"shake",
+									"head-shake",
+									"swing",
+									"tada",
+									"wobble",
+									"jello",
+									"light-speed-in-left",
+									"light-speed-in-right",
+									"roll-in",
+									"flip-in-x",
+									"flip-in-y"
 								]
 							}
 						}
@@ -9844,77 +18926,316 @@
 							"key": "bablAnim",
 							"type": "select",
 							"label": __( "Animation", 'bright-addons-blocks-library' ),
-							"options": [
+							"groups": [
 								{
-									"value": "",
-									"label": __( "None", 'bright-addons-blocks-library' )
+									"label": __( "None", 'bright-addons-blocks-library' ),
+									"value": ""
 								},
 								{
-									"value": "fade",
-									"label": __( "Fade in", 'bright-addons-blocks-library' )
+									"label": __( "Fading", 'bright-addons-blocks-library' ),
+									"options": [
+										{
+											"value": "fade-in",
+											"label": __( "Fade In", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "fade-in-down",
+											"label": __( "Fade In Down", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "fade-in-left",
+											"label": __( "Fade In Left", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "fade-in-right",
+											"label": __( "Fade In Right", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "fade-in-up",
+											"label": __( "Fade In Up", 'bright-addons-blocks-library' )
+										}
+									]
 								},
 								{
-									"value": "fade-up",
-									"label": __( "Fade up", 'bright-addons-blocks-library' )
+									"label": __( "Zooming", 'bright-addons-blocks-library' ),
+									"options": [
+										{
+											"value": "zoom-in",
+											"label": __( "Zoom In", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "zoom-in-down",
+											"label": __( "Zoom In Down", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "zoom-in-left",
+											"label": __( "Zoom In Left", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "zoom-in-right",
+											"label": __( "Zoom In Right", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "zoom-in-up",
+											"label": __( "Zoom In Up", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "zoom-out",
+											"label": __( "Zoom Out", 'bright-addons-blocks-library' )
+										}
+									]
 								},
 								{
-									"value": "fade-down",
-									"label": __( "Fade down", 'bright-addons-blocks-library' )
+									"label": __( "Bouncing", 'bright-addons-blocks-library' ),
+									"options": [
+										{
+											"value": "bounce-in",
+											"label": __( "Bounce In", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "bounce-in-down",
+											"label": __( "Bounce In Down", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "bounce-in-left",
+											"label": __( "Bounce In Left", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "bounce-in-right",
+											"label": __( "Bounce In Right", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "bounce-in-up",
+											"label": __( "Bounce In Up", 'bright-addons-blocks-library' )
+										}
+									]
 								},
 								{
-									"value": "fade-left",
-									"label": __( "Fade from right", 'bright-addons-blocks-library' )
+									"label": __( "Sliding", 'bright-addons-blocks-library' ),
+									"options": [
+										{
+											"value": "slide-in-down",
+											"label": __( "Slide In Down", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "slide-in-left",
+											"label": __( "Slide In Left", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "slide-in-right",
+											"label": __( "Slide In Right", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "slide-in-up",
+											"label": __( "Slide In Up", 'bright-addons-blocks-library' )
+										}
+									]
 								},
 								{
-									"value": "fade-right",
-									"label": __( "Fade from left", 'bright-addons-blocks-library' )
+									"label": __( "Rotating", 'bright-addons-blocks-library' ),
+									"options": [
+										{
+											"value": "rotate-in",
+											"label": __( "Rotate In", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "rotate-in-down-left",
+											"label": __( "Rotate In Down Left", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "rotate-in-down-right",
+											"label": __( "Rotate In Down Right", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "rotate-in-up-left",
+											"label": __( "Rotate In Up Left", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "rotate-in-up-right",
+											"label": __( "Rotate In Up Right", 'bright-addons-blocks-library' )
+										}
+									]
 								},
 								{
-									"value": "zoom-in",
-									"label": __( "Zoom in", 'bright-addons-blocks-library' )
+									"label": __( "Attention seekers", 'bright-addons-blocks-library' ),
+									"options": [
+										{
+											"value": "bounce",
+											"label": __( "Bounce", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "flash",
+											"label": __( "Flash", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "pulse",
+											"label": __( "Pulse", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "rubber-band",
+											"label": __( "Rubber Band", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "shake",
+											"label": __( "Shake", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "head-shake",
+											"label": __( "Head Shake", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "swing",
+											"label": __( "Swing", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "tada",
+											"label": __( "Tada", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "wobble",
+											"label": __( "Wobble", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "jello",
+											"label": __( "Jello", 'bright-addons-blocks-library' )
+										}
+									]
 								},
 								{
-									"value": "zoom-out",
-									"label": __( "Zoom out", 'bright-addons-blocks-library' )
+									"label": __( "Light speed", 'bright-addons-blocks-library' ),
+									"options": [
+										{
+											"value": "light-speed-in-left",
+											"label": __( "Light Speed In Left", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "light-speed-in-right",
+											"label": __( "Light Speed In Right", 'bright-addons-blocks-library' )
+										}
+									]
+								},
+								{
+									"label": __( "Specials", 'bright-addons-blocks-library' ),
+									"options": [
+										{
+											"value": "roll-in",
+											"label": __( "Roll In", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "flip-in-x",
+											"label": __( "Flip In X", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "flip-in-y",
+											"label": __( "Flip In Y", 'bright-addons-blocks-library' )
+										}
+									]
 								}
 							],
 							"help": __( "Plays once when the block scrolls into view. Visitors who prefer reduced motion see no animation.", 'bright-addons-blocks-library' )
-						},
-						{
-							"key": "bablAnimDelay",
-							"type": "range",
-							"label": __( "Delay (ms)", 'bright-addons-blocks-library' ),
-							"min": 0,
-							"max": 2000,
-							"step": 50,
-							"show": {
-								"bablAnim": [
-									"fade",
-									"fade-up",
-									"fade-down",
-									"fade-left",
-									"fade-right",
-									"zoom-in",
-									"zoom-out"
-								]
-							}
 						},
 						{
 							"key": "bablAnimDur",
 							"type": "range",
 							"label": __( "Duration (ms)", 'bright-addons-blocks-library' ),
 							"min": 200,
-							"max": 2000,
+							"max": 3000,
+							"step": 50,
+							"help": __( "Slow 2000 · Normal 1000 · Fast 750", 'bright-addons-blocks-library' ),
+							"show": {
+								"bablAnim": [
+									"fade-in",
+									"fade-in-down",
+									"fade-in-left",
+									"fade-in-right",
+									"fade-in-up",
+									"zoom-in",
+									"zoom-in-down",
+									"zoom-in-left",
+									"zoom-in-right",
+									"zoom-in-up",
+									"zoom-out",
+									"bounce-in",
+									"bounce-in-down",
+									"bounce-in-left",
+									"bounce-in-right",
+									"bounce-in-up",
+									"slide-in-down",
+									"slide-in-left",
+									"slide-in-right",
+									"slide-in-up",
+									"rotate-in",
+									"rotate-in-down-left",
+									"rotate-in-down-right",
+									"rotate-in-up-left",
+									"rotate-in-up-right",
+									"bounce",
+									"flash",
+									"pulse",
+									"rubber-band",
+									"shake",
+									"head-shake",
+									"swing",
+									"tada",
+									"wobble",
+									"jello",
+									"light-speed-in-left",
+									"light-speed-in-right",
+									"roll-in",
+									"flip-in-x",
+									"flip-in-y"
+								]
+							}
+						},
+						{
+							"key": "bablAnimDelay",
+							"type": "range",
+							"label": __( "Delay (ms)", 'bright-addons-blocks-library' ),
+							"min": 0,
+							"max": 3000,
 							"step": 50,
 							"show": {
 								"bablAnim": [
-									"fade",
-									"fade-up",
-									"fade-down",
-									"fade-left",
-									"fade-right",
+									"fade-in",
+									"fade-in-down",
+									"fade-in-left",
+									"fade-in-right",
+									"fade-in-up",
 									"zoom-in",
-									"zoom-out"
+									"zoom-in-down",
+									"zoom-in-left",
+									"zoom-in-right",
+									"zoom-in-up",
+									"zoom-out",
+									"bounce-in",
+									"bounce-in-down",
+									"bounce-in-left",
+									"bounce-in-right",
+									"bounce-in-up",
+									"slide-in-down",
+									"slide-in-left",
+									"slide-in-right",
+									"slide-in-up",
+									"rotate-in",
+									"rotate-in-down-left",
+									"rotate-in-down-right",
+									"rotate-in-up-left",
+									"rotate-in-up-right",
+									"bounce",
+									"flash",
+									"pulse",
+									"rubber-band",
+									"shake",
+									"head-shake",
+									"swing",
+									"tada",
+									"wobble",
+									"jello",
+									"light-speed-in-left",
+									"light-speed-in-right",
+									"roll-in",
+									"flip-in-x",
+									"flip-in-y"
 								]
 							}
 						}
@@ -10135,77 +19456,316 @@
 							"key": "bablAnim",
 							"type": "select",
 							"label": __( "Animation", 'bright-addons-blocks-library' ),
-							"options": [
+							"groups": [
 								{
-									"value": "",
-									"label": __( "None", 'bright-addons-blocks-library' )
+									"label": __( "None", 'bright-addons-blocks-library' ),
+									"value": ""
 								},
 								{
-									"value": "fade",
-									"label": __( "Fade in", 'bright-addons-blocks-library' )
+									"label": __( "Fading", 'bright-addons-blocks-library' ),
+									"options": [
+										{
+											"value": "fade-in",
+											"label": __( "Fade In", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "fade-in-down",
+											"label": __( "Fade In Down", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "fade-in-left",
+											"label": __( "Fade In Left", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "fade-in-right",
+											"label": __( "Fade In Right", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "fade-in-up",
+											"label": __( "Fade In Up", 'bright-addons-blocks-library' )
+										}
+									]
 								},
 								{
-									"value": "fade-up",
-									"label": __( "Fade up", 'bright-addons-blocks-library' )
+									"label": __( "Zooming", 'bright-addons-blocks-library' ),
+									"options": [
+										{
+											"value": "zoom-in",
+											"label": __( "Zoom In", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "zoom-in-down",
+											"label": __( "Zoom In Down", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "zoom-in-left",
+											"label": __( "Zoom In Left", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "zoom-in-right",
+											"label": __( "Zoom In Right", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "zoom-in-up",
+											"label": __( "Zoom In Up", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "zoom-out",
+											"label": __( "Zoom Out", 'bright-addons-blocks-library' )
+										}
+									]
 								},
 								{
-									"value": "fade-down",
-									"label": __( "Fade down", 'bright-addons-blocks-library' )
+									"label": __( "Bouncing", 'bright-addons-blocks-library' ),
+									"options": [
+										{
+											"value": "bounce-in",
+											"label": __( "Bounce In", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "bounce-in-down",
+											"label": __( "Bounce In Down", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "bounce-in-left",
+											"label": __( "Bounce In Left", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "bounce-in-right",
+											"label": __( "Bounce In Right", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "bounce-in-up",
+											"label": __( "Bounce In Up", 'bright-addons-blocks-library' )
+										}
+									]
 								},
 								{
-									"value": "fade-left",
-									"label": __( "Fade from right", 'bright-addons-blocks-library' )
+									"label": __( "Sliding", 'bright-addons-blocks-library' ),
+									"options": [
+										{
+											"value": "slide-in-down",
+											"label": __( "Slide In Down", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "slide-in-left",
+											"label": __( "Slide In Left", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "slide-in-right",
+											"label": __( "Slide In Right", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "slide-in-up",
+											"label": __( "Slide In Up", 'bright-addons-blocks-library' )
+										}
+									]
 								},
 								{
-									"value": "fade-right",
-									"label": __( "Fade from left", 'bright-addons-blocks-library' )
+									"label": __( "Rotating", 'bright-addons-blocks-library' ),
+									"options": [
+										{
+											"value": "rotate-in",
+											"label": __( "Rotate In", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "rotate-in-down-left",
+											"label": __( "Rotate In Down Left", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "rotate-in-down-right",
+											"label": __( "Rotate In Down Right", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "rotate-in-up-left",
+											"label": __( "Rotate In Up Left", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "rotate-in-up-right",
+											"label": __( "Rotate In Up Right", 'bright-addons-blocks-library' )
+										}
+									]
 								},
 								{
-									"value": "zoom-in",
-									"label": __( "Zoom in", 'bright-addons-blocks-library' )
+									"label": __( "Attention seekers", 'bright-addons-blocks-library' ),
+									"options": [
+										{
+											"value": "bounce",
+											"label": __( "Bounce", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "flash",
+											"label": __( "Flash", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "pulse",
+											"label": __( "Pulse", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "rubber-band",
+											"label": __( "Rubber Band", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "shake",
+											"label": __( "Shake", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "head-shake",
+											"label": __( "Head Shake", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "swing",
+											"label": __( "Swing", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "tada",
+											"label": __( "Tada", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "wobble",
+											"label": __( "Wobble", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "jello",
+											"label": __( "Jello", 'bright-addons-blocks-library' )
+										}
+									]
 								},
 								{
-									"value": "zoom-out",
-									"label": __( "Zoom out", 'bright-addons-blocks-library' )
+									"label": __( "Light speed", 'bright-addons-blocks-library' ),
+									"options": [
+										{
+											"value": "light-speed-in-left",
+											"label": __( "Light Speed In Left", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "light-speed-in-right",
+											"label": __( "Light Speed In Right", 'bright-addons-blocks-library' )
+										}
+									]
+								},
+								{
+									"label": __( "Specials", 'bright-addons-blocks-library' ),
+									"options": [
+										{
+											"value": "roll-in",
+											"label": __( "Roll In", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "flip-in-x",
+											"label": __( "Flip In X", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "flip-in-y",
+											"label": __( "Flip In Y", 'bright-addons-blocks-library' )
+										}
+									]
 								}
 							],
 							"help": __( "Plays once when the block scrolls into view. Visitors who prefer reduced motion see no animation.", 'bright-addons-blocks-library' )
-						},
-						{
-							"key": "bablAnimDelay",
-							"type": "range",
-							"label": __( "Delay (ms)", 'bright-addons-blocks-library' ),
-							"min": 0,
-							"max": 2000,
-							"step": 50,
-							"show": {
-								"bablAnim": [
-									"fade",
-									"fade-up",
-									"fade-down",
-									"fade-left",
-									"fade-right",
-									"zoom-in",
-									"zoom-out"
-								]
-							}
 						},
 						{
 							"key": "bablAnimDur",
 							"type": "range",
 							"label": __( "Duration (ms)", 'bright-addons-blocks-library' ),
 							"min": 200,
-							"max": 2000,
+							"max": 3000,
+							"step": 50,
+							"help": __( "Slow 2000 · Normal 1000 · Fast 750", 'bright-addons-blocks-library' ),
+							"show": {
+								"bablAnim": [
+									"fade-in",
+									"fade-in-down",
+									"fade-in-left",
+									"fade-in-right",
+									"fade-in-up",
+									"zoom-in",
+									"zoom-in-down",
+									"zoom-in-left",
+									"zoom-in-right",
+									"zoom-in-up",
+									"zoom-out",
+									"bounce-in",
+									"bounce-in-down",
+									"bounce-in-left",
+									"bounce-in-right",
+									"bounce-in-up",
+									"slide-in-down",
+									"slide-in-left",
+									"slide-in-right",
+									"slide-in-up",
+									"rotate-in",
+									"rotate-in-down-left",
+									"rotate-in-down-right",
+									"rotate-in-up-left",
+									"rotate-in-up-right",
+									"bounce",
+									"flash",
+									"pulse",
+									"rubber-band",
+									"shake",
+									"head-shake",
+									"swing",
+									"tada",
+									"wobble",
+									"jello",
+									"light-speed-in-left",
+									"light-speed-in-right",
+									"roll-in",
+									"flip-in-x",
+									"flip-in-y"
+								]
+							}
+						},
+						{
+							"key": "bablAnimDelay",
+							"type": "range",
+							"label": __( "Delay (ms)", 'bright-addons-blocks-library' ),
+							"min": 0,
+							"max": 3000,
 							"step": 50,
 							"show": {
 								"bablAnim": [
-									"fade",
-									"fade-up",
-									"fade-down",
-									"fade-left",
-									"fade-right",
+									"fade-in",
+									"fade-in-down",
+									"fade-in-left",
+									"fade-in-right",
+									"fade-in-up",
 									"zoom-in",
-									"zoom-out"
+									"zoom-in-down",
+									"zoom-in-left",
+									"zoom-in-right",
+									"zoom-in-up",
+									"zoom-out",
+									"bounce-in",
+									"bounce-in-down",
+									"bounce-in-left",
+									"bounce-in-right",
+									"bounce-in-up",
+									"slide-in-down",
+									"slide-in-left",
+									"slide-in-right",
+									"slide-in-up",
+									"rotate-in",
+									"rotate-in-down-left",
+									"rotate-in-down-right",
+									"rotate-in-up-left",
+									"rotate-in-up-right",
+									"bounce",
+									"flash",
+									"pulse",
+									"rubber-band",
+									"shake",
+									"head-shake",
+									"swing",
+									"tada",
+									"wobble",
+									"jello",
+									"light-speed-in-left",
+									"light-speed-in-right",
+									"roll-in",
+									"flip-in-x",
+									"flip-in-y"
 								]
 							}
 						}
@@ -10559,77 +20119,316 @@
 							"key": "bablAnim",
 							"type": "select",
 							"label": __( "Animation", 'bright-addons-blocks-library' ),
-							"options": [
+							"groups": [
 								{
-									"value": "",
-									"label": __( "None", 'bright-addons-blocks-library' )
+									"label": __( "None", 'bright-addons-blocks-library' ),
+									"value": ""
 								},
 								{
-									"value": "fade",
-									"label": __( "Fade in", 'bright-addons-blocks-library' )
+									"label": __( "Fading", 'bright-addons-blocks-library' ),
+									"options": [
+										{
+											"value": "fade-in",
+											"label": __( "Fade In", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "fade-in-down",
+											"label": __( "Fade In Down", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "fade-in-left",
+											"label": __( "Fade In Left", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "fade-in-right",
+											"label": __( "Fade In Right", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "fade-in-up",
+											"label": __( "Fade In Up", 'bright-addons-blocks-library' )
+										}
+									]
 								},
 								{
-									"value": "fade-up",
-									"label": __( "Fade up", 'bright-addons-blocks-library' )
+									"label": __( "Zooming", 'bright-addons-blocks-library' ),
+									"options": [
+										{
+											"value": "zoom-in",
+											"label": __( "Zoom In", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "zoom-in-down",
+											"label": __( "Zoom In Down", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "zoom-in-left",
+											"label": __( "Zoom In Left", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "zoom-in-right",
+											"label": __( "Zoom In Right", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "zoom-in-up",
+											"label": __( "Zoom In Up", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "zoom-out",
+											"label": __( "Zoom Out", 'bright-addons-blocks-library' )
+										}
+									]
 								},
 								{
-									"value": "fade-down",
-									"label": __( "Fade down", 'bright-addons-blocks-library' )
+									"label": __( "Bouncing", 'bright-addons-blocks-library' ),
+									"options": [
+										{
+											"value": "bounce-in",
+											"label": __( "Bounce In", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "bounce-in-down",
+											"label": __( "Bounce In Down", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "bounce-in-left",
+											"label": __( "Bounce In Left", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "bounce-in-right",
+											"label": __( "Bounce In Right", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "bounce-in-up",
+											"label": __( "Bounce In Up", 'bright-addons-blocks-library' )
+										}
+									]
 								},
 								{
-									"value": "fade-left",
-									"label": __( "Fade from right", 'bright-addons-blocks-library' )
+									"label": __( "Sliding", 'bright-addons-blocks-library' ),
+									"options": [
+										{
+											"value": "slide-in-down",
+											"label": __( "Slide In Down", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "slide-in-left",
+											"label": __( "Slide In Left", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "slide-in-right",
+											"label": __( "Slide In Right", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "slide-in-up",
+											"label": __( "Slide In Up", 'bright-addons-blocks-library' )
+										}
+									]
 								},
 								{
-									"value": "fade-right",
-									"label": __( "Fade from left", 'bright-addons-blocks-library' )
+									"label": __( "Rotating", 'bright-addons-blocks-library' ),
+									"options": [
+										{
+											"value": "rotate-in",
+											"label": __( "Rotate In", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "rotate-in-down-left",
+											"label": __( "Rotate In Down Left", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "rotate-in-down-right",
+											"label": __( "Rotate In Down Right", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "rotate-in-up-left",
+											"label": __( "Rotate In Up Left", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "rotate-in-up-right",
+											"label": __( "Rotate In Up Right", 'bright-addons-blocks-library' )
+										}
+									]
 								},
 								{
-									"value": "zoom-in",
-									"label": __( "Zoom in", 'bright-addons-blocks-library' )
+									"label": __( "Attention seekers", 'bright-addons-blocks-library' ),
+									"options": [
+										{
+											"value": "bounce",
+											"label": __( "Bounce", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "flash",
+											"label": __( "Flash", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "pulse",
+											"label": __( "Pulse", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "rubber-band",
+											"label": __( "Rubber Band", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "shake",
+											"label": __( "Shake", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "head-shake",
+											"label": __( "Head Shake", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "swing",
+											"label": __( "Swing", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "tada",
+											"label": __( "Tada", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "wobble",
+											"label": __( "Wobble", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "jello",
+											"label": __( "Jello", 'bright-addons-blocks-library' )
+										}
+									]
 								},
 								{
-									"value": "zoom-out",
-									"label": __( "Zoom out", 'bright-addons-blocks-library' )
+									"label": __( "Light speed", 'bright-addons-blocks-library' ),
+									"options": [
+										{
+											"value": "light-speed-in-left",
+											"label": __( "Light Speed In Left", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "light-speed-in-right",
+											"label": __( "Light Speed In Right", 'bright-addons-blocks-library' )
+										}
+									]
+								},
+								{
+									"label": __( "Specials", 'bright-addons-blocks-library' ),
+									"options": [
+										{
+											"value": "roll-in",
+											"label": __( "Roll In", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "flip-in-x",
+											"label": __( "Flip In X", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "flip-in-y",
+											"label": __( "Flip In Y", 'bright-addons-blocks-library' )
+										}
+									]
 								}
 							],
 							"help": __( "Plays once when the block scrolls into view. Visitors who prefer reduced motion see no animation.", 'bright-addons-blocks-library' )
-						},
-						{
-							"key": "bablAnimDelay",
-							"type": "range",
-							"label": __( "Delay (ms)", 'bright-addons-blocks-library' ),
-							"min": 0,
-							"max": 2000,
-							"step": 50,
-							"show": {
-								"bablAnim": [
-									"fade",
-									"fade-up",
-									"fade-down",
-									"fade-left",
-									"fade-right",
-									"zoom-in",
-									"zoom-out"
-								]
-							}
 						},
 						{
 							"key": "bablAnimDur",
 							"type": "range",
 							"label": __( "Duration (ms)", 'bright-addons-blocks-library' ),
 							"min": 200,
-							"max": 2000,
+							"max": 3000,
+							"step": 50,
+							"help": __( "Slow 2000 · Normal 1000 · Fast 750", 'bright-addons-blocks-library' ),
+							"show": {
+								"bablAnim": [
+									"fade-in",
+									"fade-in-down",
+									"fade-in-left",
+									"fade-in-right",
+									"fade-in-up",
+									"zoom-in",
+									"zoom-in-down",
+									"zoom-in-left",
+									"zoom-in-right",
+									"zoom-in-up",
+									"zoom-out",
+									"bounce-in",
+									"bounce-in-down",
+									"bounce-in-left",
+									"bounce-in-right",
+									"bounce-in-up",
+									"slide-in-down",
+									"slide-in-left",
+									"slide-in-right",
+									"slide-in-up",
+									"rotate-in",
+									"rotate-in-down-left",
+									"rotate-in-down-right",
+									"rotate-in-up-left",
+									"rotate-in-up-right",
+									"bounce",
+									"flash",
+									"pulse",
+									"rubber-band",
+									"shake",
+									"head-shake",
+									"swing",
+									"tada",
+									"wobble",
+									"jello",
+									"light-speed-in-left",
+									"light-speed-in-right",
+									"roll-in",
+									"flip-in-x",
+									"flip-in-y"
+								]
+							}
+						},
+						{
+							"key": "bablAnimDelay",
+							"type": "range",
+							"label": __( "Delay (ms)", 'bright-addons-blocks-library' ),
+							"min": 0,
+							"max": 3000,
 							"step": 50,
 							"show": {
 								"bablAnim": [
-									"fade",
-									"fade-up",
-									"fade-down",
-									"fade-left",
-									"fade-right",
+									"fade-in",
+									"fade-in-down",
+									"fade-in-left",
+									"fade-in-right",
+									"fade-in-up",
 									"zoom-in",
-									"zoom-out"
+									"zoom-in-down",
+									"zoom-in-left",
+									"zoom-in-right",
+									"zoom-in-up",
+									"zoom-out",
+									"bounce-in",
+									"bounce-in-down",
+									"bounce-in-left",
+									"bounce-in-right",
+									"bounce-in-up",
+									"slide-in-down",
+									"slide-in-left",
+									"slide-in-right",
+									"slide-in-up",
+									"rotate-in",
+									"rotate-in-down-left",
+									"rotate-in-down-right",
+									"rotate-in-up-left",
+									"rotate-in-up-right",
+									"bounce",
+									"flash",
+									"pulse",
+									"rubber-band",
+									"shake",
+									"head-shake",
+									"swing",
+									"tada",
+									"wobble",
+									"jello",
+									"light-speed-in-left",
+									"light-speed-in-right",
+									"roll-in",
+									"flip-in-x",
+									"flip-in-y"
 								]
 							}
 						}
@@ -10814,77 +20613,316 @@
 							"key": "bablAnim",
 							"type": "select",
 							"label": __( "Animation", 'bright-addons-blocks-library' ),
-							"options": [
+							"groups": [
 								{
-									"value": "",
-									"label": __( "None", 'bright-addons-blocks-library' )
+									"label": __( "None", 'bright-addons-blocks-library' ),
+									"value": ""
 								},
 								{
-									"value": "fade",
-									"label": __( "Fade in", 'bright-addons-blocks-library' )
+									"label": __( "Fading", 'bright-addons-blocks-library' ),
+									"options": [
+										{
+											"value": "fade-in",
+											"label": __( "Fade In", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "fade-in-down",
+											"label": __( "Fade In Down", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "fade-in-left",
+											"label": __( "Fade In Left", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "fade-in-right",
+											"label": __( "Fade In Right", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "fade-in-up",
+											"label": __( "Fade In Up", 'bright-addons-blocks-library' )
+										}
+									]
 								},
 								{
-									"value": "fade-up",
-									"label": __( "Fade up", 'bright-addons-blocks-library' )
+									"label": __( "Zooming", 'bright-addons-blocks-library' ),
+									"options": [
+										{
+											"value": "zoom-in",
+											"label": __( "Zoom In", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "zoom-in-down",
+											"label": __( "Zoom In Down", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "zoom-in-left",
+											"label": __( "Zoom In Left", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "zoom-in-right",
+											"label": __( "Zoom In Right", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "zoom-in-up",
+											"label": __( "Zoom In Up", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "zoom-out",
+											"label": __( "Zoom Out", 'bright-addons-blocks-library' )
+										}
+									]
 								},
 								{
-									"value": "fade-down",
-									"label": __( "Fade down", 'bright-addons-blocks-library' )
+									"label": __( "Bouncing", 'bright-addons-blocks-library' ),
+									"options": [
+										{
+											"value": "bounce-in",
+											"label": __( "Bounce In", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "bounce-in-down",
+											"label": __( "Bounce In Down", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "bounce-in-left",
+											"label": __( "Bounce In Left", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "bounce-in-right",
+											"label": __( "Bounce In Right", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "bounce-in-up",
+											"label": __( "Bounce In Up", 'bright-addons-blocks-library' )
+										}
+									]
 								},
 								{
-									"value": "fade-left",
-									"label": __( "Fade from right", 'bright-addons-blocks-library' )
+									"label": __( "Sliding", 'bright-addons-blocks-library' ),
+									"options": [
+										{
+											"value": "slide-in-down",
+											"label": __( "Slide In Down", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "slide-in-left",
+											"label": __( "Slide In Left", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "slide-in-right",
+											"label": __( "Slide In Right", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "slide-in-up",
+											"label": __( "Slide In Up", 'bright-addons-blocks-library' )
+										}
+									]
 								},
 								{
-									"value": "fade-right",
-									"label": __( "Fade from left", 'bright-addons-blocks-library' )
+									"label": __( "Rotating", 'bright-addons-blocks-library' ),
+									"options": [
+										{
+											"value": "rotate-in",
+											"label": __( "Rotate In", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "rotate-in-down-left",
+											"label": __( "Rotate In Down Left", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "rotate-in-down-right",
+											"label": __( "Rotate In Down Right", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "rotate-in-up-left",
+											"label": __( "Rotate In Up Left", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "rotate-in-up-right",
+											"label": __( "Rotate In Up Right", 'bright-addons-blocks-library' )
+										}
+									]
 								},
 								{
-									"value": "zoom-in",
-									"label": __( "Zoom in", 'bright-addons-blocks-library' )
+									"label": __( "Attention seekers", 'bright-addons-blocks-library' ),
+									"options": [
+										{
+											"value": "bounce",
+											"label": __( "Bounce", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "flash",
+											"label": __( "Flash", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "pulse",
+											"label": __( "Pulse", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "rubber-band",
+											"label": __( "Rubber Band", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "shake",
+											"label": __( "Shake", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "head-shake",
+											"label": __( "Head Shake", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "swing",
+											"label": __( "Swing", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "tada",
+											"label": __( "Tada", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "wobble",
+											"label": __( "Wobble", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "jello",
+											"label": __( "Jello", 'bright-addons-blocks-library' )
+										}
+									]
 								},
 								{
-									"value": "zoom-out",
-									"label": __( "Zoom out", 'bright-addons-blocks-library' )
+									"label": __( "Light speed", 'bright-addons-blocks-library' ),
+									"options": [
+										{
+											"value": "light-speed-in-left",
+											"label": __( "Light Speed In Left", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "light-speed-in-right",
+											"label": __( "Light Speed In Right", 'bright-addons-blocks-library' )
+										}
+									]
+								},
+								{
+									"label": __( "Specials", 'bright-addons-blocks-library' ),
+									"options": [
+										{
+											"value": "roll-in",
+											"label": __( "Roll In", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "flip-in-x",
+											"label": __( "Flip In X", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "flip-in-y",
+											"label": __( "Flip In Y", 'bright-addons-blocks-library' )
+										}
+									]
 								}
 							],
 							"help": __( "Plays once when the block scrolls into view. Visitors who prefer reduced motion see no animation.", 'bright-addons-blocks-library' )
-						},
-						{
-							"key": "bablAnimDelay",
-							"type": "range",
-							"label": __( "Delay (ms)", 'bright-addons-blocks-library' ),
-							"min": 0,
-							"max": 2000,
-							"step": 50,
-							"show": {
-								"bablAnim": [
-									"fade",
-									"fade-up",
-									"fade-down",
-									"fade-left",
-									"fade-right",
-									"zoom-in",
-									"zoom-out"
-								]
-							}
 						},
 						{
 							"key": "bablAnimDur",
 							"type": "range",
 							"label": __( "Duration (ms)", 'bright-addons-blocks-library' ),
 							"min": 200,
-							"max": 2000,
+							"max": 3000,
+							"step": 50,
+							"help": __( "Slow 2000 · Normal 1000 · Fast 750", 'bright-addons-blocks-library' ),
+							"show": {
+								"bablAnim": [
+									"fade-in",
+									"fade-in-down",
+									"fade-in-left",
+									"fade-in-right",
+									"fade-in-up",
+									"zoom-in",
+									"zoom-in-down",
+									"zoom-in-left",
+									"zoom-in-right",
+									"zoom-in-up",
+									"zoom-out",
+									"bounce-in",
+									"bounce-in-down",
+									"bounce-in-left",
+									"bounce-in-right",
+									"bounce-in-up",
+									"slide-in-down",
+									"slide-in-left",
+									"slide-in-right",
+									"slide-in-up",
+									"rotate-in",
+									"rotate-in-down-left",
+									"rotate-in-down-right",
+									"rotate-in-up-left",
+									"rotate-in-up-right",
+									"bounce",
+									"flash",
+									"pulse",
+									"rubber-band",
+									"shake",
+									"head-shake",
+									"swing",
+									"tada",
+									"wobble",
+									"jello",
+									"light-speed-in-left",
+									"light-speed-in-right",
+									"roll-in",
+									"flip-in-x",
+									"flip-in-y"
+								]
+							}
+						},
+						{
+							"key": "bablAnimDelay",
+							"type": "range",
+							"label": __( "Delay (ms)", 'bright-addons-blocks-library' ),
+							"min": 0,
+							"max": 3000,
 							"step": 50,
 							"show": {
 								"bablAnim": [
-									"fade",
-									"fade-up",
-									"fade-down",
-									"fade-left",
-									"fade-right",
+									"fade-in",
+									"fade-in-down",
+									"fade-in-left",
+									"fade-in-right",
+									"fade-in-up",
 									"zoom-in",
-									"zoom-out"
+									"zoom-in-down",
+									"zoom-in-left",
+									"zoom-in-right",
+									"zoom-in-up",
+									"zoom-out",
+									"bounce-in",
+									"bounce-in-down",
+									"bounce-in-left",
+									"bounce-in-right",
+									"bounce-in-up",
+									"slide-in-down",
+									"slide-in-left",
+									"slide-in-right",
+									"slide-in-up",
+									"rotate-in",
+									"rotate-in-down-left",
+									"rotate-in-down-right",
+									"rotate-in-up-left",
+									"rotate-in-up-right",
+									"bounce",
+									"flash",
+									"pulse",
+									"rubber-band",
+									"shake",
+									"head-shake",
+									"swing",
+									"tada",
+									"wobble",
+									"jello",
+									"light-speed-in-left",
+									"light-speed-in-right",
+									"roll-in",
+									"flip-in-x",
+									"flip-in-y"
 								]
 							}
 						}
@@ -11219,77 +21257,316 @@
 							"key": "bablAnim",
 							"type": "select",
 							"label": __( "Animation", 'bright-addons-blocks-library' ),
-							"options": [
+							"groups": [
 								{
-									"value": "",
-									"label": __( "None", 'bright-addons-blocks-library' )
+									"label": __( "None", 'bright-addons-blocks-library' ),
+									"value": ""
 								},
 								{
-									"value": "fade",
-									"label": __( "Fade in", 'bright-addons-blocks-library' )
+									"label": __( "Fading", 'bright-addons-blocks-library' ),
+									"options": [
+										{
+											"value": "fade-in",
+											"label": __( "Fade In", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "fade-in-down",
+											"label": __( "Fade In Down", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "fade-in-left",
+											"label": __( "Fade In Left", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "fade-in-right",
+											"label": __( "Fade In Right", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "fade-in-up",
+											"label": __( "Fade In Up", 'bright-addons-blocks-library' )
+										}
+									]
 								},
 								{
-									"value": "fade-up",
-									"label": __( "Fade up", 'bright-addons-blocks-library' )
+									"label": __( "Zooming", 'bright-addons-blocks-library' ),
+									"options": [
+										{
+											"value": "zoom-in",
+											"label": __( "Zoom In", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "zoom-in-down",
+											"label": __( "Zoom In Down", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "zoom-in-left",
+											"label": __( "Zoom In Left", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "zoom-in-right",
+											"label": __( "Zoom In Right", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "zoom-in-up",
+											"label": __( "Zoom In Up", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "zoom-out",
+											"label": __( "Zoom Out", 'bright-addons-blocks-library' )
+										}
+									]
 								},
 								{
-									"value": "fade-down",
-									"label": __( "Fade down", 'bright-addons-blocks-library' )
+									"label": __( "Bouncing", 'bright-addons-blocks-library' ),
+									"options": [
+										{
+											"value": "bounce-in",
+											"label": __( "Bounce In", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "bounce-in-down",
+											"label": __( "Bounce In Down", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "bounce-in-left",
+											"label": __( "Bounce In Left", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "bounce-in-right",
+											"label": __( "Bounce In Right", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "bounce-in-up",
+											"label": __( "Bounce In Up", 'bright-addons-blocks-library' )
+										}
+									]
 								},
 								{
-									"value": "fade-left",
-									"label": __( "Fade from right", 'bright-addons-blocks-library' )
+									"label": __( "Sliding", 'bright-addons-blocks-library' ),
+									"options": [
+										{
+											"value": "slide-in-down",
+											"label": __( "Slide In Down", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "slide-in-left",
+											"label": __( "Slide In Left", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "slide-in-right",
+											"label": __( "Slide In Right", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "slide-in-up",
+											"label": __( "Slide In Up", 'bright-addons-blocks-library' )
+										}
+									]
 								},
 								{
-									"value": "fade-right",
-									"label": __( "Fade from left", 'bright-addons-blocks-library' )
+									"label": __( "Rotating", 'bright-addons-blocks-library' ),
+									"options": [
+										{
+											"value": "rotate-in",
+											"label": __( "Rotate In", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "rotate-in-down-left",
+											"label": __( "Rotate In Down Left", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "rotate-in-down-right",
+											"label": __( "Rotate In Down Right", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "rotate-in-up-left",
+											"label": __( "Rotate In Up Left", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "rotate-in-up-right",
+											"label": __( "Rotate In Up Right", 'bright-addons-blocks-library' )
+										}
+									]
 								},
 								{
-									"value": "zoom-in",
-									"label": __( "Zoom in", 'bright-addons-blocks-library' )
+									"label": __( "Attention seekers", 'bright-addons-blocks-library' ),
+									"options": [
+										{
+											"value": "bounce",
+											"label": __( "Bounce", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "flash",
+											"label": __( "Flash", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "pulse",
+											"label": __( "Pulse", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "rubber-band",
+											"label": __( "Rubber Band", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "shake",
+											"label": __( "Shake", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "head-shake",
+											"label": __( "Head Shake", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "swing",
+											"label": __( "Swing", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "tada",
+											"label": __( "Tada", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "wobble",
+											"label": __( "Wobble", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "jello",
+											"label": __( "Jello", 'bright-addons-blocks-library' )
+										}
+									]
 								},
 								{
-									"value": "zoom-out",
-									"label": __( "Zoom out", 'bright-addons-blocks-library' )
+									"label": __( "Light speed", 'bright-addons-blocks-library' ),
+									"options": [
+										{
+											"value": "light-speed-in-left",
+											"label": __( "Light Speed In Left", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "light-speed-in-right",
+											"label": __( "Light Speed In Right", 'bright-addons-blocks-library' )
+										}
+									]
+								},
+								{
+									"label": __( "Specials", 'bright-addons-blocks-library' ),
+									"options": [
+										{
+											"value": "roll-in",
+											"label": __( "Roll In", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "flip-in-x",
+											"label": __( "Flip In X", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "flip-in-y",
+											"label": __( "Flip In Y", 'bright-addons-blocks-library' )
+										}
+									]
 								}
 							],
 							"help": __( "Plays once when the block scrolls into view. Visitors who prefer reduced motion see no animation.", 'bright-addons-blocks-library' )
-						},
-						{
-							"key": "bablAnimDelay",
-							"type": "range",
-							"label": __( "Delay (ms)", 'bright-addons-blocks-library' ),
-							"min": 0,
-							"max": 2000,
-							"step": 50,
-							"show": {
-								"bablAnim": [
-									"fade",
-									"fade-up",
-									"fade-down",
-									"fade-left",
-									"fade-right",
-									"zoom-in",
-									"zoom-out"
-								]
-							}
 						},
 						{
 							"key": "bablAnimDur",
 							"type": "range",
 							"label": __( "Duration (ms)", 'bright-addons-blocks-library' ),
 							"min": 200,
-							"max": 2000,
+							"max": 3000,
+							"step": 50,
+							"help": __( "Slow 2000 · Normal 1000 · Fast 750", 'bright-addons-blocks-library' ),
+							"show": {
+								"bablAnim": [
+									"fade-in",
+									"fade-in-down",
+									"fade-in-left",
+									"fade-in-right",
+									"fade-in-up",
+									"zoom-in",
+									"zoom-in-down",
+									"zoom-in-left",
+									"zoom-in-right",
+									"zoom-in-up",
+									"zoom-out",
+									"bounce-in",
+									"bounce-in-down",
+									"bounce-in-left",
+									"bounce-in-right",
+									"bounce-in-up",
+									"slide-in-down",
+									"slide-in-left",
+									"slide-in-right",
+									"slide-in-up",
+									"rotate-in",
+									"rotate-in-down-left",
+									"rotate-in-down-right",
+									"rotate-in-up-left",
+									"rotate-in-up-right",
+									"bounce",
+									"flash",
+									"pulse",
+									"rubber-band",
+									"shake",
+									"head-shake",
+									"swing",
+									"tada",
+									"wobble",
+									"jello",
+									"light-speed-in-left",
+									"light-speed-in-right",
+									"roll-in",
+									"flip-in-x",
+									"flip-in-y"
+								]
+							}
+						},
+						{
+							"key": "bablAnimDelay",
+							"type": "range",
+							"label": __( "Delay (ms)", 'bright-addons-blocks-library' ),
+							"min": 0,
+							"max": 3000,
 							"step": 50,
 							"show": {
 								"bablAnim": [
-									"fade",
-									"fade-up",
-									"fade-down",
-									"fade-left",
-									"fade-right",
+									"fade-in",
+									"fade-in-down",
+									"fade-in-left",
+									"fade-in-right",
+									"fade-in-up",
 									"zoom-in",
-									"zoom-out"
+									"zoom-in-down",
+									"zoom-in-left",
+									"zoom-in-right",
+									"zoom-in-up",
+									"zoom-out",
+									"bounce-in",
+									"bounce-in-down",
+									"bounce-in-left",
+									"bounce-in-right",
+									"bounce-in-up",
+									"slide-in-down",
+									"slide-in-left",
+									"slide-in-right",
+									"slide-in-up",
+									"rotate-in",
+									"rotate-in-down-left",
+									"rotate-in-down-right",
+									"rotate-in-up-left",
+									"rotate-in-up-right",
+									"bounce",
+									"flash",
+									"pulse",
+									"rubber-band",
+									"shake",
+									"head-shake",
+									"swing",
+									"tada",
+									"wobble",
+									"jello",
+									"light-speed-in-left",
+									"light-speed-in-right",
+									"roll-in",
+									"flip-in-x",
+									"flip-in-y"
 								]
 							}
 						}
@@ -11699,77 +21976,316 @@
 							"key": "bablAnim",
 							"type": "select",
 							"label": __( "Animation", 'bright-addons-blocks-library' ),
-							"options": [
+							"groups": [
 								{
-									"value": "",
-									"label": __( "None", 'bright-addons-blocks-library' )
+									"label": __( "None", 'bright-addons-blocks-library' ),
+									"value": ""
 								},
 								{
-									"value": "fade",
-									"label": __( "Fade in", 'bright-addons-blocks-library' )
+									"label": __( "Fading", 'bright-addons-blocks-library' ),
+									"options": [
+										{
+											"value": "fade-in",
+											"label": __( "Fade In", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "fade-in-down",
+											"label": __( "Fade In Down", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "fade-in-left",
+											"label": __( "Fade In Left", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "fade-in-right",
+											"label": __( "Fade In Right", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "fade-in-up",
+											"label": __( "Fade In Up", 'bright-addons-blocks-library' )
+										}
+									]
 								},
 								{
-									"value": "fade-up",
-									"label": __( "Fade up", 'bright-addons-blocks-library' )
+									"label": __( "Zooming", 'bright-addons-blocks-library' ),
+									"options": [
+										{
+											"value": "zoom-in",
+											"label": __( "Zoom In", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "zoom-in-down",
+											"label": __( "Zoom In Down", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "zoom-in-left",
+											"label": __( "Zoom In Left", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "zoom-in-right",
+											"label": __( "Zoom In Right", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "zoom-in-up",
+											"label": __( "Zoom In Up", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "zoom-out",
+											"label": __( "Zoom Out", 'bright-addons-blocks-library' )
+										}
+									]
 								},
 								{
-									"value": "fade-down",
-									"label": __( "Fade down", 'bright-addons-blocks-library' )
+									"label": __( "Bouncing", 'bright-addons-blocks-library' ),
+									"options": [
+										{
+											"value": "bounce-in",
+											"label": __( "Bounce In", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "bounce-in-down",
+											"label": __( "Bounce In Down", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "bounce-in-left",
+											"label": __( "Bounce In Left", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "bounce-in-right",
+											"label": __( "Bounce In Right", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "bounce-in-up",
+											"label": __( "Bounce In Up", 'bright-addons-blocks-library' )
+										}
+									]
 								},
 								{
-									"value": "fade-left",
-									"label": __( "Fade from right", 'bright-addons-blocks-library' )
+									"label": __( "Sliding", 'bright-addons-blocks-library' ),
+									"options": [
+										{
+											"value": "slide-in-down",
+											"label": __( "Slide In Down", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "slide-in-left",
+											"label": __( "Slide In Left", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "slide-in-right",
+											"label": __( "Slide In Right", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "slide-in-up",
+											"label": __( "Slide In Up", 'bright-addons-blocks-library' )
+										}
+									]
 								},
 								{
-									"value": "fade-right",
-									"label": __( "Fade from left", 'bright-addons-blocks-library' )
+									"label": __( "Rotating", 'bright-addons-blocks-library' ),
+									"options": [
+										{
+											"value": "rotate-in",
+											"label": __( "Rotate In", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "rotate-in-down-left",
+											"label": __( "Rotate In Down Left", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "rotate-in-down-right",
+											"label": __( "Rotate In Down Right", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "rotate-in-up-left",
+											"label": __( "Rotate In Up Left", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "rotate-in-up-right",
+											"label": __( "Rotate In Up Right", 'bright-addons-blocks-library' )
+										}
+									]
 								},
 								{
-									"value": "zoom-in",
-									"label": __( "Zoom in", 'bright-addons-blocks-library' )
+									"label": __( "Attention seekers", 'bright-addons-blocks-library' ),
+									"options": [
+										{
+											"value": "bounce",
+											"label": __( "Bounce", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "flash",
+											"label": __( "Flash", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "pulse",
+											"label": __( "Pulse", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "rubber-band",
+											"label": __( "Rubber Band", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "shake",
+											"label": __( "Shake", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "head-shake",
+											"label": __( "Head Shake", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "swing",
+											"label": __( "Swing", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "tada",
+											"label": __( "Tada", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "wobble",
+											"label": __( "Wobble", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "jello",
+											"label": __( "Jello", 'bright-addons-blocks-library' )
+										}
+									]
 								},
 								{
-									"value": "zoom-out",
-									"label": __( "Zoom out", 'bright-addons-blocks-library' )
+									"label": __( "Light speed", 'bright-addons-blocks-library' ),
+									"options": [
+										{
+											"value": "light-speed-in-left",
+											"label": __( "Light Speed In Left", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "light-speed-in-right",
+											"label": __( "Light Speed In Right", 'bright-addons-blocks-library' )
+										}
+									]
+								},
+								{
+									"label": __( "Specials", 'bright-addons-blocks-library' ),
+									"options": [
+										{
+											"value": "roll-in",
+											"label": __( "Roll In", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "flip-in-x",
+											"label": __( "Flip In X", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "flip-in-y",
+											"label": __( "Flip In Y", 'bright-addons-blocks-library' )
+										}
+									]
 								}
 							],
 							"help": __( "Plays once when the block scrolls into view. Visitors who prefer reduced motion see no animation.", 'bright-addons-blocks-library' )
-						},
-						{
-							"key": "bablAnimDelay",
-							"type": "range",
-							"label": __( "Delay (ms)", 'bright-addons-blocks-library' ),
-							"min": 0,
-							"max": 2000,
-							"step": 50,
-							"show": {
-								"bablAnim": [
-									"fade",
-									"fade-up",
-									"fade-down",
-									"fade-left",
-									"fade-right",
-									"zoom-in",
-									"zoom-out"
-								]
-							}
 						},
 						{
 							"key": "bablAnimDur",
 							"type": "range",
 							"label": __( "Duration (ms)", 'bright-addons-blocks-library' ),
 							"min": 200,
-							"max": 2000,
+							"max": 3000,
+							"step": 50,
+							"help": __( "Slow 2000 · Normal 1000 · Fast 750", 'bright-addons-blocks-library' ),
+							"show": {
+								"bablAnim": [
+									"fade-in",
+									"fade-in-down",
+									"fade-in-left",
+									"fade-in-right",
+									"fade-in-up",
+									"zoom-in",
+									"zoom-in-down",
+									"zoom-in-left",
+									"zoom-in-right",
+									"zoom-in-up",
+									"zoom-out",
+									"bounce-in",
+									"bounce-in-down",
+									"bounce-in-left",
+									"bounce-in-right",
+									"bounce-in-up",
+									"slide-in-down",
+									"slide-in-left",
+									"slide-in-right",
+									"slide-in-up",
+									"rotate-in",
+									"rotate-in-down-left",
+									"rotate-in-down-right",
+									"rotate-in-up-left",
+									"rotate-in-up-right",
+									"bounce",
+									"flash",
+									"pulse",
+									"rubber-band",
+									"shake",
+									"head-shake",
+									"swing",
+									"tada",
+									"wobble",
+									"jello",
+									"light-speed-in-left",
+									"light-speed-in-right",
+									"roll-in",
+									"flip-in-x",
+									"flip-in-y"
+								]
+							}
+						},
+						{
+							"key": "bablAnimDelay",
+							"type": "range",
+							"label": __( "Delay (ms)", 'bright-addons-blocks-library' ),
+							"min": 0,
+							"max": 3000,
 							"step": 50,
 							"show": {
 								"bablAnim": [
-									"fade",
-									"fade-up",
-									"fade-down",
-									"fade-left",
-									"fade-right",
+									"fade-in",
+									"fade-in-down",
+									"fade-in-left",
+									"fade-in-right",
+									"fade-in-up",
 									"zoom-in",
-									"zoom-out"
+									"zoom-in-down",
+									"zoom-in-left",
+									"zoom-in-right",
+									"zoom-in-up",
+									"zoom-out",
+									"bounce-in",
+									"bounce-in-down",
+									"bounce-in-left",
+									"bounce-in-right",
+									"bounce-in-up",
+									"slide-in-down",
+									"slide-in-left",
+									"slide-in-right",
+									"slide-in-up",
+									"rotate-in",
+									"rotate-in-down-left",
+									"rotate-in-down-right",
+									"rotate-in-up-left",
+									"rotate-in-up-right",
+									"bounce",
+									"flash",
+									"pulse",
+									"rubber-band",
+									"shake",
+									"head-shake",
+									"swing",
+									"tada",
+									"wobble",
+									"jello",
+									"light-speed-in-left",
+									"light-speed-in-right",
+									"roll-in",
+									"flip-in-x",
+									"flip-in-y"
 								]
 							}
 						}
@@ -12048,77 +22564,316 @@
 							"key": "bablAnim",
 							"type": "select",
 							"label": __( "Animation", 'bright-addons-blocks-library' ),
-							"options": [
+							"groups": [
 								{
-									"value": "",
-									"label": __( "None", 'bright-addons-blocks-library' )
+									"label": __( "None", 'bright-addons-blocks-library' ),
+									"value": ""
 								},
 								{
-									"value": "fade",
-									"label": __( "Fade in", 'bright-addons-blocks-library' )
+									"label": __( "Fading", 'bright-addons-blocks-library' ),
+									"options": [
+										{
+											"value": "fade-in",
+											"label": __( "Fade In", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "fade-in-down",
+											"label": __( "Fade In Down", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "fade-in-left",
+											"label": __( "Fade In Left", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "fade-in-right",
+											"label": __( "Fade In Right", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "fade-in-up",
+											"label": __( "Fade In Up", 'bright-addons-blocks-library' )
+										}
+									]
 								},
 								{
-									"value": "fade-up",
-									"label": __( "Fade up", 'bright-addons-blocks-library' )
+									"label": __( "Zooming", 'bright-addons-blocks-library' ),
+									"options": [
+										{
+											"value": "zoom-in",
+											"label": __( "Zoom In", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "zoom-in-down",
+											"label": __( "Zoom In Down", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "zoom-in-left",
+											"label": __( "Zoom In Left", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "zoom-in-right",
+											"label": __( "Zoom In Right", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "zoom-in-up",
+											"label": __( "Zoom In Up", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "zoom-out",
+											"label": __( "Zoom Out", 'bright-addons-blocks-library' )
+										}
+									]
 								},
 								{
-									"value": "fade-down",
-									"label": __( "Fade down", 'bright-addons-blocks-library' )
+									"label": __( "Bouncing", 'bright-addons-blocks-library' ),
+									"options": [
+										{
+											"value": "bounce-in",
+											"label": __( "Bounce In", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "bounce-in-down",
+											"label": __( "Bounce In Down", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "bounce-in-left",
+											"label": __( "Bounce In Left", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "bounce-in-right",
+											"label": __( "Bounce In Right", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "bounce-in-up",
+											"label": __( "Bounce In Up", 'bright-addons-blocks-library' )
+										}
+									]
 								},
 								{
-									"value": "fade-left",
-									"label": __( "Fade from right", 'bright-addons-blocks-library' )
+									"label": __( "Sliding", 'bright-addons-blocks-library' ),
+									"options": [
+										{
+											"value": "slide-in-down",
+											"label": __( "Slide In Down", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "slide-in-left",
+											"label": __( "Slide In Left", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "slide-in-right",
+											"label": __( "Slide In Right", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "slide-in-up",
+											"label": __( "Slide In Up", 'bright-addons-blocks-library' )
+										}
+									]
 								},
 								{
-									"value": "fade-right",
-									"label": __( "Fade from left", 'bright-addons-blocks-library' )
+									"label": __( "Rotating", 'bright-addons-blocks-library' ),
+									"options": [
+										{
+											"value": "rotate-in",
+											"label": __( "Rotate In", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "rotate-in-down-left",
+											"label": __( "Rotate In Down Left", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "rotate-in-down-right",
+											"label": __( "Rotate In Down Right", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "rotate-in-up-left",
+											"label": __( "Rotate In Up Left", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "rotate-in-up-right",
+											"label": __( "Rotate In Up Right", 'bright-addons-blocks-library' )
+										}
+									]
 								},
 								{
-									"value": "zoom-in",
-									"label": __( "Zoom in", 'bright-addons-blocks-library' )
+									"label": __( "Attention seekers", 'bright-addons-blocks-library' ),
+									"options": [
+										{
+											"value": "bounce",
+											"label": __( "Bounce", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "flash",
+											"label": __( "Flash", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "pulse",
+											"label": __( "Pulse", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "rubber-band",
+											"label": __( "Rubber Band", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "shake",
+											"label": __( "Shake", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "head-shake",
+											"label": __( "Head Shake", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "swing",
+											"label": __( "Swing", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "tada",
+											"label": __( "Tada", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "wobble",
+											"label": __( "Wobble", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "jello",
+											"label": __( "Jello", 'bright-addons-blocks-library' )
+										}
+									]
 								},
 								{
-									"value": "zoom-out",
-									"label": __( "Zoom out", 'bright-addons-blocks-library' )
+									"label": __( "Light speed", 'bright-addons-blocks-library' ),
+									"options": [
+										{
+											"value": "light-speed-in-left",
+											"label": __( "Light Speed In Left", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "light-speed-in-right",
+											"label": __( "Light Speed In Right", 'bright-addons-blocks-library' )
+										}
+									]
+								},
+								{
+									"label": __( "Specials", 'bright-addons-blocks-library' ),
+									"options": [
+										{
+											"value": "roll-in",
+											"label": __( "Roll In", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "flip-in-x",
+											"label": __( "Flip In X", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "flip-in-y",
+											"label": __( "Flip In Y", 'bright-addons-blocks-library' )
+										}
+									]
 								}
 							],
 							"help": __( "Plays once when the block scrolls into view. Visitors who prefer reduced motion see no animation.", 'bright-addons-blocks-library' )
-						},
-						{
-							"key": "bablAnimDelay",
-							"type": "range",
-							"label": __( "Delay (ms)", 'bright-addons-blocks-library' ),
-							"min": 0,
-							"max": 2000,
-							"step": 50,
-							"show": {
-								"bablAnim": [
-									"fade",
-									"fade-up",
-									"fade-down",
-									"fade-left",
-									"fade-right",
-									"zoom-in",
-									"zoom-out"
-								]
-							}
 						},
 						{
 							"key": "bablAnimDur",
 							"type": "range",
 							"label": __( "Duration (ms)", 'bright-addons-blocks-library' ),
 							"min": 200,
-							"max": 2000,
+							"max": 3000,
+							"step": 50,
+							"help": __( "Slow 2000 · Normal 1000 · Fast 750", 'bright-addons-blocks-library' ),
+							"show": {
+								"bablAnim": [
+									"fade-in",
+									"fade-in-down",
+									"fade-in-left",
+									"fade-in-right",
+									"fade-in-up",
+									"zoom-in",
+									"zoom-in-down",
+									"zoom-in-left",
+									"zoom-in-right",
+									"zoom-in-up",
+									"zoom-out",
+									"bounce-in",
+									"bounce-in-down",
+									"bounce-in-left",
+									"bounce-in-right",
+									"bounce-in-up",
+									"slide-in-down",
+									"slide-in-left",
+									"slide-in-right",
+									"slide-in-up",
+									"rotate-in",
+									"rotate-in-down-left",
+									"rotate-in-down-right",
+									"rotate-in-up-left",
+									"rotate-in-up-right",
+									"bounce",
+									"flash",
+									"pulse",
+									"rubber-band",
+									"shake",
+									"head-shake",
+									"swing",
+									"tada",
+									"wobble",
+									"jello",
+									"light-speed-in-left",
+									"light-speed-in-right",
+									"roll-in",
+									"flip-in-x",
+									"flip-in-y"
+								]
+							}
+						},
+						{
+							"key": "bablAnimDelay",
+							"type": "range",
+							"label": __( "Delay (ms)", 'bright-addons-blocks-library' ),
+							"min": 0,
+							"max": 3000,
 							"step": 50,
 							"show": {
 								"bablAnim": [
-									"fade",
-									"fade-up",
-									"fade-down",
-									"fade-left",
-									"fade-right",
+									"fade-in",
+									"fade-in-down",
+									"fade-in-left",
+									"fade-in-right",
+									"fade-in-up",
 									"zoom-in",
-									"zoom-out"
+									"zoom-in-down",
+									"zoom-in-left",
+									"zoom-in-right",
+									"zoom-in-up",
+									"zoom-out",
+									"bounce-in",
+									"bounce-in-down",
+									"bounce-in-left",
+									"bounce-in-right",
+									"bounce-in-up",
+									"slide-in-down",
+									"slide-in-left",
+									"slide-in-right",
+									"slide-in-up",
+									"rotate-in",
+									"rotate-in-down-left",
+									"rotate-in-down-right",
+									"rotate-in-up-left",
+									"rotate-in-up-right",
+									"bounce",
+									"flash",
+									"pulse",
+									"rubber-band",
+									"shake",
+									"head-shake",
+									"swing",
+									"tada",
+									"wobble",
+									"jello",
+									"light-speed-in-left",
+									"light-speed-in-right",
+									"roll-in",
+									"flip-in-x",
+									"flip-in-y"
 								]
 							}
 						}
@@ -12481,77 +23236,316 @@
 							"key": "bablAnim",
 							"type": "select",
 							"label": __( "Animation", 'bright-addons-blocks-library' ),
-							"options": [
+							"groups": [
 								{
-									"value": "",
-									"label": __( "None", 'bright-addons-blocks-library' )
+									"label": __( "None", 'bright-addons-blocks-library' ),
+									"value": ""
 								},
 								{
-									"value": "fade",
-									"label": __( "Fade in", 'bright-addons-blocks-library' )
+									"label": __( "Fading", 'bright-addons-blocks-library' ),
+									"options": [
+										{
+											"value": "fade-in",
+											"label": __( "Fade In", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "fade-in-down",
+											"label": __( "Fade In Down", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "fade-in-left",
+											"label": __( "Fade In Left", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "fade-in-right",
+											"label": __( "Fade In Right", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "fade-in-up",
+											"label": __( "Fade In Up", 'bright-addons-blocks-library' )
+										}
+									]
 								},
 								{
-									"value": "fade-up",
-									"label": __( "Fade up", 'bright-addons-blocks-library' )
+									"label": __( "Zooming", 'bright-addons-blocks-library' ),
+									"options": [
+										{
+											"value": "zoom-in",
+											"label": __( "Zoom In", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "zoom-in-down",
+											"label": __( "Zoom In Down", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "zoom-in-left",
+											"label": __( "Zoom In Left", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "zoom-in-right",
+											"label": __( "Zoom In Right", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "zoom-in-up",
+											"label": __( "Zoom In Up", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "zoom-out",
+											"label": __( "Zoom Out", 'bright-addons-blocks-library' )
+										}
+									]
 								},
 								{
-									"value": "fade-down",
-									"label": __( "Fade down", 'bright-addons-blocks-library' )
+									"label": __( "Bouncing", 'bright-addons-blocks-library' ),
+									"options": [
+										{
+											"value": "bounce-in",
+											"label": __( "Bounce In", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "bounce-in-down",
+											"label": __( "Bounce In Down", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "bounce-in-left",
+											"label": __( "Bounce In Left", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "bounce-in-right",
+											"label": __( "Bounce In Right", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "bounce-in-up",
+											"label": __( "Bounce In Up", 'bright-addons-blocks-library' )
+										}
+									]
 								},
 								{
-									"value": "fade-left",
-									"label": __( "Fade from right", 'bright-addons-blocks-library' )
+									"label": __( "Sliding", 'bright-addons-blocks-library' ),
+									"options": [
+										{
+											"value": "slide-in-down",
+											"label": __( "Slide In Down", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "slide-in-left",
+											"label": __( "Slide In Left", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "slide-in-right",
+											"label": __( "Slide In Right", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "slide-in-up",
+											"label": __( "Slide In Up", 'bright-addons-blocks-library' )
+										}
+									]
 								},
 								{
-									"value": "fade-right",
-									"label": __( "Fade from left", 'bright-addons-blocks-library' )
+									"label": __( "Rotating", 'bright-addons-blocks-library' ),
+									"options": [
+										{
+											"value": "rotate-in",
+											"label": __( "Rotate In", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "rotate-in-down-left",
+											"label": __( "Rotate In Down Left", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "rotate-in-down-right",
+											"label": __( "Rotate In Down Right", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "rotate-in-up-left",
+											"label": __( "Rotate In Up Left", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "rotate-in-up-right",
+											"label": __( "Rotate In Up Right", 'bright-addons-blocks-library' )
+										}
+									]
 								},
 								{
-									"value": "zoom-in",
-									"label": __( "Zoom in", 'bright-addons-blocks-library' )
+									"label": __( "Attention seekers", 'bright-addons-blocks-library' ),
+									"options": [
+										{
+											"value": "bounce",
+											"label": __( "Bounce", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "flash",
+											"label": __( "Flash", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "pulse",
+											"label": __( "Pulse", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "rubber-band",
+											"label": __( "Rubber Band", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "shake",
+											"label": __( "Shake", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "head-shake",
+											"label": __( "Head Shake", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "swing",
+											"label": __( "Swing", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "tada",
+											"label": __( "Tada", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "wobble",
+											"label": __( "Wobble", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "jello",
+											"label": __( "Jello", 'bright-addons-blocks-library' )
+										}
+									]
 								},
 								{
-									"value": "zoom-out",
-									"label": __( "Zoom out", 'bright-addons-blocks-library' )
+									"label": __( "Light speed", 'bright-addons-blocks-library' ),
+									"options": [
+										{
+											"value": "light-speed-in-left",
+											"label": __( "Light Speed In Left", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "light-speed-in-right",
+											"label": __( "Light Speed In Right", 'bright-addons-blocks-library' )
+										}
+									]
+								},
+								{
+									"label": __( "Specials", 'bright-addons-blocks-library' ),
+									"options": [
+										{
+											"value": "roll-in",
+											"label": __( "Roll In", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "flip-in-x",
+											"label": __( "Flip In X", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "flip-in-y",
+											"label": __( "Flip In Y", 'bright-addons-blocks-library' )
+										}
+									]
 								}
 							],
 							"help": __( "Plays once when the block scrolls into view. Visitors who prefer reduced motion see no animation.", 'bright-addons-blocks-library' )
-						},
-						{
-							"key": "bablAnimDelay",
-							"type": "range",
-							"label": __( "Delay (ms)", 'bright-addons-blocks-library' ),
-							"min": 0,
-							"max": 2000,
-							"step": 50,
-							"show": {
-								"bablAnim": [
-									"fade",
-									"fade-up",
-									"fade-down",
-									"fade-left",
-									"fade-right",
-									"zoom-in",
-									"zoom-out"
-								]
-							}
 						},
 						{
 							"key": "bablAnimDur",
 							"type": "range",
 							"label": __( "Duration (ms)", 'bright-addons-blocks-library' ),
 							"min": 200,
-							"max": 2000,
+							"max": 3000,
+							"step": 50,
+							"help": __( "Slow 2000 · Normal 1000 · Fast 750", 'bright-addons-blocks-library' ),
+							"show": {
+								"bablAnim": [
+									"fade-in",
+									"fade-in-down",
+									"fade-in-left",
+									"fade-in-right",
+									"fade-in-up",
+									"zoom-in",
+									"zoom-in-down",
+									"zoom-in-left",
+									"zoom-in-right",
+									"zoom-in-up",
+									"zoom-out",
+									"bounce-in",
+									"bounce-in-down",
+									"bounce-in-left",
+									"bounce-in-right",
+									"bounce-in-up",
+									"slide-in-down",
+									"slide-in-left",
+									"slide-in-right",
+									"slide-in-up",
+									"rotate-in",
+									"rotate-in-down-left",
+									"rotate-in-down-right",
+									"rotate-in-up-left",
+									"rotate-in-up-right",
+									"bounce",
+									"flash",
+									"pulse",
+									"rubber-band",
+									"shake",
+									"head-shake",
+									"swing",
+									"tada",
+									"wobble",
+									"jello",
+									"light-speed-in-left",
+									"light-speed-in-right",
+									"roll-in",
+									"flip-in-x",
+									"flip-in-y"
+								]
+							}
+						},
+						{
+							"key": "bablAnimDelay",
+							"type": "range",
+							"label": __( "Delay (ms)", 'bright-addons-blocks-library' ),
+							"min": 0,
+							"max": 3000,
 							"step": 50,
 							"show": {
 								"bablAnim": [
-									"fade",
-									"fade-up",
-									"fade-down",
-									"fade-left",
-									"fade-right",
+									"fade-in",
+									"fade-in-down",
+									"fade-in-left",
+									"fade-in-right",
+									"fade-in-up",
 									"zoom-in",
-									"zoom-out"
+									"zoom-in-down",
+									"zoom-in-left",
+									"zoom-in-right",
+									"zoom-in-up",
+									"zoom-out",
+									"bounce-in",
+									"bounce-in-down",
+									"bounce-in-left",
+									"bounce-in-right",
+									"bounce-in-up",
+									"slide-in-down",
+									"slide-in-left",
+									"slide-in-right",
+									"slide-in-up",
+									"rotate-in",
+									"rotate-in-down-left",
+									"rotate-in-down-right",
+									"rotate-in-up-left",
+									"rotate-in-up-right",
+									"bounce",
+									"flash",
+									"pulse",
+									"rubber-band",
+									"shake",
+									"head-shake",
+									"swing",
+									"tada",
+									"wobble",
+									"jello",
+									"light-speed-in-left",
+									"light-speed-in-right",
+									"roll-in",
+									"flip-in-x",
+									"flip-in-y"
 								]
 							}
 						}
@@ -12742,77 +23736,316 @@
 							"key": "bablAnim",
 							"type": "select",
 							"label": __( "Animation", 'bright-addons-blocks-library' ),
-							"options": [
+							"groups": [
 								{
-									"value": "",
-									"label": __( "None", 'bright-addons-blocks-library' )
+									"label": __( "None", 'bright-addons-blocks-library' ),
+									"value": ""
 								},
 								{
-									"value": "fade",
-									"label": __( "Fade in", 'bright-addons-blocks-library' )
+									"label": __( "Fading", 'bright-addons-blocks-library' ),
+									"options": [
+										{
+											"value": "fade-in",
+											"label": __( "Fade In", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "fade-in-down",
+											"label": __( "Fade In Down", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "fade-in-left",
+											"label": __( "Fade In Left", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "fade-in-right",
+											"label": __( "Fade In Right", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "fade-in-up",
+											"label": __( "Fade In Up", 'bright-addons-blocks-library' )
+										}
+									]
 								},
 								{
-									"value": "fade-up",
-									"label": __( "Fade up", 'bright-addons-blocks-library' )
+									"label": __( "Zooming", 'bright-addons-blocks-library' ),
+									"options": [
+										{
+											"value": "zoom-in",
+											"label": __( "Zoom In", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "zoom-in-down",
+											"label": __( "Zoom In Down", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "zoom-in-left",
+											"label": __( "Zoom In Left", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "zoom-in-right",
+											"label": __( "Zoom In Right", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "zoom-in-up",
+											"label": __( "Zoom In Up", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "zoom-out",
+											"label": __( "Zoom Out", 'bright-addons-blocks-library' )
+										}
+									]
 								},
 								{
-									"value": "fade-down",
-									"label": __( "Fade down", 'bright-addons-blocks-library' )
+									"label": __( "Bouncing", 'bright-addons-blocks-library' ),
+									"options": [
+										{
+											"value": "bounce-in",
+											"label": __( "Bounce In", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "bounce-in-down",
+											"label": __( "Bounce In Down", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "bounce-in-left",
+											"label": __( "Bounce In Left", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "bounce-in-right",
+											"label": __( "Bounce In Right", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "bounce-in-up",
+											"label": __( "Bounce In Up", 'bright-addons-blocks-library' )
+										}
+									]
 								},
 								{
-									"value": "fade-left",
-									"label": __( "Fade from right", 'bright-addons-blocks-library' )
+									"label": __( "Sliding", 'bright-addons-blocks-library' ),
+									"options": [
+										{
+											"value": "slide-in-down",
+											"label": __( "Slide In Down", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "slide-in-left",
+											"label": __( "Slide In Left", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "slide-in-right",
+											"label": __( "Slide In Right", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "slide-in-up",
+											"label": __( "Slide In Up", 'bright-addons-blocks-library' )
+										}
+									]
 								},
 								{
-									"value": "fade-right",
-									"label": __( "Fade from left", 'bright-addons-blocks-library' )
+									"label": __( "Rotating", 'bright-addons-blocks-library' ),
+									"options": [
+										{
+											"value": "rotate-in",
+											"label": __( "Rotate In", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "rotate-in-down-left",
+											"label": __( "Rotate In Down Left", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "rotate-in-down-right",
+											"label": __( "Rotate In Down Right", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "rotate-in-up-left",
+											"label": __( "Rotate In Up Left", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "rotate-in-up-right",
+											"label": __( "Rotate In Up Right", 'bright-addons-blocks-library' )
+										}
+									]
 								},
 								{
-									"value": "zoom-in",
-									"label": __( "Zoom in", 'bright-addons-blocks-library' )
+									"label": __( "Attention seekers", 'bright-addons-blocks-library' ),
+									"options": [
+										{
+											"value": "bounce",
+											"label": __( "Bounce", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "flash",
+											"label": __( "Flash", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "pulse",
+											"label": __( "Pulse", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "rubber-band",
+											"label": __( "Rubber Band", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "shake",
+											"label": __( "Shake", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "head-shake",
+											"label": __( "Head Shake", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "swing",
+											"label": __( "Swing", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "tada",
+											"label": __( "Tada", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "wobble",
+											"label": __( "Wobble", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "jello",
+											"label": __( "Jello", 'bright-addons-blocks-library' )
+										}
+									]
 								},
 								{
-									"value": "zoom-out",
-									"label": __( "Zoom out", 'bright-addons-blocks-library' )
+									"label": __( "Light speed", 'bright-addons-blocks-library' ),
+									"options": [
+										{
+											"value": "light-speed-in-left",
+											"label": __( "Light Speed In Left", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "light-speed-in-right",
+											"label": __( "Light Speed In Right", 'bright-addons-blocks-library' )
+										}
+									]
+								},
+								{
+									"label": __( "Specials", 'bright-addons-blocks-library' ),
+									"options": [
+										{
+											"value": "roll-in",
+											"label": __( "Roll In", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "flip-in-x",
+											"label": __( "Flip In X", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "flip-in-y",
+											"label": __( "Flip In Y", 'bright-addons-blocks-library' )
+										}
+									]
 								}
 							],
 							"help": __( "Plays once when the block scrolls into view. Visitors who prefer reduced motion see no animation.", 'bright-addons-blocks-library' )
-						},
-						{
-							"key": "bablAnimDelay",
-							"type": "range",
-							"label": __( "Delay (ms)", 'bright-addons-blocks-library' ),
-							"min": 0,
-							"max": 2000,
-							"step": 50,
-							"show": {
-								"bablAnim": [
-									"fade",
-									"fade-up",
-									"fade-down",
-									"fade-left",
-									"fade-right",
-									"zoom-in",
-									"zoom-out"
-								]
-							}
 						},
 						{
 							"key": "bablAnimDur",
 							"type": "range",
 							"label": __( "Duration (ms)", 'bright-addons-blocks-library' ),
 							"min": 200,
-							"max": 2000,
+							"max": 3000,
+							"step": 50,
+							"help": __( "Slow 2000 · Normal 1000 · Fast 750", 'bright-addons-blocks-library' ),
+							"show": {
+								"bablAnim": [
+									"fade-in",
+									"fade-in-down",
+									"fade-in-left",
+									"fade-in-right",
+									"fade-in-up",
+									"zoom-in",
+									"zoom-in-down",
+									"zoom-in-left",
+									"zoom-in-right",
+									"zoom-in-up",
+									"zoom-out",
+									"bounce-in",
+									"bounce-in-down",
+									"bounce-in-left",
+									"bounce-in-right",
+									"bounce-in-up",
+									"slide-in-down",
+									"slide-in-left",
+									"slide-in-right",
+									"slide-in-up",
+									"rotate-in",
+									"rotate-in-down-left",
+									"rotate-in-down-right",
+									"rotate-in-up-left",
+									"rotate-in-up-right",
+									"bounce",
+									"flash",
+									"pulse",
+									"rubber-band",
+									"shake",
+									"head-shake",
+									"swing",
+									"tada",
+									"wobble",
+									"jello",
+									"light-speed-in-left",
+									"light-speed-in-right",
+									"roll-in",
+									"flip-in-x",
+									"flip-in-y"
+								]
+							}
+						},
+						{
+							"key": "bablAnimDelay",
+							"type": "range",
+							"label": __( "Delay (ms)", 'bright-addons-blocks-library' ),
+							"min": 0,
+							"max": 3000,
 							"step": 50,
 							"show": {
 								"bablAnim": [
-									"fade",
-									"fade-up",
-									"fade-down",
-									"fade-left",
-									"fade-right",
+									"fade-in",
+									"fade-in-down",
+									"fade-in-left",
+									"fade-in-right",
+									"fade-in-up",
 									"zoom-in",
-									"zoom-out"
+									"zoom-in-down",
+									"zoom-in-left",
+									"zoom-in-right",
+									"zoom-in-up",
+									"zoom-out",
+									"bounce-in",
+									"bounce-in-down",
+									"bounce-in-left",
+									"bounce-in-right",
+									"bounce-in-up",
+									"slide-in-down",
+									"slide-in-left",
+									"slide-in-right",
+									"slide-in-up",
+									"rotate-in",
+									"rotate-in-down-left",
+									"rotate-in-down-right",
+									"rotate-in-up-left",
+									"rotate-in-up-right",
+									"bounce",
+									"flash",
+									"pulse",
+									"rubber-band",
+									"shake",
+									"head-shake",
+									"swing",
+									"tada",
+									"wobble",
+									"jello",
+									"light-speed-in-left",
+									"light-speed-in-right",
+									"roll-in",
+									"flip-in-x",
+									"flip-in-y"
 								]
 							}
 						}
@@ -12974,77 +24207,316 @@
 							"key": "bablAnim",
 							"type": "select",
 							"label": __( "Animation", 'bright-addons-blocks-library' ),
-							"options": [
+							"groups": [
 								{
-									"value": "",
-									"label": __( "None", 'bright-addons-blocks-library' )
+									"label": __( "None", 'bright-addons-blocks-library' ),
+									"value": ""
 								},
 								{
-									"value": "fade",
-									"label": __( "Fade in", 'bright-addons-blocks-library' )
+									"label": __( "Fading", 'bright-addons-blocks-library' ),
+									"options": [
+										{
+											"value": "fade-in",
+											"label": __( "Fade In", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "fade-in-down",
+											"label": __( "Fade In Down", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "fade-in-left",
+											"label": __( "Fade In Left", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "fade-in-right",
+											"label": __( "Fade In Right", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "fade-in-up",
+											"label": __( "Fade In Up", 'bright-addons-blocks-library' )
+										}
+									]
 								},
 								{
-									"value": "fade-up",
-									"label": __( "Fade up", 'bright-addons-blocks-library' )
+									"label": __( "Zooming", 'bright-addons-blocks-library' ),
+									"options": [
+										{
+											"value": "zoom-in",
+											"label": __( "Zoom In", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "zoom-in-down",
+											"label": __( "Zoom In Down", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "zoom-in-left",
+											"label": __( "Zoom In Left", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "zoom-in-right",
+											"label": __( "Zoom In Right", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "zoom-in-up",
+											"label": __( "Zoom In Up", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "zoom-out",
+											"label": __( "Zoom Out", 'bright-addons-blocks-library' )
+										}
+									]
 								},
 								{
-									"value": "fade-down",
-									"label": __( "Fade down", 'bright-addons-blocks-library' )
+									"label": __( "Bouncing", 'bright-addons-blocks-library' ),
+									"options": [
+										{
+											"value": "bounce-in",
+											"label": __( "Bounce In", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "bounce-in-down",
+											"label": __( "Bounce In Down", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "bounce-in-left",
+											"label": __( "Bounce In Left", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "bounce-in-right",
+											"label": __( "Bounce In Right", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "bounce-in-up",
+											"label": __( "Bounce In Up", 'bright-addons-blocks-library' )
+										}
+									]
 								},
 								{
-									"value": "fade-left",
-									"label": __( "Fade from right", 'bright-addons-blocks-library' )
+									"label": __( "Sliding", 'bright-addons-blocks-library' ),
+									"options": [
+										{
+											"value": "slide-in-down",
+											"label": __( "Slide In Down", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "slide-in-left",
+											"label": __( "Slide In Left", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "slide-in-right",
+											"label": __( "Slide In Right", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "slide-in-up",
+											"label": __( "Slide In Up", 'bright-addons-blocks-library' )
+										}
+									]
 								},
 								{
-									"value": "fade-right",
-									"label": __( "Fade from left", 'bright-addons-blocks-library' )
+									"label": __( "Rotating", 'bright-addons-blocks-library' ),
+									"options": [
+										{
+											"value": "rotate-in",
+											"label": __( "Rotate In", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "rotate-in-down-left",
+											"label": __( "Rotate In Down Left", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "rotate-in-down-right",
+											"label": __( "Rotate In Down Right", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "rotate-in-up-left",
+											"label": __( "Rotate In Up Left", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "rotate-in-up-right",
+											"label": __( "Rotate In Up Right", 'bright-addons-blocks-library' )
+										}
+									]
 								},
 								{
-									"value": "zoom-in",
-									"label": __( "Zoom in", 'bright-addons-blocks-library' )
+									"label": __( "Attention seekers", 'bright-addons-blocks-library' ),
+									"options": [
+										{
+											"value": "bounce",
+											"label": __( "Bounce", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "flash",
+											"label": __( "Flash", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "pulse",
+											"label": __( "Pulse", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "rubber-band",
+											"label": __( "Rubber Band", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "shake",
+											"label": __( "Shake", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "head-shake",
+											"label": __( "Head Shake", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "swing",
+											"label": __( "Swing", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "tada",
+											"label": __( "Tada", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "wobble",
+											"label": __( "Wobble", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "jello",
+											"label": __( "Jello", 'bright-addons-blocks-library' )
+										}
+									]
 								},
 								{
-									"value": "zoom-out",
-									"label": __( "Zoom out", 'bright-addons-blocks-library' )
+									"label": __( "Light speed", 'bright-addons-blocks-library' ),
+									"options": [
+										{
+											"value": "light-speed-in-left",
+											"label": __( "Light Speed In Left", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "light-speed-in-right",
+											"label": __( "Light Speed In Right", 'bright-addons-blocks-library' )
+										}
+									]
+								},
+								{
+									"label": __( "Specials", 'bright-addons-blocks-library' ),
+									"options": [
+										{
+											"value": "roll-in",
+											"label": __( "Roll In", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "flip-in-x",
+											"label": __( "Flip In X", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "flip-in-y",
+											"label": __( "Flip In Y", 'bright-addons-blocks-library' )
+										}
+									]
 								}
 							],
 							"help": __( "Plays once when the block scrolls into view. Visitors who prefer reduced motion see no animation.", 'bright-addons-blocks-library' )
-						},
-						{
-							"key": "bablAnimDelay",
-							"type": "range",
-							"label": __( "Delay (ms)", 'bright-addons-blocks-library' ),
-							"min": 0,
-							"max": 2000,
-							"step": 50,
-							"show": {
-								"bablAnim": [
-									"fade",
-									"fade-up",
-									"fade-down",
-									"fade-left",
-									"fade-right",
-									"zoom-in",
-									"zoom-out"
-								]
-							}
 						},
 						{
 							"key": "bablAnimDur",
 							"type": "range",
 							"label": __( "Duration (ms)", 'bright-addons-blocks-library' ),
 							"min": 200,
-							"max": 2000,
+							"max": 3000,
+							"step": 50,
+							"help": __( "Slow 2000 · Normal 1000 · Fast 750", 'bright-addons-blocks-library' ),
+							"show": {
+								"bablAnim": [
+									"fade-in",
+									"fade-in-down",
+									"fade-in-left",
+									"fade-in-right",
+									"fade-in-up",
+									"zoom-in",
+									"zoom-in-down",
+									"zoom-in-left",
+									"zoom-in-right",
+									"zoom-in-up",
+									"zoom-out",
+									"bounce-in",
+									"bounce-in-down",
+									"bounce-in-left",
+									"bounce-in-right",
+									"bounce-in-up",
+									"slide-in-down",
+									"slide-in-left",
+									"slide-in-right",
+									"slide-in-up",
+									"rotate-in",
+									"rotate-in-down-left",
+									"rotate-in-down-right",
+									"rotate-in-up-left",
+									"rotate-in-up-right",
+									"bounce",
+									"flash",
+									"pulse",
+									"rubber-band",
+									"shake",
+									"head-shake",
+									"swing",
+									"tada",
+									"wobble",
+									"jello",
+									"light-speed-in-left",
+									"light-speed-in-right",
+									"roll-in",
+									"flip-in-x",
+									"flip-in-y"
+								]
+							}
+						},
+						{
+							"key": "bablAnimDelay",
+							"type": "range",
+							"label": __( "Delay (ms)", 'bright-addons-blocks-library' ),
+							"min": 0,
+							"max": 3000,
 							"step": 50,
 							"show": {
 								"bablAnim": [
-									"fade",
-									"fade-up",
-									"fade-down",
-									"fade-left",
-									"fade-right",
+									"fade-in",
+									"fade-in-down",
+									"fade-in-left",
+									"fade-in-right",
+									"fade-in-up",
 									"zoom-in",
-									"zoom-out"
+									"zoom-in-down",
+									"zoom-in-left",
+									"zoom-in-right",
+									"zoom-in-up",
+									"zoom-out",
+									"bounce-in",
+									"bounce-in-down",
+									"bounce-in-left",
+									"bounce-in-right",
+									"bounce-in-up",
+									"slide-in-down",
+									"slide-in-left",
+									"slide-in-right",
+									"slide-in-up",
+									"rotate-in",
+									"rotate-in-down-left",
+									"rotate-in-down-right",
+									"rotate-in-up-left",
+									"rotate-in-up-right",
+									"bounce",
+									"flash",
+									"pulse",
+									"rubber-band",
+									"shake",
+									"head-shake",
+									"swing",
+									"tada",
+									"wobble",
+									"jello",
+									"light-speed-in-left",
+									"light-speed-in-right",
+									"roll-in",
+									"flip-in-x",
+									"flip-in-y"
 								]
 							}
 						}
@@ -13333,77 +24805,316 @@
 							"key": "bablAnim",
 							"type": "select",
 							"label": __( "Animation", 'bright-addons-blocks-library' ),
-							"options": [
+							"groups": [
 								{
-									"value": "",
-									"label": __( "None", 'bright-addons-blocks-library' )
+									"label": __( "None", 'bright-addons-blocks-library' ),
+									"value": ""
 								},
 								{
-									"value": "fade",
-									"label": __( "Fade in", 'bright-addons-blocks-library' )
+									"label": __( "Fading", 'bright-addons-blocks-library' ),
+									"options": [
+										{
+											"value": "fade-in",
+											"label": __( "Fade In", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "fade-in-down",
+											"label": __( "Fade In Down", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "fade-in-left",
+											"label": __( "Fade In Left", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "fade-in-right",
+											"label": __( "Fade In Right", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "fade-in-up",
+											"label": __( "Fade In Up", 'bright-addons-blocks-library' )
+										}
+									]
 								},
 								{
-									"value": "fade-up",
-									"label": __( "Fade up", 'bright-addons-blocks-library' )
+									"label": __( "Zooming", 'bright-addons-blocks-library' ),
+									"options": [
+										{
+											"value": "zoom-in",
+											"label": __( "Zoom In", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "zoom-in-down",
+											"label": __( "Zoom In Down", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "zoom-in-left",
+											"label": __( "Zoom In Left", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "zoom-in-right",
+											"label": __( "Zoom In Right", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "zoom-in-up",
+											"label": __( "Zoom In Up", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "zoom-out",
+											"label": __( "Zoom Out", 'bright-addons-blocks-library' )
+										}
+									]
 								},
 								{
-									"value": "fade-down",
-									"label": __( "Fade down", 'bright-addons-blocks-library' )
+									"label": __( "Bouncing", 'bright-addons-blocks-library' ),
+									"options": [
+										{
+											"value": "bounce-in",
+											"label": __( "Bounce In", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "bounce-in-down",
+											"label": __( "Bounce In Down", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "bounce-in-left",
+											"label": __( "Bounce In Left", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "bounce-in-right",
+											"label": __( "Bounce In Right", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "bounce-in-up",
+											"label": __( "Bounce In Up", 'bright-addons-blocks-library' )
+										}
+									]
 								},
 								{
-									"value": "fade-left",
-									"label": __( "Fade from right", 'bright-addons-blocks-library' )
+									"label": __( "Sliding", 'bright-addons-blocks-library' ),
+									"options": [
+										{
+											"value": "slide-in-down",
+											"label": __( "Slide In Down", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "slide-in-left",
+											"label": __( "Slide In Left", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "slide-in-right",
+											"label": __( "Slide In Right", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "slide-in-up",
+											"label": __( "Slide In Up", 'bright-addons-blocks-library' )
+										}
+									]
 								},
 								{
-									"value": "fade-right",
-									"label": __( "Fade from left", 'bright-addons-blocks-library' )
+									"label": __( "Rotating", 'bright-addons-blocks-library' ),
+									"options": [
+										{
+											"value": "rotate-in",
+											"label": __( "Rotate In", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "rotate-in-down-left",
+											"label": __( "Rotate In Down Left", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "rotate-in-down-right",
+											"label": __( "Rotate In Down Right", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "rotate-in-up-left",
+											"label": __( "Rotate In Up Left", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "rotate-in-up-right",
+											"label": __( "Rotate In Up Right", 'bright-addons-blocks-library' )
+										}
+									]
 								},
 								{
-									"value": "zoom-in",
-									"label": __( "Zoom in", 'bright-addons-blocks-library' )
+									"label": __( "Attention seekers", 'bright-addons-blocks-library' ),
+									"options": [
+										{
+											"value": "bounce",
+											"label": __( "Bounce", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "flash",
+											"label": __( "Flash", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "pulse",
+											"label": __( "Pulse", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "rubber-band",
+											"label": __( "Rubber Band", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "shake",
+											"label": __( "Shake", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "head-shake",
+											"label": __( "Head Shake", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "swing",
+											"label": __( "Swing", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "tada",
+											"label": __( "Tada", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "wobble",
+											"label": __( "Wobble", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "jello",
+											"label": __( "Jello", 'bright-addons-blocks-library' )
+										}
+									]
 								},
 								{
-									"value": "zoom-out",
-									"label": __( "Zoom out", 'bright-addons-blocks-library' )
+									"label": __( "Light speed", 'bright-addons-blocks-library' ),
+									"options": [
+										{
+											"value": "light-speed-in-left",
+											"label": __( "Light Speed In Left", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "light-speed-in-right",
+											"label": __( "Light Speed In Right", 'bright-addons-blocks-library' )
+										}
+									]
+								},
+								{
+									"label": __( "Specials", 'bright-addons-blocks-library' ),
+									"options": [
+										{
+											"value": "roll-in",
+											"label": __( "Roll In", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "flip-in-x",
+											"label": __( "Flip In X", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "flip-in-y",
+											"label": __( "Flip In Y", 'bright-addons-blocks-library' )
+										}
+									]
 								}
 							],
 							"help": __( "Plays once when the block scrolls into view. Visitors who prefer reduced motion see no animation.", 'bright-addons-blocks-library' )
-						},
-						{
-							"key": "bablAnimDelay",
-							"type": "range",
-							"label": __( "Delay (ms)", 'bright-addons-blocks-library' ),
-							"min": 0,
-							"max": 2000,
-							"step": 50,
-							"show": {
-								"bablAnim": [
-									"fade",
-									"fade-up",
-									"fade-down",
-									"fade-left",
-									"fade-right",
-									"zoom-in",
-									"zoom-out"
-								]
-							}
 						},
 						{
 							"key": "bablAnimDur",
 							"type": "range",
 							"label": __( "Duration (ms)", 'bright-addons-blocks-library' ),
 							"min": 200,
-							"max": 2000,
+							"max": 3000,
+							"step": 50,
+							"help": __( "Slow 2000 · Normal 1000 · Fast 750", 'bright-addons-blocks-library' ),
+							"show": {
+								"bablAnim": [
+									"fade-in",
+									"fade-in-down",
+									"fade-in-left",
+									"fade-in-right",
+									"fade-in-up",
+									"zoom-in",
+									"zoom-in-down",
+									"zoom-in-left",
+									"zoom-in-right",
+									"zoom-in-up",
+									"zoom-out",
+									"bounce-in",
+									"bounce-in-down",
+									"bounce-in-left",
+									"bounce-in-right",
+									"bounce-in-up",
+									"slide-in-down",
+									"slide-in-left",
+									"slide-in-right",
+									"slide-in-up",
+									"rotate-in",
+									"rotate-in-down-left",
+									"rotate-in-down-right",
+									"rotate-in-up-left",
+									"rotate-in-up-right",
+									"bounce",
+									"flash",
+									"pulse",
+									"rubber-band",
+									"shake",
+									"head-shake",
+									"swing",
+									"tada",
+									"wobble",
+									"jello",
+									"light-speed-in-left",
+									"light-speed-in-right",
+									"roll-in",
+									"flip-in-x",
+									"flip-in-y"
+								]
+							}
+						},
+						{
+							"key": "bablAnimDelay",
+							"type": "range",
+							"label": __( "Delay (ms)", 'bright-addons-blocks-library' ),
+							"min": 0,
+							"max": 3000,
 							"step": 50,
 							"show": {
 								"bablAnim": [
-									"fade",
-									"fade-up",
-									"fade-down",
-									"fade-left",
-									"fade-right",
+									"fade-in",
+									"fade-in-down",
+									"fade-in-left",
+									"fade-in-right",
+									"fade-in-up",
 									"zoom-in",
-									"zoom-out"
+									"zoom-in-down",
+									"zoom-in-left",
+									"zoom-in-right",
+									"zoom-in-up",
+									"zoom-out",
+									"bounce-in",
+									"bounce-in-down",
+									"bounce-in-left",
+									"bounce-in-right",
+									"bounce-in-up",
+									"slide-in-down",
+									"slide-in-left",
+									"slide-in-right",
+									"slide-in-up",
+									"rotate-in",
+									"rotate-in-down-left",
+									"rotate-in-down-right",
+									"rotate-in-up-left",
+									"rotate-in-up-right",
+									"bounce",
+									"flash",
+									"pulse",
+									"rubber-band",
+									"shake",
+									"head-shake",
+									"swing",
+									"tada",
+									"wobble",
+									"jello",
+									"light-speed-in-left",
+									"light-speed-in-right",
+									"roll-in",
+									"flip-in-x",
+									"flip-in-y"
 								]
 							}
 						}
@@ -13749,77 +25460,316 @@
 							"key": "bablAnim",
 							"type": "select",
 							"label": __( "Animation", 'bright-addons-blocks-library' ),
-							"options": [
+							"groups": [
 								{
-									"value": "",
-									"label": __( "None", 'bright-addons-blocks-library' )
+									"label": __( "None", 'bright-addons-blocks-library' ),
+									"value": ""
 								},
 								{
-									"value": "fade",
-									"label": __( "Fade in", 'bright-addons-blocks-library' )
+									"label": __( "Fading", 'bright-addons-blocks-library' ),
+									"options": [
+										{
+											"value": "fade-in",
+											"label": __( "Fade In", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "fade-in-down",
+											"label": __( "Fade In Down", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "fade-in-left",
+											"label": __( "Fade In Left", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "fade-in-right",
+											"label": __( "Fade In Right", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "fade-in-up",
+											"label": __( "Fade In Up", 'bright-addons-blocks-library' )
+										}
+									]
 								},
 								{
-									"value": "fade-up",
-									"label": __( "Fade up", 'bright-addons-blocks-library' )
+									"label": __( "Zooming", 'bright-addons-blocks-library' ),
+									"options": [
+										{
+											"value": "zoom-in",
+											"label": __( "Zoom In", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "zoom-in-down",
+											"label": __( "Zoom In Down", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "zoom-in-left",
+											"label": __( "Zoom In Left", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "zoom-in-right",
+											"label": __( "Zoom In Right", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "zoom-in-up",
+											"label": __( "Zoom In Up", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "zoom-out",
+											"label": __( "Zoom Out", 'bright-addons-blocks-library' )
+										}
+									]
 								},
 								{
-									"value": "fade-down",
-									"label": __( "Fade down", 'bright-addons-blocks-library' )
+									"label": __( "Bouncing", 'bright-addons-blocks-library' ),
+									"options": [
+										{
+											"value": "bounce-in",
+											"label": __( "Bounce In", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "bounce-in-down",
+											"label": __( "Bounce In Down", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "bounce-in-left",
+											"label": __( "Bounce In Left", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "bounce-in-right",
+											"label": __( "Bounce In Right", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "bounce-in-up",
+											"label": __( "Bounce In Up", 'bright-addons-blocks-library' )
+										}
+									]
 								},
 								{
-									"value": "fade-left",
-									"label": __( "Fade from right", 'bright-addons-blocks-library' )
+									"label": __( "Sliding", 'bright-addons-blocks-library' ),
+									"options": [
+										{
+											"value": "slide-in-down",
+											"label": __( "Slide In Down", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "slide-in-left",
+											"label": __( "Slide In Left", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "slide-in-right",
+											"label": __( "Slide In Right", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "slide-in-up",
+											"label": __( "Slide In Up", 'bright-addons-blocks-library' )
+										}
+									]
 								},
 								{
-									"value": "fade-right",
-									"label": __( "Fade from left", 'bright-addons-blocks-library' )
+									"label": __( "Rotating", 'bright-addons-blocks-library' ),
+									"options": [
+										{
+											"value": "rotate-in",
+											"label": __( "Rotate In", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "rotate-in-down-left",
+											"label": __( "Rotate In Down Left", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "rotate-in-down-right",
+											"label": __( "Rotate In Down Right", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "rotate-in-up-left",
+											"label": __( "Rotate In Up Left", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "rotate-in-up-right",
+											"label": __( "Rotate In Up Right", 'bright-addons-blocks-library' )
+										}
+									]
 								},
 								{
-									"value": "zoom-in",
-									"label": __( "Zoom in", 'bright-addons-blocks-library' )
+									"label": __( "Attention seekers", 'bright-addons-blocks-library' ),
+									"options": [
+										{
+											"value": "bounce",
+											"label": __( "Bounce", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "flash",
+											"label": __( "Flash", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "pulse",
+											"label": __( "Pulse", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "rubber-band",
+											"label": __( "Rubber Band", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "shake",
+											"label": __( "Shake", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "head-shake",
+											"label": __( "Head Shake", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "swing",
+											"label": __( "Swing", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "tada",
+											"label": __( "Tada", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "wobble",
+											"label": __( "Wobble", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "jello",
+											"label": __( "Jello", 'bright-addons-blocks-library' )
+										}
+									]
 								},
 								{
-									"value": "zoom-out",
-									"label": __( "Zoom out", 'bright-addons-blocks-library' )
+									"label": __( "Light speed", 'bright-addons-blocks-library' ),
+									"options": [
+										{
+											"value": "light-speed-in-left",
+											"label": __( "Light Speed In Left", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "light-speed-in-right",
+											"label": __( "Light Speed In Right", 'bright-addons-blocks-library' )
+										}
+									]
+								},
+								{
+									"label": __( "Specials", 'bright-addons-blocks-library' ),
+									"options": [
+										{
+											"value": "roll-in",
+											"label": __( "Roll In", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "flip-in-x",
+											"label": __( "Flip In X", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "flip-in-y",
+											"label": __( "Flip In Y", 'bright-addons-blocks-library' )
+										}
+									]
 								}
 							],
 							"help": __( "Plays once when the block scrolls into view. Visitors who prefer reduced motion see no animation.", 'bright-addons-blocks-library' )
-						},
-						{
-							"key": "bablAnimDelay",
-							"type": "range",
-							"label": __( "Delay (ms)", 'bright-addons-blocks-library' ),
-							"min": 0,
-							"max": 2000,
-							"step": 50,
-							"show": {
-								"bablAnim": [
-									"fade",
-									"fade-up",
-									"fade-down",
-									"fade-left",
-									"fade-right",
-									"zoom-in",
-									"zoom-out"
-								]
-							}
 						},
 						{
 							"key": "bablAnimDur",
 							"type": "range",
 							"label": __( "Duration (ms)", 'bright-addons-blocks-library' ),
 							"min": 200,
-							"max": 2000,
+							"max": 3000,
+							"step": 50,
+							"help": __( "Slow 2000 · Normal 1000 · Fast 750", 'bright-addons-blocks-library' ),
+							"show": {
+								"bablAnim": [
+									"fade-in",
+									"fade-in-down",
+									"fade-in-left",
+									"fade-in-right",
+									"fade-in-up",
+									"zoom-in",
+									"zoom-in-down",
+									"zoom-in-left",
+									"zoom-in-right",
+									"zoom-in-up",
+									"zoom-out",
+									"bounce-in",
+									"bounce-in-down",
+									"bounce-in-left",
+									"bounce-in-right",
+									"bounce-in-up",
+									"slide-in-down",
+									"slide-in-left",
+									"slide-in-right",
+									"slide-in-up",
+									"rotate-in",
+									"rotate-in-down-left",
+									"rotate-in-down-right",
+									"rotate-in-up-left",
+									"rotate-in-up-right",
+									"bounce",
+									"flash",
+									"pulse",
+									"rubber-band",
+									"shake",
+									"head-shake",
+									"swing",
+									"tada",
+									"wobble",
+									"jello",
+									"light-speed-in-left",
+									"light-speed-in-right",
+									"roll-in",
+									"flip-in-x",
+									"flip-in-y"
+								]
+							}
+						},
+						{
+							"key": "bablAnimDelay",
+							"type": "range",
+							"label": __( "Delay (ms)", 'bright-addons-blocks-library' ),
+							"min": 0,
+							"max": 3000,
 							"step": 50,
 							"show": {
 								"bablAnim": [
-									"fade",
-									"fade-up",
-									"fade-down",
-									"fade-left",
-									"fade-right",
+									"fade-in",
+									"fade-in-down",
+									"fade-in-left",
+									"fade-in-right",
+									"fade-in-up",
 									"zoom-in",
-									"zoom-out"
+									"zoom-in-down",
+									"zoom-in-left",
+									"zoom-in-right",
+									"zoom-in-up",
+									"zoom-out",
+									"bounce-in",
+									"bounce-in-down",
+									"bounce-in-left",
+									"bounce-in-right",
+									"bounce-in-up",
+									"slide-in-down",
+									"slide-in-left",
+									"slide-in-right",
+									"slide-in-up",
+									"rotate-in",
+									"rotate-in-down-left",
+									"rotate-in-down-right",
+									"rotate-in-up-left",
+									"rotate-in-up-right",
+									"bounce",
+									"flash",
+									"pulse",
+									"rubber-band",
+									"shake",
+									"head-shake",
+									"swing",
+									"tada",
+									"wobble",
+									"jello",
+									"light-speed-in-left",
+									"light-speed-in-right",
+									"roll-in",
+									"flip-in-x",
+									"flip-in-y"
 								]
 							}
 						}
@@ -14107,77 +26057,316 @@
 							"key": "bablAnim",
 							"type": "select",
 							"label": __( "Animation", 'bright-addons-blocks-library' ),
-							"options": [
+							"groups": [
 								{
-									"value": "",
-									"label": __( "None", 'bright-addons-blocks-library' )
+									"label": __( "None", 'bright-addons-blocks-library' ),
+									"value": ""
 								},
 								{
-									"value": "fade",
-									"label": __( "Fade in", 'bright-addons-blocks-library' )
+									"label": __( "Fading", 'bright-addons-blocks-library' ),
+									"options": [
+										{
+											"value": "fade-in",
+											"label": __( "Fade In", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "fade-in-down",
+											"label": __( "Fade In Down", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "fade-in-left",
+											"label": __( "Fade In Left", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "fade-in-right",
+											"label": __( "Fade In Right", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "fade-in-up",
+											"label": __( "Fade In Up", 'bright-addons-blocks-library' )
+										}
+									]
 								},
 								{
-									"value": "fade-up",
-									"label": __( "Fade up", 'bright-addons-blocks-library' )
+									"label": __( "Zooming", 'bright-addons-blocks-library' ),
+									"options": [
+										{
+											"value": "zoom-in",
+											"label": __( "Zoom In", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "zoom-in-down",
+											"label": __( "Zoom In Down", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "zoom-in-left",
+											"label": __( "Zoom In Left", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "zoom-in-right",
+											"label": __( "Zoom In Right", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "zoom-in-up",
+											"label": __( "Zoom In Up", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "zoom-out",
+											"label": __( "Zoom Out", 'bright-addons-blocks-library' )
+										}
+									]
 								},
 								{
-									"value": "fade-down",
-									"label": __( "Fade down", 'bright-addons-blocks-library' )
+									"label": __( "Bouncing", 'bright-addons-blocks-library' ),
+									"options": [
+										{
+											"value": "bounce-in",
+											"label": __( "Bounce In", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "bounce-in-down",
+											"label": __( "Bounce In Down", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "bounce-in-left",
+											"label": __( "Bounce In Left", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "bounce-in-right",
+											"label": __( "Bounce In Right", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "bounce-in-up",
+											"label": __( "Bounce In Up", 'bright-addons-blocks-library' )
+										}
+									]
 								},
 								{
-									"value": "fade-left",
-									"label": __( "Fade from right", 'bright-addons-blocks-library' )
+									"label": __( "Sliding", 'bright-addons-blocks-library' ),
+									"options": [
+										{
+											"value": "slide-in-down",
+											"label": __( "Slide In Down", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "slide-in-left",
+											"label": __( "Slide In Left", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "slide-in-right",
+											"label": __( "Slide In Right", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "slide-in-up",
+											"label": __( "Slide In Up", 'bright-addons-blocks-library' )
+										}
+									]
 								},
 								{
-									"value": "fade-right",
-									"label": __( "Fade from left", 'bright-addons-blocks-library' )
+									"label": __( "Rotating", 'bright-addons-blocks-library' ),
+									"options": [
+										{
+											"value": "rotate-in",
+											"label": __( "Rotate In", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "rotate-in-down-left",
+											"label": __( "Rotate In Down Left", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "rotate-in-down-right",
+											"label": __( "Rotate In Down Right", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "rotate-in-up-left",
+											"label": __( "Rotate In Up Left", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "rotate-in-up-right",
+											"label": __( "Rotate In Up Right", 'bright-addons-blocks-library' )
+										}
+									]
 								},
 								{
-									"value": "zoom-in",
-									"label": __( "Zoom in", 'bright-addons-blocks-library' )
+									"label": __( "Attention seekers", 'bright-addons-blocks-library' ),
+									"options": [
+										{
+											"value": "bounce",
+											"label": __( "Bounce", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "flash",
+											"label": __( "Flash", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "pulse",
+											"label": __( "Pulse", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "rubber-band",
+											"label": __( "Rubber Band", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "shake",
+											"label": __( "Shake", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "head-shake",
+											"label": __( "Head Shake", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "swing",
+											"label": __( "Swing", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "tada",
+											"label": __( "Tada", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "wobble",
+											"label": __( "Wobble", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "jello",
+											"label": __( "Jello", 'bright-addons-blocks-library' )
+										}
+									]
 								},
 								{
-									"value": "zoom-out",
-									"label": __( "Zoom out", 'bright-addons-blocks-library' )
+									"label": __( "Light speed", 'bright-addons-blocks-library' ),
+									"options": [
+										{
+											"value": "light-speed-in-left",
+											"label": __( "Light Speed In Left", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "light-speed-in-right",
+											"label": __( "Light Speed In Right", 'bright-addons-blocks-library' )
+										}
+									]
+								},
+								{
+									"label": __( "Specials", 'bright-addons-blocks-library' ),
+									"options": [
+										{
+											"value": "roll-in",
+											"label": __( "Roll In", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "flip-in-x",
+											"label": __( "Flip In X", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "flip-in-y",
+											"label": __( "Flip In Y", 'bright-addons-blocks-library' )
+										}
+									]
 								}
 							],
 							"help": __( "Plays once when the block scrolls into view. Visitors who prefer reduced motion see no animation.", 'bright-addons-blocks-library' )
-						},
-						{
-							"key": "bablAnimDelay",
-							"type": "range",
-							"label": __( "Delay (ms)", 'bright-addons-blocks-library' ),
-							"min": 0,
-							"max": 2000,
-							"step": 50,
-							"show": {
-								"bablAnim": [
-									"fade",
-									"fade-up",
-									"fade-down",
-									"fade-left",
-									"fade-right",
-									"zoom-in",
-									"zoom-out"
-								]
-							}
 						},
 						{
 							"key": "bablAnimDur",
 							"type": "range",
 							"label": __( "Duration (ms)", 'bright-addons-blocks-library' ),
 							"min": 200,
-							"max": 2000,
+							"max": 3000,
+							"step": 50,
+							"help": __( "Slow 2000 · Normal 1000 · Fast 750", 'bright-addons-blocks-library' ),
+							"show": {
+								"bablAnim": [
+									"fade-in",
+									"fade-in-down",
+									"fade-in-left",
+									"fade-in-right",
+									"fade-in-up",
+									"zoom-in",
+									"zoom-in-down",
+									"zoom-in-left",
+									"zoom-in-right",
+									"zoom-in-up",
+									"zoom-out",
+									"bounce-in",
+									"bounce-in-down",
+									"bounce-in-left",
+									"bounce-in-right",
+									"bounce-in-up",
+									"slide-in-down",
+									"slide-in-left",
+									"slide-in-right",
+									"slide-in-up",
+									"rotate-in",
+									"rotate-in-down-left",
+									"rotate-in-down-right",
+									"rotate-in-up-left",
+									"rotate-in-up-right",
+									"bounce",
+									"flash",
+									"pulse",
+									"rubber-band",
+									"shake",
+									"head-shake",
+									"swing",
+									"tada",
+									"wobble",
+									"jello",
+									"light-speed-in-left",
+									"light-speed-in-right",
+									"roll-in",
+									"flip-in-x",
+									"flip-in-y"
+								]
+							}
+						},
+						{
+							"key": "bablAnimDelay",
+							"type": "range",
+							"label": __( "Delay (ms)", 'bright-addons-blocks-library' ),
+							"min": 0,
+							"max": 3000,
 							"step": 50,
 							"show": {
 								"bablAnim": [
-									"fade",
-									"fade-up",
-									"fade-down",
-									"fade-left",
-									"fade-right",
+									"fade-in",
+									"fade-in-down",
+									"fade-in-left",
+									"fade-in-right",
+									"fade-in-up",
 									"zoom-in",
-									"zoom-out"
+									"zoom-in-down",
+									"zoom-in-left",
+									"zoom-in-right",
+									"zoom-in-up",
+									"zoom-out",
+									"bounce-in",
+									"bounce-in-down",
+									"bounce-in-left",
+									"bounce-in-right",
+									"bounce-in-up",
+									"slide-in-down",
+									"slide-in-left",
+									"slide-in-right",
+									"slide-in-up",
+									"rotate-in",
+									"rotate-in-down-left",
+									"rotate-in-down-right",
+									"rotate-in-up-left",
+									"rotate-in-up-right",
+									"bounce",
+									"flash",
+									"pulse",
+									"rubber-band",
+									"shake",
+									"head-shake",
+									"swing",
+									"tada",
+									"wobble",
+									"jello",
+									"light-speed-in-left",
+									"light-speed-in-right",
+									"roll-in",
+									"flip-in-x",
+									"flip-in-y"
 								]
 							}
 						}
@@ -14346,77 +26535,316 @@
 							"key": "bablAnim",
 							"type": "select",
 							"label": __( "Animation", 'bright-addons-blocks-library' ),
-							"options": [
+							"groups": [
 								{
-									"value": "",
-									"label": __( "None", 'bright-addons-blocks-library' )
+									"label": __( "None", 'bright-addons-blocks-library' ),
+									"value": ""
 								},
 								{
-									"value": "fade",
-									"label": __( "Fade in", 'bright-addons-blocks-library' )
+									"label": __( "Fading", 'bright-addons-blocks-library' ),
+									"options": [
+										{
+											"value": "fade-in",
+											"label": __( "Fade In", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "fade-in-down",
+											"label": __( "Fade In Down", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "fade-in-left",
+											"label": __( "Fade In Left", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "fade-in-right",
+											"label": __( "Fade In Right", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "fade-in-up",
+											"label": __( "Fade In Up", 'bright-addons-blocks-library' )
+										}
+									]
 								},
 								{
-									"value": "fade-up",
-									"label": __( "Fade up", 'bright-addons-blocks-library' )
+									"label": __( "Zooming", 'bright-addons-blocks-library' ),
+									"options": [
+										{
+											"value": "zoom-in",
+											"label": __( "Zoom In", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "zoom-in-down",
+											"label": __( "Zoom In Down", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "zoom-in-left",
+											"label": __( "Zoom In Left", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "zoom-in-right",
+											"label": __( "Zoom In Right", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "zoom-in-up",
+											"label": __( "Zoom In Up", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "zoom-out",
+											"label": __( "Zoom Out", 'bright-addons-blocks-library' )
+										}
+									]
 								},
 								{
-									"value": "fade-down",
-									"label": __( "Fade down", 'bright-addons-blocks-library' )
+									"label": __( "Bouncing", 'bright-addons-blocks-library' ),
+									"options": [
+										{
+											"value": "bounce-in",
+											"label": __( "Bounce In", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "bounce-in-down",
+											"label": __( "Bounce In Down", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "bounce-in-left",
+											"label": __( "Bounce In Left", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "bounce-in-right",
+											"label": __( "Bounce In Right", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "bounce-in-up",
+											"label": __( "Bounce In Up", 'bright-addons-blocks-library' )
+										}
+									]
 								},
 								{
-									"value": "fade-left",
-									"label": __( "Fade from right", 'bright-addons-blocks-library' )
+									"label": __( "Sliding", 'bright-addons-blocks-library' ),
+									"options": [
+										{
+											"value": "slide-in-down",
+											"label": __( "Slide In Down", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "slide-in-left",
+											"label": __( "Slide In Left", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "slide-in-right",
+											"label": __( "Slide In Right", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "slide-in-up",
+											"label": __( "Slide In Up", 'bright-addons-blocks-library' )
+										}
+									]
 								},
 								{
-									"value": "fade-right",
-									"label": __( "Fade from left", 'bright-addons-blocks-library' )
+									"label": __( "Rotating", 'bright-addons-blocks-library' ),
+									"options": [
+										{
+											"value": "rotate-in",
+											"label": __( "Rotate In", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "rotate-in-down-left",
+											"label": __( "Rotate In Down Left", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "rotate-in-down-right",
+											"label": __( "Rotate In Down Right", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "rotate-in-up-left",
+											"label": __( "Rotate In Up Left", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "rotate-in-up-right",
+											"label": __( "Rotate In Up Right", 'bright-addons-blocks-library' )
+										}
+									]
 								},
 								{
-									"value": "zoom-in",
-									"label": __( "Zoom in", 'bright-addons-blocks-library' )
+									"label": __( "Attention seekers", 'bright-addons-blocks-library' ),
+									"options": [
+										{
+											"value": "bounce",
+											"label": __( "Bounce", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "flash",
+											"label": __( "Flash", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "pulse",
+											"label": __( "Pulse", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "rubber-band",
+											"label": __( "Rubber Band", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "shake",
+											"label": __( "Shake", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "head-shake",
+											"label": __( "Head Shake", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "swing",
+											"label": __( "Swing", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "tada",
+											"label": __( "Tada", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "wobble",
+											"label": __( "Wobble", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "jello",
+											"label": __( "Jello", 'bright-addons-blocks-library' )
+										}
+									]
 								},
 								{
-									"value": "zoom-out",
-									"label": __( "Zoom out", 'bright-addons-blocks-library' )
+									"label": __( "Light speed", 'bright-addons-blocks-library' ),
+									"options": [
+										{
+											"value": "light-speed-in-left",
+											"label": __( "Light Speed In Left", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "light-speed-in-right",
+											"label": __( "Light Speed In Right", 'bright-addons-blocks-library' )
+										}
+									]
+								},
+								{
+									"label": __( "Specials", 'bright-addons-blocks-library' ),
+									"options": [
+										{
+											"value": "roll-in",
+											"label": __( "Roll In", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "flip-in-x",
+											"label": __( "Flip In X", 'bright-addons-blocks-library' )
+										},
+										{
+											"value": "flip-in-y",
+											"label": __( "Flip In Y", 'bright-addons-blocks-library' )
+										}
+									]
 								}
 							],
 							"help": __( "Plays once when the block scrolls into view. Visitors who prefer reduced motion see no animation.", 'bright-addons-blocks-library' )
-						},
-						{
-							"key": "bablAnimDelay",
-							"type": "range",
-							"label": __( "Delay (ms)", 'bright-addons-blocks-library' ),
-							"min": 0,
-							"max": 2000,
-							"step": 50,
-							"show": {
-								"bablAnim": [
-									"fade",
-									"fade-up",
-									"fade-down",
-									"fade-left",
-									"fade-right",
-									"zoom-in",
-									"zoom-out"
-								]
-							}
 						},
 						{
 							"key": "bablAnimDur",
 							"type": "range",
 							"label": __( "Duration (ms)", 'bright-addons-blocks-library' ),
 							"min": 200,
-							"max": 2000,
+							"max": 3000,
+							"step": 50,
+							"help": __( "Slow 2000 · Normal 1000 · Fast 750", 'bright-addons-blocks-library' ),
+							"show": {
+								"bablAnim": [
+									"fade-in",
+									"fade-in-down",
+									"fade-in-left",
+									"fade-in-right",
+									"fade-in-up",
+									"zoom-in",
+									"zoom-in-down",
+									"zoom-in-left",
+									"zoom-in-right",
+									"zoom-in-up",
+									"zoom-out",
+									"bounce-in",
+									"bounce-in-down",
+									"bounce-in-left",
+									"bounce-in-right",
+									"bounce-in-up",
+									"slide-in-down",
+									"slide-in-left",
+									"slide-in-right",
+									"slide-in-up",
+									"rotate-in",
+									"rotate-in-down-left",
+									"rotate-in-down-right",
+									"rotate-in-up-left",
+									"rotate-in-up-right",
+									"bounce",
+									"flash",
+									"pulse",
+									"rubber-band",
+									"shake",
+									"head-shake",
+									"swing",
+									"tada",
+									"wobble",
+									"jello",
+									"light-speed-in-left",
+									"light-speed-in-right",
+									"roll-in",
+									"flip-in-x",
+									"flip-in-y"
+								]
+							}
+						},
+						{
+							"key": "bablAnimDelay",
+							"type": "range",
+							"label": __( "Delay (ms)", 'bright-addons-blocks-library' ),
+							"min": 0,
+							"max": 3000,
 							"step": 50,
 							"show": {
 								"bablAnim": [
-									"fade",
-									"fade-up",
-									"fade-down",
-									"fade-left",
-									"fade-right",
+									"fade-in",
+									"fade-in-down",
+									"fade-in-left",
+									"fade-in-right",
+									"fade-in-up",
 									"zoom-in",
-									"zoom-out"
+									"zoom-in-down",
+									"zoom-in-left",
+									"zoom-in-right",
+									"zoom-in-up",
+									"zoom-out",
+									"bounce-in",
+									"bounce-in-down",
+									"bounce-in-left",
+									"bounce-in-right",
+									"bounce-in-up",
+									"slide-in-down",
+									"slide-in-left",
+									"slide-in-right",
+									"slide-in-up",
+									"rotate-in",
+									"rotate-in-down-left",
+									"rotate-in-down-right",
+									"rotate-in-up-left",
+									"rotate-in-up-right",
+									"bounce",
+									"flash",
+									"pulse",
+									"rubber-band",
+									"shake",
+									"head-shake",
+									"swing",
+									"tada",
+									"wobble",
+									"jello",
+									"light-speed-in-left",
+									"light-speed-in-right",
+									"roll-in",
+									"flip-in-x",
+									"flip-in-y"
 								]
 							}
 						}
@@ -14425,4 +26853,210 @@
 			]
 		}
 	};
+	window.bablAnimations = [
+		{
+			"label": __( "None", 'bright-addons-blocks-library' ),
+			"value": ""
+		},
+		{
+			"label": __( "Fading", 'bright-addons-blocks-library' ),
+			"options": [
+				{
+					"value": "fade-in",
+					"label": __( "Fade In", 'bright-addons-blocks-library' )
+				},
+				{
+					"value": "fade-in-down",
+					"label": __( "Fade In Down", 'bright-addons-blocks-library' )
+				},
+				{
+					"value": "fade-in-left",
+					"label": __( "Fade In Left", 'bright-addons-blocks-library' )
+				},
+				{
+					"value": "fade-in-right",
+					"label": __( "Fade In Right", 'bright-addons-blocks-library' )
+				},
+				{
+					"value": "fade-in-up",
+					"label": __( "Fade In Up", 'bright-addons-blocks-library' )
+				}
+			]
+		},
+		{
+			"label": __( "Zooming", 'bright-addons-blocks-library' ),
+			"options": [
+				{
+					"value": "zoom-in",
+					"label": __( "Zoom In", 'bright-addons-blocks-library' )
+				},
+				{
+					"value": "zoom-in-down",
+					"label": __( "Zoom In Down", 'bright-addons-blocks-library' )
+				},
+				{
+					"value": "zoom-in-left",
+					"label": __( "Zoom In Left", 'bright-addons-blocks-library' )
+				},
+				{
+					"value": "zoom-in-right",
+					"label": __( "Zoom In Right", 'bright-addons-blocks-library' )
+				},
+				{
+					"value": "zoom-in-up",
+					"label": __( "Zoom In Up", 'bright-addons-blocks-library' )
+				},
+				{
+					"value": "zoom-out",
+					"label": __( "Zoom Out", 'bright-addons-blocks-library' )
+				}
+			]
+		},
+		{
+			"label": __( "Bouncing", 'bright-addons-blocks-library' ),
+			"options": [
+				{
+					"value": "bounce-in",
+					"label": __( "Bounce In", 'bright-addons-blocks-library' )
+				},
+				{
+					"value": "bounce-in-down",
+					"label": __( "Bounce In Down", 'bright-addons-blocks-library' )
+				},
+				{
+					"value": "bounce-in-left",
+					"label": __( "Bounce In Left", 'bright-addons-blocks-library' )
+				},
+				{
+					"value": "bounce-in-right",
+					"label": __( "Bounce In Right", 'bright-addons-blocks-library' )
+				},
+				{
+					"value": "bounce-in-up",
+					"label": __( "Bounce In Up", 'bright-addons-blocks-library' )
+				}
+			]
+		},
+		{
+			"label": __( "Sliding", 'bright-addons-blocks-library' ),
+			"options": [
+				{
+					"value": "slide-in-down",
+					"label": __( "Slide In Down", 'bright-addons-blocks-library' )
+				},
+				{
+					"value": "slide-in-left",
+					"label": __( "Slide In Left", 'bright-addons-blocks-library' )
+				},
+				{
+					"value": "slide-in-right",
+					"label": __( "Slide In Right", 'bright-addons-blocks-library' )
+				},
+				{
+					"value": "slide-in-up",
+					"label": __( "Slide In Up", 'bright-addons-blocks-library' )
+				}
+			]
+		},
+		{
+			"label": __( "Rotating", 'bright-addons-blocks-library' ),
+			"options": [
+				{
+					"value": "rotate-in",
+					"label": __( "Rotate In", 'bright-addons-blocks-library' )
+				},
+				{
+					"value": "rotate-in-down-left",
+					"label": __( "Rotate In Down Left", 'bright-addons-blocks-library' )
+				},
+				{
+					"value": "rotate-in-down-right",
+					"label": __( "Rotate In Down Right", 'bright-addons-blocks-library' )
+				},
+				{
+					"value": "rotate-in-up-left",
+					"label": __( "Rotate In Up Left", 'bright-addons-blocks-library' )
+				},
+				{
+					"value": "rotate-in-up-right",
+					"label": __( "Rotate In Up Right", 'bright-addons-blocks-library' )
+				}
+			]
+		},
+		{
+			"label": __( "Attention seekers", 'bright-addons-blocks-library' ),
+			"options": [
+				{
+					"value": "bounce",
+					"label": __( "Bounce", 'bright-addons-blocks-library' )
+				},
+				{
+					"value": "flash",
+					"label": __( "Flash", 'bright-addons-blocks-library' )
+				},
+				{
+					"value": "pulse",
+					"label": __( "Pulse", 'bright-addons-blocks-library' )
+				},
+				{
+					"value": "rubber-band",
+					"label": __( "Rubber Band", 'bright-addons-blocks-library' )
+				},
+				{
+					"value": "shake",
+					"label": __( "Shake", 'bright-addons-blocks-library' )
+				},
+				{
+					"value": "head-shake",
+					"label": __( "Head Shake", 'bright-addons-blocks-library' )
+				},
+				{
+					"value": "swing",
+					"label": __( "Swing", 'bright-addons-blocks-library' )
+				},
+				{
+					"value": "tada",
+					"label": __( "Tada", 'bright-addons-blocks-library' )
+				},
+				{
+					"value": "wobble",
+					"label": __( "Wobble", 'bright-addons-blocks-library' )
+				},
+				{
+					"value": "jello",
+					"label": __( "Jello", 'bright-addons-blocks-library' )
+				}
+			]
+		},
+		{
+			"label": __( "Light speed", 'bright-addons-blocks-library' ),
+			"options": [
+				{
+					"value": "light-speed-in-left",
+					"label": __( "Light Speed In Left", 'bright-addons-blocks-library' )
+				},
+				{
+					"value": "light-speed-in-right",
+					"label": __( "Light Speed In Right", 'bright-addons-blocks-library' )
+				}
+			]
+		},
+		{
+			"label": __( "Specials", 'bright-addons-blocks-library' ),
+			"options": [
+				{
+					"value": "roll-in",
+					"label": __( "Roll In", 'bright-addons-blocks-library' )
+				},
+				{
+					"value": "flip-in-x",
+					"label": __( "Flip In X", 'bright-addons-blocks-library' )
+				},
+				{
+					"value": "flip-in-y",
+					"label": __( "Flip In Y", 'bright-addons-blocks-library' )
+				}
+			]
+		}
+	];
 }( window.wp ) );

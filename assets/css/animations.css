@@ -1,0 +1,279 @@
+/**
+ * Entrance animations (every block, Section and Column).
+ *
+ * How it works, so it never breaks a layout:
+ * - Before it plays, an animated block is only made invisible (visibility: hidden). It keeps
+ *   its place and size, and nothing is moved or scaled, so the page never gets wider.
+ * - When the block scrolls into view, animations.js adds .is-animating: a keyframe animation
+ *   plays once. When it ends the class is swapped for .is-done, which removes every
+ *   transform, so fixed menus, sticky items and dropdowns inside the block work normally.
+ * - While an animation plays, the page is clipped sideways so a block sliding in from the
+ *   side can never cause a horizontal scrollbar.
+ * - Without JavaScript, or if the script fails, the block is shown after a moment anyway.
+ * - Visitors who prefer reduced motion see the blocks without animation.
+ */
+
+@media (scripting: enabled) {
+	.babl-anim:not(.is-animating):not(.is-done) {
+		visibility: hidden;
+	}
+	/* Safety net: show the block anyway if the script never runs. */
+	html:not(.babl-anim-ready) .babl-anim:not(.is-animating):not(.is-done) {
+		animation: babl-anim-failsafe 0s linear 3s forwards;
+	}
+}
+
+@keyframes babl-anim-failsafe {
+	to { visibility: visible; }
+}
+
+.babl-anim.is-animating {
+	visibility: visible;
+	animation-duration: var(--babl-anim-dur, 1000ms);
+	animation-delay: var(--babl-anim-delay, 0ms);
+	animation-fill-mode: both;
+	animation-timing-function: ease;
+	backface-visibility: hidden;
+}
+
+/* A block sliding in from the side must not make the page scroll sideways. */
+html.babl-anim-running,
+html.babl-anim-running body {
+	overflow-x: clip;
+}
+
+/* ---------- Fading ---------- */
+.babl-anim--fade-in.is-animating { animation-name: babl-fade-in; }
+.babl-anim--fade-in-up.is-animating { animation-name: babl-fade-in-up; }
+.babl-anim--fade-in-down.is-animating { animation-name: babl-fade-in-down; }
+.babl-anim--fade-in-left.is-animating { animation-name: babl-fade-in-left; }
+.babl-anim--fade-in-right.is-animating { animation-name: babl-fade-in-right; }
+
+@keyframes babl-fade-in { from { opacity: 0; } to { opacity: 1; } }
+@keyframes babl-fade-in-up { from { opacity: 0; transform: translate3d(0, 40px, 0); } to { opacity: 1; transform: none; } }
+@keyframes babl-fade-in-down { from { opacity: 0; transform: translate3d(0, -40px, 0); } to { opacity: 1; transform: none; } }
+@keyframes babl-fade-in-left { from { opacity: 0; transform: translate3d(-40px, 0, 0); } to { opacity: 1; transform: none; } }
+@keyframes babl-fade-in-right { from { opacity: 0; transform: translate3d(40px, 0, 0); } to { opacity: 1; transform: none; } }
+
+/* ---------- Zooming ---------- */
+.babl-anim--zoom-in.is-animating { animation-name: babl-zoom-in; }
+.babl-anim--zoom-in-up.is-animating { animation-name: babl-zoom-in-up; }
+.babl-anim--zoom-in-down.is-animating { animation-name: babl-zoom-in-down; }
+.babl-anim--zoom-in-left.is-animating { animation-name: babl-zoom-in-left; }
+.babl-anim--zoom-in-right.is-animating { animation-name: babl-zoom-in-right; }
+.babl-anim--zoom-out.is-animating { animation-name: babl-zoom-out; }
+
+@keyframes babl-zoom-in { from { opacity: 0; transform: scale3d(0.3, 0.3, 0.3); } 50% { opacity: 1; } to { opacity: 1; transform: none; } }
+@keyframes babl-zoom-in-up {
+	from { opacity: 0; transform: scale3d(0.1, 0.1, 0.1) translate3d(0, 600px, 0); animation-timing-function: cubic-bezier(0.55, 0.055, 0.675, 0.19); }
+	60% { opacity: 1; transform: scale3d(0.475, 0.475, 0.475) translate3d(0, -60px, 0); animation-timing-function: cubic-bezier(0.175, 0.885, 0.32, 1); }
+	to { opacity: 1; transform: none; }
+}
+@keyframes babl-zoom-in-down {
+	from { opacity: 0; transform: scale3d(0.1, 0.1, 0.1) translate3d(0, -600px, 0); animation-timing-function: cubic-bezier(0.55, 0.055, 0.675, 0.19); }
+	60% { opacity: 1; transform: scale3d(0.475, 0.475, 0.475) translate3d(0, 60px, 0); animation-timing-function: cubic-bezier(0.175, 0.885, 0.32, 1); }
+	to { opacity: 1; transform: none; }
+}
+@keyframes babl-zoom-in-left {
+	from { opacity: 0; transform: scale3d(0.1, 0.1, 0.1) translate3d(-600px, 0, 0); animation-timing-function: cubic-bezier(0.55, 0.055, 0.675, 0.19); }
+	60% { opacity: 1; transform: scale3d(0.475, 0.475, 0.475) translate3d(10px, 0, 0); animation-timing-function: cubic-bezier(0.175, 0.885, 0.32, 1); }
+	to { opacity: 1; transform: none; }
+}
+@keyframes babl-zoom-in-right {
+	from { opacity: 0; transform: scale3d(0.1, 0.1, 0.1) translate3d(600px, 0, 0); animation-timing-function: cubic-bezier(0.55, 0.055, 0.675, 0.19); }
+	60% { opacity: 1; transform: scale3d(0.475, 0.475, 0.475) translate3d(-10px, 0, 0); animation-timing-function: cubic-bezier(0.175, 0.885, 0.32, 1); }
+	to { opacity: 1; transform: none; }
+}
+@keyframes babl-zoom-out { from { opacity: 0; transform: scale3d(1.08, 1.08, 1.08); } to { opacity: 1; transform: none; } }
+
+/* ---------- Bouncing ---------- */
+.babl-anim--bounce-in.is-animating { animation-name: babl-bounce-in; }
+.babl-anim--bounce-in-up.is-animating { animation-name: babl-bounce-in-up; }
+.babl-anim--bounce-in-down.is-animating { animation-name: babl-bounce-in-down; }
+.babl-anim--bounce-in-left.is-animating { animation-name: babl-bounce-in-left; }
+.babl-anim--bounce-in-right.is-animating { animation-name: babl-bounce-in-right; }
+.babl-anim--bounce-in.is-animating,
+.babl-anim--bounce-in-up.is-animating,
+.babl-anim--bounce-in-down.is-animating,
+.babl-anim--bounce-in-left.is-animating,
+.babl-anim--bounce-in-right.is-animating {
+	animation-timing-function: cubic-bezier(0.215, 0.61, 0.355, 1);
+}
+
+@keyframes babl-bounce-in {
+	from { opacity: 0; transform: scale3d(0.3, 0.3, 0.3); }
+	20% { transform: scale3d(1.1, 1.1, 1.1); }
+	40% { transform: scale3d(0.9, 0.9, 0.9); }
+	60% { opacity: 1; transform: scale3d(1.03, 1.03, 1.03); }
+	80% { transform: scale3d(0.97, 0.97, 0.97); }
+	to { opacity: 1; transform: none; }
+}
+@keyframes babl-bounce-in-up {
+	from { opacity: 0; transform: translate3d(0, 600px, 0) scaleY(4); }
+	60% { opacity: 1; transform: translate3d(0, -20px, 0) scaleY(0.9); }
+	75% { transform: translate3d(0, 10px, 0) scaleY(0.95); }
+	90% { transform: translate3d(0, -5px, 0) scaleY(0.985); }
+	to { opacity: 1; transform: none; }
+}
+@keyframes babl-bounce-in-down {
+	from { opacity: 0; transform: translate3d(0, -600px, 0) scaleY(3); }
+	60% { opacity: 1; transform: translate3d(0, 25px, 0) scaleY(0.9); }
+	75% { transform: translate3d(0, -10px, 0) scaleY(0.95); }
+	90% { transform: translate3d(0, 5px, 0) scaleY(0.985); }
+	to { opacity: 1; transform: none; }
+}
+@keyframes babl-bounce-in-left {
+	from { opacity: 0; transform: translate3d(-600px, 0, 0) scaleX(3); }
+	60% { opacity: 1; transform: translate3d(25px, 0, 0) scaleX(1); }
+	75% { transform: translate3d(-10px, 0, 0) scaleX(0.98); }
+	90% { transform: translate3d(5px, 0, 0) scaleX(0.995); }
+	to { opacity: 1; transform: none; }
+}
+@keyframes babl-bounce-in-right {
+	from { opacity: 0; transform: translate3d(600px, 0, 0) scaleX(3); }
+	60% { opacity: 1; transform: translate3d(-25px, 0, 0) scaleX(1); }
+	75% { transform: translate3d(10px, 0, 0) scaleX(0.98); }
+	90% { transform: translate3d(-5px, 0, 0) scaleX(0.995); }
+	to { opacity: 1; transform: none; }
+}
+
+/* ---------- Sliding ---------- */
+.babl-anim--slide-in-up.is-animating { animation-name: babl-slide-in-up; }
+.babl-anim--slide-in-down.is-animating { animation-name: babl-slide-in-down; }
+.babl-anim--slide-in-left.is-animating { animation-name: babl-slide-in-left; }
+.babl-anim--slide-in-right.is-animating { animation-name: babl-slide-in-right; }
+
+@keyframes babl-slide-in-up { from { transform: translate3d(0, 100%, 0); } to { transform: none; } }
+@keyframes babl-slide-in-down { from { transform: translate3d(0, -100%, 0); } to { transform: none; } }
+@keyframes babl-slide-in-left { from { transform: translate3d(-100%, 0, 0); } to { transform: none; } }
+@keyframes babl-slide-in-right { from { transform: translate3d(100%, 0, 0); } to { transform: none; } }
+
+/* ---------- Rotating ---------- */
+.babl-anim--rotate-in.is-animating { animation-name: babl-rotate-in; transform-origin: center; }
+.babl-anim--rotate-in-down-left.is-animating { animation-name: babl-rotate-in-down-left; transform-origin: left bottom; }
+.babl-anim--rotate-in-down-right.is-animating { animation-name: babl-rotate-in-down-right; transform-origin: right bottom; }
+.babl-anim--rotate-in-up-left.is-animating { animation-name: babl-rotate-in-up-left; transform-origin: left bottom; }
+.babl-anim--rotate-in-up-right.is-animating { animation-name: babl-rotate-in-up-right; transform-origin: right bottom; }
+
+@keyframes babl-rotate-in { from { opacity: 0; transform: rotate3d(0, 0, 1, -200deg); } to { opacity: 1; transform: none; } }
+@keyframes babl-rotate-in-down-left { from { opacity: 0; transform: rotate3d(0, 0, 1, -45deg); } to { opacity: 1; transform: none; } }
+@keyframes babl-rotate-in-down-right { from { opacity: 0; transform: rotate3d(0, 0, 1, 45deg); } to { opacity: 1; transform: none; } }
+@keyframes babl-rotate-in-up-left { from { opacity: 0; transform: rotate3d(0, 0, 1, 45deg); } to { opacity: 1; transform: none; } }
+@keyframes babl-rotate-in-up-right { from { opacity: 0; transform: rotate3d(0, 0, 1, -90deg); } to { opacity: 1; transform: none; } }
+
+/* ---------- Light speed and specials ---------- */
+.babl-anim--light-speed-in-right.is-animating { animation-name: babl-light-speed-in-right; animation-timing-function: ease-out; }
+.babl-anim--light-speed-in-left.is-animating { animation-name: babl-light-speed-in-left; animation-timing-function: ease-out; }
+.babl-anim--roll-in.is-animating { animation-name: babl-roll-in; }
+.babl-anim--flip-in-x.is-animating { animation-name: babl-flip-in-x; }
+.babl-anim--flip-in-y.is-animating { animation-name: babl-flip-in-y; }
+
+@keyframes babl-light-speed-in-right {
+	from { opacity: 0; transform: translate3d(100%, 0, 0) skewX(-30deg); }
+	60% { opacity: 1; transform: skewX(20deg); }
+	80% { transform: skewX(-5deg); }
+	to { opacity: 1; transform: none; }
+}
+@keyframes babl-light-speed-in-left {
+	from { opacity: 0; transform: translate3d(-100%, 0, 0) skewX(30deg); }
+	60% { opacity: 1; transform: skewX(-20deg); }
+	80% { transform: skewX(5deg); }
+	to { opacity: 1; transform: none; }
+}
+@keyframes babl-roll-in { from { opacity: 0; transform: translate3d(-100%, 0, 0) rotate3d(0, 0, 1, -120deg); } to { opacity: 1; transform: none; } }
+@keyframes babl-flip-in-x {
+	from { opacity: 0; transform: perspective(400px) rotate3d(1, 0, 0, 90deg); animation-timing-function: ease-in; }
+	40% { transform: perspective(400px) rotate3d(1, 0, 0, -20deg); animation-timing-function: ease-in; }
+	60% { opacity: 1; transform: perspective(400px) rotate3d(1, 0, 0, 10deg); }
+	80% { transform: perspective(400px) rotate3d(1, 0, 0, -5deg); }
+	to { opacity: 1; transform: none; }
+}
+@keyframes babl-flip-in-y {
+	from { opacity: 0; transform: perspective(400px) rotate3d(0, 1, 0, 90deg); animation-timing-function: ease-in; }
+	40% { transform: perspective(400px) rotate3d(0, 1, 0, -20deg); animation-timing-function: ease-in; }
+	60% { opacity: 1; transform: perspective(400px) rotate3d(0, 1, 0, 10deg); }
+	80% { transform: perspective(400px) rotate3d(0, 1, 0, -5deg); }
+	to { opacity: 1; transform: none; }
+}
+
+/* ---------- Attention seekers (the block is visible, then moves) ---------- */
+.babl-anim--bounce.is-animating { animation-name: babl-bounce; transform-origin: center bottom; }
+.babl-anim--flash.is-animating { animation-name: babl-flash; }
+.babl-anim--pulse.is-animating { animation-name: babl-pulse; animation-timing-function: ease-in-out; }
+.babl-anim--rubber-band.is-animating { animation-name: babl-rubber-band; }
+.babl-anim--shake.is-animating { animation-name: babl-shake; }
+.babl-anim--head-shake.is-animating { animation-name: babl-head-shake; animation-timing-function: ease-in-out; }
+.babl-anim--swing.is-animating { animation-name: babl-swing; transform-origin: top center; }
+.babl-anim--tada.is-animating { animation-name: babl-tada; }
+.babl-anim--wobble.is-animating { animation-name: babl-wobble; }
+.babl-anim--jello.is-animating { animation-name: babl-jello; transform-origin: center; }
+
+@keyframes babl-bounce {
+	from, 20%, 53%, to { transform: none; animation-timing-function: cubic-bezier(0.215, 0.61, 0.355, 1); }
+	40%, 43% { transform: translate3d(0, -30px, 0) scaleY(1.1); animation-timing-function: cubic-bezier(0.755, 0.05, 0.855, 0.06); }
+	70% { transform: translate3d(0, -15px, 0) scaleY(1.05); animation-timing-function: cubic-bezier(0.755, 0.05, 0.855, 0.06); }
+	80% { transform: translate3d(0, 0, 0) scaleY(0.95); }
+	90% { transform: translate3d(0, -4px, 0) scaleY(1.02); }
+}
+@keyframes babl-flash { from, 50%, to { opacity: 1; } 25%, 75% { opacity: 0; } }
+@keyframes babl-pulse { from, to { transform: none; } 50% { transform: scale3d(1.05, 1.05, 1.05); } }
+@keyframes babl-rubber-band {
+	from, to { transform: none; }
+	30% { transform: scale3d(1.25, 0.75, 1); }
+	40% { transform: scale3d(0.75, 1.25, 1); }
+	50% { transform: scale3d(1.15, 0.85, 1); }
+	65% { transform: scale3d(0.95, 1.05, 1); }
+	75% { transform: scale3d(1.05, 0.95, 1); }
+}
+@keyframes babl-shake {
+	from, to { transform: none; }
+	10%, 30%, 50%, 70%, 90% { transform: translate3d(-10px, 0, 0); }
+	20%, 40%, 60%, 80% { transform: translate3d(10px, 0, 0); }
+}
+@keyframes babl-head-shake {
+	0%, 50% { transform: none; }
+	6.5% { transform: translateX(-6px) rotateY(-9deg); }
+	18.5% { transform: translateX(5px) rotateY(7deg); }
+	31.5% { transform: translateX(-3px) rotateY(-5deg); }
+	43.5% { transform: translateX(2px) rotateY(3deg); }
+}
+@keyframes babl-swing {
+	20% { transform: rotate3d(0, 0, 1, 15deg); }
+	40% { transform: rotate3d(0, 0, 1, -10deg); }
+	60% { transform: rotate3d(0, 0, 1, 5deg); }
+	80% { transform: rotate3d(0, 0, 1, -5deg); }
+	to { transform: none; }
+}
+@keyframes babl-tada {
+	from, to { transform: none; }
+	10%, 20% { transform: scale3d(0.9, 0.9, 0.9) rotate3d(0, 0, 1, -3deg); }
+	30%, 50%, 70%, 90% { transform: scale3d(1.1, 1.1, 1.1) rotate3d(0, 0, 1, 3deg); }
+	40%, 60%, 80% { transform: scale3d(1.1, 1.1, 1.1) rotate3d(0, 0, 1, -3deg); }
+}
+@keyframes babl-wobble {
+	from, to { transform: none; }
+	15% { transform: translate3d(-25%, 0, 0) rotate3d(0, 0, 1, -5deg); }
+	30% { transform: translate3d(20%, 0, 0) rotate3d(0, 0, 1, 3deg); }
+	45% { transform: translate3d(-15%, 0, 0) rotate3d(0, 0, 1, -3deg); }
+	60% { transform: translate3d(10%, 0, 0) rotate3d(0, 0, 1, 2deg); }
+	75% { transform: translate3d(-5%, 0, 0) rotate3d(0, 0, 1, -1deg); }
+}
+@keyframes babl-jello {
+	from, 11.1%, to { transform: none; }
+	22.2% { transform: skewX(-12.5deg) skewY(-12.5deg); }
+	33.3% { transform: skewX(6.25deg) skewY(6.25deg); }
+	44.4% { transform: skewX(-3.125deg) skewY(-3.125deg); }
+	55.5% { transform: skewX(1.5625deg) skewY(1.5625deg); }
+	66.6% { transform: skewX(-0.78125deg) skewY(-0.78125deg); }
+	77.7% { transform: skewX(0.390625deg) skewY(0.390625deg); }
+	88.8% { transform: skewX(-0.1953125deg) skewY(-0.1953125deg); }
+}
+
+/* Reduced motion: no movement, the block is simply shown. */
+@media (prefers-reduced-motion: reduce) {
+	.babl-anim,
+	.babl-anim.is-animating {
+		visibility: visible !important;
+		animation: none !important;
+	}
+}

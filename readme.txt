@@ -4,7 +4,7 @@ Tags: blocks, gutenberg blocks, block editor, page builder, animation
 Requires at least: 6.5
 Tested up to: 7.1
 Requires PHP: 7.4
-Stable tag: 1.5.0
+Stable tag: 1.5.1
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -36,7 +36,7 @@ When several fit a page, the most specific one wins. Mega menus are designed her
 * **Works with your theme.** Blocks follow your theme's fonts and work with block themes and classic themes. Wide and full-width alignment is supported.
 * **SEO-friendly.** Real headings you choose, clean markup and optional FAQ, Recipe and Event schema (JSON-LD).
 * **Live preview.** What you see in the editor is exactly what visitors see.
-* **Entrance animations on every block.** Fade, slide or zoom in when the block scrolls into view, with delay and duration – set in the block sidebar, no code. Visitors who prefer reduced motion see no animation.
+* **Entrance animations on every block.** 40 animations, the full Elementor set and more: fading, zooming, bouncing, sliding, rotating, light speed, roll in, flip in and attention seekers (bounce, flash, pulse, rubber band, shake, head shake, swing, tada, wobble, jello), with duration and delay – set in the block sidebar, no code. Animations never change your layout or make the page scroll sideways, and visitors who prefer reduced motion see no animation.
 * **Translation ready and WPML compatible.** Every text in the plugin can be translated, and a wpml-config.xml tells WPML which block settings hold text, so headings, buttons, list items, tabs, reviews and links of every block show up in the WPML Advanced Translation Editor. Headers, footers and mega menus from the Header & Footer Builder can be translated too.
 
 = The 54 blocks =
@@ -150,7 +150,7 @@ Yes. All texts of the plugin are translation ready (text domain bright-addons-bl
 
 = How do I add an entrance animation? =
 
-Select any block and open "Entrance animation" in the sidebar. Choose the animation, then the delay and duration. It plays once when the block scrolls into view.
+Select any block and open "Entrance animation" in the sidebar (for Section and Column it is in their own settings). Choose one of the 40 animations, then the duration and delay. It plays once when the block scrolls into view, and never changes your layout.
 
 = Does the FAQ block add schema? =
 
@@ -219,6 +219,12 @@ All JavaScript and CSS in the plugin is the original, human-readable source. The
 
 == Changelog ==
 
+= 1.5.1 =
+* Fixed: entrance animations could break the layout – on phones the page became wider and scrolled sideways, and some animated blocks stayed hidden. The animations were rebuilt: a block now waits invisible in its own place (nothing is moved before it plays), the page can never scroll sideways while an animation runs, and nothing is left on the block when it ends, so menus, sticky items and dropdowns inside it keep working.
+* New: 40 entrance animations, the full Elementor set and more, in groups – Fading, Zooming, Bouncing, Sliding, Rotating, Attention seekers, Light speed and Specials – for every block and for Section and Column.
+* Improved: blocks that are already on screen when the page opens now animate too.
+* Animations chosen before keep working; their names are updated automatically.
+
 = 1.5.0 =
 * New: Entrance animations for every block (fade, fade up/down, slide from left/right, zoom in/out) with delay and duration, in the block sidebar.
 * New: WPML compatibility. A wpml-config.xml lists the text settings of every block, so they can be translated in the WPML Advanced Translation Editor; Header & Footer Builder templates are translatable too.
@@ -260,6 +266,9 @@ All JavaScript and CSS in the plugin is the original, human-readable source. The
 * First release with 25 blocks.
 
 == Upgrade Notice ==
+
+= 1.5.1 =
+Fixes entrance animations that could break the layout on phones, and adds 40 animations (the full Elementor set).
 
 = 1.5.0 =
 Entrance animations on every block, WPML compatibility, gallery filter, masonry and carousel, "See more" for long reviews and icons in tabs.

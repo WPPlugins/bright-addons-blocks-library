@@ -16,7 +16,6 @@
 	--bs-bgc: initial; --bs-bgi: initial; --bs-bgp: initial; --bs-bgs: initial; --bs-bgr: initial;
 	--bs-ov: initial; --bs-ov-o: initial; --bs-color: initial; --bs-bd: initial;
 	--bs-rad-d: initial; --bs-rad-t: initial; --bs-rad-m: initial;
-	--bs-delay: initial; --bs-dur: initial;
 
 	--bs-gap-now: var(--bs-gap-d, 32px);
 	position: relative;
@@ -138,23 +137,6 @@
 .babl-section.has-shadow-xl, .babl-column.has-shadow-xl { box-shadow: 0 30px 80px rgba(20, 18, 43, 0.18); }
 .babl-section.has-shadow-glow, .babl-column.has-shadow-glow { box-shadow: 0 18px 50px rgba(111, 78, 251, 0.28); }
 
-/* Shared – entrance animation (only once layout-view.js has marked the element). */
-.babl-anim.is-waiting {
-	opacity: 0;
-}
-.babl-anim.is-waiting.babl-anim--fade-up { transform: translateY(40px); }
-.babl-anim.is-waiting.babl-anim--fade-down { transform: translateY(-40px); }
-.babl-anim.is-waiting.babl-anim--fade-left { transform: translateX(40px); }
-.babl-anim.is-waiting.babl-anim--fade-right { transform: translateX(-40px); }
-.babl-anim.is-waiting.babl-anim--zoom-in { transform: scale(0.92); }
-.babl-anim.is-waiting.babl-anim--zoom-out { transform: scale(1.08); }
-.babl-section.babl-anim.is-shown {
-	transition: opacity var(--bs-dur, 700ms) ease var(--bs-delay, 0ms), transform var(--bs-dur, 700ms) cubic-bezier(0.22, 1, 0.36, 1) var(--bs-delay, 0ms);
-}
-.babl-column.babl-anim.is-shown {
-	transition: opacity var(--bc-dur, 700ms) ease var(--bc-delay, 0ms), transform var(--bc-dur, 700ms) cubic-bezier(0.22, 1, 0.36, 1) var(--bc-delay, 0ms);
-}
-
 /* Shared – visibility per device */
 @media (min-width: 1025px) {
 	.babl-hide-d:not(.babl-is-editor) { display: none !important; }
@@ -204,6 +186,3 @@
 	.babl-shape { height: calc(var(--shape-h, 80px) * 0.6); }
 }
 
-@media (prefers-reduced-motion: reduce) {
-	.babl-anim.is-waiting { opacity: 1; transform: none; }
-}
