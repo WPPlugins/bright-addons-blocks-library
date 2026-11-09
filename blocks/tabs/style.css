@@ -127,3 +127,34 @@
 		flex-direction: row;
 	}
 }
+
+/* Tab icons */
+.babl-tabs__tab {
+	display: inline-flex;
+	align-items: center;
+	gap: 8px;
+}
+.babl-tabs--icon-top .babl-tabs__tab {
+	flex-direction: column;
+	gap: 6px;
+	text-align: center;
+}
+.babl-tabs--icon-right .babl-tabs__tab {
+	flex-direction: row-reverse;
+}
+.babl-tabs__icon {
+	display: inline-flex;
+	flex: none;
+	color: var(--babl-tab-icon, currentColor);
+}
+.babl-tabs__icon svg {
+	width: var(--babl-tab-icon-size, 18px);
+	height: var(--babl-tab-icon-size, 18px);
+}
+.babl-tabs__tab[aria-selected="true"] .babl-tabs__icon {
+	color: var(--babl-tab-icon, currentColor);
+}
+/* Rich content from the visual editor */
+.babl-tabs__panel > :first-child { margin-top: 0; }
+.babl-tabs__panel > :last-child { margin-bottom: 0; }
+.babl-tabs__panel :where(ul, ol) { padding-left: 1.3em; }

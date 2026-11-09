@@ -64,6 +64,10 @@ final class BABL_Plugin {
 	 * @return void
 	 */
 	public function editor_sources() {
+		// The visual editor used by rich text fields (the classic editor, TinyMCE).
+		if ( function_exists( 'wp_enqueue_editor' ) ) {
+			wp_enqueue_editor();
+		}
 		$sources = apply_filters( 'babl_editor_sources', array() );
 		if ( empty( $sources ) || ! is_array( $sources ) ) {
 			return;
@@ -87,17 +91,51 @@ final class BABL_Plugin {
 	}
 
 	/**
-	 * Slugs of every block in the plugin, read from the blocks folder.
+	 * Every block this plugin registers: its own blocks plus blocks from other
+	 * plugins that use the same editor (Bright Addons Pro adds its folder through
+	 * the `babl_block_folders` filter). Keys are used on the settings page.
+	 *
+	 * @return array[] key => array( 'path' => folder, 'pro' => bool )
+	 */
+	public static function blocks() {
+		$blocks = array();
+		foreach ( (array) glob( BABL_PATH . 'blocks/*/block.json' ) as $file ) {
+			$blocks[ basename( dirname( $file ) ) ] = array(
+				'path' => dirname( $file ),
+				'pro'  => false,
+			);
+		}
+		ksort( $blocks );
+		/**
+		 * Extra block folders: a list of array( 'dir' => absolute path of a folder that
+		 * holds one sub-folder per block, 'prefix' => settings key prefix ).
+		 */
+		$folders = apply_filters( 'babl_block_folders', array() );
+		foreach ( is_array( $folders ) ? $folders : array() as $folder ) {
+			if ( empty( $folder['dir'] ) || ! is_dir( $folder['dir'] ) ) {
+				continue;
+			}
+			$prefix = isset( $folder['prefix'] ) ? sanitize_key( $folder['prefix'] ) : 'pro-';
+			$extra  = array();
+			foreach ( (array) glob( trailingslashit( $folder['dir'] ) . '*/block.json' ) as $file ) {
+				$extra[ $prefix . basename( dirname( $file ) ) ] = array(
+					'path' => dirname( $file ),
+					'pro'  => true,
+				);
+			}
+			ksort( $extra );
+			$blocks = array_merge( $blocks, $extra );
+		}
+		return $blocks;
+	}
+
+	/**
+	 * Settings keys of every block (see blocks()).
 	 *
 	 * @return string[]
 	 */
 	public static function block_slugs() {
-		$slugs = array();
-		foreach ( (array) glob( BABL_PATH . 'blocks/*/block.json' ) as $file ) {
-			$slugs[] = basename( dirname( $file ) );
-		}
-		sort( $slugs );
-		return $slugs;
+		return array_keys( self::blocks() );
 	}
 
 	/**
@@ -128,18 +166,23 @@ final class BABL_Plugin {
 		wp_register_script(
 			'babl-editor',
 			BABL_URL . 'assets/js/editor.js',
-			array( 'babl-blocks-config', 'wp-blocks', 'wp-element', 'wp-block-editor', 'wp-components', 'wp-server-side-render', 'wp-i18n', 'wp-data', 'wp-core-data' ),
+			// Plugins that add blocks put their own settings script in front of the editor.
+			array_merge(
+				array( 'babl-blocks-config' ),
+				(array) apply_filters( 'babl_editor_script_deps', array() ),
+				array( 'wp-blocks', 'wp-element', 'wp-block-editor', 'wp-components', 'wp-server-side-render', 'wp-i18n', 'wp-data', 'wp-core-data' )
+			),
 			BABL_VERSION,
 			true
 		);
 
 		$blocks   = array();
 		$disabled = self::disabled_blocks();
-		foreach ( self::block_slugs() as $slug ) {
+		foreach ( self::blocks() as $slug => $block ) {
 			if ( in_array( $slug, $disabled, true ) ) {
 				continue;
 			}
-			$meta = wp_json_file_decode( BABL_PATH . 'blocks/' . $slug . '/block.json', array( 'associative' => true ) );
+			$meta = wp_json_file_decode( $block['path'] . '/block.json', array( 'associative' => true ) );
 			if ( is_array( $meta ) && isset( $meta['name'] ) ) {
 				$blocks[ $meta['name'] ] = isset( $meta['icon'] ) ? $meta['icon'] : 'block-default';
 			}
@@ -179,7 +222,7 @@ final class BABL_Plugin {
 	 */
 	public function register_blocks() {
 		$disabled = self::disabled_blocks();
-		foreach ( self::block_slugs() as $slug ) {
+		foreach ( self::blocks() as $slug => $block ) {
 			if ( in_array( $slug, $disabled, true ) ) {
 				continue;
 			}
@@ -188,7 +231,7 @@ final class BABL_Plugin {
 				// Keep rendering saved blocks, but hide the block from the inserter.
 				$args['supports'] = array( 'inserter' => false );
 			}
-			$path = BABL_PATH . 'blocks/' . $slug;
+			$path = $block['path'];
 			if ( $args ) {
 				$meta             = wp_json_file_decode( $path . '/block.json', array( 'associative' => true ) );
 				$args['supports'] = array_merge( isset( $meta['supports'] ) ? (array) $meta['supports'] : array(), $args['supports'] );

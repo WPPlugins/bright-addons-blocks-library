@@ -1,0 +1,425 @@
+<wpml-config>
+	<gutenberg-blocks>
+		<gutenberg-block type="bright-addons/advanced-heading" translate="1">
+			<key name="preTitle" />
+			<key name="title" />
+			<key name="highlight" />
+			<key name="afterTitle" />
+			<key name="subtitle" />
+		</gutenberg-block>
+		<gutenberg-block type="bright-addons/info-box" translate="1">
+			<key name="title" />
+			<key name="text" />
+			<key name="linkText" />
+			<key name="linkUrl" />
+			<key name="tagText" />
+			<key name="tagUrl" />
+		</gutenberg-block>
+		<gutenberg-block type="bright-addons/icon-list" translate="1">
+			<key name="items">
+				<key name="*">
+					<key name="text" />
+					<key name="url" />
+					<key name="tagText" />
+					<key name="tagUrl" />
+				</key>
+			</key>
+		</gutenberg-block>
+		<gutenberg-block type="bright-addons/dual-button" translate="1">
+			<key name="primaryText" />
+			<key name="primaryUrl" />
+			<key name="secondaryText" />
+			<key name="secondaryUrl" />
+			<key name="connector" />
+		</gutenberg-block>
+		<gutenberg-block type="bright-addons/team-member" translate="1">
+			<key name="name" />
+			<key name="role" />
+			<key name="bio" />
+			<key name="socials">
+				<key name="*">
+					<key name="url" />
+				</key>
+			</key>
+		</gutenberg-block>
+		<gutenberg-block type="bright-addons/counter" translate="1">
+			<key name="prefix" />
+			<key name="suffix" />
+			<key name="label" />
+		</gutenberg-block>
+		<gutenberg-block type="bright-addons/progress-bar" translate="1">
+			<key name="items">
+				<key name="*">
+					<key name="label" />
+				</key>
+			</key>
+		</gutenberg-block>
+		<gutenberg-block type="bright-addons/faq" translate="1">
+			<key name="items">
+				<key name="*">
+					<key name="question" />
+					<key name="answer" />
+				</key>
+			</key>
+		</gutenberg-block>
+		<gutenberg-block type="bright-addons/tabs" translate="1">
+			<key name="tabs">
+				<key name="*">
+					<key name="title" />
+					<key name="content" />
+				</key>
+			</key>
+		</gutenberg-block>
+		<gutenberg-block type="bright-addons/flip-box" translate="1">
+			<key name="frontTitle" />
+			<key name="frontText" />
+			<key name="backTitle" />
+			<key name="backText" />
+			<key name="buttonText" />
+			<key name="buttonUrl" />
+		</gutenberg-block>
+		<gutenberg-block type="bright-addons/card" translate="1">
+			<key name="badge" />
+			<key name="title" />
+			<key name="text" />
+			<key name="buttonText" />
+			<key name="buttonUrl" />
+		</gutenberg-block>
+		<gutenberg-block type="bright-addons/alert" translate="1">
+			<key name="title" />
+			<key name="text" />
+		</gutenberg-block>
+		<gutenberg-block type="bright-addons/star-rating" translate="1">
+			<key name="label" />
+		</gutenberg-block>
+		<gutenberg-block type="bright-addons/testimonial-carousel" translate="1">
+			<key name="items">
+				<key name="*">
+					<key name="quote" />
+					<key name="name" />
+					<key name="role" />
+				</key>
+			</key>
+			<key name="moreText" />
+			<key name="lessText" />
+		</gutenberg-block>
+		<gutenberg-block type="bright-addons/countdown" translate="1">
+			<key name="expiredText" />
+			<key name="labelDays" />
+			<key name="labelHours" />
+			<key name="labelMinutes" />
+			<key name="labelSeconds" />
+		</gutenberg-block>
+		<gutenberg-block type="bright-addons/pricing-table" translate="1">
+			<key name="title" />
+			<key name="description" />
+			<key name="currency" />
+			<key name="price" />
+			<key name="period" />
+			<key name="originalPrice" />
+			<key name="buttonText" />
+			<key name="buttonUrl" />
+			<key name="features">
+				<key name="*">
+					<key name="text" />
+				</key>
+			</key>
+			<key name="badge" />
+		</gutenberg-block>
+		<gutenberg-block type="bright-addons/call-to-action" translate="1">
+			<key name="eyebrow" />
+			<key name="title" />
+			<key name="text" />
+			<key name="buttonText" />
+			<key name="buttonUrl" />
+			<key name="secondaryText" />
+			<key name="secondaryUrl" />
+		</gutenberg-block>
+		<gutenberg-block type="bright-addons/pros-cons" translate="1">
+			<key name="prosTitle" />
+			<key name="pros" />
+			<key name="consTitle" />
+			<key name="cons" />
+		</gutenberg-block>
+		<gutenberg-block type="bright-addons/review-score" translate="1">
+			<key name="title" />
+			<key name="verdict" />
+			<key name="summary" />
+			<key name="criteria">
+				<key name="*">
+					<key name="label" />
+				</key>
+			</key>
+		</gutenberg-block>
+		<gutenberg-block type="bright-addons/coupon-code" translate="1">
+			<key name="title" />
+			<key name="text" />
+			<key name="code" />
+			<key name="expires" />
+			<key name="copyText" />
+			<key name="copiedText" />
+			<key name="linkText" />
+			<key name="linkUrl" />
+		</gutenberg-block>
+		<gutenberg-block type="bright-addons/image-comparison" translate="1">
+			<key name="beforeLabel" />
+			<key name="afterLabel" />
+		</gutenberg-block>
+		<gutenberg-block type="bright-addons/logo-carousel" translate="1">
+			<key name="logos">
+				<key name="*">
+					<key name="name" />
+					<key name="url" />
+				</key>
+			</key>
+		</gutenberg-block>
+		<gutenberg-block type="bright-addons/stat-card" translate="1">
+			<key name="label" />
+			<key name="value" />
+			<key name="change" />
+			<key name="period" />
+			<key name="sparkline" />
+		</gutenberg-block>
+		<gutenberg-block type="bright-addons/feature-list" translate="1">
+			<key name="items">
+				<key name="*">
+					<key name="title" />
+					<key name="text" />
+				</key>
+			</key>
+		</gutenberg-block>
+		<gutenberg-block type="bright-addons/post-grid" translate="1">
+			<key name="readMoreText" />
+		</gutenberg-block>
+		<gutenberg-block type="bright-addons/advanced-divider" translate="1">
+			<key name="text" />
+		</gutenberg-block>
+		<gutenberg-block type="bright-addons/ajax-search" translate="1">
+			<key name="placeholder" />
+			<key name="buttonText" />
+			<key name="viewAllText" />
+			<key name="noResults" />
+		</gutenberg-block>
+		<gutenberg-block type="bright-addons/blockquote" translate="1">
+			<key name="quote" />
+			<key name="author" />
+			<key name="role" />
+			<key name="sourceUrl" />
+		</gutenberg-block>
+		<gutenberg-block type="bright-addons/code-block" translate="1">
+			<key name="code" />
+			<key name="fileName" />
+			<key name="languageLabel" />
+			<key name="highlightLines" />
+			<key name="copyText" />
+			<key name="copiedText" />
+		</gutenberg-block>
+		<gutenberg-block type="bright-addons/contact-info" translate="1">
+			<key name="items">
+				<key name="*">
+					<key name="label" />
+					<key name="value" />
+					<key name="url" />
+				</key>
+			</key>
+		</gutenberg-block>
+		<gutenberg-block type="bright-addons/copyright" translate="1">
+			<key name="text" />
+			<key name="links">
+				<key name="*">
+					<key name="label" />
+					<key name="url" />
+				</key>
+			</key>
+			<key name="separator" />
+		</gutenberg-block>
+		<gutenberg-block type="bright-addons/event-card" translate="1">
+			<key name="events">
+				<key name="*">
+					<key name="title" />
+					<key name="location" />
+					<key name="description" />
+					<key name="badge" />
+					<key name="buttonText" />
+					<key name="url" />
+				</key>
+			</key>
+			<key name="emptyText" />
+		</gutenberg-block>
+		<gutenberg-block type="bright-addons/floating-contact" translate="1">
+			<key name="items">
+				<key name="*">
+					<key name="value" />
+					<key name="link" />
+					<key name="message" />
+					<key name="label" />
+				</key>
+			</key>
+			<key name="mainLabel" />
+		</gutenberg-block>
+		<gutenberg-block type="bright-addons/form" translate="1">
+			<key name="fields">
+				<key name="*">
+					<key name="label" />
+					<key name="placeholder" />
+					<key name="options" />
+					<key name="help" />
+					<key name="value" />
+				</key>
+			</key>
+			<key name="formName" />
+			<key name="submitText" />
+			<key name="redirectUrl" />
+			<key name="successMessage" />
+			<key name="errorMessage" />
+			<key name="emailTo" />
+			<key name="emailSubject" />
+		</gutenberg-block>
+		<gutenberg-block type="bright-addons/image-gallery" translate="1">
+			<key name="filterGroups">
+				<key name="*">
+					<key name="name" />
+				</key>
+			</key>
+			<key name="allLabel" />
+		</gutenberg-block>
+		<gutenberg-block type="bright-addons/image-mask" translate="1">
+			<key name="linkUrl" />
+		</gutenberg-block>
+		<gutenberg-block type="bright-addons/image-stack" translate="1">
+			<key name="layers">
+				<key name="*">
+					<key name="title" />
+					<key name="text" />
+				</key>
+			</key>
+		</gutenberg-block>
+		<gutenberg-block type="bright-addons/job-listing" translate="1">
+			<key name="jobs">
+				<key name="*">
+					<key name="title" />
+					<key name="department" />
+					<key name="location" />
+					<key name="type" />
+					<key name="salary" />
+					<key name="summary" />
+					<key name="url" />
+				</key>
+			</key>
+			<key name="allLabel" />
+			<key name="buttonText" />
+			<key name="newLabel" />
+			<key name="emptyText" />
+		</gutenberg-block>
+		<gutenberg-block type="bright-addons/nav-menu" translate="1">
+			<key name="menuLabel" />
+			<key name="toggleLabel" />
+		</gutenberg-block>
+		<gutenberg-block type="bright-addons/pdf-viewer" translate="1">
+			<key name="url" />
+			<key name="title" />
+			<key name="downloadText" />
+			<key name="openText" />
+			<key name="fallbackText" />
+		</gutenberg-block>
+		<gutenberg-block type="bright-addons/post-info" translate="1">
+			<key name="items">
+				<key name="*">
+					<key name="before" />
+					<key name="customText" />
+					<key name="customUrl" />
+				</key>
+			</key>
+		</gutenberg-block>
+		<gutenberg-block type="bright-addons/qr-code" translate="1">
+			<key name="url" />
+			<key name="text" />
+			<key name="email" />
+			<key name="subject" />
+			<key name="phone" />
+			<key name="message" />
+			<key name="ssid" />
+			<key name="password" />
+			<key name="vcName" />
+			<key name="vcOrg" />
+			<key name="vcTitle" />
+			<key name="vcPhone" />
+			<key name="vcEmail" />
+			<key name="vcUrl" />
+			<key name="vcAddress" />
+			<key name="caption" />
+			<key name="label" />
+			<key name="downloadText" />
+		</gutenberg-block>
+		<gutenberg-block type="bright-addons/recent-posts" translate="1">
+			<key name="emptyText" />
+		</gutenberg-block>
+		<gutenberg-block type="bright-addons/recipe-card" translate="1">
+			<key name="title" />
+			<key name="description" />
+			<key name="author" />
+			<key name="restLabel" />
+			<key name="servings" />
+			<key name="course" />
+			<key name="cuisine" />
+			<key name="keywords" />
+			<key name="ingredientsTitle" />
+			<key name="ingredients">
+				<key name="*">
+					<key name="text" />
+				</key>
+			</key>
+			<key name="stepsTitle" />
+			<key name="steps">
+				<key name="*">
+					<key name="name" />
+					<key name="text" />
+				</key>
+			</key>
+			<key name="notesTitle" />
+			<key name="notes" />
+			<key name="printText" />
+			<key name="labelPrep" />
+			<key name="labelCook" />
+			<key name="labelTotal" />
+			<key name="labelServings" />
+			<key name="labelCalories" />
+			<key name="videoUrl" />
+		</gutenberg-block>
+		<gutenberg-block type="bright-addons/simple-table" translate="1">
+			<key name="columns">
+				<key name="*">
+					<key name="label" />
+					<key name="width" />
+				</key>
+			</key>
+			<key name="rows" />
+			<key name="caption" />
+		</gutenberg-block>
+		<gutenberg-block type="bright-addons/site-logo" translate="1">
+			<key name="linkUrl" />
+		</gutenberg-block>
+		<gutenberg-block type="bright-addons/social-icons" translate="1">
+			<key name="items">
+				<key name="*">
+					<key name="url" />
+					<key name="label" />
+				</key>
+			</key>
+		</gutenberg-block>
+		<gutenberg-block type="bright-addons/svg-draw" translate="1">
+			<key name="label" />
+			<key name="linkUrl" />
+		</gutenberg-block>
+		<gutenberg-block type="bright-addons/tag-icon-box" translate="1">
+			<key name="title" />
+			<key name="description" />
+			<key name="linkUrl" />
+			<key name="tagText" />
+			<key name="tagUrl" />
+		</gutenberg-block>
+	</gutenberg-blocks>
+	<custom-types>
+		<custom-type translate="1">babl_template</custom-type>
+	</custom-types>
+</wpml-config>

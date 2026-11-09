@@ -81,6 +81,11 @@
 .babl-section.babl-justify-space-between > .babl-section__inner { justify-content: space-between; }
 .babl-section.babl-justify-space-around > .babl-section__inner { justify-content: space-around; }
 
+/* Equal height content: the last block in each column fills the column, so cards line up. */
+.babl-section.has-equal-content > .babl-section__inner > .babl-column > .babl-column__inner > :last-child {
+	flex-grow: 1;
+}
+
 /* Full width and 100% width: break out of the theme's content container on any theme.
    layout-view.js measures the real position and sets --bs-stretch-l / -r / -w, so the
    section also lines up when the content area is not centered (sidebars, RTL) and

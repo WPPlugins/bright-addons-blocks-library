@@ -4,7 +4,28 @@
 ( function () {
 	'use strict';
 
+	// "See more" / "See less" on long reviews.
+	function setupMore( root ) {
+		root.addEventListener( 'click', function ( event ) {
+			var btn = event.target.closest( '.babl-testi__more' );
+			if ( ! btn || ! root.contains( btn ) ) {
+				return;
+			}
+			var quote = btn.closest( '.babl-testi__quote' );
+			var open = btn.getAttribute( 'aria-expanded' ) !== 'true';
+			quote.querySelector( '.babl-testi__short' ).hidden = open;
+			quote.querySelector( '.babl-testi__full' ).hidden = ! open;
+			quote.classList.toggle( 'is-open', open );
+			btn.setAttribute( 'aria-expanded', open ? 'true' : 'false' );
+			btn.textContent = open ? btn.getAttribute( 'data-less' ) : btn.getAttribute( 'data-more' );
+			// Keep the reader on this card: no autoplay once a review was opened.
+			root.setAttribute( 'data-autoplay', 'false' );
+			root.dispatchEvent( new CustomEvent( 'babl-testi-hold' ) );
+		} );
+	}
+
 	function setup( root ) {
+		setupMore( root );
 		var track = root.querySelector( '.babl-testi__track' );
 		var cards = track ? track.children : [];
 		if ( ! track || cards.length < 2 ) {
@@ -94,6 +115,7 @@
 		root.addEventListener( 'mouseleave', start );
 		root.addEventListener( 'focusin', stop );
 		root.addEventListener( 'focusout', start );
+		root.addEventListener( 'babl-testi-hold', stop );
 		window.addEventListener( 'resize', renderDots );
 		renderDots();
 		start();

@@ -194,8 +194,104 @@
 		}
 	}
 
+	// Filter buttons: show one group at a time.
+	function setupFilter( gallery ) {
+		var buttons = gallery.querySelectorAll( '.babl-gal__filter' );
+		if ( ! buttons.length ) {
+			return;
+		}
+		var reduce = window.matchMedia && window.matchMedia( '(prefers-reduced-motion: reduce)' ).matches;
+		Array.prototype.forEach.call( buttons, function ( btn ) {
+			btn.addEventListener( 'click', function () {
+				var filter = btn.getAttribute( 'data-filter' );
+				Array.prototype.forEach.call( buttons, function ( other ) {
+					other.setAttribute( 'aria-pressed', other === btn ? 'true' : 'false' );
+				} );
+				gallery.querySelectorAll( '.babl-gal__item' ).forEach( function ( item ) {
+					var tags = ( item.getAttribute( 'data-tags' ) || '' ).split( ' ' );
+					var show = '*' === filter || tags.indexOf( filter ) !== -1;
+					var was = ! item.hidden;
+					item.hidden = ! show;
+					item.classList.remove( 'is-entering' );
+					if ( show && ! reduce ) {
+						void item.offsetWidth; // Restart the animation.
+						item.classList.add( 'is-entering' );
+					}
+					if ( show !== was ) {
+						item.setAttribute( 'aria-hidden', show ? 'false' : 'true' );
+					}
+				} );
+				var track = gallery.classList.contains( 'babl-gal--carousel' ) ? gallery.querySelector( '.babl-gal__grid' ) : null;
+				if ( track ) {
+					track.scrollLeft = 0;
+				}
+			} );
+		} );
+	}
+
+	// Carousel: arrows and autoplay on a scroll-snap row.
+	function setupCarousel( gallery ) {
+		if ( ! gallery.classList.contains( 'babl-gal--carousel' ) ) {
+			return;
+		}
+		var track = gallery.querySelector( '.babl-gal__grid' );
+		var reduce = window.matchMedia && window.matchMedia( '(prefers-reduced-motion: reduce)' ).matches;
+		var timer = null;
+		function visible() {
+			return Array.prototype.filter.call( track.children, function ( item ) {
+				return ! item.hidden;
+			} );
+		}
+		function step() {
+			var items = visible();
+			return items.length > 1 ? items[ 1 ].offsetLeft - items[ 0 ].offsetLeft : track.clientWidth;
+		}
+		function move( dir ) {
+			var max = track.scrollWidth - track.clientWidth;
+			var left = track.scrollLeft + dir * step();
+			if ( dir > 0 && track.scrollLeft >= max - 4 ) {
+				left = 0;
+			} else if ( dir < 0 && track.scrollLeft <= 4 ) {
+				left = max;
+			}
+			track.scrollTo( { left: left, behavior: reduce ? 'auto' : 'smooth' } );
+		}
+		var prev = gallery.querySelector( '.babl-gal__prev' );
+		var next = gallery.querySelector( '.babl-gal__next' );
+		if ( prev ) {
+			prev.addEventListener( 'click', function () {
+				move( -1 );
+			} );
+		}
+		if ( next ) {
+			next.addEventListener( 'click', function () {
+				move( 1 );
+			} );
+		}
+		function stop() {
+			window.clearInterval( timer );
+			timer = null;
+		}
+		function start() {
+			if ( reduce || 'true' !== gallery.getAttribute( 'data-autoplay' ) || document.documentElement.classList.contains( 'babl-lightbox-open' ) ) {
+				return;
+			}
+			stop();
+			timer = window.setInterval( function () {
+				move( 1 );
+			}, parseInt( gallery.getAttribute( 'data-interval' ), 10 ) || 4000 );
+		}
+		gallery.addEventListener( 'mouseenter', stop );
+		gallery.addEventListener( 'mouseleave', start );
+		gallery.addEventListener( 'focusin', stop );
+		gallery.addEventListener( 'focusout', start );
+		start();
+	}
+
 	function setup( gallery ) {
 		gallery.setAttribute( 'data-babl-ready', '1' );
+		setupFilter( gallery );
+		setupCarousel( gallery );
 		var links = Array.prototype.slice.call( gallery.querySelectorAll( 'a[data-babl-lightbox]' ) );
 		if ( ! links.length ) {
 			return;
@@ -220,7 +316,20 @@
 					return; // Let "open in new tab" work.
 				}
 				e.preventDefault();
-				open( items, index, link, labels );
+				// Only the images the filter shows take part in the lightbox.
+				var shown = [];
+				var at = 0;
+				links.forEach( function ( other, i ) {
+					var li = other.closest( '.babl-gal__item' );
+					if ( li && li.hidden ) {
+						return;
+					}
+					if ( other === link ) {
+						at = shown.length;
+					}
+					shown.push( items[ i ] );
+				} );
+				open( shown, at, link, labels );
 			} );
 		} );
 	}

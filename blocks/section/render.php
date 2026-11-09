@@ -23,6 +23,9 @@ $babl_classes[] = 'babl-stack-' . babl_choice( babl_attr( $babl_a, 'stackOn', 'm
 $babl_classes[] = 'babl-valign-' . babl_choice( babl_attr( $babl_a, 'vAlign', 'stretch' ), array( 'top', 'center', 'bottom', 'stretch' ), 'stretch' );
 $babl_classes[] = 'babl-justify-' . babl_choice( babl_attr( $babl_a, 'justify', 'start' ), array( 'start', 'center', 'end', 'space-between', 'space-around' ), 'start' );
 $babl_classes[] = 'babl-pos-' . babl_choice( babl_attr( $babl_a, 'contentPosition', 'center' ), array( 'top', 'center', 'bottom' ), 'center' );
+if ( babl_attr( $babl_a, 'equalContent', false ) ) {
+	$babl_classes[] = 'has-equal-content';
+}
 if ( babl_attr( $babl_a, 'reverseOnStack', false ) ) {
 	$babl_classes[] = 'is-reversed';
 }

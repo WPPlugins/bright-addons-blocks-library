@@ -221,6 +221,9 @@
 		if ( a.reverseOnStack ) {
 			classes.push( 'is-reversed' );
 		}
+		if ( a.equalContent ) {
+			classes.push( 'has-equal-content' );
+		}
 		if ( a.overflow === 'hidden' ) {
 			classes.push( 'has-overflow-hidden' );
 		}
@@ -1042,6 +1045,12 @@
 						{ value: 'bottom', label: __( 'Bottom', TD ) },
 					],
 				} ),
+				( a.vAlign || 'stretch' ) === 'stretch' ? el( Toggle, {
+					label: __( 'Equal height content', TD ),
+					help: __( 'The last block in each column (a card, info box or pricing table) grows to fill the column, so the boxes line up.', TD ),
+					value: !! a.equalContent,
+					onChange: attrSetter( set, 'equalContent' ),
+				} ) : null,
 				el( Select, {
 					label: __( 'Horizontal distribution', TD ),
 					help: __( 'Used when the columns do not fill the row.', TD ),

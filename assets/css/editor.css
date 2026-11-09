@@ -163,3 +163,17 @@
 	color: #757575;
 	font-size: 12px;
 }
+
+/* Visual editor in the sidebar */
+.babl-ed-wysiwyg .wp-editor-container,
+.babl-ed-wysiwyg .mce-tinymce {
+	border: 1px solid #ddd;
+	border-radius: 2px;
+}
+.babl-ed-wysiwyg .mce-toolbar .mce-btn button {
+	padding: 2px 3px;
+}
+.babl-ed-wysiwyg .wp-editor-area {
+	width: 100%;
+	box-sizing: border-box;
+}

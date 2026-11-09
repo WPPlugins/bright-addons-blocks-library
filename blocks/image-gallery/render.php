@@ -25,12 +25,44 @@ $babl_clamp = function ( $key, $default, $min, $max ) use ( $babl_a ) {
 	return is_numeric( $value ) ? (int) max( $min, min( $max, (float) $value ) ) : $default;
 };
 
+$babl_layout = babl_choice( babl_attr( $babl_a, 'galLayout', 'grid' ), array( 'grid', 'masonry', 'carousel' ), 'grid' );
+
+// Filter groups: every image remembers the groups it is in (an image can be in several).
+$babl_groups = array();
+$babl_tags   = array();
+if ( babl_attr( $babl_a, 'useFilter', false ) ) {
+	$babl_list = array();
+	$babl_raw  = babl_attr( $babl_a, 'filterGroups', array() );
+	foreach ( is_array( $babl_raw ) ? array_slice( $babl_raw, 0, 20 ) : array() as $babl_gi => $babl_group ) {
+		$babl_gname = trim( (string) babl_attr( $babl_group, 'name', '' ) );
+		$babl_gimgs = babl_attr( $babl_group, 'images', array() );
+		if ( '' === $babl_gname || ! is_array( $babl_gimgs ) || ! $babl_gimgs ) {
+			continue;
+		}
+		$babl_slug                 = 'g' . $babl_gi;
+		$babl_groups[ $babl_slug ] = $babl_gname;
+		foreach ( array_slice( $babl_gimgs, 0, 100 ) as $babl_gimg ) {
+			if ( ! is_array( $babl_gimg ) ) {
+				continue;
+			}
+			$babl_key = ! empty( $babl_gimg['id'] ) ? 'id' . absint( $babl_gimg['id'] ) : 'u' . md5( (string) babl_attr( $babl_gimg, 'url' ) );
+			if ( ! isset( $babl_tags[ $babl_key ] ) ) {
+				$babl_list[]          = $babl_gimg;
+				$babl_tags[ $babl_key ] = array();
+			}
+			$babl_tags[ $babl_key ][] = $babl_slug;
+		}
+	}
+	$babl_list = array_slice( $babl_list, 0, 100 );
+}
+
 // Collect usable images.
 $babl_items = array();
 foreach ( $babl_list as $babl_image ) {
 	if ( ! is_array( $babl_image ) ) {
 		continue;
 	}
+	$babl_key = ! empty( $babl_image['id'] ) ? 'id' . absint( $babl_image['id'] ) : 'u' . md5( (string) babl_attr( $babl_image, 'url' ) );
 	$babl_id  = isset( $babl_image['id'] ) ? absint( $babl_image['id'] ) : 0;
 	$babl_url = isset( $babl_image['url'] ) ? (string) $babl_image['url'] : '';
 	if ( $babl_id && ! wp_attachment_is_image( $babl_id ) ) {
@@ -53,6 +85,7 @@ foreach ( $babl_list as $babl_image ) {
 		'url'     => $babl_id ? (string) wp_get_attachment_image_url( $babl_id, 'full' ) : $babl_url,
 		'alt'     => $babl_alt,
 		'caption' => trim( wp_strip_all_tags( $babl_cap ) ),
+		'tags'    => isset( $babl_tags[ $babl_key ] ) ? $babl_tags[ $babl_key ] : array(),
 	);
 }
 
@@ -61,6 +94,8 @@ $babl_vars = babl_color_vars(
 	array(
 		'--babl-gal-cap-bg'    => 'captionBg',
 		'--babl-gal-cap-color' => 'captionColor',
+		'--babl-gal-filter-bg' => 'filterBg',
+		'--babl-gal-filter-tx' => 'filterText',
 	)
 );
 
@@ -74,7 +109,8 @@ $babl_classes = array(
 	'babl-gal',
 	'babl-gal--cap-' . $babl_cap_pos,
 	'babl-gal--hover-' . babl_choice( babl_attr( $babl_a, 'hover', 'zoom' ), array( 'zoom', 'lift', 'grayscale', 'darken', 'none' ), 'zoom' ),
-	'auto' === $babl_ratio ? 'is-auto' : '',
+	'auto' === $babl_ratio || 'masonry' === $babl_layout ? 'is-auto' : '',
+	'babl-gal--' . $babl_layout,
 );
 
 if ( empty( $babl_items ) ) {
@@ -105,8 +141,24 @@ $babl_labels = array(
 	'count'  => __( '%1$s of %2$s', 'bright-addons-blocks-library' ),
 );
 ?>
-<div <?php echo wp_kses_data( babl_wrapper( $babl_classes, $babl_vars, 'lightbox' === $babl_link_to ? array( 'data-labels' => wp_json_encode( $babl_labels ) ) : array() ) ); ?>>
-	<ul class="babl-gal__grid" role="list">
+<?php
+$babl_extra = 'lightbox' === $babl_link_to ? array( 'data-labels' => wp_json_encode( $babl_labels ) ) : array();
+if ( 'carousel' === $babl_layout ) {
+	$babl_extra['data-autoplay'] = babl_attr( $babl_a, 'carouselAutoplay', false ) ? 'true' : 'false';
+	$babl_extra['data-interval'] = (string) max( 2000, min( 10000, absint( babl_attr( $babl_a, 'carouselInterval', 4000 ) ) ) );
+}
+$babl_all = trim( (string) babl_attr( $babl_a, 'allLabel', '' ) );
+?>
+<div <?php echo wp_kses_data( babl_wrapper( $babl_classes, $babl_vars, $babl_extra ) ); ?>>
+	<?php if ( count( $babl_groups ) > 1 ) : ?>
+		<div class="babl-gal__filters babl-gal__filters--<?php echo esc_attr( babl_choice( babl_attr( $babl_a, 'filterAlign', 'center' ), array( 'left', 'center', 'right' ), 'center' ) ); ?>" role="group" aria-label="<?php esc_attr_e( 'Filter the images', 'bright-addons-blocks-library' ); ?>">
+			<button type="button" class="babl-gal__filter" data-filter="*" aria-pressed="true"><?php echo esc_html( '' !== $babl_all ? $babl_all : __( 'All', 'bright-addons-blocks-library' ) ); ?></button>
+			<?php foreach ( $babl_groups as $babl_slug => $babl_gname ) : ?>
+				<button type="button" class="babl-gal__filter" data-filter="<?php echo esc_attr( $babl_slug ); ?>" aria-pressed="false"><?php echo esc_html( $babl_gname ); ?></button>
+			<?php endforeach; ?>
+		</div>
+	<?php endif; ?>
+	<ul class="babl-gal__grid" role="list"<?php echo 'carousel' === $babl_layout ? ' tabindex="0" aria-label="' . esc_attr__( 'Image carousel', 'bright-addons-blocks-library' ) . '"' : ''; ?>>
 		<?php foreach ( $babl_items as $babl_index => $babl_item ) : ?>
 			<?php
 			$babl_img = $babl_item['id']
@@ -132,7 +184,7 @@ $babl_labels = array(
 			}
 			$babl_cap = $babl_item['caption'];
 			?>
-			<li class="babl-gal__item">
+			<li class="babl-gal__item"<?php echo $babl_item['tags'] ? ' data-tags="' . esc_attr( implode( ' ', $babl_item['tags'] ) ) . '"' : ''; ?>>
 				<figure class="babl-gal__figure">
 					<?php if ( '' !== $babl_href ) : ?>
 						<?php if ( 'lightbox' === $babl_link_to ) : ?>
@@ -163,4 +215,10 @@ $babl_labels = array(
 			</li>
 		<?php endforeach; ?>
 	</ul>
+	<?php if ( 'carousel' === $babl_layout && babl_attr( $babl_a, 'carouselArrows', true ) ) : ?>
+		<div class="babl-gal__nav">
+			<button type="button" class="babl-gal__arrow babl-gal__prev" aria-label="<?php esc_attr_e( 'Previous images', 'bright-addons-blocks-library' ); ?>"><?php babl_the_icon( 'chevron-left' ); ?></button>
+			<button type="button" class="babl-gal__arrow babl-gal__next" aria-label="<?php esc_attr_e( 'Next images', 'bright-addons-blocks-library' ); ?>"><?php babl_the_icon( 'chevron-right' ); ?></button>
+		</div>
+	<?php endif; ?>
 </div>

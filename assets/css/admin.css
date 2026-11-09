@@ -204,3 +204,18 @@
 	color: #a9a4d6;
 	font-size: 12px;
 }
+
+.babl-admin__badge {
+	display: inline-block;
+	margin-left: 6px;
+	padding: 1px 7px;
+	border-radius: 999px;
+	background: linear-gradient(135deg, #6f4efb, #f54d94);
+	color: #fff;
+	font-size: 10px;
+	font-weight: 700;
+	letter-spacing: 0.04em;
+	line-height: 16px;
+	text-transform: uppercase;
+	vertical-align: 2px;
+}

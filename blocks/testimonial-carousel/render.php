@@ -27,6 +27,11 @@ $babl_extra                   = array(
 	'role'          => 'region',
 	'aria-label'    => __( 'Testimonials', 'bright-addons-blocks-library' ),
 );
+$babl_limit = min( 2000, absint( babl_attr( $babl_a, 'wordLimit', 0 ) ) );
+$babl_more  = trim( (string) babl_attr( $babl_a, 'moreText', '' ) );
+$babl_less  = trim( (string) babl_attr( $babl_a, 'lessText', '' ) );
+$babl_more  = '' !== $babl_more ? $babl_more : __( 'See more', 'bright-addons-blocks-library' );
+$babl_less  = '' !== $babl_less ? $babl_less : __( 'See less', 'bright-addons-blocks-library' );
 $babl_star = 'M12 2.5l2.94 5.96 6.56.95-4.75 4.63 1.12 6.54L12 17.5l-5.87 3.08 1.12-6.54L2.5 9.41l6.56-.95z';
 ?>
 <div <?php echo wp_kses_data( babl_wrapper( array( 'babl-testi' ), $babl_vars, $babl_extra ) ); ?>>
@@ -45,7 +50,21 @@ $babl_star = 'M12 2.5l2.94 5.96 6.56.95-4.75 4.63 1.12 6.54L12 17.5l-5.87 3.08 1
 						<?php endfor; ?>
 					</span>
 				<?php endif; ?>
-				<blockquote class="babl-testi__quote"><p><?php echo wp_kses_post( babl_text( babl_attr( $babl_item, 'quote' ) ) ); ?></p></blockquote>
+				<?php
+				$babl_full  = babl_text( babl_attr( $babl_item, 'quote' ) );
+				$babl_plain = trim( wp_strip_all_tags( $babl_full ) );
+				$babl_words = '' !== $babl_plain ? preg_split( '/\s+/u', $babl_plain ) : array();
+				$babl_cut   = $babl_limit > 0 && count( $babl_words ) > $babl_limit;
+				?>
+				<blockquote class="babl-testi__quote<?php echo $babl_cut ? ' is-clamped' : ''; ?>">
+					<?php if ( $babl_cut ) : ?>
+						<p class="babl-testi__short"><?php echo esc_html( implode( ' ', array_slice( $babl_words, 0, $babl_limit ) ) ); ?>&hellip;</p>
+						<p class="babl-testi__full" hidden><?php echo wp_kses_post( $babl_full ); ?></p>
+						<button type="button" class="babl-testi__more" aria-expanded="false" data-more="<?php echo esc_attr( $babl_more ); ?>" data-less="<?php echo esc_attr( $babl_less ); ?>"><?php echo esc_html( $babl_more ); ?></button>
+					<?php else : ?>
+						<p><?php echo wp_kses_post( $babl_full ); ?></p>
+					<?php endif; ?>
+				</blockquote>
 				<figcaption class="babl-testi__author">
 					<?php if ( $babl_img ) : ?>
 						<?php echo wp_kses_post( $babl_img ); ?>

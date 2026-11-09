@@ -1,14 +1,14 @@
 === Bright Addons Blocks Library ===
 Contributors: nayem07
-Tags: blocks, gutenberg blocks, block editor, page builder, landing page
+Tags: blocks, gutenberg blocks, block editor, page builder, animation
 Requires at least: 6.5
 Tested up to: 7.1
 Requires PHP: 7.4
-Stable tag: 1.3.2
+Stable tag: 1.5.0
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
-54 blocks, a Header & Footer Builder and mega menus for the block editor: Nav Menu, Form, Section & Columns, tabs, FAQ, pricing table and more.
+54 blocks with entrance animations, a Header & Footer Builder and mega menus for the block editor. Translation ready and WPML compatible.
 
 == Description ==
 
@@ -36,7 +36,8 @@ When several fit a page, the most specific one wins. Mega menus are designed her
 * **Works with your theme.** Blocks follow your theme's fonts and work with block themes and classic themes. Wide and full-width alignment is supported.
 * **SEO-friendly.** Real headings you choose, clean markup and optional FAQ, Recipe and Event schema (JSON-LD).
 * **Live preview.** What you see in the editor is exactly what visitors see.
-* **Translation ready.**
+* **Entrance animations on every block.** Fade, slide or zoom in when the block scrolls into view, with delay and duration – set in the block sidebar, no code. Visitors who prefer reduced motion see no animation.
+* **Translation ready and WPML compatible.** Every text in the plugin can be translated, and a wpml-config.xml tells WPML which block settings hold text, so headings, buttons, list items, tabs, reviews and links of every block show up in the WPML Advanced Translation Editor. Headers, footers and mega menus from the Header & Footer Builder can be translated too.
 
 = The 54 blocks =
 
@@ -47,7 +48,7 @@ When several fit a page, the most specific one wins. Mega menus are designed her
 
 **Layout**
 
-* **Section & Columns** – build any layout: 1 to 6 columns with quick layouts, nested sections, and padding, margin, gap, column width, minimum height and visibility set separately for desktop, tablet and phone. Color, gradient or image backgrounds with overlay and parallax, borders, rounded corners, shadows, 9 shape dividers, sticky columns, column order on small screens and entrance animations.
+* **Section & Columns** – build any layout: 1 to 6 columns with quick layouts, nested sections, and padding, margin, gap, column width, minimum height and visibility set separately for desktop, tablet and phone. Color, gradient or image backgrounds with overlay and parallax, borders, rounded corners, shadows, 9 shape dividers, sticky columns, column order on small screens, entrance animations and equal height content: the last block in every column (a card, info box or pricing table) grows so the boxes line up.
 
 **Content**
 
@@ -57,7 +58,7 @@ When several fit a page, the most specific one wins. Mega menus are designed her
 * **Feature List** – features with icons and a connector line.
 * **Card** – image card with badge, title, text and a link.
 * **Flip Box** – a card that flips on hover, focus or tap.
-* **Advanced Tabs** – horizontal or vertical tabs in three styles.
+* **Advanced Tabs** – horizontal or vertical tabs in three styles, an icon on every tab (left, top or right) and a visual editor for the tab content: headings, lists, links, bold and more.
 * **FAQ Accordion** – native, lightweight accordion with optional FAQ schema.
 * **Alert / Notice** – info, success, warning and error messages that visitors can close.
 * **Pros and Cons** – two lists side by side.
@@ -83,7 +84,7 @@ When several fit a page, the most specific one wins. Mega menus are designed her
 * **Pricing Table** – plan, price, features and a featured badge.
 * **Countdown Timer** – for launches, sales and events (uses your site time zone).
 * **Coupon Code** – a discount code with one-click copy.
-* **Testimonial Carousel** – swipeable reviews with arrows, dots and autoplay.
+* **Testimonial Carousel** – swipeable reviews with arrows, dots and autoplay. Long reviews can show only the first words (for example 150) with "See more" and "See less", while every card keeps the same height.
 * **Logo Carousel** – an endless, smooth logo marquee.
 * **Floating Contact** – WhatsApp, phone, email, Messenger and Telegram buttons fixed to a corner of the screen.
 * **QR Code** – for links, text, email, phone, SMS or Wi-Fi, with dot styles, colours, logo and download.
@@ -109,7 +110,7 @@ When several fit a page, the most specific one wins. Mega menus are designed her
 * **Post Grid** – your latest posts as cards, with category, date, reading time and excerpt.
 * **Recent Posts** – a compact list with thumbnails or numbers for sidebars and footers.
 * **Post Info** – date, author, categories, comments and reading time for the current post.
-* **Image Gallery** – a grid with captions, hover effects and a keyboard-friendly lightbox.
+* **Image Gallery** – grid, masonry or carousel layout, filter buttons that sort the images into groups, captions, hover effects and a keyboard-friendly lightbox.
 * **Image Mask** – images in blob, arch, hexagon and other shapes, with a shape behind and gentle motion.
 * **Image Stack** – layered images and floating info cards for hero sections.
 * **SVG Draw** – line drawings that draw themselves in on scroll, load or hover.
@@ -142,6 +143,14 @@ Yes. The blocks inherit your theme's fonts and work with block themes (Twenty Tw
 = How do I change colors? =
 
 Select the block and open the **Colors** panel in the block sidebar. Every block uses the brand colors by default and you can pick your own.
+
+= Is the plugin translation ready and WPML compatible? =
+
+Yes. All texts of the plugin are translation ready (text domain bright-addons-blocks-library), and the included wpml-config.xml tells WPML which block settings hold text, so you can translate the content of every block in the WPML Advanced Translation Editor. Polylang and other multilingual plugins work with the translated pages as usual.
+
+= How do I add an entrance animation? =
+
+Select any block and open "Entrance animation" in the sidebar. Choose the animation, then the delay and duration. It plays once when the block scrolls into view.
 
 = Does the FAQ block add schema? =
 
@@ -210,6 +219,16 @@ All JavaScript and CSS in the plugin is the original, human-readable source. The
 
 == Changelog ==
 
+= 1.5.0 =
+* New: Entrance animations for every block (fade, fade up/down, slide from left/right, zoom in/out) with delay and duration, in the block sidebar.
+* New: WPML compatibility. A wpml-config.xml lists the text settings of every block, so they can be translated in the WPML Advanced Translation Editor; Header & Footer Builder templates are translatable too.
+* New: Image Gallery – masonry and carousel layouts (arrows, optional autoplay) and filter buttons that sort the images into groups.
+* New: Testimonial Carousel – show only the first words of long reviews with "See more" and "See less"; all cards keep the same height.
+* New: Advanced Tabs – an icon on every tab (left, top or right) and a visual editor for the tab content.
+* New: Section – "Equal height content" makes the last block of every column fill the column, so cards line up.
+* New: a visual editor (the classic WordPress editor) for rich text fields in the block sidebar.
+* Developers: hooks for other plugins to add blocks and icons (babl_block_folders, babl_editor_script_deps, babl_icons).
+
 = 1.3.2 =
 * Fixed: a mega menu closed when the pointer moved from the menu item down into the panel (modern dropdown style). The panel now stays open on the way down, also on a slightly diagonal path.
 * Improved: top-level dropdowns and mega menus stay open for a moment after the pointer leaves, and switch at once when another menu item is hovered.
@@ -241,6 +260,9 @@ All JavaScript and CSS in the plugin is the original, human-readable source. The
 * First release with 25 blocks.
 
 == Upgrade Notice ==
+
+= 1.5.0 =
+Entrance animations on every block, WPML compatibility, gallery filter, masonry and carousel, "See more" for long reviews and icons in tabs.
 
 = 1.3.2 =
 Fixes mega menus closing before the pointer reaches the panel.

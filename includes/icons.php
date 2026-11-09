@@ -16,6 +16,23 @@ defined( 'ABSPATH' ) || exit;
  * @return array
  */
 function babl_icons() {
+	static $extra = null;
+	if ( null === $extra ) {
+		/**
+		 * Extra icons from other plugins (Bright Addons Pro adds more): name => array( 's' | 'f', inner SVG ).
+		 * Read once per request, after all plugins are loaded.
+		 */
+		$extra = did_action( 'init' ) ? (array) apply_filters( 'babl_icons', array() ) : null;
+	}
+	return array_merge( (array) $extra, babl_icons_core() );
+}
+
+/**
+ * The icons of this plugin.
+ *
+ * @return array
+ */
+function babl_icons_core() {
 	return array(
 		'check' => array( 's', '<path d="M20 6 9 17l-5-5"/>' ),
 		'check-circle' => array( 's', '<circle cx="12" cy="12" r="10"/> <path d="m9 12 2 2 4-4"/>' ),

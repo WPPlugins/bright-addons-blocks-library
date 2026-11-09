@@ -2,8 +2,8 @@
 /**
  * Plugin Name:       Bright Addons Blocks Library
  * Plugin URI:        https://brightaddons.com/
- * Description:       54 beautiful, fast blocks, a Header & Footer Builder and mega menus for the WordPress block editor: Nav Menu, Form, responsive Section & Columns, advanced heading, info box, tabs, FAQ with schema, pricing table, live search, image gallery, code block, recipe card, QR code, form stylers and more.
- * Version:           1.3.2
+ * Description:       54 beautiful, fast blocks with entrance animations, a Header & Footer Builder and mega menus for the WordPress block editor, translation ready and WPML compatible: Nav Menu, Form, responsive Section & Columns, advanced heading, info box, tabs, FAQ with schema, pricing table, live search, image gallery, code block, recipe card, QR code, form stylers and more.
+ * Version:           1.5.0
  * Requires at least: 6.5
  * Requires PHP:      7.4
  * Author:            Bright Addons
@@ -17,7 +17,12 @@
 
 defined( 'ABSPATH' ) || exit;
 
-define( 'BABL_VERSION', '1.3.2' );
+// Bright Addons Pro ships a copy of this plugin: only one copy may load.
+if ( defined( 'BABL_VERSION' ) ) {
+	return;
+}
+
+define( 'BABL_VERSION', '1.5.0' );
 define( 'BABL_FILE', __FILE__ );
 define( 'BABL_PATH', plugin_dir_path( __FILE__ ) );
 define( 'BABL_URL', plugin_dir_url( __FILE__ ) );
@@ -40,7 +45,10 @@ BABL_Theme_Builder::init();
 
 if ( is_admin() ) {
 	BABL_Admin::instance();
-	BABL_Review_Notice::instance();
+	// The review request is for the wordpress.org plugin, not for the copy inside Pro.
+	if ( ! defined( 'BABL_BUNDLED' ) ) {
+		BABL_Review_Notice::instance();
+	}
 }
 
 register_activation_hook( __FILE__, array( 'BABL_Plugin', 'activate' ) );

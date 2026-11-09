@@ -165,6 +165,90 @@
 							"label": __( "Subtitle", 'bright-addons-blocks-library' )
 						}
 					]
+				},
+				{
+					"title": __( "Entrance animation", 'bright-addons-blocks-library' ),
+					"initialOpen": false,
+					"controls": [
+						{
+							"key": "bablAnim",
+							"type": "select",
+							"label": __( "Animation", 'bright-addons-blocks-library' ),
+							"options": [
+								{
+									"value": "",
+									"label": __( "None", 'bright-addons-blocks-library' )
+								},
+								{
+									"value": "fade",
+									"label": __( "Fade in", 'bright-addons-blocks-library' )
+								},
+								{
+									"value": "fade-up",
+									"label": __( "Fade up", 'bright-addons-blocks-library' )
+								},
+								{
+									"value": "fade-down",
+									"label": __( "Fade down", 'bright-addons-blocks-library' )
+								},
+								{
+									"value": "fade-left",
+									"label": __( "Fade from right", 'bright-addons-blocks-library' )
+								},
+								{
+									"value": "fade-right",
+									"label": __( "Fade from left", 'bright-addons-blocks-library' )
+								},
+								{
+									"value": "zoom-in",
+									"label": __( "Zoom in", 'bright-addons-blocks-library' )
+								},
+								{
+									"value": "zoom-out",
+									"label": __( "Zoom out", 'bright-addons-blocks-library' )
+								}
+							],
+							"help": __( "Plays once when the block scrolls into view. Visitors who prefer reduced motion see no animation.", 'bright-addons-blocks-library' )
+						},
+						{
+							"key": "bablAnimDelay",
+							"type": "range",
+							"label": __( "Delay (ms)", 'bright-addons-blocks-library' ),
+							"min": 0,
+							"max": 2000,
+							"step": 50,
+							"show": {
+								"bablAnim": [
+									"fade",
+									"fade-up",
+									"fade-down",
+									"fade-left",
+									"fade-right",
+									"zoom-in",
+									"zoom-out"
+								]
+							}
+						},
+						{
+							"key": "bablAnimDur",
+							"type": "range",
+							"label": __( "Duration (ms)", 'bright-addons-blocks-library' ),
+							"min": 200,
+							"max": 2000,
+							"step": 50,
+							"show": {
+								"bablAnim": [
+									"fade",
+									"fade-up",
+									"fade-down",
+									"fade-left",
+									"fade-right",
+									"zoom-in",
+									"zoom-out"
+								]
+							}
+						}
+					]
 				}
 			]
 		},
@@ -372,6 +456,90 @@
 							"label": __( "Text", 'bright-addons-blocks-library' )
 						}
 					]
+				},
+				{
+					"title": __( "Entrance animation", 'bright-addons-blocks-library' ),
+					"initialOpen": false,
+					"controls": [
+						{
+							"key": "bablAnim",
+							"type": "select",
+							"label": __( "Animation", 'bright-addons-blocks-library' ),
+							"options": [
+								{
+									"value": "",
+									"label": __( "None", 'bright-addons-blocks-library' )
+								},
+								{
+									"value": "fade",
+									"label": __( "Fade in", 'bright-addons-blocks-library' )
+								},
+								{
+									"value": "fade-up",
+									"label": __( "Fade up", 'bright-addons-blocks-library' )
+								},
+								{
+									"value": "fade-down",
+									"label": __( "Fade down", 'bright-addons-blocks-library' )
+								},
+								{
+									"value": "fade-left",
+									"label": __( "Fade from right", 'bright-addons-blocks-library' )
+								},
+								{
+									"value": "fade-right",
+									"label": __( "Fade from left", 'bright-addons-blocks-library' )
+								},
+								{
+									"value": "zoom-in",
+									"label": __( "Zoom in", 'bright-addons-blocks-library' )
+								},
+								{
+									"value": "zoom-out",
+									"label": __( "Zoom out", 'bright-addons-blocks-library' )
+								}
+							],
+							"help": __( "Plays once when the block scrolls into view. Visitors who prefer reduced motion see no animation.", 'bright-addons-blocks-library' )
+						},
+						{
+							"key": "bablAnimDelay",
+							"type": "range",
+							"label": __( "Delay (ms)", 'bright-addons-blocks-library' ),
+							"min": 0,
+							"max": 2000,
+							"step": 50,
+							"show": {
+								"bablAnim": [
+									"fade",
+									"fade-up",
+									"fade-down",
+									"fade-left",
+									"fade-right",
+									"zoom-in",
+									"zoom-out"
+								]
+							}
+						},
+						{
+							"key": "bablAnimDur",
+							"type": "range",
+							"label": __( "Duration (ms)", 'bright-addons-blocks-library' ),
+							"min": 200,
+							"max": 2000,
+							"step": 50,
+							"show": {
+								"bablAnim": [
+									"fade",
+									"fade-up",
+									"fade-down",
+									"fade-left",
+									"fade-right",
+									"zoom-in",
+									"zoom-out"
+								]
+							}
+						}
+					]
 				}
 			]
 		},
@@ -532,6 +700,90 @@
 							"label": __( "Text", 'bright-addons-blocks-library' )
 						}
 					]
+				},
+				{
+					"title": __( "Entrance animation", 'bright-addons-blocks-library' ),
+					"initialOpen": false,
+					"controls": [
+						{
+							"key": "bablAnim",
+							"type": "select",
+							"label": __( "Animation", 'bright-addons-blocks-library' ),
+							"options": [
+								{
+									"value": "",
+									"label": __( "None", 'bright-addons-blocks-library' )
+								},
+								{
+									"value": "fade",
+									"label": __( "Fade in", 'bright-addons-blocks-library' )
+								},
+								{
+									"value": "fade-up",
+									"label": __( "Fade up", 'bright-addons-blocks-library' )
+								},
+								{
+									"value": "fade-down",
+									"label": __( "Fade down", 'bright-addons-blocks-library' )
+								},
+								{
+									"value": "fade-left",
+									"label": __( "Fade from right", 'bright-addons-blocks-library' )
+								},
+								{
+									"value": "fade-right",
+									"label": __( "Fade from left", 'bright-addons-blocks-library' )
+								},
+								{
+									"value": "zoom-in",
+									"label": __( "Zoom in", 'bright-addons-blocks-library' )
+								},
+								{
+									"value": "zoom-out",
+									"label": __( "Zoom out", 'bright-addons-blocks-library' )
+								}
+							],
+							"help": __( "Plays once when the block scrolls into view. Visitors who prefer reduced motion see no animation.", 'bright-addons-blocks-library' )
+						},
+						{
+							"key": "bablAnimDelay",
+							"type": "range",
+							"label": __( "Delay (ms)", 'bright-addons-blocks-library' ),
+							"min": 0,
+							"max": 2000,
+							"step": 50,
+							"show": {
+								"bablAnim": [
+									"fade",
+									"fade-up",
+									"fade-down",
+									"fade-left",
+									"fade-right",
+									"zoom-in",
+									"zoom-out"
+								]
+							}
+						},
+						{
+							"key": "bablAnimDur",
+							"type": "range",
+							"label": __( "Duration (ms)", 'bright-addons-blocks-library' ),
+							"min": 200,
+							"max": 2000,
+							"step": 50,
+							"show": {
+								"bablAnim": [
+									"fade",
+									"fade-up",
+									"fade-down",
+									"fade-left",
+									"fade-right",
+									"zoom-in",
+									"zoom-out"
+								]
+							}
+						}
+					]
 				}
 			]
 		},
@@ -665,6 +917,90 @@
 							"key": "secondaryColor",
 							"type": "color",
 							"label": __( "Secondary color", 'bright-addons-blocks-library' )
+						}
+					]
+				},
+				{
+					"title": __( "Entrance animation", 'bright-addons-blocks-library' ),
+					"initialOpen": false,
+					"controls": [
+						{
+							"key": "bablAnim",
+							"type": "select",
+							"label": __( "Animation", 'bright-addons-blocks-library' ),
+							"options": [
+								{
+									"value": "",
+									"label": __( "None", 'bright-addons-blocks-library' )
+								},
+								{
+									"value": "fade",
+									"label": __( "Fade in", 'bright-addons-blocks-library' )
+								},
+								{
+									"value": "fade-up",
+									"label": __( "Fade up", 'bright-addons-blocks-library' )
+								},
+								{
+									"value": "fade-down",
+									"label": __( "Fade down", 'bright-addons-blocks-library' )
+								},
+								{
+									"value": "fade-left",
+									"label": __( "Fade from right", 'bright-addons-blocks-library' )
+								},
+								{
+									"value": "fade-right",
+									"label": __( "Fade from left", 'bright-addons-blocks-library' )
+								},
+								{
+									"value": "zoom-in",
+									"label": __( "Zoom in", 'bright-addons-blocks-library' )
+								},
+								{
+									"value": "zoom-out",
+									"label": __( "Zoom out", 'bright-addons-blocks-library' )
+								}
+							],
+							"help": __( "Plays once when the block scrolls into view. Visitors who prefer reduced motion see no animation.", 'bright-addons-blocks-library' )
+						},
+						{
+							"key": "bablAnimDelay",
+							"type": "range",
+							"label": __( "Delay (ms)", 'bright-addons-blocks-library' ),
+							"min": 0,
+							"max": 2000,
+							"step": 50,
+							"show": {
+								"bablAnim": [
+									"fade",
+									"fade-up",
+									"fade-down",
+									"fade-left",
+									"fade-right",
+									"zoom-in",
+									"zoom-out"
+								]
+							}
+						},
+						{
+							"key": "bablAnimDur",
+							"type": "range",
+							"label": __( "Duration (ms)", 'bright-addons-blocks-library' ),
+							"min": 200,
+							"max": 2000,
+							"step": 50,
+							"show": {
+								"bablAnim": [
+									"fade",
+									"fade-up",
+									"fade-down",
+									"fade-left",
+									"fade-right",
+									"zoom-in",
+									"zoom-out"
+								]
+							}
 						}
 					]
 				}
@@ -830,6 +1166,90 @@
 							"label": __( "Card background", 'bright-addons-blocks-library' )
 						}
 					]
+				},
+				{
+					"title": __( "Entrance animation", 'bright-addons-blocks-library' ),
+					"initialOpen": false,
+					"controls": [
+						{
+							"key": "bablAnim",
+							"type": "select",
+							"label": __( "Animation", 'bright-addons-blocks-library' ),
+							"options": [
+								{
+									"value": "",
+									"label": __( "None", 'bright-addons-blocks-library' )
+								},
+								{
+									"value": "fade",
+									"label": __( "Fade in", 'bright-addons-blocks-library' )
+								},
+								{
+									"value": "fade-up",
+									"label": __( "Fade up", 'bright-addons-blocks-library' )
+								},
+								{
+									"value": "fade-down",
+									"label": __( "Fade down", 'bright-addons-blocks-library' )
+								},
+								{
+									"value": "fade-left",
+									"label": __( "Fade from right", 'bright-addons-blocks-library' )
+								},
+								{
+									"value": "fade-right",
+									"label": __( "Fade from left", 'bright-addons-blocks-library' )
+								},
+								{
+									"value": "zoom-in",
+									"label": __( "Zoom in", 'bright-addons-blocks-library' )
+								},
+								{
+									"value": "zoom-out",
+									"label": __( "Zoom out", 'bright-addons-blocks-library' )
+								}
+							],
+							"help": __( "Plays once when the block scrolls into view. Visitors who prefer reduced motion see no animation.", 'bright-addons-blocks-library' )
+						},
+						{
+							"key": "bablAnimDelay",
+							"type": "range",
+							"label": __( "Delay (ms)", 'bright-addons-blocks-library' ),
+							"min": 0,
+							"max": 2000,
+							"step": 50,
+							"show": {
+								"bablAnim": [
+									"fade",
+									"fade-up",
+									"fade-down",
+									"fade-left",
+									"fade-right",
+									"zoom-in",
+									"zoom-out"
+								]
+							}
+						},
+						{
+							"key": "bablAnimDur",
+							"type": "range",
+							"label": __( "Duration (ms)", 'bright-addons-blocks-library' ),
+							"min": 200,
+							"max": 2000,
+							"step": 50,
+							"show": {
+								"bablAnim": [
+									"fade",
+									"fade-up",
+									"fade-down",
+									"fade-left",
+									"fade-right",
+									"zoom-in",
+									"zoom-out"
+								]
+							}
+						}
+					]
 				}
 			]
 		},
@@ -945,6 +1365,90 @@
 							"label": __( "Card background", 'bright-addons-blocks-library' )
 						}
 					]
+				},
+				{
+					"title": __( "Entrance animation", 'bright-addons-blocks-library' ),
+					"initialOpen": false,
+					"controls": [
+						{
+							"key": "bablAnim",
+							"type": "select",
+							"label": __( "Animation", 'bright-addons-blocks-library' ),
+							"options": [
+								{
+									"value": "",
+									"label": __( "None", 'bright-addons-blocks-library' )
+								},
+								{
+									"value": "fade",
+									"label": __( "Fade in", 'bright-addons-blocks-library' )
+								},
+								{
+									"value": "fade-up",
+									"label": __( "Fade up", 'bright-addons-blocks-library' )
+								},
+								{
+									"value": "fade-down",
+									"label": __( "Fade down", 'bright-addons-blocks-library' )
+								},
+								{
+									"value": "fade-left",
+									"label": __( "Fade from right", 'bright-addons-blocks-library' )
+								},
+								{
+									"value": "fade-right",
+									"label": __( "Fade from left", 'bright-addons-blocks-library' )
+								},
+								{
+									"value": "zoom-in",
+									"label": __( "Zoom in", 'bright-addons-blocks-library' )
+								},
+								{
+									"value": "zoom-out",
+									"label": __( "Zoom out", 'bright-addons-blocks-library' )
+								}
+							],
+							"help": __( "Plays once when the block scrolls into view. Visitors who prefer reduced motion see no animation.", 'bright-addons-blocks-library' )
+						},
+						{
+							"key": "bablAnimDelay",
+							"type": "range",
+							"label": __( "Delay (ms)", 'bright-addons-blocks-library' ),
+							"min": 0,
+							"max": 2000,
+							"step": 50,
+							"show": {
+								"bablAnim": [
+									"fade",
+									"fade-up",
+									"fade-down",
+									"fade-left",
+									"fade-right",
+									"zoom-in",
+									"zoom-out"
+								]
+							}
+						},
+						{
+							"key": "bablAnimDur",
+							"type": "range",
+							"label": __( "Duration (ms)", 'bright-addons-blocks-library' ),
+							"min": 200,
+							"max": 2000,
+							"step": 50,
+							"show": {
+								"bablAnim": [
+									"fade",
+									"fade-up",
+									"fade-down",
+									"fade-left",
+									"fade-right",
+									"zoom-in",
+									"zoom-out"
+								]
+							}
+						}
+					]
 				}
 			]
 		},
@@ -1029,6 +1533,90 @@
 							"key": "labelColor",
 							"type": "color",
 							"label": __( "Label", 'bright-addons-blocks-library' )
+						}
+					]
+				},
+				{
+					"title": __( "Entrance animation", 'bright-addons-blocks-library' ),
+					"initialOpen": false,
+					"controls": [
+						{
+							"key": "bablAnim",
+							"type": "select",
+							"label": __( "Animation", 'bright-addons-blocks-library' ),
+							"options": [
+								{
+									"value": "",
+									"label": __( "None", 'bright-addons-blocks-library' )
+								},
+								{
+									"value": "fade",
+									"label": __( "Fade in", 'bright-addons-blocks-library' )
+								},
+								{
+									"value": "fade-up",
+									"label": __( "Fade up", 'bright-addons-blocks-library' )
+								},
+								{
+									"value": "fade-down",
+									"label": __( "Fade down", 'bright-addons-blocks-library' )
+								},
+								{
+									"value": "fade-left",
+									"label": __( "Fade from right", 'bright-addons-blocks-library' )
+								},
+								{
+									"value": "fade-right",
+									"label": __( "Fade from left", 'bright-addons-blocks-library' )
+								},
+								{
+									"value": "zoom-in",
+									"label": __( "Zoom in", 'bright-addons-blocks-library' )
+								},
+								{
+									"value": "zoom-out",
+									"label": __( "Zoom out", 'bright-addons-blocks-library' )
+								}
+							],
+							"help": __( "Plays once when the block scrolls into view. Visitors who prefer reduced motion see no animation.", 'bright-addons-blocks-library' )
+						},
+						{
+							"key": "bablAnimDelay",
+							"type": "range",
+							"label": __( "Delay (ms)", 'bright-addons-blocks-library' ),
+							"min": 0,
+							"max": 2000,
+							"step": 50,
+							"show": {
+								"bablAnim": [
+									"fade",
+									"fade-up",
+									"fade-down",
+									"fade-left",
+									"fade-right",
+									"zoom-in",
+									"zoom-out"
+								]
+							}
+						},
+						{
+							"key": "bablAnimDur",
+							"type": "range",
+							"label": __( "Duration (ms)", 'bright-addons-blocks-library' ),
+							"min": 200,
+							"max": 2000,
+							"step": 50,
+							"show": {
+								"bablAnim": [
+									"fade",
+									"fade-up",
+									"fade-down",
+									"fade-left",
+									"fade-right",
+									"zoom-in",
+									"zoom-out"
+								]
+							}
 						}
 					]
 				}
@@ -1177,6 +1765,90 @@
 							"label": __( "Item background", 'bright-addons-blocks-library' )
 						}
 					]
+				},
+				{
+					"title": __( "Entrance animation", 'bright-addons-blocks-library' ),
+					"initialOpen": false,
+					"controls": [
+						{
+							"key": "bablAnim",
+							"type": "select",
+							"label": __( "Animation", 'bright-addons-blocks-library' ),
+							"options": [
+								{
+									"value": "",
+									"label": __( "None", 'bright-addons-blocks-library' )
+								},
+								{
+									"value": "fade",
+									"label": __( "Fade in", 'bright-addons-blocks-library' )
+								},
+								{
+									"value": "fade-up",
+									"label": __( "Fade up", 'bright-addons-blocks-library' )
+								},
+								{
+									"value": "fade-down",
+									"label": __( "Fade down", 'bright-addons-blocks-library' )
+								},
+								{
+									"value": "fade-left",
+									"label": __( "Fade from right", 'bright-addons-blocks-library' )
+								},
+								{
+									"value": "fade-right",
+									"label": __( "Fade from left", 'bright-addons-blocks-library' )
+								},
+								{
+									"value": "zoom-in",
+									"label": __( "Zoom in", 'bright-addons-blocks-library' )
+								},
+								{
+									"value": "zoom-out",
+									"label": __( "Zoom out", 'bright-addons-blocks-library' )
+								}
+							],
+							"help": __( "Plays once when the block scrolls into view. Visitors who prefer reduced motion see no animation.", 'bright-addons-blocks-library' )
+						},
+						{
+							"key": "bablAnimDelay",
+							"type": "range",
+							"label": __( "Delay (ms)", 'bright-addons-blocks-library' ),
+							"min": 0,
+							"max": 2000,
+							"step": 50,
+							"show": {
+								"bablAnim": [
+									"fade",
+									"fade-up",
+									"fade-down",
+									"fade-left",
+									"fade-right",
+									"zoom-in",
+									"zoom-out"
+								]
+							}
+						},
+						{
+							"key": "bablAnimDur",
+							"type": "range",
+							"label": __( "Duration (ms)", 'bright-addons-blocks-library' ),
+							"min": 200,
+							"max": 2000,
+							"step": 50,
+							"show": {
+								"bablAnim": [
+									"fade",
+									"fade-up",
+									"fade-down",
+									"fade-left",
+									"fade-right",
+									"zoom-in",
+									"zoom-out"
+								]
+							}
+						}
+					]
 				}
 			]
 		},
@@ -1192,7 +1864,8 @@
 							"itemLabel": "title",
 							"newItem": {
 								"title": __( "New tab", 'bright-addons-blocks-library' ),
-								"content": "Tab content."
+								"icon": "",
+								"content": "<p>Tab content.</p>"
 							},
 							"fields": [
 								{
@@ -1201,10 +1874,15 @@
 									"label": __( "Title", 'bright-addons-blocks-library' )
 								},
 								{
+									"key": "icon",
+									"type": "icon",
+									"label": __( "Icon", 'bright-addons-blocks-library' ),
+									"allowEmpty": true
+								},
+								{
 									"key": "content",
-									"type": "textarea",
-									"label": __( "Content", 'bright-addons-blocks-library' ),
-									"help": __( "Basic HTML like <strong> and <a> is allowed.", 'bright-addons-blocks-library' )
+									"type": "wysiwyg",
+									"label": __( "Content", 'bright-addons-blocks-library' )
 								}
 							]
 						}
@@ -1268,6 +1946,32 @@
 							"show": {
 								"layout": "horizontal"
 							}
+						},
+						{
+							"key": "iconPosition",
+							"type": "buttons",
+							"label": __( "Icon position", 'bright-addons-blocks-library' ),
+							"options": [
+								{
+									"value": "left",
+									"label": __( "Left", 'bright-addons-blocks-library' )
+								},
+								{
+									"value": "top",
+									"label": __( "Top", 'bright-addons-blocks-library' )
+								},
+								{
+									"value": "right",
+									"label": __( "Right", 'bright-addons-blocks-library' )
+								}
+							]
+						},
+						{
+							"key": "iconSize",
+							"type": "range",
+							"label": __( "Icon size (px)", 'bright-addons-blocks-library' ),
+							"min": 12,
+							"max": 40
 						}
 					]
 				},
@@ -1289,6 +1993,95 @@
 							"key": "panelBg",
 							"type": "color",
 							"label": __( "Panel background", 'bright-addons-blocks-library' )
+						},
+						{
+							"key": "iconColor",
+							"type": "color",
+							"label": __( "Icon", 'bright-addons-blocks-library' )
+						}
+					]
+				},
+				{
+					"title": __( "Entrance animation", 'bright-addons-blocks-library' ),
+					"initialOpen": false,
+					"controls": [
+						{
+							"key": "bablAnim",
+							"type": "select",
+							"label": __( "Animation", 'bright-addons-blocks-library' ),
+							"options": [
+								{
+									"value": "",
+									"label": __( "None", 'bright-addons-blocks-library' )
+								},
+								{
+									"value": "fade",
+									"label": __( "Fade in", 'bright-addons-blocks-library' )
+								},
+								{
+									"value": "fade-up",
+									"label": __( "Fade up", 'bright-addons-blocks-library' )
+								},
+								{
+									"value": "fade-down",
+									"label": __( "Fade down", 'bright-addons-blocks-library' )
+								},
+								{
+									"value": "fade-left",
+									"label": __( "Fade from right", 'bright-addons-blocks-library' )
+								},
+								{
+									"value": "fade-right",
+									"label": __( "Fade from left", 'bright-addons-blocks-library' )
+								},
+								{
+									"value": "zoom-in",
+									"label": __( "Zoom in", 'bright-addons-blocks-library' )
+								},
+								{
+									"value": "zoom-out",
+									"label": __( "Zoom out", 'bright-addons-blocks-library' )
+								}
+							],
+							"help": __( "Plays once when the block scrolls into view. Visitors who prefer reduced motion see no animation.", 'bright-addons-blocks-library' )
+						},
+						{
+							"key": "bablAnimDelay",
+							"type": "range",
+							"label": __( "Delay (ms)", 'bright-addons-blocks-library' ),
+							"min": 0,
+							"max": 2000,
+							"step": 50,
+							"show": {
+								"bablAnim": [
+									"fade",
+									"fade-up",
+									"fade-down",
+									"fade-left",
+									"fade-right",
+									"zoom-in",
+									"zoom-out"
+								]
+							}
+						},
+						{
+							"key": "bablAnimDur",
+							"type": "range",
+							"label": __( "Duration (ms)", 'bright-addons-blocks-library' ),
+							"min": 200,
+							"max": 2000,
+							"step": 50,
+							"show": {
+								"bablAnim": [
+									"fade",
+									"fade-up",
+									"fade-down",
+									"fade-left",
+									"fade-right",
+									"zoom-in",
+									"zoom-out"
+								]
+							}
 						}
 					]
 				}
@@ -1400,6 +2193,90 @@
 							"key": "backText2",
 							"type": "color",
 							"label": __( "Back text", 'bright-addons-blocks-library' )
+						}
+					]
+				},
+				{
+					"title": __( "Entrance animation", 'bright-addons-blocks-library' ),
+					"initialOpen": false,
+					"controls": [
+						{
+							"key": "bablAnim",
+							"type": "select",
+							"label": __( "Animation", 'bright-addons-blocks-library' ),
+							"options": [
+								{
+									"value": "",
+									"label": __( "None", 'bright-addons-blocks-library' )
+								},
+								{
+									"value": "fade",
+									"label": __( "Fade in", 'bright-addons-blocks-library' )
+								},
+								{
+									"value": "fade-up",
+									"label": __( "Fade up", 'bright-addons-blocks-library' )
+								},
+								{
+									"value": "fade-down",
+									"label": __( "Fade down", 'bright-addons-blocks-library' )
+								},
+								{
+									"value": "fade-left",
+									"label": __( "Fade from right", 'bright-addons-blocks-library' )
+								},
+								{
+									"value": "fade-right",
+									"label": __( "Fade from left", 'bright-addons-blocks-library' )
+								},
+								{
+									"value": "zoom-in",
+									"label": __( "Zoom in", 'bright-addons-blocks-library' )
+								},
+								{
+									"value": "zoom-out",
+									"label": __( "Zoom out", 'bright-addons-blocks-library' )
+								}
+							],
+							"help": __( "Plays once when the block scrolls into view. Visitors who prefer reduced motion see no animation.", 'bright-addons-blocks-library' )
+						},
+						{
+							"key": "bablAnimDelay",
+							"type": "range",
+							"label": __( "Delay (ms)", 'bright-addons-blocks-library' ),
+							"min": 0,
+							"max": 2000,
+							"step": 50,
+							"show": {
+								"bablAnim": [
+									"fade",
+									"fade-up",
+									"fade-down",
+									"fade-left",
+									"fade-right",
+									"zoom-in",
+									"zoom-out"
+								]
+							}
+						},
+						{
+							"key": "bablAnimDur",
+							"type": "range",
+							"label": __( "Duration (ms)", 'bright-addons-blocks-library' ),
+							"min": 200,
+							"max": 2000,
+							"step": 50,
+							"show": {
+								"bablAnim": [
+									"fade",
+									"fade-up",
+									"fade-down",
+									"fade-left",
+									"fade-right",
+									"zoom-in",
+									"zoom-out"
+								]
+							}
 						}
 					]
 				}
@@ -1549,6 +2426,90 @@
 							"label": __( "Title", 'bright-addons-blocks-library' )
 						}
 					]
+				},
+				{
+					"title": __( "Entrance animation", 'bright-addons-blocks-library' ),
+					"initialOpen": false,
+					"controls": [
+						{
+							"key": "bablAnim",
+							"type": "select",
+							"label": __( "Animation", 'bright-addons-blocks-library' ),
+							"options": [
+								{
+									"value": "",
+									"label": __( "None", 'bright-addons-blocks-library' )
+								},
+								{
+									"value": "fade",
+									"label": __( "Fade in", 'bright-addons-blocks-library' )
+								},
+								{
+									"value": "fade-up",
+									"label": __( "Fade up", 'bright-addons-blocks-library' )
+								},
+								{
+									"value": "fade-down",
+									"label": __( "Fade down", 'bright-addons-blocks-library' )
+								},
+								{
+									"value": "fade-left",
+									"label": __( "Fade from right", 'bright-addons-blocks-library' )
+								},
+								{
+									"value": "fade-right",
+									"label": __( "Fade from left", 'bright-addons-blocks-library' )
+								},
+								{
+									"value": "zoom-in",
+									"label": __( "Zoom in", 'bright-addons-blocks-library' )
+								},
+								{
+									"value": "zoom-out",
+									"label": __( "Zoom out", 'bright-addons-blocks-library' )
+								}
+							],
+							"help": __( "Plays once when the block scrolls into view. Visitors who prefer reduced motion see no animation.", 'bright-addons-blocks-library' )
+						},
+						{
+							"key": "bablAnimDelay",
+							"type": "range",
+							"label": __( "Delay (ms)", 'bright-addons-blocks-library' ),
+							"min": 0,
+							"max": 2000,
+							"step": 50,
+							"show": {
+								"bablAnim": [
+									"fade",
+									"fade-up",
+									"fade-down",
+									"fade-left",
+									"fade-right",
+									"zoom-in",
+									"zoom-out"
+								]
+							}
+						},
+						{
+							"key": "bablAnimDur",
+							"type": "range",
+							"label": __( "Duration (ms)", 'bright-addons-blocks-library' ),
+							"min": 200,
+							"max": 2000,
+							"step": 50,
+							"show": {
+								"bablAnim": [
+									"fade",
+									"fade-up",
+									"fade-down",
+									"fade-left",
+									"fade-right",
+									"zoom-in",
+									"zoom-out"
+								]
+							}
+						}
+					]
 				}
 			]
 		},
@@ -1618,6 +2579,90 @@
 									"label": __( "Solid", 'bright-addons-blocks-library' )
 								}
 							]
+						}
+					]
+				},
+				{
+					"title": __( "Entrance animation", 'bright-addons-blocks-library' ),
+					"initialOpen": false,
+					"controls": [
+						{
+							"key": "bablAnim",
+							"type": "select",
+							"label": __( "Animation", 'bright-addons-blocks-library' ),
+							"options": [
+								{
+									"value": "",
+									"label": __( "None", 'bright-addons-blocks-library' )
+								},
+								{
+									"value": "fade",
+									"label": __( "Fade in", 'bright-addons-blocks-library' )
+								},
+								{
+									"value": "fade-up",
+									"label": __( "Fade up", 'bright-addons-blocks-library' )
+								},
+								{
+									"value": "fade-down",
+									"label": __( "Fade down", 'bright-addons-blocks-library' )
+								},
+								{
+									"value": "fade-left",
+									"label": __( "Fade from right", 'bright-addons-blocks-library' )
+								},
+								{
+									"value": "fade-right",
+									"label": __( "Fade from left", 'bright-addons-blocks-library' )
+								},
+								{
+									"value": "zoom-in",
+									"label": __( "Zoom in", 'bright-addons-blocks-library' )
+								},
+								{
+									"value": "zoom-out",
+									"label": __( "Zoom out", 'bright-addons-blocks-library' )
+								}
+							],
+							"help": __( "Plays once when the block scrolls into view. Visitors who prefer reduced motion see no animation.", 'bright-addons-blocks-library' )
+						},
+						{
+							"key": "bablAnimDelay",
+							"type": "range",
+							"label": __( "Delay (ms)", 'bright-addons-blocks-library' ),
+							"min": 0,
+							"max": 2000,
+							"step": 50,
+							"show": {
+								"bablAnim": [
+									"fade",
+									"fade-up",
+									"fade-down",
+									"fade-left",
+									"fade-right",
+									"zoom-in",
+									"zoom-out"
+								]
+							}
+						},
+						{
+							"key": "bablAnimDur",
+							"type": "range",
+							"label": __( "Duration (ms)", 'bright-addons-blocks-library' ),
+							"min": 200,
+							"max": 2000,
+							"step": 50,
+							"show": {
+								"bablAnim": [
+									"fade",
+									"fade-up",
+									"fade-down",
+									"fade-left",
+									"fade-right",
+									"zoom-in",
+									"zoom-out"
+								]
+							}
 						}
 					]
 				}
@@ -1704,6 +2749,90 @@
 							"key": "labelColor",
 							"type": "color",
 							"label": __( "Label", 'bright-addons-blocks-library' )
+						}
+					]
+				},
+				{
+					"title": __( "Entrance animation", 'bright-addons-blocks-library' ),
+					"initialOpen": false,
+					"controls": [
+						{
+							"key": "bablAnim",
+							"type": "select",
+							"label": __( "Animation", 'bright-addons-blocks-library' ),
+							"options": [
+								{
+									"value": "",
+									"label": __( "None", 'bright-addons-blocks-library' )
+								},
+								{
+									"value": "fade",
+									"label": __( "Fade in", 'bright-addons-blocks-library' )
+								},
+								{
+									"value": "fade-up",
+									"label": __( "Fade up", 'bright-addons-blocks-library' )
+								},
+								{
+									"value": "fade-down",
+									"label": __( "Fade down", 'bright-addons-blocks-library' )
+								},
+								{
+									"value": "fade-left",
+									"label": __( "Fade from right", 'bright-addons-blocks-library' )
+								},
+								{
+									"value": "fade-right",
+									"label": __( "Fade from left", 'bright-addons-blocks-library' )
+								},
+								{
+									"value": "zoom-in",
+									"label": __( "Zoom in", 'bright-addons-blocks-library' )
+								},
+								{
+									"value": "zoom-out",
+									"label": __( "Zoom out", 'bright-addons-blocks-library' )
+								}
+							],
+							"help": __( "Plays once when the block scrolls into view. Visitors who prefer reduced motion see no animation.", 'bright-addons-blocks-library' )
+						},
+						{
+							"key": "bablAnimDelay",
+							"type": "range",
+							"label": __( "Delay (ms)", 'bright-addons-blocks-library' ),
+							"min": 0,
+							"max": 2000,
+							"step": 50,
+							"show": {
+								"bablAnim": [
+									"fade",
+									"fade-up",
+									"fade-down",
+									"fade-left",
+									"fade-right",
+									"zoom-in",
+									"zoom-out"
+								]
+							}
+						},
+						{
+							"key": "bablAnimDur",
+							"type": "range",
+							"label": __( "Duration (ms)", 'bright-addons-blocks-library' ),
+							"min": 200,
+							"max": 2000,
+							"step": 50,
+							"show": {
+								"bablAnim": [
+									"fade",
+									"fade-up",
+									"fade-down",
+									"fade-left",
+									"fade-right",
+									"zoom-in",
+									"zoom-out"
+								]
+							}
 						}
 					]
 				}
@@ -1802,6 +2931,28 @@
 					]
 				},
 				{
+					"title": __( "Long reviews", 'bright-addons-blocks-library' ),
+					"initialOpen": false,
+					"controls": [
+						{
+							"key": "wordLimit",
+							"type": "number",
+							"label": __( "Show the first … words", 'bright-addons-blocks-library' ),
+							"help": __( "For example 150 or 200. Longer reviews get a \"See more\" link that opens the full text, and \"See less\" at the end. 0 shows every review in full. All cards keep the same height.", 'bright-addons-blocks-library' )
+						},
+						{
+							"key": "moreText",
+							"type": "text",
+							"label": __( "\"See more\" text", 'bright-addons-blocks-library' )
+						},
+						{
+							"key": "lessText",
+							"type": "text",
+							"label": __( "\"See less\" text", 'bright-addons-blocks-library' )
+						}
+					]
+				},
+				{
 					"title": __( "Colors", 'bright-addons-blocks-library' ),
 					"initialOpen": false,
 					"controls": [
@@ -1819,6 +2970,90 @@
 							"key": "accent",
 							"type": "color",
 							"label": __( "Accent", 'bright-addons-blocks-library' )
+						}
+					]
+				},
+				{
+					"title": __( "Entrance animation", 'bright-addons-blocks-library' ),
+					"initialOpen": false,
+					"controls": [
+						{
+							"key": "bablAnim",
+							"type": "select",
+							"label": __( "Animation", 'bright-addons-blocks-library' ),
+							"options": [
+								{
+									"value": "",
+									"label": __( "None", 'bright-addons-blocks-library' )
+								},
+								{
+									"value": "fade",
+									"label": __( "Fade in", 'bright-addons-blocks-library' )
+								},
+								{
+									"value": "fade-up",
+									"label": __( "Fade up", 'bright-addons-blocks-library' )
+								},
+								{
+									"value": "fade-down",
+									"label": __( "Fade down", 'bright-addons-blocks-library' )
+								},
+								{
+									"value": "fade-left",
+									"label": __( "Fade from right", 'bright-addons-blocks-library' )
+								},
+								{
+									"value": "fade-right",
+									"label": __( "Fade from left", 'bright-addons-blocks-library' )
+								},
+								{
+									"value": "zoom-in",
+									"label": __( "Zoom in", 'bright-addons-blocks-library' )
+								},
+								{
+									"value": "zoom-out",
+									"label": __( "Zoom out", 'bright-addons-blocks-library' )
+								}
+							],
+							"help": __( "Plays once when the block scrolls into view. Visitors who prefer reduced motion see no animation.", 'bright-addons-blocks-library' )
+						},
+						{
+							"key": "bablAnimDelay",
+							"type": "range",
+							"label": __( "Delay (ms)", 'bright-addons-blocks-library' ),
+							"min": 0,
+							"max": 2000,
+							"step": 50,
+							"show": {
+								"bablAnim": [
+									"fade",
+									"fade-up",
+									"fade-down",
+									"fade-left",
+									"fade-right",
+									"zoom-in",
+									"zoom-out"
+								]
+							}
+						},
+						{
+							"key": "bablAnimDur",
+							"type": "range",
+							"label": __( "Duration (ms)", 'bright-addons-blocks-library' ),
+							"min": 200,
+							"max": 2000,
+							"step": 50,
+							"show": {
+								"bablAnim": [
+									"fade",
+									"fade-up",
+									"fade-down",
+									"fade-left",
+									"fade-right",
+									"zoom-in",
+									"zoom-out"
+								]
+							}
 						}
 					]
 				}
@@ -1951,6 +3186,90 @@
 							"label": __( "Labels", 'bright-addons-blocks-library' )
 						}
 					]
+				},
+				{
+					"title": __( "Entrance animation", 'bright-addons-blocks-library' ),
+					"initialOpen": false,
+					"controls": [
+						{
+							"key": "bablAnim",
+							"type": "select",
+							"label": __( "Animation", 'bright-addons-blocks-library' ),
+							"options": [
+								{
+									"value": "",
+									"label": __( "None", 'bright-addons-blocks-library' )
+								},
+								{
+									"value": "fade",
+									"label": __( "Fade in", 'bright-addons-blocks-library' )
+								},
+								{
+									"value": "fade-up",
+									"label": __( "Fade up", 'bright-addons-blocks-library' )
+								},
+								{
+									"value": "fade-down",
+									"label": __( "Fade down", 'bright-addons-blocks-library' )
+								},
+								{
+									"value": "fade-left",
+									"label": __( "Fade from right", 'bright-addons-blocks-library' )
+								},
+								{
+									"value": "fade-right",
+									"label": __( "Fade from left", 'bright-addons-blocks-library' )
+								},
+								{
+									"value": "zoom-in",
+									"label": __( "Zoom in", 'bright-addons-blocks-library' )
+								},
+								{
+									"value": "zoom-out",
+									"label": __( "Zoom out", 'bright-addons-blocks-library' )
+								}
+							],
+							"help": __( "Plays once when the block scrolls into view. Visitors who prefer reduced motion see no animation.", 'bright-addons-blocks-library' )
+						},
+						{
+							"key": "bablAnimDelay",
+							"type": "range",
+							"label": __( "Delay (ms)", 'bright-addons-blocks-library' ),
+							"min": 0,
+							"max": 2000,
+							"step": 50,
+							"show": {
+								"bablAnim": [
+									"fade",
+									"fade-up",
+									"fade-down",
+									"fade-left",
+									"fade-right",
+									"zoom-in",
+									"zoom-out"
+								]
+							}
+						},
+						{
+							"key": "bablAnimDur",
+							"type": "range",
+							"label": __( "Duration (ms)", 'bright-addons-blocks-library' ),
+							"min": 200,
+							"max": 2000,
+							"step": 50,
+							"show": {
+								"bablAnim": [
+									"fade",
+									"fade-up",
+									"fade-down",
+									"fade-left",
+									"fade-right",
+									"zoom-in",
+									"zoom-out"
+								]
+							}
+						}
+					]
 				}
 			]
 		},
@@ -2078,6 +3397,90 @@
 							"key": "boxBg",
 							"type": "color",
 							"label": __( "Card background", 'bright-addons-blocks-library' )
+						}
+					]
+				},
+				{
+					"title": __( "Entrance animation", 'bright-addons-blocks-library' ),
+					"initialOpen": false,
+					"controls": [
+						{
+							"key": "bablAnim",
+							"type": "select",
+							"label": __( "Animation", 'bright-addons-blocks-library' ),
+							"options": [
+								{
+									"value": "",
+									"label": __( "None", 'bright-addons-blocks-library' )
+								},
+								{
+									"value": "fade",
+									"label": __( "Fade in", 'bright-addons-blocks-library' )
+								},
+								{
+									"value": "fade-up",
+									"label": __( "Fade up", 'bright-addons-blocks-library' )
+								},
+								{
+									"value": "fade-down",
+									"label": __( "Fade down", 'bright-addons-blocks-library' )
+								},
+								{
+									"value": "fade-left",
+									"label": __( "Fade from right", 'bright-addons-blocks-library' )
+								},
+								{
+									"value": "fade-right",
+									"label": __( "Fade from left", 'bright-addons-blocks-library' )
+								},
+								{
+									"value": "zoom-in",
+									"label": __( "Zoom in", 'bright-addons-blocks-library' )
+								},
+								{
+									"value": "zoom-out",
+									"label": __( "Zoom out", 'bright-addons-blocks-library' )
+								}
+							],
+							"help": __( "Plays once when the block scrolls into view. Visitors who prefer reduced motion see no animation.", 'bright-addons-blocks-library' )
+						},
+						{
+							"key": "bablAnimDelay",
+							"type": "range",
+							"label": __( "Delay (ms)", 'bright-addons-blocks-library' ),
+							"min": 0,
+							"max": 2000,
+							"step": 50,
+							"show": {
+								"bablAnim": [
+									"fade",
+									"fade-up",
+									"fade-down",
+									"fade-left",
+									"fade-right",
+									"zoom-in",
+									"zoom-out"
+								]
+							}
+						},
+						{
+							"key": "bablAnimDur",
+							"type": "range",
+							"label": __( "Duration (ms)", 'bright-addons-blocks-library' ),
+							"min": 200,
+							"max": 2000,
+							"step": 50,
+							"show": {
+								"bablAnim": [
+									"fade",
+									"fade-up",
+									"fade-down",
+									"fade-left",
+									"fade-right",
+									"zoom-in",
+									"zoom-out"
+								]
+							}
 						}
 					]
 				}
@@ -2245,6 +3648,90 @@
 							"label": __( "Text", 'bright-addons-blocks-library' )
 						}
 					]
+				},
+				{
+					"title": __( "Entrance animation", 'bright-addons-blocks-library' ),
+					"initialOpen": false,
+					"controls": [
+						{
+							"key": "bablAnim",
+							"type": "select",
+							"label": __( "Animation", 'bright-addons-blocks-library' ),
+							"options": [
+								{
+									"value": "",
+									"label": __( "None", 'bright-addons-blocks-library' )
+								},
+								{
+									"value": "fade",
+									"label": __( "Fade in", 'bright-addons-blocks-library' )
+								},
+								{
+									"value": "fade-up",
+									"label": __( "Fade up", 'bright-addons-blocks-library' )
+								},
+								{
+									"value": "fade-down",
+									"label": __( "Fade down", 'bright-addons-blocks-library' )
+								},
+								{
+									"value": "fade-left",
+									"label": __( "Fade from right", 'bright-addons-blocks-library' )
+								},
+								{
+									"value": "fade-right",
+									"label": __( "Fade from left", 'bright-addons-blocks-library' )
+								},
+								{
+									"value": "zoom-in",
+									"label": __( "Zoom in", 'bright-addons-blocks-library' )
+								},
+								{
+									"value": "zoom-out",
+									"label": __( "Zoom out", 'bright-addons-blocks-library' )
+								}
+							],
+							"help": __( "Plays once when the block scrolls into view. Visitors who prefer reduced motion see no animation.", 'bright-addons-blocks-library' )
+						},
+						{
+							"key": "bablAnimDelay",
+							"type": "range",
+							"label": __( "Delay (ms)", 'bright-addons-blocks-library' ),
+							"min": 0,
+							"max": 2000,
+							"step": 50,
+							"show": {
+								"bablAnim": [
+									"fade",
+									"fade-up",
+									"fade-down",
+									"fade-left",
+									"fade-right",
+									"zoom-in",
+									"zoom-out"
+								]
+							}
+						},
+						{
+							"key": "bablAnimDur",
+							"type": "range",
+							"label": __( "Duration (ms)", 'bright-addons-blocks-library' ),
+							"min": 200,
+							"max": 2000,
+							"step": 50,
+							"show": {
+								"bablAnim": [
+									"fade",
+									"fade-up",
+									"fade-down",
+									"fade-left",
+									"fade-right",
+									"zoom-in",
+									"zoom-out"
+								]
+							}
+						}
+					]
 				}
 			]
 		},
@@ -2310,6 +3797,90 @@
 							"key": "consColor",
 							"type": "color",
 							"label": __( "Cons accent", 'bright-addons-blocks-library' )
+						}
+					]
+				},
+				{
+					"title": __( "Entrance animation", 'bright-addons-blocks-library' ),
+					"initialOpen": false,
+					"controls": [
+						{
+							"key": "bablAnim",
+							"type": "select",
+							"label": __( "Animation", 'bright-addons-blocks-library' ),
+							"options": [
+								{
+									"value": "",
+									"label": __( "None", 'bright-addons-blocks-library' )
+								},
+								{
+									"value": "fade",
+									"label": __( "Fade in", 'bright-addons-blocks-library' )
+								},
+								{
+									"value": "fade-up",
+									"label": __( "Fade up", 'bright-addons-blocks-library' )
+								},
+								{
+									"value": "fade-down",
+									"label": __( "Fade down", 'bright-addons-blocks-library' )
+								},
+								{
+									"value": "fade-left",
+									"label": __( "Fade from right", 'bright-addons-blocks-library' )
+								},
+								{
+									"value": "fade-right",
+									"label": __( "Fade from left", 'bright-addons-blocks-library' )
+								},
+								{
+									"value": "zoom-in",
+									"label": __( "Zoom in", 'bright-addons-blocks-library' )
+								},
+								{
+									"value": "zoom-out",
+									"label": __( "Zoom out", 'bright-addons-blocks-library' )
+								}
+							],
+							"help": __( "Plays once when the block scrolls into view. Visitors who prefer reduced motion see no animation.", 'bright-addons-blocks-library' )
+						},
+						{
+							"key": "bablAnimDelay",
+							"type": "range",
+							"label": __( "Delay (ms)", 'bright-addons-blocks-library' ),
+							"min": 0,
+							"max": 2000,
+							"step": 50,
+							"show": {
+								"bablAnim": [
+									"fade",
+									"fade-up",
+									"fade-down",
+									"fade-left",
+									"fade-right",
+									"zoom-in",
+									"zoom-out"
+								]
+							}
+						},
+						{
+							"key": "bablAnimDur",
+							"type": "range",
+							"label": __( "Duration (ms)", 'bright-addons-blocks-library' ),
+							"min": 200,
+							"max": 2000,
+							"step": 50,
+							"show": {
+								"bablAnim": [
+									"fade",
+									"fade-up",
+									"fade-down",
+									"fade-left",
+									"fade-right",
+									"zoom-in",
+									"zoom-out"
+								]
+							}
 						}
 					]
 				}
@@ -2393,6 +3964,90 @@
 							"label": __( "Background", 'bright-addons-blocks-library' )
 						}
 					]
+				},
+				{
+					"title": __( "Entrance animation", 'bright-addons-blocks-library' ),
+					"initialOpen": false,
+					"controls": [
+						{
+							"key": "bablAnim",
+							"type": "select",
+							"label": __( "Animation", 'bright-addons-blocks-library' ),
+							"options": [
+								{
+									"value": "",
+									"label": __( "None", 'bright-addons-blocks-library' )
+								},
+								{
+									"value": "fade",
+									"label": __( "Fade in", 'bright-addons-blocks-library' )
+								},
+								{
+									"value": "fade-up",
+									"label": __( "Fade up", 'bright-addons-blocks-library' )
+								},
+								{
+									"value": "fade-down",
+									"label": __( "Fade down", 'bright-addons-blocks-library' )
+								},
+								{
+									"value": "fade-left",
+									"label": __( "Fade from right", 'bright-addons-blocks-library' )
+								},
+								{
+									"value": "fade-right",
+									"label": __( "Fade from left", 'bright-addons-blocks-library' )
+								},
+								{
+									"value": "zoom-in",
+									"label": __( "Zoom in", 'bright-addons-blocks-library' )
+								},
+								{
+									"value": "zoom-out",
+									"label": __( "Zoom out", 'bright-addons-blocks-library' )
+								}
+							],
+							"help": __( "Plays once when the block scrolls into view. Visitors who prefer reduced motion see no animation.", 'bright-addons-blocks-library' )
+						},
+						{
+							"key": "bablAnimDelay",
+							"type": "range",
+							"label": __( "Delay (ms)", 'bright-addons-blocks-library' ),
+							"min": 0,
+							"max": 2000,
+							"step": 50,
+							"show": {
+								"bablAnim": [
+									"fade",
+									"fade-up",
+									"fade-down",
+									"fade-left",
+									"fade-right",
+									"zoom-in",
+									"zoom-out"
+								]
+							}
+						},
+						{
+							"key": "bablAnimDur",
+							"type": "range",
+							"label": __( "Duration (ms)", 'bright-addons-blocks-library' ),
+							"min": 200,
+							"max": 2000,
+							"step": 50,
+							"show": {
+								"bablAnim": [
+									"fade",
+									"fade-up",
+									"fade-down",
+									"fade-left",
+									"fade-right",
+									"zoom-in",
+									"zoom-out"
+								]
+							}
+						}
+					]
 				}
 			]
 		},
@@ -2457,6 +4112,90 @@
 							"key": "boxBg",
 							"type": "color",
 							"label": __( "Background", 'bright-addons-blocks-library' )
+						}
+					]
+				},
+				{
+					"title": __( "Entrance animation", 'bright-addons-blocks-library' ),
+					"initialOpen": false,
+					"controls": [
+						{
+							"key": "bablAnim",
+							"type": "select",
+							"label": __( "Animation", 'bright-addons-blocks-library' ),
+							"options": [
+								{
+									"value": "",
+									"label": __( "None", 'bright-addons-blocks-library' )
+								},
+								{
+									"value": "fade",
+									"label": __( "Fade in", 'bright-addons-blocks-library' )
+								},
+								{
+									"value": "fade-up",
+									"label": __( "Fade up", 'bright-addons-blocks-library' )
+								},
+								{
+									"value": "fade-down",
+									"label": __( "Fade down", 'bright-addons-blocks-library' )
+								},
+								{
+									"value": "fade-left",
+									"label": __( "Fade from right", 'bright-addons-blocks-library' )
+								},
+								{
+									"value": "fade-right",
+									"label": __( "Fade from left", 'bright-addons-blocks-library' )
+								},
+								{
+									"value": "zoom-in",
+									"label": __( "Zoom in", 'bright-addons-blocks-library' )
+								},
+								{
+									"value": "zoom-out",
+									"label": __( "Zoom out", 'bright-addons-blocks-library' )
+								}
+							],
+							"help": __( "Plays once when the block scrolls into view. Visitors who prefer reduced motion see no animation.", 'bright-addons-blocks-library' )
+						},
+						{
+							"key": "bablAnimDelay",
+							"type": "range",
+							"label": __( "Delay (ms)", 'bright-addons-blocks-library' ),
+							"min": 0,
+							"max": 2000,
+							"step": 50,
+							"show": {
+								"bablAnim": [
+									"fade",
+									"fade-up",
+									"fade-down",
+									"fade-left",
+									"fade-right",
+									"zoom-in",
+									"zoom-out"
+								]
+							}
+						},
+						{
+							"key": "bablAnimDur",
+							"type": "range",
+							"label": __( "Duration (ms)", 'bright-addons-blocks-library' ),
+							"min": 200,
+							"max": 2000,
+							"step": 50,
+							"show": {
+								"bablAnim": [
+									"fade",
+									"fade-up",
+									"fade-down",
+									"fade-left",
+									"fade-right",
+									"zoom-in",
+									"zoom-out"
+								]
+							}
 						}
 					]
 				}
@@ -2537,6 +4276,90 @@
 							"key": "handleColor",
 							"type": "color",
 							"label": __( "Handle", 'bright-addons-blocks-library' )
+						}
+					]
+				},
+				{
+					"title": __( "Entrance animation", 'bright-addons-blocks-library' ),
+					"initialOpen": false,
+					"controls": [
+						{
+							"key": "bablAnim",
+							"type": "select",
+							"label": __( "Animation", 'bright-addons-blocks-library' ),
+							"options": [
+								{
+									"value": "",
+									"label": __( "None", 'bright-addons-blocks-library' )
+								},
+								{
+									"value": "fade",
+									"label": __( "Fade in", 'bright-addons-blocks-library' )
+								},
+								{
+									"value": "fade-up",
+									"label": __( "Fade up", 'bright-addons-blocks-library' )
+								},
+								{
+									"value": "fade-down",
+									"label": __( "Fade down", 'bright-addons-blocks-library' )
+								},
+								{
+									"value": "fade-left",
+									"label": __( "Fade from right", 'bright-addons-blocks-library' )
+								},
+								{
+									"value": "fade-right",
+									"label": __( "Fade from left", 'bright-addons-blocks-library' )
+								},
+								{
+									"value": "zoom-in",
+									"label": __( "Zoom in", 'bright-addons-blocks-library' )
+								},
+								{
+									"value": "zoom-out",
+									"label": __( "Zoom out", 'bright-addons-blocks-library' )
+								}
+							],
+							"help": __( "Plays once when the block scrolls into view. Visitors who prefer reduced motion see no animation.", 'bright-addons-blocks-library' )
+						},
+						{
+							"key": "bablAnimDelay",
+							"type": "range",
+							"label": __( "Delay (ms)", 'bright-addons-blocks-library' ),
+							"min": 0,
+							"max": 2000,
+							"step": 50,
+							"show": {
+								"bablAnim": [
+									"fade",
+									"fade-up",
+									"fade-down",
+									"fade-left",
+									"fade-right",
+									"zoom-in",
+									"zoom-out"
+								]
+							}
+						},
+						{
+							"key": "bablAnimDur",
+							"type": "range",
+							"label": __( "Duration (ms)", 'bright-addons-blocks-library' ),
+							"min": 200,
+							"max": 2000,
+							"step": 50,
+							"show": {
+								"bablAnim": [
+									"fade",
+									"fade-up",
+									"fade-down",
+									"fade-left",
+									"fade-right",
+									"zoom-in",
+									"zoom-out"
+								]
+							}
 						}
 					]
 				}
@@ -2627,6 +4450,90 @@
 							"label": __( "Fade the edges", 'bright-addons-blocks-library' )
 						}
 					]
+				},
+				{
+					"title": __( "Entrance animation", 'bright-addons-blocks-library' ),
+					"initialOpen": false,
+					"controls": [
+						{
+							"key": "bablAnim",
+							"type": "select",
+							"label": __( "Animation", 'bright-addons-blocks-library' ),
+							"options": [
+								{
+									"value": "",
+									"label": __( "None", 'bright-addons-blocks-library' )
+								},
+								{
+									"value": "fade",
+									"label": __( "Fade in", 'bright-addons-blocks-library' )
+								},
+								{
+									"value": "fade-up",
+									"label": __( "Fade up", 'bright-addons-blocks-library' )
+								},
+								{
+									"value": "fade-down",
+									"label": __( "Fade down", 'bright-addons-blocks-library' )
+								},
+								{
+									"value": "fade-left",
+									"label": __( "Fade from right", 'bright-addons-blocks-library' )
+								},
+								{
+									"value": "fade-right",
+									"label": __( "Fade from left", 'bright-addons-blocks-library' )
+								},
+								{
+									"value": "zoom-in",
+									"label": __( "Zoom in", 'bright-addons-blocks-library' )
+								},
+								{
+									"value": "zoom-out",
+									"label": __( "Zoom out", 'bright-addons-blocks-library' )
+								}
+							],
+							"help": __( "Plays once when the block scrolls into view. Visitors who prefer reduced motion see no animation.", 'bright-addons-blocks-library' )
+						},
+						{
+							"key": "bablAnimDelay",
+							"type": "range",
+							"label": __( "Delay (ms)", 'bright-addons-blocks-library' ),
+							"min": 0,
+							"max": 2000,
+							"step": 50,
+							"show": {
+								"bablAnim": [
+									"fade",
+									"fade-up",
+									"fade-down",
+									"fade-left",
+									"fade-right",
+									"zoom-in",
+									"zoom-out"
+								]
+							}
+						},
+						{
+							"key": "bablAnimDur",
+							"type": "range",
+							"label": __( "Duration (ms)", 'bright-addons-blocks-library' ),
+							"min": 200,
+							"max": 2000,
+							"step": 50,
+							"show": {
+								"bablAnim": [
+									"fade",
+									"fade-up",
+									"fade-down",
+									"fade-left",
+									"fade-right",
+									"zoom-in",
+									"zoom-out"
+								]
+							}
+						}
+					]
 				}
 			]
 		},
@@ -2701,6 +4608,90 @@
 							"key": "boxBg",
 							"type": "color",
 							"label": __( "Background", 'bright-addons-blocks-library' )
+						}
+					]
+				},
+				{
+					"title": __( "Entrance animation", 'bright-addons-blocks-library' ),
+					"initialOpen": false,
+					"controls": [
+						{
+							"key": "bablAnim",
+							"type": "select",
+							"label": __( "Animation", 'bright-addons-blocks-library' ),
+							"options": [
+								{
+									"value": "",
+									"label": __( "None", 'bright-addons-blocks-library' )
+								},
+								{
+									"value": "fade",
+									"label": __( "Fade in", 'bright-addons-blocks-library' )
+								},
+								{
+									"value": "fade-up",
+									"label": __( "Fade up", 'bright-addons-blocks-library' )
+								},
+								{
+									"value": "fade-down",
+									"label": __( "Fade down", 'bright-addons-blocks-library' )
+								},
+								{
+									"value": "fade-left",
+									"label": __( "Fade from right", 'bright-addons-blocks-library' )
+								},
+								{
+									"value": "fade-right",
+									"label": __( "Fade from left", 'bright-addons-blocks-library' )
+								},
+								{
+									"value": "zoom-in",
+									"label": __( "Zoom in", 'bright-addons-blocks-library' )
+								},
+								{
+									"value": "zoom-out",
+									"label": __( "Zoom out", 'bright-addons-blocks-library' )
+								}
+							],
+							"help": __( "Plays once when the block scrolls into view. Visitors who prefer reduced motion see no animation.", 'bright-addons-blocks-library' )
+						},
+						{
+							"key": "bablAnimDelay",
+							"type": "range",
+							"label": __( "Delay (ms)", 'bright-addons-blocks-library' ),
+							"min": 0,
+							"max": 2000,
+							"step": 50,
+							"show": {
+								"bablAnim": [
+									"fade",
+									"fade-up",
+									"fade-down",
+									"fade-left",
+									"fade-right",
+									"zoom-in",
+									"zoom-out"
+								]
+							}
+						},
+						{
+							"key": "bablAnimDur",
+							"type": "range",
+							"label": __( "Duration (ms)", 'bright-addons-blocks-library' ),
+							"min": 200,
+							"max": 2000,
+							"step": 50,
+							"show": {
+								"bablAnim": [
+									"fade",
+									"fade-up",
+									"fade-down",
+									"fade-left",
+									"fade-right",
+									"zoom-in",
+									"zoom-out"
+								]
+							}
 						}
 					]
 				}
@@ -2796,6 +4787,90 @@
 							"key": "bodyColor",
 							"type": "color",
 							"label": __( "Text", 'bright-addons-blocks-library' )
+						}
+					]
+				},
+				{
+					"title": __( "Entrance animation", 'bright-addons-blocks-library' ),
+					"initialOpen": false,
+					"controls": [
+						{
+							"key": "bablAnim",
+							"type": "select",
+							"label": __( "Animation", 'bright-addons-blocks-library' ),
+							"options": [
+								{
+									"value": "",
+									"label": __( "None", 'bright-addons-blocks-library' )
+								},
+								{
+									"value": "fade",
+									"label": __( "Fade in", 'bright-addons-blocks-library' )
+								},
+								{
+									"value": "fade-up",
+									"label": __( "Fade up", 'bright-addons-blocks-library' )
+								},
+								{
+									"value": "fade-down",
+									"label": __( "Fade down", 'bright-addons-blocks-library' )
+								},
+								{
+									"value": "fade-left",
+									"label": __( "Fade from right", 'bright-addons-blocks-library' )
+								},
+								{
+									"value": "fade-right",
+									"label": __( "Fade from left", 'bright-addons-blocks-library' )
+								},
+								{
+									"value": "zoom-in",
+									"label": __( "Zoom in", 'bright-addons-blocks-library' )
+								},
+								{
+									"value": "zoom-out",
+									"label": __( "Zoom out", 'bright-addons-blocks-library' )
+								}
+							],
+							"help": __( "Plays once when the block scrolls into view. Visitors who prefer reduced motion see no animation.", 'bright-addons-blocks-library' )
+						},
+						{
+							"key": "bablAnimDelay",
+							"type": "range",
+							"label": __( "Delay (ms)", 'bright-addons-blocks-library' ),
+							"min": 0,
+							"max": 2000,
+							"step": 50,
+							"show": {
+								"bablAnim": [
+									"fade",
+									"fade-up",
+									"fade-down",
+									"fade-left",
+									"fade-right",
+									"zoom-in",
+									"zoom-out"
+								]
+							}
+						},
+						{
+							"key": "bablAnimDur",
+							"type": "range",
+							"label": __( "Duration (ms)", 'bright-addons-blocks-library' ),
+							"min": 200,
+							"max": 2000,
+							"step": 50,
+							"show": {
+								"bablAnim": [
+									"fade",
+									"fade-up",
+									"fade-down",
+									"fade-left",
+									"fade-right",
+									"zoom-in",
+									"zoom-out"
+								]
+							}
 						}
 					]
 				}
@@ -2983,6 +5058,90 @@
 							"key": "accent",
 							"type": "color",
 							"label": __( "Accent", 'bright-addons-blocks-library' )
+						}
+					]
+				},
+				{
+					"title": __( "Entrance animation", 'bright-addons-blocks-library' ),
+					"initialOpen": false,
+					"controls": [
+						{
+							"key": "bablAnim",
+							"type": "select",
+							"label": __( "Animation", 'bright-addons-blocks-library' ),
+							"options": [
+								{
+									"value": "",
+									"label": __( "None", 'bright-addons-blocks-library' )
+								},
+								{
+									"value": "fade",
+									"label": __( "Fade in", 'bright-addons-blocks-library' )
+								},
+								{
+									"value": "fade-up",
+									"label": __( "Fade up", 'bright-addons-blocks-library' )
+								},
+								{
+									"value": "fade-down",
+									"label": __( "Fade down", 'bright-addons-blocks-library' )
+								},
+								{
+									"value": "fade-left",
+									"label": __( "Fade from right", 'bright-addons-blocks-library' )
+								},
+								{
+									"value": "fade-right",
+									"label": __( "Fade from left", 'bright-addons-blocks-library' )
+								},
+								{
+									"value": "zoom-in",
+									"label": __( "Zoom in", 'bright-addons-blocks-library' )
+								},
+								{
+									"value": "zoom-out",
+									"label": __( "Zoom out", 'bright-addons-blocks-library' )
+								}
+							],
+							"help": __( "Plays once when the block scrolls into view. Visitors who prefer reduced motion see no animation.", 'bright-addons-blocks-library' )
+						},
+						{
+							"key": "bablAnimDelay",
+							"type": "range",
+							"label": __( "Delay (ms)", 'bright-addons-blocks-library' ),
+							"min": 0,
+							"max": 2000,
+							"step": 50,
+							"show": {
+								"bablAnim": [
+									"fade",
+									"fade-up",
+									"fade-down",
+									"fade-left",
+									"fade-right",
+									"zoom-in",
+									"zoom-out"
+								]
+							}
+						},
+						{
+							"key": "bablAnimDur",
+							"type": "range",
+							"label": __( "Duration (ms)", 'bright-addons-blocks-library' ),
+							"min": 200,
+							"max": 2000,
+							"step": 50,
+							"show": {
+								"bablAnim": [
+									"fade",
+									"fade-up",
+									"fade-down",
+									"fade-left",
+									"fade-right",
+									"zoom-in",
+									"zoom-out"
+								]
+							}
 						}
 					]
 				}
@@ -3285,6 +5444,90 @@
 							"label": __( "Icon", 'bright-addons-blocks-library' )
 						}
 					]
+				},
+				{
+					"title": __( "Entrance animation", 'bright-addons-blocks-library' ),
+					"initialOpen": false,
+					"controls": [
+						{
+							"key": "bablAnim",
+							"type": "select",
+							"label": __( "Animation", 'bright-addons-blocks-library' ),
+							"options": [
+								{
+									"value": "",
+									"label": __( "None", 'bright-addons-blocks-library' )
+								},
+								{
+									"value": "fade",
+									"label": __( "Fade in", 'bright-addons-blocks-library' )
+								},
+								{
+									"value": "fade-up",
+									"label": __( "Fade up", 'bright-addons-blocks-library' )
+								},
+								{
+									"value": "fade-down",
+									"label": __( "Fade down", 'bright-addons-blocks-library' )
+								},
+								{
+									"value": "fade-left",
+									"label": __( "Fade from right", 'bright-addons-blocks-library' )
+								},
+								{
+									"value": "fade-right",
+									"label": __( "Fade from left", 'bright-addons-blocks-library' )
+								},
+								{
+									"value": "zoom-in",
+									"label": __( "Zoom in", 'bright-addons-blocks-library' )
+								},
+								{
+									"value": "zoom-out",
+									"label": __( "Zoom out", 'bright-addons-blocks-library' )
+								}
+							],
+							"help": __( "Plays once when the block scrolls into view. Visitors who prefer reduced motion see no animation.", 'bright-addons-blocks-library' )
+						},
+						{
+							"key": "bablAnimDelay",
+							"type": "range",
+							"label": __( "Delay (ms)", 'bright-addons-blocks-library' ),
+							"min": 0,
+							"max": 2000,
+							"step": 50,
+							"show": {
+								"bablAnim": [
+									"fade",
+									"fade-up",
+									"fade-down",
+									"fade-left",
+									"fade-right",
+									"zoom-in",
+									"zoom-out"
+								]
+							}
+						},
+						{
+							"key": "bablAnimDur",
+							"type": "range",
+							"label": __( "Duration (ms)", 'bright-addons-blocks-library' ),
+							"min": 200,
+							"max": 2000,
+							"step": 50,
+							"show": {
+								"bablAnim": [
+									"fade",
+									"fade-up",
+									"fade-down",
+									"fade-left",
+									"fade-right",
+									"zoom-in",
+									"zoom-out"
+								]
+							}
+						}
+					]
 				}
 			]
 		},
@@ -3448,6 +5691,90 @@
 							"label": __( "Results background", 'bright-addons-blocks-library' )
 						}
 					]
+				},
+				{
+					"title": __( "Entrance animation", 'bright-addons-blocks-library' ),
+					"initialOpen": false,
+					"controls": [
+						{
+							"key": "bablAnim",
+							"type": "select",
+							"label": __( "Animation", 'bright-addons-blocks-library' ),
+							"options": [
+								{
+									"value": "",
+									"label": __( "None", 'bright-addons-blocks-library' )
+								},
+								{
+									"value": "fade",
+									"label": __( "Fade in", 'bright-addons-blocks-library' )
+								},
+								{
+									"value": "fade-up",
+									"label": __( "Fade up", 'bright-addons-blocks-library' )
+								},
+								{
+									"value": "fade-down",
+									"label": __( "Fade down", 'bright-addons-blocks-library' )
+								},
+								{
+									"value": "fade-left",
+									"label": __( "Fade from right", 'bright-addons-blocks-library' )
+								},
+								{
+									"value": "fade-right",
+									"label": __( "Fade from left", 'bright-addons-blocks-library' )
+								},
+								{
+									"value": "zoom-in",
+									"label": __( "Zoom in", 'bright-addons-blocks-library' )
+								},
+								{
+									"value": "zoom-out",
+									"label": __( "Zoom out", 'bright-addons-blocks-library' )
+								}
+							],
+							"help": __( "Plays once when the block scrolls into view. Visitors who prefer reduced motion see no animation.", 'bright-addons-blocks-library' )
+						},
+						{
+							"key": "bablAnimDelay",
+							"type": "range",
+							"label": __( "Delay (ms)", 'bright-addons-blocks-library' ),
+							"min": 0,
+							"max": 2000,
+							"step": 50,
+							"show": {
+								"bablAnim": [
+									"fade",
+									"fade-up",
+									"fade-down",
+									"fade-left",
+									"fade-right",
+									"zoom-in",
+									"zoom-out"
+								]
+							}
+						},
+						{
+							"key": "bablAnimDur",
+							"type": "range",
+							"label": __( "Duration (ms)", 'bright-addons-blocks-library' ),
+							"min": 200,
+							"max": 2000,
+							"step": 50,
+							"show": {
+								"bablAnim": [
+									"fade",
+									"fade-up",
+									"fade-down",
+									"fade-left",
+									"fade-right",
+									"zoom-in",
+									"zoom-out"
+								]
+							}
+						}
+					]
 				}
 			]
 		},
@@ -3609,6 +5936,90 @@
 							"label": __( "Card background", 'bright-addons-blocks-library' )
 						}
 					]
+				},
+				{
+					"title": __( "Entrance animation", 'bright-addons-blocks-library' ),
+					"initialOpen": false,
+					"controls": [
+						{
+							"key": "bablAnim",
+							"type": "select",
+							"label": __( "Animation", 'bright-addons-blocks-library' ),
+							"options": [
+								{
+									"value": "",
+									"label": __( "None", 'bright-addons-blocks-library' )
+								},
+								{
+									"value": "fade",
+									"label": __( "Fade in", 'bright-addons-blocks-library' )
+								},
+								{
+									"value": "fade-up",
+									"label": __( "Fade up", 'bright-addons-blocks-library' )
+								},
+								{
+									"value": "fade-down",
+									"label": __( "Fade down", 'bright-addons-blocks-library' )
+								},
+								{
+									"value": "fade-left",
+									"label": __( "Fade from right", 'bright-addons-blocks-library' )
+								},
+								{
+									"value": "fade-right",
+									"label": __( "Fade from left", 'bright-addons-blocks-library' )
+								},
+								{
+									"value": "zoom-in",
+									"label": __( "Zoom in", 'bright-addons-blocks-library' )
+								},
+								{
+									"value": "zoom-out",
+									"label": __( "Zoom out", 'bright-addons-blocks-library' )
+								}
+							],
+							"help": __( "Plays once when the block scrolls into view. Visitors who prefer reduced motion see no animation.", 'bright-addons-blocks-library' )
+						},
+						{
+							"key": "bablAnimDelay",
+							"type": "range",
+							"label": __( "Delay (ms)", 'bright-addons-blocks-library' ),
+							"min": 0,
+							"max": 2000,
+							"step": 50,
+							"show": {
+								"bablAnim": [
+									"fade",
+									"fade-up",
+									"fade-down",
+									"fade-left",
+									"fade-right",
+									"zoom-in",
+									"zoom-out"
+								]
+							}
+						},
+						{
+							"key": "bablAnimDur",
+							"type": "range",
+							"label": __( "Duration (ms)", 'bright-addons-blocks-library' ),
+							"min": 200,
+							"max": 2000,
+							"step": 50,
+							"show": {
+								"bablAnim": [
+									"fade",
+									"fade-up",
+									"fade-down",
+									"fade-left",
+									"fade-right",
+									"zoom-in",
+									"zoom-out"
+								]
+							}
+						}
+					]
 				}
 			]
 		},
@@ -3752,6 +6163,90 @@
 							"key": "successColor",
 							"type": "color",
 							"label": __( "Success message", 'bright-addons-blocks-library' )
+						}
+					]
+				},
+				{
+					"title": __( "Entrance animation", 'bright-addons-blocks-library' ),
+					"initialOpen": false,
+					"controls": [
+						{
+							"key": "bablAnim",
+							"type": "select",
+							"label": __( "Animation", 'bright-addons-blocks-library' ),
+							"options": [
+								{
+									"value": "",
+									"label": __( "None", 'bright-addons-blocks-library' )
+								},
+								{
+									"value": "fade",
+									"label": __( "Fade in", 'bright-addons-blocks-library' )
+								},
+								{
+									"value": "fade-up",
+									"label": __( "Fade up", 'bright-addons-blocks-library' )
+								},
+								{
+									"value": "fade-down",
+									"label": __( "Fade down", 'bright-addons-blocks-library' )
+								},
+								{
+									"value": "fade-left",
+									"label": __( "Fade from right", 'bright-addons-blocks-library' )
+								},
+								{
+									"value": "fade-right",
+									"label": __( "Fade from left", 'bright-addons-blocks-library' )
+								},
+								{
+									"value": "zoom-in",
+									"label": __( "Zoom in", 'bright-addons-blocks-library' )
+								},
+								{
+									"value": "zoom-out",
+									"label": __( "Zoom out", 'bright-addons-blocks-library' )
+								}
+							],
+							"help": __( "Plays once when the block scrolls into view. Visitors who prefer reduced motion see no animation.", 'bright-addons-blocks-library' )
+						},
+						{
+							"key": "bablAnimDelay",
+							"type": "range",
+							"label": __( "Delay (ms)", 'bright-addons-blocks-library' ),
+							"min": 0,
+							"max": 2000,
+							"step": 50,
+							"show": {
+								"bablAnim": [
+									"fade",
+									"fade-up",
+									"fade-down",
+									"fade-left",
+									"fade-right",
+									"zoom-in",
+									"zoom-out"
+								]
+							}
+						},
+						{
+							"key": "bablAnimDur",
+							"type": "range",
+							"label": __( "Duration (ms)", 'bright-addons-blocks-library' ),
+							"min": 200,
+							"max": 2000,
+							"step": 50,
+							"show": {
+								"bablAnim": [
+									"fade",
+									"fade-up",
+									"fade-down",
+									"fade-left",
+									"fade-right",
+									"zoom-in",
+									"zoom-out"
+								]
+							}
 						}
 					]
 				}
@@ -4017,6 +6512,90 @@
 							"label": __( "Accent (highlighted lines, functions)", 'bright-addons-blocks-library' )
 						}
 					]
+				},
+				{
+					"title": __( "Entrance animation", 'bright-addons-blocks-library' ),
+					"initialOpen": false,
+					"controls": [
+						{
+							"key": "bablAnim",
+							"type": "select",
+							"label": __( "Animation", 'bright-addons-blocks-library' ),
+							"options": [
+								{
+									"value": "",
+									"label": __( "None", 'bright-addons-blocks-library' )
+								},
+								{
+									"value": "fade",
+									"label": __( "Fade in", 'bright-addons-blocks-library' )
+								},
+								{
+									"value": "fade-up",
+									"label": __( "Fade up", 'bright-addons-blocks-library' )
+								},
+								{
+									"value": "fade-down",
+									"label": __( "Fade down", 'bright-addons-blocks-library' )
+								},
+								{
+									"value": "fade-left",
+									"label": __( "Fade from right", 'bright-addons-blocks-library' )
+								},
+								{
+									"value": "fade-right",
+									"label": __( "Fade from left", 'bright-addons-blocks-library' )
+								},
+								{
+									"value": "zoom-in",
+									"label": __( "Zoom in", 'bright-addons-blocks-library' )
+								},
+								{
+									"value": "zoom-out",
+									"label": __( "Zoom out", 'bright-addons-blocks-library' )
+								}
+							],
+							"help": __( "Plays once when the block scrolls into view. Visitors who prefer reduced motion see no animation.", 'bright-addons-blocks-library' )
+						},
+						{
+							"key": "bablAnimDelay",
+							"type": "range",
+							"label": __( "Delay (ms)", 'bright-addons-blocks-library' ),
+							"min": 0,
+							"max": 2000,
+							"step": 50,
+							"show": {
+								"bablAnim": [
+									"fade",
+									"fade-up",
+									"fade-down",
+									"fade-left",
+									"fade-right",
+									"zoom-in",
+									"zoom-out"
+								]
+							}
+						},
+						{
+							"key": "bablAnimDur",
+							"type": "range",
+							"label": __( "Duration (ms)", 'bright-addons-blocks-library' ),
+							"min": 200,
+							"max": 2000,
+							"step": 50,
+							"show": {
+								"bablAnim": [
+									"fade",
+									"fade-up",
+									"fade-down",
+									"fade-left",
+									"fade-right",
+									"zoom-in",
+									"zoom-out"
+								]
+							}
+						}
+					]
 				}
 			]
 		},
@@ -4236,6 +6815,90 @@
 							"label": __( "Card background", 'bright-addons-blocks-library' )
 						}
 					]
+				},
+				{
+					"title": __( "Entrance animation", 'bright-addons-blocks-library' ),
+					"initialOpen": false,
+					"controls": [
+						{
+							"key": "bablAnim",
+							"type": "select",
+							"label": __( "Animation", 'bright-addons-blocks-library' ),
+							"options": [
+								{
+									"value": "",
+									"label": __( "None", 'bright-addons-blocks-library' )
+								},
+								{
+									"value": "fade",
+									"label": __( "Fade in", 'bright-addons-blocks-library' )
+								},
+								{
+									"value": "fade-up",
+									"label": __( "Fade up", 'bright-addons-blocks-library' )
+								},
+								{
+									"value": "fade-down",
+									"label": __( "Fade down", 'bright-addons-blocks-library' )
+								},
+								{
+									"value": "fade-left",
+									"label": __( "Fade from right", 'bright-addons-blocks-library' )
+								},
+								{
+									"value": "fade-right",
+									"label": __( "Fade from left", 'bright-addons-blocks-library' )
+								},
+								{
+									"value": "zoom-in",
+									"label": __( "Zoom in", 'bright-addons-blocks-library' )
+								},
+								{
+									"value": "zoom-out",
+									"label": __( "Zoom out", 'bright-addons-blocks-library' )
+								}
+							],
+							"help": __( "Plays once when the block scrolls into view. Visitors who prefer reduced motion see no animation.", 'bright-addons-blocks-library' )
+						},
+						{
+							"key": "bablAnimDelay",
+							"type": "range",
+							"label": __( "Delay (ms)", 'bright-addons-blocks-library' ),
+							"min": 0,
+							"max": 2000,
+							"step": 50,
+							"show": {
+								"bablAnim": [
+									"fade",
+									"fade-up",
+									"fade-down",
+									"fade-left",
+									"fade-right",
+									"zoom-in",
+									"zoom-out"
+								]
+							}
+						},
+						{
+							"key": "bablAnimDur",
+							"type": "range",
+							"label": __( "Duration (ms)", 'bright-addons-blocks-library' ),
+							"min": 200,
+							"max": 2000,
+							"step": 50,
+							"show": {
+								"bablAnim": [
+									"fade",
+									"fade-up",
+									"fade-down",
+									"fade-left",
+									"fade-right",
+									"zoom-in",
+									"zoom-out"
+								]
+							}
+						}
+					]
 				}
 			]
 		},
@@ -4376,6 +7039,90 @@
 							"key": "sepColor",
 							"type": "color",
 							"label": __( "Separator", 'bright-addons-blocks-library' )
+						}
+					]
+				},
+				{
+					"title": __( "Entrance animation", 'bright-addons-blocks-library' ),
+					"initialOpen": false,
+					"controls": [
+						{
+							"key": "bablAnim",
+							"type": "select",
+							"label": __( "Animation", 'bright-addons-blocks-library' ),
+							"options": [
+								{
+									"value": "",
+									"label": __( "None", 'bright-addons-blocks-library' )
+								},
+								{
+									"value": "fade",
+									"label": __( "Fade in", 'bright-addons-blocks-library' )
+								},
+								{
+									"value": "fade-up",
+									"label": __( "Fade up", 'bright-addons-blocks-library' )
+								},
+								{
+									"value": "fade-down",
+									"label": __( "Fade down", 'bright-addons-blocks-library' )
+								},
+								{
+									"value": "fade-left",
+									"label": __( "Fade from right", 'bright-addons-blocks-library' )
+								},
+								{
+									"value": "fade-right",
+									"label": __( "Fade from left", 'bright-addons-blocks-library' )
+								},
+								{
+									"value": "zoom-in",
+									"label": __( "Zoom in", 'bright-addons-blocks-library' )
+								},
+								{
+									"value": "zoom-out",
+									"label": __( "Zoom out", 'bright-addons-blocks-library' )
+								}
+							],
+							"help": __( "Plays once when the block scrolls into view. Visitors who prefer reduced motion see no animation.", 'bright-addons-blocks-library' )
+						},
+						{
+							"key": "bablAnimDelay",
+							"type": "range",
+							"label": __( "Delay (ms)", 'bright-addons-blocks-library' ),
+							"min": 0,
+							"max": 2000,
+							"step": 50,
+							"show": {
+								"bablAnim": [
+									"fade",
+									"fade-up",
+									"fade-down",
+									"fade-left",
+									"fade-right",
+									"zoom-in",
+									"zoom-out"
+								]
+							}
+						},
+						{
+							"key": "bablAnimDur",
+							"type": "range",
+							"label": __( "Duration (ms)", 'bright-addons-blocks-library' ),
+							"min": 200,
+							"max": 2000,
+							"step": 50,
+							"show": {
+								"bablAnim": [
+									"fade",
+									"fade-up",
+									"fade-down",
+									"fade-left",
+									"fade-right",
+									"zoom-in",
+									"zoom-out"
+								]
+							}
 						}
 					]
 				}
@@ -4598,6 +7345,90 @@
 							"key": "titleColor",
 							"type": "color",
 							"label": __( "Title", 'bright-addons-blocks-library' )
+						}
+					]
+				},
+				{
+					"title": __( "Entrance animation", 'bright-addons-blocks-library' ),
+					"initialOpen": false,
+					"controls": [
+						{
+							"key": "bablAnim",
+							"type": "select",
+							"label": __( "Animation", 'bright-addons-blocks-library' ),
+							"options": [
+								{
+									"value": "",
+									"label": __( "None", 'bright-addons-blocks-library' )
+								},
+								{
+									"value": "fade",
+									"label": __( "Fade in", 'bright-addons-blocks-library' )
+								},
+								{
+									"value": "fade-up",
+									"label": __( "Fade up", 'bright-addons-blocks-library' )
+								},
+								{
+									"value": "fade-down",
+									"label": __( "Fade down", 'bright-addons-blocks-library' )
+								},
+								{
+									"value": "fade-left",
+									"label": __( "Fade from right", 'bright-addons-blocks-library' )
+								},
+								{
+									"value": "fade-right",
+									"label": __( "Fade from left", 'bright-addons-blocks-library' )
+								},
+								{
+									"value": "zoom-in",
+									"label": __( "Zoom in", 'bright-addons-blocks-library' )
+								},
+								{
+									"value": "zoom-out",
+									"label": __( "Zoom out", 'bright-addons-blocks-library' )
+								}
+							],
+							"help": __( "Plays once when the block scrolls into view. Visitors who prefer reduced motion see no animation.", 'bright-addons-blocks-library' )
+						},
+						{
+							"key": "bablAnimDelay",
+							"type": "range",
+							"label": __( "Delay (ms)", 'bright-addons-blocks-library' ),
+							"min": 0,
+							"max": 2000,
+							"step": 50,
+							"show": {
+								"bablAnim": [
+									"fade",
+									"fade-up",
+									"fade-down",
+									"fade-left",
+									"fade-right",
+									"zoom-in",
+									"zoom-out"
+								]
+							}
+						},
+						{
+							"key": "bablAnimDur",
+							"type": "range",
+							"label": __( "Duration (ms)", 'bright-addons-blocks-library' ),
+							"min": 200,
+							"max": 2000,
+							"step": 50,
+							"show": {
+								"bablAnim": [
+									"fade",
+									"fade-up",
+									"fade-down",
+									"fade-left",
+									"fade-right",
+									"zoom-in",
+									"zoom-out"
+								]
+							}
 						}
 					]
 				}
@@ -5010,6 +7841,90 @@
 							"label": __( "Success message", 'bright-addons-blocks-library' )
 						}
 					]
+				},
+				{
+					"title": __( "Entrance animation", 'bright-addons-blocks-library' ),
+					"initialOpen": false,
+					"controls": [
+						{
+							"key": "bablAnim",
+							"type": "select",
+							"label": __( "Animation", 'bright-addons-blocks-library' ),
+							"options": [
+								{
+									"value": "",
+									"label": __( "None", 'bright-addons-blocks-library' )
+								},
+								{
+									"value": "fade",
+									"label": __( "Fade in", 'bright-addons-blocks-library' )
+								},
+								{
+									"value": "fade-up",
+									"label": __( "Fade up", 'bright-addons-blocks-library' )
+								},
+								{
+									"value": "fade-down",
+									"label": __( "Fade down", 'bright-addons-blocks-library' )
+								},
+								{
+									"value": "fade-left",
+									"label": __( "Fade from right", 'bright-addons-blocks-library' )
+								},
+								{
+									"value": "fade-right",
+									"label": __( "Fade from left", 'bright-addons-blocks-library' )
+								},
+								{
+									"value": "zoom-in",
+									"label": __( "Zoom in", 'bright-addons-blocks-library' )
+								},
+								{
+									"value": "zoom-out",
+									"label": __( "Zoom out", 'bright-addons-blocks-library' )
+								}
+							],
+							"help": __( "Plays once when the block scrolls into view. Visitors who prefer reduced motion see no animation.", 'bright-addons-blocks-library' )
+						},
+						{
+							"key": "bablAnimDelay",
+							"type": "range",
+							"label": __( "Delay (ms)", 'bright-addons-blocks-library' ),
+							"min": 0,
+							"max": 2000,
+							"step": 50,
+							"show": {
+								"bablAnim": [
+									"fade",
+									"fade-up",
+									"fade-down",
+									"fade-left",
+									"fade-right",
+									"zoom-in",
+									"zoom-out"
+								]
+							}
+						},
+						{
+							"key": "bablAnimDur",
+							"type": "range",
+							"label": __( "Duration (ms)", 'bright-addons-blocks-library' ),
+							"min": 200,
+							"max": 2000,
+							"step": 50,
+							"show": {
+								"bablAnim": [
+									"fade",
+									"fade-up",
+									"fade-down",
+									"fade-left",
+									"fade-right",
+									"zoom-in",
+									"zoom-out"
+								]
+							}
+						}
+					]
 				}
 			]
 		},
@@ -5404,6 +8319,90 @@
 							"label": __( "Success message", 'bright-addons-blocks-library' )
 						}
 					]
+				},
+				{
+					"title": __( "Entrance animation", 'bright-addons-blocks-library' ),
+					"initialOpen": false,
+					"controls": [
+						{
+							"key": "bablAnim",
+							"type": "select",
+							"label": __( "Animation", 'bright-addons-blocks-library' ),
+							"options": [
+								{
+									"value": "",
+									"label": __( "None", 'bright-addons-blocks-library' )
+								},
+								{
+									"value": "fade",
+									"label": __( "Fade in", 'bright-addons-blocks-library' )
+								},
+								{
+									"value": "fade-up",
+									"label": __( "Fade up", 'bright-addons-blocks-library' )
+								},
+								{
+									"value": "fade-down",
+									"label": __( "Fade down", 'bright-addons-blocks-library' )
+								},
+								{
+									"value": "fade-left",
+									"label": __( "Fade from right", 'bright-addons-blocks-library' )
+								},
+								{
+									"value": "fade-right",
+									"label": __( "Fade from left", 'bright-addons-blocks-library' )
+								},
+								{
+									"value": "zoom-in",
+									"label": __( "Zoom in", 'bright-addons-blocks-library' )
+								},
+								{
+									"value": "zoom-out",
+									"label": __( "Zoom out", 'bright-addons-blocks-library' )
+								}
+							],
+							"help": __( "Plays once when the block scrolls into view. Visitors who prefer reduced motion see no animation.", 'bright-addons-blocks-library' )
+						},
+						{
+							"key": "bablAnimDelay",
+							"type": "range",
+							"label": __( "Delay (ms)", 'bright-addons-blocks-library' ),
+							"min": 0,
+							"max": 2000,
+							"step": 50,
+							"show": {
+								"bablAnim": [
+									"fade",
+									"fade-up",
+									"fade-down",
+									"fade-left",
+									"fade-right",
+									"zoom-in",
+									"zoom-out"
+								]
+							}
+						},
+						{
+							"key": "bablAnimDur",
+							"type": "range",
+							"label": __( "Duration (ms)", 'bright-addons-blocks-library' ),
+							"min": 200,
+							"max": 2000,
+							"step": 50,
+							"show": {
+								"bablAnim": [
+									"fade",
+									"fade-up",
+									"fade-down",
+									"fade-left",
+									"fade-right",
+									"zoom-in",
+									"zoom-out"
+								]
+							}
+						}
+					]
 				}
 			]
 		},
@@ -5584,6 +8583,90 @@
 							"label": __( "Success message", 'bright-addons-blocks-library' )
 						}
 					]
+				},
+				{
+					"title": __( "Entrance animation", 'bright-addons-blocks-library' ),
+					"initialOpen": false,
+					"controls": [
+						{
+							"key": "bablAnim",
+							"type": "select",
+							"label": __( "Animation", 'bright-addons-blocks-library' ),
+							"options": [
+								{
+									"value": "",
+									"label": __( "None", 'bright-addons-blocks-library' )
+								},
+								{
+									"value": "fade",
+									"label": __( "Fade in", 'bright-addons-blocks-library' )
+								},
+								{
+									"value": "fade-up",
+									"label": __( "Fade up", 'bright-addons-blocks-library' )
+								},
+								{
+									"value": "fade-down",
+									"label": __( "Fade down", 'bright-addons-blocks-library' )
+								},
+								{
+									"value": "fade-left",
+									"label": __( "Fade from right", 'bright-addons-blocks-library' )
+								},
+								{
+									"value": "fade-right",
+									"label": __( "Fade from left", 'bright-addons-blocks-library' )
+								},
+								{
+									"value": "zoom-in",
+									"label": __( "Zoom in", 'bright-addons-blocks-library' )
+								},
+								{
+									"value": "zoom-out",
+									"label": __( "Zoom out", 'bright-addons-blocks-library' )
+								}
+							],
+							"help": __( "Plays once when the block scrolls into view. Visitors who prefer reduced motion see no animation.", 'bright-addons-blocks-library' )
+						},
+						{
+							"key": "bablAnimDelay",
+							"type": "range",
+							"label": __( "Delay (ms)", 'bright-addons-blocks-library' ),
+							"min": 0,
+							"max": 2000,
+							"step": 50,
+							"show": {
+								"bablAnim": [
+									"fade",
+									"fade-up",
+									"fade-down",
+									"fade-left",
+									"fade-right",
+									"zoom-in",
+									"zoom-out"
+								]
+							}
+						},
+						{
+							"key": "bablAnimDur",
+							"type": "range",
+							"label": __( "Duration (ms)", 'bright-addons-blocks-library' ),
+							"min": 200,
+							"max": 2000,
+							"step": 50,
+							"show": {
+								"bablAnim": [
+									"fade",
+									"fade-up",
+									"fade-down",
+									"fade-left",
+									"fade-right",
+									"zoom-in",
+									"zoom-out"
+								]
+							}
+						}
+					]
 				}
 			]
 		},
@@ -5593,9 +8676,73 @@
 					"title": __( "Images", 'bright-addons-blocks-library' ),
 					"controls": [
 						{
+							"key": "useFilter",
+							"type": "toggle",
+							"label": __( "Filter by category", 'bright-addons-blocks-library' ),
+							"help": __( "Sort the images into groups. Visitors see buttons (All, Interior, Exterior…) that show one group at a time.", 'bright-addons-blocks-library' )
+						},
+						{
 							"key": "images",
 							"type": "gallery",
-							"label": __( "Images", 'bright-addons-blocks-library' )
+							"label": __( "Images", 'bright-addons-blocks-library' ),
+							"show": {
+								"useFilter": false
+							}
+						},
+						{
+							"key": "filterGroups",
+							"type": "repeater",
+							"label": __( "Groups", 'bright-addons-blocks-library' ),
+							"itemLabel": "name",
+							"newItem": {
+								"name": "New group",
+								"images": []
+							},
+							"fields": [
+								{
+									"key": "name",
+									"type": "text",
+									"label": __( "Group name", 'bright-addons-blocks-library' )
+								},
+								{
+									"key": "images",
+									"type": "gallery",
+									"label": __( "Images in this group", 'bright-addons-blocks-library' )
+								}
+							],
+							"show": {
+								"useFilter": true
+							}
+						},
+						{
+							"key": "allLabel",
+							"type": "text",
+							"label": __( "\"All\" button text", 'bright-addons-blocks-library' ),
+							"show": {
+								"useFilter": true
+							}
+						},
+						{
+							"key": "filterAlign",
+							"type": "buttons",
+							"label": __( "Buttons alignment", 'bright-addons-blocks-library' ),
+							"options": [
+								{
+									"value": "left",
+									"label": __( "Left", 'bright-addons-blocks-library' )
+								},
+								{
+									"value": "center",
+									"label": __( "Center", 'bright-addons-blocks-library' )
+								},
+								{
+									"value": "right",
+									"label": __( "Right", 'bright-addons-blocks-library' )
+								}
+							],
+							"show": {
+								"useFilter": true
+							}
 						},
 						{
 							"key": "imageSize",
@@ -5653,9 +8800,55 @@
 					"title": __( "Layout", 'bright-addons-blocks-library' ),
 					"controls": [
 						{
+							"key": "galLayout",
+							"type": "buttons",
+							"label": __( "Layout", 'bright-addons-blocks-library' ),
+							"options": [
+								{
+									"value": "grid",
+									"label": __( "Grid", 'bright-addons-blocks-library' )
+								},
+								{
+									"value": "masonry",
+									"label": __( "Masonry", 'bright-addons-blocks-library' )
+								},
+								{
+									"value": "carousel",
+									"label": __( "Carousel", 'bright-addons-blocks-library' )
+								}
+							]
+						},
+						{
+							"key": "carouselArrows",
+							"type": "toggle",
+							"label": __( "Arrows", 'bright-addons-blocks-library' ),
+							"show": {
+								"galLayout": "carousel"
+							}
+						},
+						{
+							"key": "carouselAutoplay",
+							"type": "toggle",
+							"label": __( "Autoplay", 'bright-addons-blocks-library' ),
+							"show": {
+								"galLayout": "carousel"
+							}
+						},
+						{
+							"key": "carouselInterval",
+							"type": "range",
+							"label": __( "Autoplay delay (ms)", 'bright-addons-blocks-library' ),
+							"min": 2000,
+							"max": 10000,
+							"step": 500,
+							"show": {
+								"galLayout": "carousel"
+							}
+						},
+						{
 							"key": "columns",
 							"type": "range",
-							"label": __( "Columns", 'bright-addons-blocks-library' ),
+							"label": __( "Columns (images per view in a carousel)", 'bright-addons-blocks-library' ),
 							"min": 1,
 							"max": 6
 						},
@@ -5676,7 +8869,7 @@
 						{
 							"key": "ratio",
 							"type": "select",
-							"label": __( "Image shape", 'bright-addons-blocks-library' ),
+							"label": __( "Image shape (masonry keeps the original shape)", 'bright-addons-blocks-library' ),
 							"options": [
 								{
 									"value": "1/1",
@@ -5808,6 +9001,100 @@
 							"key": "captionColor",
 							"type": "color",
 							"label": __( "Caption text", 'bright-addons-blocks-library' )
+						},
+						{
+							"key": "filterBg",
+							"type": "color",
+							"label": __( "Active filter button", 'bright-addons-blocks-library' )
+						},
+						{
+							"key": "filterText",
+							"type": "color",
+							"label": __( "Active filter text", 'bright-addons-blocks-library' )
+						}
+					]
+				},
+				{
+					"title": __( "Entrance animation", 'bright-addons-blocks-library' ),
+					"initialOpen": false,
+					"controls": [
+						{
+							"key": "bablAnim",
+							"type": "select",
+							"label": __( "Animation", 'bright-addons-blocks-library' ),
+							"options": [
+								{
+									"value": "",
+									"label": __( "None", 'bright-addons-blocks-library' )
+								},
+								{
+									"value": "fade",
+									"label": __( "Fade in", 'bright-addons-blocks-library' )
+								},
+								{
+									"value": "fade-up",
+									"label": __( "Fade up", 'bright-addons-blocks-library' )
+								},
+								{
+									"value": "fade-down",
+									"label": __( "Fade down", 'bright-addons-blocks-library' )
+								},
+								{
+									"value": "fade-left",
+									"label": __( "Fade from right", 'bright-addons-blocks-library' )
+								},
+								{
+									"value": "fade-right",
+									"label": __( "Fade from left", 'bright-addons-blocks-library' )
+								},
+								{
+									"value": "zoom-in",
+									"label": __( "Zoom in", 'bright-addons-blocks-library' )
+								},
+								{
+									"value": "zoom-out",
+									"label": __( "Zoom out", 'bright-addons-blocks-library' )
+								}
+							],
+							"help": __( "Plays once when the block scrolls into view. Visitors who prefer reduced motion see no animation.", 'bright-addons-blocks-library' )
+						},
+						{
+							"key": "bablAnimDelay",
+							"type": "range",
+							"label": __( "Delay (ms)", 'bright-addons-blocks-library' ),
+							"min": 0,
+							"max": 2000,
+							"step": 50,
+							"show": {
+								"bablAnim": [
+									"fade",
+									"fade-up",
+									"fade-down",
+									"fade-left",
+									"fade-right",
+									"zoom-in",
+									"zoom-out"
+								]
+							}
+						},
+						{
+							"key": "bablAnimDur",
+							"type": "range",
+							"label": __( "Duration (ms)", 'bright-addons-blocks-library' ),
+							"min": 200,
+							"max": 2000,
+							"step": 50,
+							"show": {
+								"bablAnim": [
+									"fade",
+									"fade-up",
+									"fade-down",
+									"fade-left",
+									"fade-right",
+									"zoom-in",
+									"zoom-out"
+								]
+							}
 						}
 					]
 				}
@@ -6129,6 +9416,90 @@
 							"key": "shadowColor",
 							"type": "color",
 							"label": __( "Shadow", 'bright-addons-blocks-library' )
+						}
+					]
+				},
+				{
+					"title": __( "Entrance animation", 'bright-addons-blocks-library' ),
+					"initialOpen": false,
+					"controls": [
+						{
+							"key": "bablAnim",
+							"type": "select",
+							"label": __( "Animation", 'bright-addons-blocks-library' ),
+							"options": [
+								{
+									"value": "",
+									"label": __( "None", 'bright-addons-blocks-library' )
+								},
+								{
+									"value": "fade",
+									"label": __( "Fade in", 'bright-addons-blocks-library' )
+								},
+								{
+									"value": "fade-up",
+									"label": __( "Fade up", 'bright-addons-blocks-library' )
+								},
+								{
+									"value": "fade-down",
+									"label": __( "Fade down", 'bright-addons-blocks-library' )
+								},
+								{
+									"value": "fade-left",
+									"label": __( "Fade from right", 'bright-addons-blocks-library' )
+								},
+								{
+									"value": "fade-right",
+									"label": __( "Fade from left", 'bright-addons-blocks-library' )
+								},
+								{
+									"value": "zoom-in",
+									"label": __( "Zoom in", 'bright-addons-blocks-library' )
+								},
+								{
+									"value": "zoom-out",
+									"label": __( "Zoom out", 'bright-addons-blocks-library' )
+								}
+							],
+							"help": __( "Plays once when the block scrolls into view. Visitors who prefer reduced motion see no animation.", 'bright-addons-blocks-library' )
+						},
+						{
+							"key": "bablAnimDelay",
+							"type": "range",
+							"label": __( "Delay (ms)", 'bright-addons-blocks-library' ),
+							"min": 0,
+							"max": 2000,
+							"step": 50,
+							"show": {
+								"bablAnim": [
+									"fade",
+									"fade-up",
+									"fade-down",
+									"fade-left",
+									"fade-right",
+									"zoom-in",
+									"zoom-out"
+								]
+							}
+						},
+						{
+							"key": "bablAnimDur",
+							"type": "range",
+							"label": __( "Duration (ms)", 'bright-addons-blocks-library' ),
+							"min": 200,
+							"max": 2000,
+							"step": 50,
+							"show": {
+								"bablAnim": [
+									"fade",
+									"fade-up",
+									"fade-down",
+									"fade-left",
+									"fade-right",
+									"zoom-in",
+									"zoom-out"
+								]
+							}
 						}
 					]
 				}
@@ -6464,6 +9835,90 @@
 							"label": __( "Icon", 'bright-addons-blocks-library' )
 						}
 					]
+				},
+				{
+					"title": __( "Entrance animation", 'bright-addons-blocks-library' ),
+					"initialOpen": false,
+					"controls": [
+						{
+							"key": "bablAnim",
+							"type": "select",
+							"label": __( "Animation", 'bright-addons-blocks-library' ),
+							"options": [
+								{
+									"value": "",
+									"label": __( "None", 'bright-addons-blocks-library' )
+								},
+								{
+									"value": "fade",
+									"label": __( "Fade in", 'bright-addons-blocks-library' )
+								},
+								{
+									"value": "fade-up",
+									"label": __( "Fade up", 'bright-addons-blocks-library' )
+								},
+								{
+									"value": "fade-down",
+									"label": __( "Fade down", 'bright-addons-blocks-library' )
+								},
+								{
+									"value": "fade-left",
+									"label": __( "Fade from right", 'bright-addons-blocks-library' )
+								},
+								{
+									"value": "fade-right",
+									"label": __( "Fade from left", 'bright-addons-blocks-library' )
+								},
+								{
+									"value": "zoom-in",
+									"label": __( "Zoom in", 'bright-addons-blocks-library' )
+								},
+								{
+									"value": "zoom-out",
+									"label": __( "Zoom out", 'bright-addons-blocks-library' )
+								}
+							],
+							"help": __( "Plays once when the block scrolls into view. Visitors who prefer reduced motion see no animation.", 'bright-addons-blocks-library' )
+						},
+						{
+							"key": "bablAnimDelay",
+							"type": "range",
+							"label": __( "Delay (ms)", 'bright-addons-blocks-library' ),
+							"min": 0,
+							"max": 2000,
+							"step": 50,
+							"show": {
+								"bablAnim": [
+									"fade",
+									"fade-up",
+									"fade-down",
+									"fade-left",
+									"fade-right",
+									"zoom-in",
+									"zoom-out"
+								]
+							}
+						},
+						{
+							"key": "bablAnimDur",
+							"type": "range",
+							"label": __( "Duration (ms)", 'bright-addons-blocks-library' ),
+							"min": 200,
+							"max": 2000,
+							"step": 50,
+							"show": {
+								"bablAnim": [
+									"fade",
+									"fade-up",
+									"fade-down",
+									"fade-left",
+									"fade-right",
+									"zoom-in",
+									"zoom-out"
+								]
+							}
+						}
+					]
 				}
 			]
 		},
@@ -6669,6 +10124,90 @@
 							"key": "titleColor",
 							"type": "color",
 							"label": __( "Job title", 'bright-addons-blocks-library' )
+						}
+					]
+				},
+				{
+					"title": __( "Entrance animation", 'bright-addons-blocks-library' ),
+					"initialOpen": false,
+					"controls": [
+						{
+							"key": "bablAnim",
+							"type": "select",
+							"label": __( "Animation", 'bright-addons-blocks-library' ),
+							"options": [
+								{
+									"value": "",
+									"label": __( "None", 'bright-addons-blocks-library' )
+								},
+								{
+									"value": "fade",
+									"label": __( "Fade in", 'bright-addons-blocks-library' )
+								},
+								{
+									"value": "fade-up",
+									"label": __( "Fade up", 'bright-addons-blocks-library' )
+								},
+								{
+									"value": "fade-down",
+									"label": __( "Fade down", 'bright-addons-blocks-library' )
+								},
+								{
+									"value": "fade-left",
+									"label": __( "Fade from right", 'bright-addons-blocks-library' )
+								},
+								{
+									"value": "fade-right",
+									"label": __( "Fade from left", 'bright-addons-blocks-library' )
+								},
+								{
+									"value": "zoom-in",
+									"label": __( "Zoom in", 'bright-addons-blocks-library' )
+								},
+								{
+									"value": "zoom-out",
+									"label": __( "Zoom out", 'bright-addons-blocks-library' )
+								}
+							],
+							"help": __( "Plays once when the block scrolls into view. Visitors who prefer reduced motion see no animation.", 'bright-addons-blocks-library' )
+						},
+						{
+							"key": "bablAnimDelay",
+							"type": "range",
+							"label": __( "Delay (ms)", 'bright-addons-blocks-library' ),
+							"min": 0,
+							"max": 2000,
+							"step": 50,
+							"show": {
+								"bablAnim": [
+									"fade",
+									"fade-up",
+									"fade-down",
+									"fade-left",
+									"fade-right",
+									"zoom-in",
+									"zoom-out"
+								]
+							}
+						},
+						{
+							"key": "bablAnimDur",
+							"type": "range",
+							"label": __( "Duration (ms)", 'bright-addons-blocks-library' ),
+							"min": 200,
+							"max": 2000,
+							"step": 50,
+							"show": {
+								"bablAnim": [
+									"fade",
+									"fade-up",
+									"fade-down",
+									"fade-left",
+									"fade-right",
+									"zoom-in",
+									"zoom-out"
+								]
+							}
 						}
 					]
 				}
@@ -7011,6 +10550,90 @@
 							"label": __( "Mobile menu links", 'bright-addons-blocks-library' )
 						}
 					]
+				},
+				{
+					"title": __( "Entrance animation", 'bright-addons-blocks-library' ),
+					"initialOpen": false,
+					"controls": [
+						{
+							"key": "bablAnim",
+							"type": "select",
+							"label": __( "Animation", 'bright-addons-blocks-library' ),
+							"options": [
+								{
+									"value": "",
+									"label": __( "None", 'bright-addons-blocks-library' )
+								},
+								{
+									"value": "fade",
+									"label": __( "Fade in", 'bright-addons-blocks-library' )
+								},
+								{
+									"value": "fade-up",
+									"label": __( "Fade up", 'bright-addons-blocks-library' )
+								},
+								{
+									"value": "fade-down",
+									"label": __( "Fade down", 'bright-addons-blocks-library' )
+								},
+								{
+									"value": "fade-left",
+									"label": __( "Fade from right", 'bright-addons-blocks-library' )
+								},
+								{
+									"value": "fade-right",
+									"label": __( "Fade from left", 'bright-addons-blocks-library' )
+								},
+								{
+									"value": "zoom-in",
+									"label": __( "Zoom in", 'bright-addons-blocks-library' )
+								},
+								{
+									"value": "zoom-out",
+									"label": __( "Zoom out", 'bright-addons-blocks-library' )
+								}
+							],
+							"help": __( "Plays once when the block scrolls into view. Visitors who prefer reduced motion see no animation.", 'bright-addons-blocks-library' )
+						},
+						{
+							"key": "bablAnimDelay",
+							"type": "range",
+							"label": __( "Delay (ms)", 'bright-addons-blocks-library' ),
+							"min": 0,
+							"max": 2000,
+							"step": 50,
+							"show": {
+								"bablAnim": [
+									"fade",
+									"fade-up",
+									"fade-down",
+									"fade-left",
+									"fade-right",
+									"zoom-in",
+									"zoom-out"
+								]
+							}
+						},
+						{
+							"key": "bablAnimDur",
+							"type": "range",
+							"label": __( "Duration (ms)", 'bright-addons-blocks-library' ),
+							"min": 200,
+							"max": 2000,
+							"step": 50,
+							"show": {
+								"bablAnim": [
+									"fade",
+									"fade-up",
+									"fade-down",
+									"fade-left",
+									"fade-right",
+									"zoom-in",
+									"zoom-out"
+								]
+							}
+						}
+					]
 				}
 			]
 		},
@@ -7180,6 +10803,90 @@
 							"key": "boxBg",
 							"type": "color",
 							"label": __( "Viewer background", 'bright-addons-blocks-library' )
+						}
+					]
+				},
+				{
+					"title": __( "Entrance animation", 'bright-addons-blocks-library' ),
+					"initialOpen": false,
+					"controls": [
+						{
+							"key": "bablAnim",
+							"type": "select",
+							"label": __( "Animation", 'bright-addons-blocks-library' ),
+							"options": [
+								{
+									"value": "",
+									"label": __( "None", 'bright-addons-blocks-library' )
+								},
+								{
+									"value": "fade",
+									"label": __( "Fade in", 'bright-addons-blocks-library' )
+								},
+								{
+									"value": "fade-up",
+									"label": __( "Fade up", 'bright-addons-blocks-library' )
+								},
+								{
+									"value": "fade-down",
+									"label": __( "Fade down", 'bright-addons-blocks-library' )
+								},
+								{
+									"value": "fade-left",
+									"label": __( "Fade from right", 'bright-addons-blocks-library' )
+								},
+								{
+									"value": "fade-right",
+									"label": __( "Fade from left", 'bright-addons-blocks-library' )
+								},
+								{
+									"value": "zoom-in",
+									"label": __( "Zoom in", 'bright-addons-blocks-library' )
+								},
+								{
+									"value": "zoom-out",
+									"label": __( "Zoom out", 'bright-addons-blocks-library' )
+								}
+							],
+							"help": __( "Plays once when the block scrolls into view. Visitors who prefer reduced motion see no animation.", 'bright-addons-blocks-library' )
+						},
+						{
+							"key": "bablAnimDelay",
+							"type": "range",
+							"label": __( "Delay (ms)", 'bright-addons-blocks-library' ),
+							"min": 0,
+							"max": 2000,
+							"step": 50,
+							"show": {
+								"bablAnim": [
+									"fade",
+									"fade-up",
+									"fade-down",
+									"fade-left",
+									"fade-right",
+									"zoom-in",
+									"zoom-out"
+								]
+							}
+						},
+						{
+							"key": "bablAnimDur",
+							"type": "range",
+							"label": __( "Duration (ms)", 'bright-addons-blocks-library' ),
+							"min": 200,
+							"max": 2000,
+							"step": 50,
+							"show": {
+								"bablAnim": [
+									"fade",
+									"fade-up",
+									"fade-down",
+									"fade-left",
+									"fade-right",
+									"zoom-in",
+									"zoom-out"
+								]
+							}
 						}
 					]
 				}
@@ -7501,6 +11208,90 @@
 							"key": "sepColor",
 							"type": "color",
 							"label": __( "Separator", 'bright-addons-blocks-library' )
+						}
+					]
+				},
+				{
+					"title": __( "Entrance animation", 'bright-addons-blocks-library' ),
+					"initialOpen": false,
+					"controls": [
+						{
+							"key": "bablAnim",
+							"type": "select",
+							"label": __( "Animation", 'bright-addons-blocks-library' ),
+							"options": [
+								{
+									"value": "",
+									"label": __( "None", 'bright-addons-blocks-library' )
+								},
+								{
+									"value": "fade",
+									"label": __( "Fade in", 'bright-addons-blocks-library' )
+								},
+								{
+									"value": "fade-up",
+									"label": __( "Fade up", 'bright-addons-blocks-library' )
+								},
+								{
+									"value": "fade-down",
+									"label": __( "Fade down", 'bright-addons-blocks-library' )
+								},
+								{
+									"value": "fade-left",
+									"label": __( "Fade from right", 'bright-addons-blocks-library' )
+								},
+								{
+									"value": "fade-right",
+									"label": __( "Fade from left", 'bright-addons-blocks-library' )
+								},
+								{
+									"value": "zoom-in",
+									"label": __( "Zoom in", 'bright-addons-blocks-library' )
+								},
+								{
+									"value": "zoom-out",
+									"label": __( "Zoom out", 'bright-addons-blocks-library' )
+								}
+							],
+							"help": __( "Plays once when the block scrolls into view. Visitors who prefer reduced motion see no animation.", 'bright-addons-blocks-library' )
+						},
+						{
+							"key": "bablAnimDelay",
+							"type": "range",
+							"label": __( "Delay (ms)", 'bright-addons-blocks-library' ),
+							"min": 0,
+							"max": 2000,
+							"step": 50,
+							"show": {
+								"bablAnim": [
+									"fade",
+									"fade-up",
+									"fade-down",
+									"fade-left",
+									"fade-right",
+									"zoom-in",
+									"zoom-out"
+								]
+							}
+						},
+						{
+							"key": "bablAnimDur",
+							"type": "range",
+							"label": __( "Duration (ms)", 'bright-addons-blocks-library' ),
+							"min": 200,
+							"max": 2000,
+							"step": 50,
+							"show": {
+								"bablAnim": [
+									"fade",
+									"fade-up",
+									"fade-down",
+									"fade-left",
+									"fade-right",
+									"zoom-in",
+									"zoom-out"
+								]
+							}
 						}
 					]
 				}
@@ -7899,6 +11690,90 @@
 							"label": __( "Button", 'bright-addons-blocks-library' )
 						}
 					]
+				},
+				{
+					"title": __( "Entrance animation", 'bright-addons-blocks-library' ),
+					"initialOpen": false,
+					"controls": [
+						{
+							"key": "bablAnim",
+							"type": "select",
+							"label": __( "Animation", 'bright-addons-blocks-library' ),
+							"options": [
+								{
+									"value": "",
+									"label": __( "None", 'bright-addons-blocks-library' )
+								},
+								{
+									"value": "fade",
+									"label": __( "Fade in", 'bright-addons-blocks-library' )
+								},
+								{
+									"value": "fade-up",
+									"label": __( "Fade up", 'bright-addons-blocks-library' )
+								},
+								{
+									"value": "fade-down",
+									"label": __( "Fade down", 'bright-addons-blocks-library' )
+								},
+								{
+									"value": "fade-left",
+									"label": __( "Fade from right", 'bright-addons-blocks-library' )
+								},
+								{
+									"value": "fade-right",
+									"label": __( "Fade from left", 'bright-addons-blocks-library' )
+								},
+								{
+									"value": "zoom-in",
+									"label": __( "Zoom in", 'bright-addons-blocks-library' )
+								},
+								{
+									"value": "zoom-out",
+									"label": __( "Zoom out", 'bright-addons-blocks-library' )
+								}
+							],
+							"help": __( "Plays once when the block scrolls into view. Visitors who prefer reduced motion see no animation.", 'bright-addons-blocks-library' )
+						},
+						{
+							"key": "bablAnimDelay",
+							"type": "range",
+							"label": __( "Delay (ms)", 'bright-addons-blocks-library' ),
+							"min": 0,
+							"max": 2000,
+							"step": 50,
+							"show": {
+								"bablAnim": [
+									"fade",
+									"fade-up",
+									"fade-down",
+									"fade-left",
+									"fade-right",
+									"zoom-in",
+									"zoom-out"
+								]
+							}
+						},
+						{
+							"key": "bablAnimDur",
+							"type": "range",
+							"label": __( "Duration (ms)", 'bright-addons-blocks-library' ),
+							"min": 200,
+							"max": 2000,
+							"step": 50,
+							"show": {
+								"bablAnim": [
+									"fade",
+									"fade-up",
+									"fade-down",
+									"fade-left",
+									"fade-right",
+									"zoom-in",
+									"zoom-out"
+								]
+							}
+						}
+					]
 				}
 			]
 		},
@@ -8162,6 +12037,90 @@
 							"key": "lineColor",
 							"type": "color",
 							"label": __( "Lines", 'bright-addons-blocks-library' )
+						}
+					]
+				},
+				{
+					"title": __( "Entrance animation", 'bright-addons-blocks-library' ),
+					"initialOpen": false,
+					"controls": [
+						{
+							"key": "bablAnim",
+							"type": "select",
+							"label": __( "Animation", 'bright-addons-blocks-library' ),
+							"options": [
+								{
+									"value": "",
+									"label": __( "None", 'bright-addons-blocks-library' )
+								},
+								{
+									"value": "fade",
+									"label": __( "Fade in", 'bright-addons-blocks-library' )
+								},
+								{
+									"value": "fade-up",
+									"label": __( "Fade up", 'bright-addons-blocks-library' )
+								},
+								{
+									"value": "fade-down",
+									"label": __( "Fade down", 'bright-addons-blocks-library' )
+								},
+								{
+									"value": "fade-left",
+									"label": __( "Fade from right", 'bright-addons-blocks-library' )
+								},
+								{
+									"value": "fade-right",
+									"label": __( "Fade from left", 'bright-addons-blocks-library' )
+								},
+								{
+									"value": "zoom-in",
+									"label": __( "Zoom in", 'bright-addons-blocks-library' )
+								},
+								{
+									"value": "zoom-out",
+									"label": __( "Zoom out", 'bright-addons-blocks-library' )
+								}
+							],
+							"help": __( "Plays once when the block scrolls into view. Visitors who prefer reduced motion see no animation.", 'bright-addons-blocks-library' )
+						},
+						{
+							"key": "bablAnimDelay",
+							"type": "range",
+							"label": __( "Delay (ms)", 'bright-addons-blocks-library' ),
+							"min": 0,
+							"max": 2000,
+							"step": 50,
+							"show": {
+								"bablAnim": [
+									"fade",
+									"fade-up",
+									"fade-down",
+									"fade-left",
+									"fade-right",
+									"zoom-in",
+									"zoom-out"
+								]
+							}
+						},
+						{
+							"key": "bablAnimDur",
+							"type": "range",
+							"label": __( "Duration (ms)", 'bright-addons-blocks-library' ),
+							"min": 200,
+							"max": 2000,
+							"step": 50,
+							"show": {
+								"bablAnim": [
+									"fade",
+									"fade-up",
+									"fade-down",
+									"fade-left",
+									"fade-right",
+									"zoom-in",
+									"zoom-out"
+								]
+							}
 						}
 					]
 				}
@@ -8513,6 +12472,90 @@
 							"label": __( "Times background", 'bright-addons-blocks-library' )
 						}
 					]
+				},
+				{
+					"title": __( "Entrance animation", 'bright-addons-blocks-library' ),
+					"initialOpen": false,
+					"controls": [
+						{
+							"key": "bablAnim",
+							"type": "select",
+							"label": __( "Animation", 'bright-addons-blocks-library' ),
+							"options": [
+								{
+									"value": "",
+									"label": __( "None", 'bright-addons-blocks-library' )
+								},
+								{
+									"value": "fade",
+									"label": __( "Fade in", 'bright-addons-blocks-library' )
+								},
+								{
+									"value": "fade-up",
+									"label": __( "Fade up", 'bright-addons-blocks-library' )
+								},
+								{
+									"value": "fade-down",
+									"label": __( "Fade down", 'bright-addons-blocks-library' )
+								},
+								{
+									"value": "fade-left",
+									"label": __( "Fade from right", 'bright-addons-blocks-library' )
+								},
+								{
+									"value": "fade-right",
+									"label": __( "Fade from left", 'bright-addons-blocks-library' )
+								},
+								{
+									"value": "zoom-in",
+									"label": __( "Zoom in", 'bright-addons-blocks-library' )
+								},
+								{
+									"value": "zoom-out",
+									"label": __( "Zoom out", 'bright-addons-blocks-library' )
+								}
+							],
+							"help": __( "Plays once when the block scrolls into view. Visitors who prefer reduced motion see no animation.", 'bright-addons-blocks-library' )
+						},
+						{
+							"key": "bablAnimDelay",
+							"type": "range",
+							"label": __( "Delay (ms)", 'bright-addons-blocks-library' ),
+							"min": 0,
+							"max": 2000,
+							"step": 50,
+							"show": {
+								"bablAnim": [
+									"fade",
+									"fade-up",
+									"fade-down",
+									"fade-left",
+									"fade-right",
+									"zoom-in",
+									"zoom-out"
+								]
+							}
+						},
+						{
+							"key": "bablAnimDur",
+							"type": "range",
+							"label": __( "Duration (ms)", 'bright-addons-blocks-library' ),
+							"min": 200,
+							"max": 2000,
+							"step": 50,
+							"show": {
+								"bablAnim": [
+									"fade",
+									"fade-up",
+									"fade-down",
+									"fade-left",
+									"fade-right",
+									"zoom-in",
+									"zoom-out"
+								]
+							}
+						}
+					]
 				}
 			]
 		},
@@ -8690,6 +12733,90 @@
 							"label": __( "Row hover", 'bright-addons-blocks-library' )
 						}
 					]
+				},
+				{
+					"title": __( "Entrance animation", 'bright-addons-blocks-library' ),
+					"initialOpen": false,
+					"controls": [
+						{
+							"key": "bablAnim",
+							"type": "select",
+							"label": __( "Animation", 'bright-addons-blocks-library' ),
+							"options": [
+								{
+									"value": "",
+									"label": __( "None", 'bright-addons-blocks-library' )
+								},
+								{
+									"value": "fade",
+									"label": __( "Fade in", 'bright-addons-blocks-library' )
+								},
+								{
+									"value": "fade-up",
+									"label": __( "Fade up", 'bright-addons-blocks-library' )
+								},
+								{
+									"value": "fade-down",
+									"label": __( "Fade down", 'bright-addons-blocks-library' )
+								},
+								{
+									"value": "fade-left",
+									"label": __( "Fade from right", 'bright-addons-blocks-library' )
+								},
+								{
+									"value": "fade-right",
+									"label": __( "Fade from left", 'bright-addons-blocks-library' )
+								},
+								{
+									"value": "zoom-in",
+									"label": __( "Zoom in", 'bright-addons-blocks-library' )
+								},
+								{
+									"value": "zoom-out",
+									"label": __( "Zoom out", 'bright-addons-blocks-library' )
+								}
+							],
+							"help": __( "Plays once when the block scrolls into view. Visitors who prefer reduced motion see no animation.", 'bright-addons-blocks-library' )
+						},
+						{
+							"key": "bablAnimDelay",
+							"type": "range",
+							"label": __( "Delay (ms)", 'bright-addons-blocks-library' ),
+							"min": 0,
+							"max": 2000,
+							"step": 50,
+							"show": {
+								"bablAnim": [
+									"fade",
+									"fade-up",
+									"fade-down",
+									"fade-left",
+									"fade-right",
+									"zoom-in",
+									"zoom-out"
+								]
+							}
+						},
+						{
+							"key": "bablAnimDur",
+							"type": "range",
+							"label": __( "Duration (ms)", 'bright-addons-blocks-library' ),
+							"min": 200,
+							"max": 2000,
+							"step": 50,
+							"show": {
+								"bablAnim": [
+									"fade",
+									"fade-up",
+									"fade-down",
+									"fade-left",
+									"fade-right",
+									"zoom-in",
+									"zoom-out"
+								]
+							}
+						}
+					]
 				}
 			]
 		},
@@ -8836,6 +12963,90 @@
 							"key": "taglineColor",
 							"type": "color",
 							"label": __( "Tagline", 'bright-addons-blocks-library' )
+						}
+					]
+				},
+				{
+					"title": __( "Entrance animation", 'bright-addons-blocks-library' ),
+					"initialOpen": false,
+					"controls": [
+						{
+							"key": "bablAnim",
+							"type": "select",
+							"label": __( "Animation", 'bright-addons-blocks-library' ),
+							"options": [
+								{
+									"value": "",
+									"label": __( "None", 'bright-addons-blocks-library' )
+								},
+								{
+									"value": "fade",
+									"label": __( "Fade in", 'bright-addons-blocks-library' )
+								},
+								{
+									"value": "fade-up",
+									"label": __( "Fade up", 'bright-addons-blocks-library' )
+								},
+								{
+									"value": "fade-down",
+									"label": __( "Fade down", 'bright-addons-blocks-library' )
+								},
+								{
+									"value": "fade-left",
+									"label": __( "Fade from right", 'bright-addons-blocks-library' )
+								},
+								{
+									"value": "fade-right",
+									"label": __( "Fade from left", 'bright-addons-blocks-library' )
+								},
+								{
+									"value": "zoom-in",
+									"label": __( "Zoom in", 'bright-addons-blocks-library' )
+								},
+								{
+									"value": "zoom-out",
+									"label": __( "Zoom out", 'bright-addons-blocks-library' )
+								}
+							],
+							"help": __( "Plays once when the block scrolls into view. Visitors who prefer reduced motion see no animation.", 'bright-addons-blocks-library' )
+						},
+						{
+							"key": "bablAnimDelay",
+							"type": "range",
+							"label": __( "Delay (ms)", 'bright-addons-blocks-library' ),
+							"min": 0,
+							"max": 2000,
+							"step": 50,
+							"show": {
+								"bablAnim": [
+									"fade",
+									"fade-up",
+									"fade-down",
+									"fade-left",
+									"fade-right",
+									"zoom-in",
+									"zoom-out"
+								]
+							}
+						},
+						{
+							"key": "bablAnimDur",
+							"type": "range",
+							"label": __( "Duration (ms)", 'bright-addons-blocks-library' ),
+							"min": 200,
+							"max": 2000,
+							"step": 50,
+							"show": {
+								"bablAnim": [
+									"fade",
+									"fade-up",
+									"fade-down",
+									"fade-left",
+									"fade-right",
+									"zoom-in",
+									"zoom-out"
+								]
+							}
 						}
 					]
 				}
@@ -9111,6 +13322,90 @@
 							"key": "hoverBg",
 							"type": "color",
 							"label": __( "Background on hover", 'bright-addons-blocks-library' )
+						}
+					]
+				},
+				{
+					"title": __( "Entrance animation", 'bright-addons-blocks-library' ),
+					"initialOpen": false,
+					"controls": [
+						{
+							"key": "bablAnim",
+							"type": "select",
+							"label": __( "Animation", 'bright-addons-blocks-library' ),
+							"options": [
+								{
+									"value": "",
+									"label": __( "None", 'bright-addons-blocks-library' )
+								},
+								{
+									"value": "fade",
+									"label": __( "Fade in", 'bright-addons-blocks-library' )
+								},
+								{
+									"value": "fade-up",
+									"label": __( "Fade up", 'bright-addons-blocks-library' )
+								},
+								{
+									"value": "fade-down",
+									"label": __( "Fade down", 'bright-addons-blocks-library' )
+								},
+								{
+									"value": "fade-left",
+									"label": __( "Fade from right", 'bright-addons-blocks-library' )
+								},
+								{
+									"value": "fade-right",
+									"label": __( "Fade from left", 'bright-addons-blocks-library' )
+								},
+								{
+									"value": "zoom-in",
+									"label": __( "Zoom in", 'bright-addons-blocks-library' )
+								},
+								{
+									"value": "zoom-out",
+									"label": __( "Zoom out", 'bright-addons-blocks-library' )
+								}
+							],
+							"help": __( "Plays once when the block scrolls into view. Visitors who prefer reduced motion see no animation.", 'bright-addons-blocks-library' )
+						},
+						{
+							"key": "bablAnimDelay",
+							"type": "range",
+							"label": __( "Delay (ms)", 'bright-addons-blocks-library' ),
+							"min": 0,
+							"max": 2000,
+							"step": 50,
+							"show": {
+								"bablAnim": [
+									"fade",
+									"fade-up",
+									"fade-down",
+									"fade-left",
+									"fade-right",
+									"zoom-in",
+									"zoom-out"
+								]
+							}
+						},
+						{
+							"key": "bablAnimDur",
+							"type": "range",
+							"label": __( "Duration (ms)", 'bright-addons-blocks-library' ),
+							"min": 200,
+							"max": 2000,
+							"step": 50,
+							"show": {
+								"bablAnim": [
+									"fade",
+									"fade-up",
+									"fade-down",
+									"fade-left",
+									"fade-right",
+									"zoom-in",
+									"zoom-out"
+								]
+							}
 						}
 					]
 				}
@@ -9445,6 +13740,90 @@
 							"label": __( "Fill", 'bright-addons-blocks-library' )
 						}
 					]
+				},
+				{
+					"title": __( "Entrance animation", 'bright-addons-blocks-library' ),
+					"initialOpen": false,
+					"controls": [
+						{
+							"key": "bablAnim",
+							"type": "select",
+							"label": __( "Animation", 'bright-addons-blocks-library' ),
+							"options": [
+								{
+									"value": "",
+									"label": __( "None", 'bright-addons-blocks-library' )
+								},
+								{
+									"value": "fade",
+									"label": __( "Fade in", 'bright-addons-blocks-library' )
+								},
+								{
+									"value": "fade-up",
+									"label": __( "Fade up", 'bright-addons-blocks-library' )
+								},
+								{
+									"value": "fade-down",
+									"label": __( "Fade down", 'bright-addons-blocks-library' )
+								},
+								{
+									"value": "fade-left",
+									"label": __( "Fade from right", 'bright-addons-blocks-library' )
+								},
+								{
+									"value": "fade-right",
+									"label": __( "Fade from left", 'bright-addons-blocks-library' )
+								},
+								{
+									"value": "zoom-in",
+									"label": __( "Zoom in", 'bright-addons-blocks-library' )
+								},
+								{
+									"value": "zoom-out",
+									"label": __( "Zoom out", 'bright-addons-blocks-library' )
+								}
+							],
+							"help": __( "Plays once when the block scrolls into view. Visitors who prefer reduced motion see no animation.", 'bright-addons-blocks-library' )
+						},
+						{
+							"key": "bablAnimDelay",
+							"type": "range",
+							"label": __( "Delay (ms)", 'bright-addons-blocks-library' ),
+							"min": 0,
+							"max": 2000,
+							"step": 50,
+							"show": {
+								"bablAnim": [
+									"fade",
+									"fade-up",
+									"fade-down",
+									"fade-left",
+									"fade-right",
+									"zoom-in",
+									"zoom-out"
+								]
+							}
+						},
+						{
+							"key": "bablAnimDur",
+							"type": "range",
+							"label": __( "Duration (ms)", 'bright-addons-blocks-library' ),
+							"min": 200,
+							"max": 2000,
+							"step": 50,
+							"show": {
+								"bablAnim": [
+									"fade",
+									"fade-up",
+									"fade-down",
+									"fade-left",
+									"fade-right",
+									"zoom-in",
+									"zoom-out"
+								]
+							}
+						}
+					]
 				}
 			]
 		},
@@ -9719,6 +14098,90 @@
 							"label": __( "Description", 'bright-addons-blocks-library' )
 						}
 					]
+				},
+				{
+					"title": __( "Entrance animation", 'bright-addons-blocks-library' ),
+					"initialOpen": false,
+					"controls": [
+						{
+							"key": "bablAnim",
+							"type": "select",
+							"label": __( "Animation", 'bright-addons-blocks-library' ),
+							"options": [
+								{
+									"value": "",
+									"label": __( "None", 'bright-addons-blocks-library' )
+								},
+								{
+									"value": "fade",
+									"label": __( "Fade in", 'bright-addons-blocks-library' )
+								},
+								{
+									"value": "fade-up",
+									"label": __( "Fade up", 'bright-addons-blocks-library' )
+								},
+								{
+									"value": "fade-down",
+									"label": __( "Fade down", 'bright-addons-blocks-library' )
+								},
+								{
+									"value": "fade-left",
+									"label": __( "Fade from right", 'bright-addons-blocks-library' )
+								},
+								{
+									"value": "fade-right",
+									"label": __( "Fade from left", 'bright-addons-blocks-library' )
+								},
+								{
+									"value": "zoom-in",
+									"label": __( "Zoom in", 'bright-addons-blocks-library' )
+								},
+								{
+									"value": "zoom-out",
+									"label": __( "Zoom out", 'bright-addons-blocks-library' )
+								}
+							],
+							"help": __( "Plays once when the block scrolls into view. Visitors who prefer reduced motion see no animation.", 'bright-addons-blocks-library' )
+						},
+						{
+							"key": "bablAnimDelay",
+							"type": "range",
+							"label": __( "Delay (ms)", 'bright-addons-blocks-library' ),
+							"min": 0,
+							"max": 2000,
+							"step": 50,
+							"show": {
+								"bablAnim": [
+									"fade",
+									"fade-up",
+									"fade-down",
+									"fade-left",
+									"fade-right",
+									"zoom-in",
+									"zoom-out"
+								]
+							}
+						},
+						{
+							"key": "bablAnimDur",
+							"type": "range",
+							"label": __( "Duration (ms)", 'bright-addons-blocks-library' ),
+							"min": 200,
+							"max": 2000,
+							"step": 50,
+							"show": {
+								"bablAnim": [
+									"fade",
+									"fade-up",
+									"fade-down",
+									"fade-left",
+									"fade-right",
+									"zoom-in",
+									"zoom-out"
+								]
+							}
+						}
+					]
 				}
 			]
 		},
@@ -9872,6 +14335,90 @@
 							"key": "successColor",
 							"type": "color",
 							"label": __( "Success message", 'bright-addons-blocks-library' )
+						}
+					]
+				},
+				{
+					"title": __( "Entrance animation", 'bright-addons-blocks-library' ),
+					"initialOpen": false,
+					"controls": [
+						{
+							"key": "bablAnim",
+							"type": "select",
+							"label": __( "Animation", 'bright-addons-blocks-library' ),
+							"options": [
+								{
+									"value": "",
+									"label": __( "None", 'bright-addons-blocks-library' )
+								},
+								{
+									"value": "fade",
+									"label": __( "Fade in", 'bright-addons-blocks-library' )
+								},
+								{
+									"value": "fade-up",
+									"label": __( "Fade up", 'bright-addons-blocks-library' )
+								},
+								{
+									"value": "fade-down",
+									"label": __( "Fade down", 'bright-addons-blocks-library' )
+								},
+								{
+									"value": "fade-left",
+									"label": __( "Fade from right", 'bright-addons-blocks-library' )
+								},
+								{
+									"value": "fade-right",
+									"label": __( "Fade from left", 'bright-addons-blocks-library' )
+								},
+								{
+									"value": "zoom-in",
+									"label": __( "Zoom in", 'bright-addons-blocks-library' )
+								},
+								{
+									"value": "zoom-out",
+									"label": __( "Zoom out", 'bright-addons-blocks-library' )
+								}
+							],
+							"help": __( "Plays once when the block scrolls into view. Visitors who prefer reduced motion see no animation.", 'bright-addons-blocks-library' )
+						},
+						{
+							"key": "bablAnimDelay",
+							"type": "range",
+							"label": __( "Delay (ms)", 'bright-addons-blocks-library' ),
+							"min": 0,
+							"max": 2000,
+							"step": 50,
+							"show": {
+								"bablAnim": [
+									"fade",
+									"fade-up",
+									"fade-down",
+									"fade-left",
+									"fade-right",
+									"zoom-in",
+									"zoom-out"
+								]
+							}
+						},
+						{
+							"key": "bablAnimDur",
+							"type": "range",
+							"label": __( "Duration (ms)", 'bright-addons-blocks-library' ),
+							"min": 200,
+							"max": 2000,
+							"step": 50,
+							"show": {
+								"bablAnim": [
+									"fade",
+									"fade-up",
+									"fade-down",
+									"fade-left",
+									"fade-right",
+									"zoom-in",
+									"zoom-out"
+								]
+							}
 						}
 					]
 				}

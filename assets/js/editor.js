@@ -13,6 +13,9 @@
 	var el = wp.element.createElement;
 	var Fragment = wp.element.Fragment;
 	var useState = wp.element.useState;
+	var useEffect = wp.element.useEffect;
+	var useRef = wp.element.useRef;
+	var wysiwygCount = 0;
 	var __ = wp.i18n.__;
 	var sprintf = wp.i18n.sprintf;
 	var be = wp.blockEditor;
@@ -194,6 +197,65 @@
 			__nextHasNoMarginBottom: true,
 			__next40pxDefaultSize: true,
 		} );
+	}
+
+	/**
+	 * Visual editor (the classic WordPress editor, TinyMCE) for rich text fields.
+	 * Falls back to a plain text area when the classic editor is not loaded.
+	 */
+	function WysiwygControl( props ) {
+		var idRef = useRef( null );
+		var changeRef = useRef( props.onChange );
+		changeRef.current = props.onChange;
+		if ( ! idRef.current ) {
+			wysiwygCount++;
+			idRef.current = 'babl-wysiwyg-' + wysiwygCount;
+		}
+		var available = !! ( wp.oldEditor && wp.oldEditor.initialize && window.tinymce );
+		useEffect( function () {
+			if ( ! available ) {
+				return undefined;
+			}
+			var id = idRef.current;
+			var area = document.getElementById( id );
+			function send( html ) {
+				changeRef.current( html );
+			}
+			function onInput() {
+				send( area.value );
+			}
+			wp.oldEditor.initialize( id, {
+				tinymce: {
+					wpautop: true,
+					height: 200,
+					menubar: false,
+					toolbar1: 'formatselect,bold,italic,bullist,numlist,link,blockquote,alignleft,aligncenter,alignright,undo,redo',
+					toolbar2: '',
+					setup: function ( ed ) {
+						ed.on( 'change keyup undo redo SetContent', function () {
+							send( ed.getContent() );
+						} );
+					},
+				},
+				quicktags: { buttons: 'strong,em,link,ul,ol,li,close' },
+				mediaButtons: false,
+			} );
+			// The Text tab writes straight into the text area.
+			area.addEventListener( 'input', onInput );
+			return function () {
+				area.removeEventListener( 'input', onInput );
+				try {
+					wp.oldEditor.remove( id );
+				} catch ( e ) {}
+			};
+		}, [] );
+		return el(
+			c.BaseControl,
+			{ label: props.control.label, help: props.control.help, id: idRef.current, className: 'babl-ed-wysiwyg', __nextHasNoMarginBottom: true },
+			available
+				? el( 'textarea', { id: idRef.current, defaultValue: props.value || '', className: 'wp-editor-area', rows: 8 } )
+				: el( c.TextareaControl, { value: props.value || '', onChange: props.onChange, rows: 8, __nextHasNoMarginBottom: true } )
+		);
 	}
 
 	function GalleryControl( props ) {
@@ -449,6 +511,9 @@
 				break;
 			case 'textarea':
 				field = el( c.TextareaControl, Object.assign( {}, common, { value: value || '', onChange: onChange, rows: control.rows || 4 } ) );
+				break;
+			case 'wysiwyg':
+				field = el( WysiwygControl, { control: control, value: value, onChange: onChange } );
 				break;
 			case 'code':
 				field = el( c.TextareaControl, Object.assign( {}, common, { value: value || '', onChange: onChange, rows: control.rows || 10, className: 'babl-ed-code', spellCheck: false } ) );

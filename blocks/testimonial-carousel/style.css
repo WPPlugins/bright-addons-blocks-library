@@ -140,3 +140,26 @@
 		grid-auto-columns: 88%;
 	}
 }
+
+/* Long reviews: "See more" / "See less". The cards share one row, so they always keep the same height. */
+.babl-testi__track {
+	align-items: stretch;
+}
+.babl-testi .babl-testi__more {
+	display: inline;
+	margin: 6px 0 0;
+	padding: 0;
+	border: 0;
+	background: none;
+	color: var(--babl-accent);
+	font: inherit;
+	font-size: 0.9375rem;
+	font-weight: 700;
+	text-decoration: underline;
+	text-underline-offset: 3px;
+	cursor: pointer;
+}
+.babl-testi .babl-testi__more:hover,
+.babl-testi .babl-testi__more:focus-visible {
+	text-decoration-thickness: 2px;
+}
