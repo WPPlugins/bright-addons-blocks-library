@@ -223,6 +223,15 @@
 				</key>
 			</key>
 		</gutenberg-block>
+		<gutenberg-block type="bright-addons/content-switcher" translate="1">
+			<key name="items">
+				<key name="*">
+					<key name="label" />
+					<key name="badge" />
+					<key name="content" />
+				</key>
+			</key>
+		</gutenberg-block>
 		<gutenberg-block type="bright-addons/copyright" translate="1">
 			<key name="text" />
 			<key name="links">
@@ -311,9 +320,23 @@
 			<key name="newLabel" />
 			<key name="emptyText" />
 		</gutenberg-block>
+		<gutenberg-block type="bright-addons/lottie" translate="1">
+			<key name="url" />
+			<key name="label" />
+			<key name="linkUrl" />
+		</gutenberg-block>
 		<gutenberg-block type="bright-addons/nav-menu" translate="1">
 			<key name="menuLabel" />
 			<key name="toggleLabel" />
+		</gutenberg-block>
+		<gutenberg-block type="bright-addons/one-page-scroller" translate="1">
+			<key name="items">
+				<key name="*">
+					<key name="label" />
+					<key name="anchor" />
+				</key>
+			</key>
+			<key name="menuLabel" />
 		</gutenberg-block>
 		<gutenberg-block type="bright-addons/pdf-viewer" translate="1">
 			<key name="url" />
@@ -321,6 +344,9 @@
 			<key name="downloadText" />
 			<key name="openText" />
 			<key name="fallbackText" />
+		</gutenberg-block>
+		<gutenberg-block type="bright-addons/post-carousel" translate="1">
+			<key name="readMoreText" />
 		</gutenberg-block>
 		<gutenberg-block type="bright-addons/post-info" translate="1">
 			<key name="items">
@@ -417,6 +443,15 @@
 			<key name="linkUrl" />
 			<key name="tagText" />
 			<key name="tagUrl" />
+		</gutenberg-block>
+		<gutenberg-block type="bright-addons/timeline" translate="1">
+			<key name="items">
+				<key name="*">
+					<key name="date" />
+					<key name="title" />
+					<key name="content" />
+				</key>
+			</key>
 		</gutenberg-block>
 	</gutenberg-blocks>
 	<custom-types>

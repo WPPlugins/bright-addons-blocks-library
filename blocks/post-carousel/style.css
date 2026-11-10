@@ -1,0 +1,12 @@
+.babl-pcar .babl-posts__card:hover { transform: none; }
+.babl-pcar .babl-car__track { padding-top: 4px; }
+.babl-pcar.babl-posts--side .babl-posts__media { flex-basis: 42%; }
+.babl-pcar .babl-posts__empty {
+	margin: 0;
+	padding: 24px;
+	border: 1px dashed var(--babl-line);
+	border-radius: var(--babl-radius);
+	color: var(--babl-muted);
+	text-align: center;
+}
+.babl-pcar.is-static .babl-car__nav { display: none; }

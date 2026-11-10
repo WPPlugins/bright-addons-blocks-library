@@ -4,15 +4,15 @@ Tags: blocks, gutenberg blocks, block editor, page builder, animation
 Requires at least: 6.5
 Tested up to: 7.1
 Requires PHP: 7.4
-Stable tag: 1.5.1
+Stable tag: 1.6.0
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
-54 blocks with entrance animations, a Header & Footer Builder and mega menus for the block editor. Translation ready and WPML compatible.
+59 blocks with entrance animations, a Header & Footer Builder and mega menus for the block editor. Translation ready and WPML compatible.
 
 == Description ==
 
-**Bright Addons Blocks Library** adds 54 polished, ready-to-use blocks to the WordPress block editor (Gutenberg). Every block is set up from the sidebar – no code, no page builder, no extra framework.
+**Bright Addons Blocks Library** adds 59 polished, ready-to-use blocks to the WordPress block editor (Gutenberg). Every block is set up from the sidebar – no code, no page builder, no extra framework.
 
 Built by the team behind [Bright Addons for Elementor](https://wordpress.org/plugins/bright-addons-for-elementor/), with the same clean design.
 
@@ -39,7 +39,7 @@ When several fit a page, the most specific one wins. Mega menus are designed her
 * **Entrance animations on every block.** 40 animations, the full Elementor set and more: fading, zooming, bouncing, sliding, rotating, light speed, roll in, flip in and attention seekers (bounce, flash, pulse, rubber band, shake, head shake, swing, tada, wobble, jello), with duration and delay – set in the block sidebar, no code. Animations never change your layout or make the page scroll sideways, and visitors who prefer reduced motion see no animation.
 * **Translation ready and WPML compatible.** Every text in the plugin can be translated, and a wpml-config.xml tells WPML which block settings hold text, so headings, buttons, list items, tabs, reviews and links of every block show up in the WPML Advanced Translation Editor. Headers, footers and mega menus from the Header & Footer Builder can be translated too.
 
-= The 54 blocks =
+= The 59 blocks =
 
 **Header, menu and forms**
 
@@ -49,6 +49,7 @@ When several fit a page, the most specific one wins. Mega menus are designed her
 **Layout**
 
 * **Section & Columns** – build any layout: 1 to 6 columns with quick layouts, nested sections, and padding, margin, gap, column width, minimum height and visibility set separately for desktop, tablet and phone. Color, gradient or image backgrounds with overlay and parallax, borders, rounded corners, shadows, 9 shape dividers, sticky columns, column order on small screens, entrance animations and equal height content: the last block in every column (a card, info box or pricing table) grows so the boxes line up.
+* **One Page Scroller** – dot, line or number navigation fixed to the side of the screen for one-page sites. It finds your sections by itself (or you choose them), shows where you are, scrolls smoothly with room for a sticky header, and can snap to sections.
 
 **Content**
 
@@ -58,6 +59,9 @@ When several fit a page, the most specific one wins. Mega menus are designed her
 * **Feature List** – features with icons and a connector line.
 * **Card** – image card with badge, title, text and a link.
 * **Flip Box** – a card that flips on hover, focus or tap.
+* **Content Switcher** – a toggle switch (like Monthly / Yearly), pills, buttons or underline tabs that switch between contents. Each content is rich text or a synced pattern, so you can switch whole pricing tables, feature lists or anything you build with blocks.
+* **Timeline** – milestones, history or steps on a vertical timeline (alternating sides or one side) or as a horizontal carousel, with dates, icons, numbers or dots, images, rich text and a reveal while scrolling.
+* **Lottie Animation** – lightweight Lottie animations from an uploaded .json file or a link, played on load, in view, on hover, on click or with the page scroll, with loop, speed, reverse and a link. A sample animation is included.
 * **Advanced Tabs** – horizontal or vertical tabs in three styles, an icon on every tab (left, top or right) and a visual editor for the tab content: headings, lists, links, bold and more.
 * **FAQ Accordion** – native, lightweight accordion with optional FAQ schema.
 * **Alert / Notice** – info, success, warning and error messages that visitors can close.
@@ -107,7 +111,8 @@ When several fit a page, the most specific one wins. Mega menus are designed her
 
 * **Team Member** – photo, name, role, bio and social links.
 * **Image Comparison** – a before/after slider that works with mouse, touch and keyboard.
-* **Post Grid** – your latest posts as cards, with category, date, reading time and excerpt.
+* **Post Grid** – posts, pages or any custom post type (products, projects, events…) in five layouts: card, overlay, side image, minimal and featured. Filter by categories, tags or any custom taxonomy, choose the order, skip posts and leave out the post being viewed.
+* **Post Carousel** – the same posts and custom post types in a swipeable carousel with card, overlay, side image or minimal layouts, items per view for desktop, tablet and phone, arrows, dots, loop and autoplay.
 * **Recent Posts** – a compact list with thumbnails or numbers for sidebars and footers.
 * **Post Info** – date, author, categories, comments and reading time for the current post.
 * **Image Gallery** – grid, masonry or carousel layout, filter buttons that sort the images into groups, captions, hover effects and a keyboard-friendly lightbox.
@@ -219,6 +224,15 @@ All JavaScript and CSS in the plugin is the original, human-readable source. The
 
 == Changelog ==
 
+= 1.6.0 =
+* New: Post Carousel block – posts, pages or any custom post type in a carousel with four layouts, items per view per device, arrows, dots, loop and autoplay.
+* New: Lottie Animation block – .json uploads or links, played on load, in view, on hover, on click or with the page scroll.
+* New: One Page Scroller block – side navigation for one-page sites with active section, smooth scrolling, sticky header offset and optional snap scrolling.
+* New: Content Switcher block – toggle, pills, buttons or tabs that switch between rich text or synced patterns (great for monthly / yearly pricing).
+* New: Timeline block – vertical (alternating or one side) or horizontal carousel, with icons, numbers or dots, images and a reveal while scrolling.
+* Improved: Post Grid now supports pages and custom post types, filters by any category, tag or custom taxonomy, and has five layouts (card, overlay, side image, minimal, featured). Existing grids keep their settings.
+* Fixed: in carousels a hidden screen reader label could make the page wider than the screen.
+
 = 1.5.1 =
 * Fixed: entrance animations could break the layout – on phones the page became wider and scrolled sideways, and some animated blocks stayed hidden. The animations were rebuilt: a block now waits invisible in its own place (nothing is moved before it plays), the page can never scroll sideways while an animation runs, and nothing is left on the block when it ends, so menus, sticky items and dropdowns inside it keep working.
 * New: 40 entrance animations, the full Elementor set and more, in groups – Fading, Zooming, Bouncing, Sliding, Rotating, Attention seekers, Light speed and Specials – for every block and for Section and Column.
@@ -267,6 +281,9 @@ All JavaScript and CSS in the plugin is the original, human-readable source. The
 
 == Upgrade Notice ==
 
+= 1.6.0 =
+Five new blocks (Post Carousel, Lottie Animation, One Page Scroller, Content Switcher, Timeline) and custom post types with five layouts in Post Grid.
+
 = 1.5.1 =
 Fixes entrance animations that could break the layout on phones, and adds 40 animations (the full Elementor set).
 
@@ -294,6 +311,7 @@ First release.
 == Credits ==
 
 * Outline icons from [Lucide](https://lucide.dev) – ISC License.
+* Lottie player [lottie-web](https://github.com/airbnb/lottie-web) 5.12.2 (light build) – MIT License, © Airbnb. Unminified source in assets/vendor/lottie/lottie_light.js.
 * Brand icons from [Simple Icons](https://simpleicons.org) – CC0 1.0.
 * Syntax highlighting in the Code Block by [Prism](https://prismjs.com) 1.30.0 – MIT License, © Lea Verou. Unminified source in blocks/code-block/prism.js.
 * QR codes by [qrcode-generator](https://github.com/kazuhikoarase/qrcode-generator) 2.0.4 – MIT License, © Kazuhiko Arase. Source in blocks/qr-code/qrcode-generator.js. "QR Code" is a registered trademark of DENSO WAVE INCORPORATED.

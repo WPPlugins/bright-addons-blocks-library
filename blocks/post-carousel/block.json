@@ -1,0 +1,176 @@
+{
+	"$schema": "https://schemas.wp.org/trunk/block.json",
+	"apiVersion": 3,
+	"name": "bright-addons/post-carousel",
+	"version": "1.6.0",
+	"title": "Post Carousel",
+	"category": "bright-addons",
+	"icon": "slides",
+	"description": "Posts, pages or any custom post type in a swipeable carousel with arrows, dots and autoplay.",
+	"keywords": [
+		"posts",
+		"blog",
+		"carousel",
+		"slider",
+		"news",
+		"custom post type",
+		"portfolio"
+	],
+	"textdomain": "bright-addons-blocks-library",
+	"attributes": {
+		"postType": {
+			"type": "string",
+			"default": "post"
+		},
+		"terms": {
+			"type": "array",
+			"default": []
+		},
+		"count": {
+			"type": "number",
+			"default": 6
+		},
+		"category": {
+			"type": "number",
+			"default": 0
+		},
+		"orderBy": {
+			"type": "string",
+			"default": "date"
+		},
+		"offset": {
+			"type": "number",
+			"default": 0
+		},
+		"excludeCurrent": {
+			"type": "boolean",
+			"default": true
+		},
+		"showImage": {
+			"type": "boolean",
+			"default": true
+		},
+		"ratio": {
+			"type": "string",
+			"default": "16/10"
+		},
+		"showCategory": {
+			"type": "boolean",
+			"default": true
+		},
+		"showExcerpt": {
+			"type": "boolean",
+			"default": true
+		},
+		"excerptLength": {
+			"type": "number",
+			"default": 18
+		},
+		"showMeta": {
+			"type": "boolean",
+			"default": true
+		},
+		"showAuthor": {
+			"type": "boolean",
+			"default": false
+		},
+		"showReadMore": {
+			"type": "boolean",
+			"default": true
+		},
+		"readMoreText": {
+			"type": "string",
+			"default": "Read more"
+		},
+		"titleTag": {
+			"type": "string",
+			"default": "h3"
+		},
+		"gap": {
+			"type": "number",
+			"default": 24
+		},
+		"cardBg": {
+			"type": "string",
+			"default": ""
+		},
+		"titleColor": {
+			"type": "string",
+			"default": ""
+		},
+		"accent": {
+			"type": "string",
+			"default": ""
+		},
+		"layout": {
+			"type": "string",
+			"default": "card"
+		},
+		"perView": {
+			"type": "number",
+			"default": 3
+		},
+		"perViewTablet": {
+			"type": "number",
+			"default": 2
+		},
+		"perViewMobile": {
+			"type": "number",
+			"default": 1
+		},
+		"showArrows": {
+			"type": "boolean",
+			"default": true
+		},
+		"showDots": {
+			"type": "boolean",
+			"default": true
+		},
+		"autoplay": {
+			"type": "boolean",
+			"default": false
+		},
+		"interval": {
+			"type": "number",
+			"default": 5000
+		},
+		"loop": {
+			"type": "boolean",
+			"default": true
+		},
+		"bablAnim": {
+			"type": "string",
+			"default": ""
+		},
+		"bablAnimDelay": {
+			"type": "number",
+			"default": 0
+		},
+		"bablAnimDur": {
+			"type": "number",
+			"default": 1000
+		}
+	},
+	"supports": {
+		"html": false,
+		"anchor": true,
+		"align": [
+			"wide",
+			"full"
+		],
+		"className": true
+	},
+	"example": {
+		"attributes": {}
+	},
+	"editorScript": "babl-editor",
+	"editorStyle": "babl-editor",
+	"style": [
+		"babl-common",
+		"babl-posts",
+		"babl-carousel",
+		"file:./style.css"
+	],
+	"render": "file:./render.php",
+	"viewScript": "babl-carousel"
+}

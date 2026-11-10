@@ -1,0 +1,105 @@
+{
+	"$schema": "https://schemas.wp.org/trunk/block.json",
+	"apiVersion": 3,
+	"name": "bright-addons/lottie",
+	"version": "1.6.0",
+	"title": "Lottie Animation",
+	"category": "bright-addons",
+	"icon": "video-alt3",
+	"description": "Lightweight Lottie animations from a JSON file, played on load, in view, on hover, on click or with the page scroll.",
+	"keywords": [
+		"lottie",
+		"animation",
+		"json",
+		"bodymovin",
+		"motion",
+		"icon"
+	],
+	"textdomain": "bright-addons-blocks-library",
+	"attributes": {
+		"file": {
+			"type": "object",
+			"default": {}
+		},
+		"url": {
+			"type": "string",
+			"default": ""
+		},
+		"trigger": {
+			"type": "string",
+			"default": "view"
+		},
+		"loop": {
+			"type": "boolean",
+			"default": true
+		},
+		"loopCount": {
+			"type": "number",
+			"default": 0
+		},
+		"speed": {
+			"type": "number",
+			"default": 1
+		},
+		"reverse": {
+			"type": "boolean",
+			"default": false
+		},
+		"width": {
+			"type": "number",
+			"default": 320
+		},
+		"contentAlign": {
+			"type": "string",
+			"default": "center"
+		},
+		"linkUrl": {
+			"type": "string",
+			"default": ""
+		},
+		"newTab": {
+			"type": "boolean",
+			"default": false
+		},
+		"label": {
+			"type": "string",
+			"default": ""
+		},
+		"bgColor": {
+			"type": "string",
+			"default": ""
+		},
+		"bablAnim": {
+			"type": "string",
+			"default": ""
+		},
+		"bablAnimDelay": {
+			"type": "number",
+			"default": 0
+		},
+		"bablAnimDur": {
+			"type": "number",
+			"default": 1000
+		}
+	},
+	"supports": {
+		"html": false,
+		"anchor": true,
+		"align": [
+			"wide",
+			"full"
+		],
+		"className": true
+	},
+	"example": {
+		"attributes": {}
+	},
+	"editorScript": "babl-editor",
+	"editorStyle": "babl-editor",
+	"style": [
+		"babl-common",
+		"file:./style.css"
+	],
+	"render": "file:./render.php",
+	"viewScript": "file:./view.js"
+}

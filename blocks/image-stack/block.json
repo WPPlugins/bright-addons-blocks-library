@@ -2,7 +2,7 @@
 	"$schema": "https://schemas.wp.org/trunk/block.json",
 	"apiVersion": 3,
 	"name": "bright-addons/image-stack",
-	"version": "1.5.1",
+	"version": "1.6.0",
 	"title": "Image Stack",
 	"category": "bright-addons",
 	"icon": "images-alt",

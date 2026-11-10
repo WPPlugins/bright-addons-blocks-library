@@ -1,0 +1,159 @@
+{
+	"$schema": "https://schemas.wp.org/trunk/block.json",
+	"apiVersion": 3,
+	"name": "bright-addons/timeline",
+	"version": "1.6.0",
+	"title": "Timeline",
+	"category": "bright-addons",
+	"icon": "clock",
+	"description": "Milestones, history or steps on a vertical timeline (alternating or one side) or as a horizontal carousel.",
+	"keywords": [
+		"timeline",
+		"history",
+		"milestones",
+		"roadmap",
+		"steps",
+		"carousel",
+		"process"
+	],
+	"textdomain": "bright-addons-blocks-library",
+	"attributes": {
+		"items": {
+			"type": "array",
+			"default": [
+				{
+					"date": "2019",
+					"title": "The idea",
+					"content": "<p>Two friends start building websites from a kitchen table.</p>",
+					"image": {},
+					"icon": "lightbulb"
+				},
+				{
+					"date": "2021",
+					"title": "First 100 clients",
+					"content": "<p>A small team, a real office and our first big projects.</p>",
+					"image": {},
+					"icon": "users"
+				},
+				{
+					"date": "2023",
+					"title": "Going global",
+					"content": "<p>Clients in 20 countries and a fully remote team.</p>",
+					"image": {},
+					"icon": "globe"
+				},
+				{
+					"date": "2025",
+					"title": "Today",
+					"content": "<p>Still small, still curious, still building what we love.</p>",
+					"image": {},
+					"icon": "rocket"
+				}
+			]
+		},
+		"layout": {
+			"type": "string",
+			"default": "alternate"
+		},
+		"marker": {
+			"type": "string",
+			"default": "icon"
+		},
+		"reveal": {
+			"type": "boolean",
+			"default": true
+		},
+		"titleTag": {
+			"type": "string",
+			"default": "h3"
+		},
+		"lineColor": {
+			"type": "string",
+			"default": ""
+		},
+		"markerBg": {
+			"type": "string",
+			"default": ""
+		},
+		"markerColor": {
+			"type": "string",
+			"default": ""
+		},
+		"cardBg": {
+			"type": "string",
+			"default": ""
+		},
+		"dateColor": {
+			"type": "string",
+			"default": ""
+		},
+		"perView": {
+			"type": "number",
+			"default": 3
+		},
+		"perViewTablet": {
+			"type": "number",
+			"default": 2
+		},
+		"perViewMobile": {
+			"type": "number",
+			"default": 1
+		},
+		"showArrows": {
+			"type": "boolean",
+			"default": true
+		},
+		"showDots": {
+			"type": "boolean",
+			"default": false
+		},
+		"autoplay": {
+			"type": "boolean",
+			"default": false
+		},
+		"interval": {
+			"type": "number",
+			"default": 5000
+		},
+		"loop": {
+			"type": "boolean",
+			"default": true
+		},
+		"bablAnim": {
+			"type": "string",
+			"default": ""
+		},
+		"bablAnimDelay": {
+			"type": "number",
+			"default": 0
+		},
+		"bablAnimDur": {
+			"type": "number",
+			"default": 1000
+		}
+	},
+	"supports": {
+		"html": false,
+		"anchor": true,
+		"align": [
+			"wide",
+			"full"
+		],
+		"className": true
+	},
+	"example": {
+		"attributes": {}
+	},
+	"editorScript": "babl-editor",
+	"editorStyle": "babl-editor",
+	"style": [
+		"babl-common",
+		"babl-carousel",
+		"file:./style.css"
+	],
+	"render": "file:./render.php",
+	"viewScript": [
+		"babl-carousel",
+		"file:./view.js"
+	]
+}

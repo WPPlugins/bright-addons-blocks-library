@@ -1,7 +1,7 @@
 {
 	"$schema": "https://schemas.wp.org/trunk/block.json",
 	"apiVersion": 3,
-	"version": "1.5.1",
+	"version": "1.6.0",
 	"category": "bright-addons",
 	"textdomain": "bright-addons-blocks-library",
 	"name": "bright-addons/section",

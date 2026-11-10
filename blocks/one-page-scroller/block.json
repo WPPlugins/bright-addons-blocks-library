@@ -1,0 +1,108 @@
+{
+	"$schema": "https://schemas.wp.org/trunk/block.json",
+	"apiVersion": 3,
+	"name": "bright-addons/one-page-scroller",
+	"version": "1.6.0",
+	"title": "One Page Scroller",
+	"category": "bright-addons",
+	"icon": "ellipsis",
+	"description": "Dot navigation fixed to the side of the screen that jumps between the sections of a one-page site and shows where you are, with optional snap scrolling.",
+	"keywords": [
+		"one page",
+		"scroll",
+		"dots",
+		"navigation",
+		"anchor",
+		"sections",
+		"onepage"
+	],
+	"textdomain": "bright-addons-blocks-library",
+	"attributes": {
+		"source": {
+			"type": "string",
+			"default": "auto"
+		},
+		"items": {
+			"type": "array",
+			"default": [
+				{
+					"label": "Home",
+					"anchor": "home"
+				},
+				{
+					"label": "Services",
+					"anchor": "services"
+				},
+				{
+					"label": "Contact",
+					"anchor": "contact"
+				}
+			]
+		},
+		"position": {
+			"type": "string",
+			"default": "right"
+		},
+		"variant": {
+			"type": "string",
+			"default": "dots"
+		},
+		"showLabels": {
+			"type": "string",
+			"default": "hover"
+		},
+		"offset": {
+			"type": "number",
+			"default": 0
+		},
+		"snap": {
+			"type": "boolean",
+			"default": false
+		},
+		"keyboard": {
+			"type": "boolean",
+			"default": true
+		},
+		"hideOnMobile": {
+			"type": "boolean",
+			"default": true
+		},
+		"menuLabel": {
+			"type": "string",
+			"default": "Page sections"
+		},
+		"dotColor": {
+			"type": "string",
+			"default": ""
+		},
+		"activeColor": {
+			"type": "string",
+			"default": ""
+		},
+		"labelBg": {
+			"type": "string",
+			"default": ""
+		},
+		"labelColor": {
+			"type": "string",
+			"default": ""
+		}
+	},
+	"supports": {
+		"html": false,
+		"anchor": false,
+		"className": true,
+		"multiple": false
+	},
+	"example": {
+		"attributes": {}
+	},
+	"editorScript": "babl-editor",
+	"editorStyle": "babl-editor",
+	"style": [
+		"babl-common",
+		"file:./style.css"
+	],
+	"render": "file:./render.php",
+	"viewScript": "file:./view.js"
+}

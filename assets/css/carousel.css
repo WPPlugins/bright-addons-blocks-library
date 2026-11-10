@@ -1,0 +1,91 @@
+/* Shared carousel: a scroll-snap row that works with touch and keyboard; carousel.js adds arrows, dots and autoplay. */
+[data-babl-carousel] {
+	--babl-car-per-now: var(--babl-car-per-m, 1);
+	position: relative;
+	min-width: 0;
+}
+@media (min-width: 600px) {
+	[data-babl-carousel] { --babl-car-per-now: var(--babl-car-per-t, 2); }
+}
+@media (min-width: 1025px) {
+	[data-babl-carousel] { --babl-car-per-now: var(--babl-car-per, 3); }
+}
+.babl-car__track {
+	position: relative;
+	display: grid;
+	grid-auto-flow: column;
+	grid-auto-columns: calc((100% - (var(--babl-car-per-now) - 1) * var(--babl-car-gap, 24px)) / var(--babl-car-per-now));
+	gap: var(--babl-car-gap, 24px);
+	margin: 0;
+	padding: 6px 2px 14px;
+	list-style: none;
+	overflow-x: auto;
+	overscroll-behavior-x: contain;
+	scroll-snap-type: x mandatory;
+	scroll-behavior: smooth;
+	scrollbar-width: none;
+}
+.babl-car__track::-webkit-scrollbar { display: none; }
+.babl-car__track:focus-visible {
+	outline: 2px solid var(--babl-accent);
+	outline-offset: 2px;
+	border-radius: var(--babl-radius);
+}
+.babl-car__track > * {
+	min-width: 0;
+	scroll-snap-align: start;
+}
+.babl-car__nav {
+	display: flex;
+	align-items: center;
+	justify-content: center;
+	gap: 12px;
+	margin-top: 14px;
+}
+.babl-car__arrow {
+	display: inline-flex;
+	align-items: center;
+	justify-content: center;
+	width: 42px;
+	height: 42px;
+	margin: 0;
+	padding: 0;
+	border: 1px solid var(--babl-line);
+	border-radius: 50%;
+	background: var(--babl-white, #fff);
+	color: var(--babl-ink);
+	cursor: pointer;
+	transition: background-color 0.2s ease, color 0.2s ease, border-color 0.2s ease;
+}
+.babl-car__arrow:hover,
+.babl-car__arrow:focus-visible {
+	border-color: var(--babl-accent);
+	background: var(--babl-accent);
+	color: #fff;
+}
+.babl-car__arrow svg { width: 20px; height: 20px; }
+.babl-car__arrow[disabled] { opacity: 0.4; cursor: default; }
+.babl-car__dots {
+	display: flex;
+	flex-wrap: wrap;
+	justify-content: center;
+	gap: 6px;
+}
+.babl-car__dot {
+	width: 9px;
+	height: 9px;
+	margin: 0;
+	padding: 0;
+	border: 0;
+	border-radius: 999px;
+	background: var(--babl-line);
+	cursor: pointer;
+	transition: width 0.25s ease, background-color 0.25s ease;
+}
+.babl-car__dot[aria-current="true"] {
+	width: 24px;
+	background: var(--babl-accent);
+}
+@media (prefers-reduced-motion: reduce) {
+	.babl-car__track { scroll-behavior: auto; }
+}

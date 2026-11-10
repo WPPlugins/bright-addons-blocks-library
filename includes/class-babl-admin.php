@@ -278,7 +278,7 @@ final class BABL_Admin {
 						<h2><?php esc_html_e( 'Want more? Go Pro', 'bright-addons-blocks-library' ); ?></h2>
 						<p><?php esc_html_e( 'One licence for everything Bright Addons makes, including every free block and widget.', 'bright-addons-blocks-library' ); ?></p>
 						<ul>
-							<li><?php esc_html_e( '35 Pro blocks: animated headlines, image hotspots, timelines, charts, popups, galleries, sliders and more', 'bright-addons-blocks-library' ); ?></li>
+							<li><?php esc_html_e( '35 Pro blocks: animated headlines, image hotspots, charts, popups, galleries, sliders and more', 'bright-addons-blocks-library' ); ?></li>
 							<li><?php esc_html_e( '80 premium Elementor widgets and 10 extensions', 'bright-addons-blocks-library' ); ?></li>
 							<li><?php esc_html_e( 'Popup Builder and a full Theme Builder for Elementor', 'bright-addons-blocks-library' ); ?></li>
 							<li><?php esc_html_e( 'Priority email support', 'bright-addons-blocks-library' ); ?></li>

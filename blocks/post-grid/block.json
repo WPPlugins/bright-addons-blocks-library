@@ -2,25 +2,31 @@
 	"$schema": "https://schemas.wp.org/trunk/block.json",
 	"apiVersion": 3,
 	"name": "bright-addons/post-grid",
-	"version": "1.5.1",
+	"version": "1.6.0",
 	"title": "Post Grid",
 	"category": "bright-addons",
 	"icon": "grid-view",
-	"description": "Your latest posts in a responsive grid of cards.",
+	"description": "Posts, pages or any custom post type in a responsive grid, with five layouts.",
 	"keywords": [
 		"posts",
 		"blog",
 		"grid",
 		"news",
-		"latest posts"
+		"latest posts",
+		"custom post type",
+		"portfolio"
 	],
 	"textdomain": "bright-addons-blocks-library",
 	"attributes": {
-		"count": {
-			"type": "number",
-			"default": 3
+		"postType": {
+			"type": "string",
+			"default": "post"
 		},
-		"columns": {
+		"terms": {
+			"type": "array",
+			"default": []
+		},
+		"count": {
 			"type": "number",
 			"default": 3
 		},
@@ -35,6 +41,10 @@
 		"offset": {
 			"type": "number",
 			"default": 0
+		},
+		"excludeCurrent": {
+			"type": "boolean",
+			"default": true
 		},
 		"showImage": {
 			"type": "boolean",
@@ -60,6 +70,10 @@
 			"type": "boolean",
 			"default": true
 		},
+		"showAuthor": {
+			"type": "boolean",
+			"default": false
+		},
 		"showReadMore": {
 			"type": "boolean",
 			"default": true
@@ -72,13 +86,29 @@
 			"type": "string",
 			"default": "h3"
 		},
+		"gap": {
+			"type": "number",
+			"default": 24
+		},
 		"cardBg": {
+			"type": "string",
+			"default": ""
+		},
+		"titleColor": {
 			"type": "string",
 			"default": ""
 		},
 		"accent": {
 			"type": "string",
 			"default": ""
+		},
+		"columns": {
+			"type": "number",
+			"default": 3
+		},
+		"layout": {
+			"type": "string",
+			"default": "card"
 		},
 		"bablAnim": {
 			"type": "string",
@@ -109,6 +139,7 @@
 	"editorStyle": "babl-editor",
 	"style": [
 		"babl-common",
+		"babl-posts",
 		"file:./style.css"
 	],
 	"render": "file:./render.php"

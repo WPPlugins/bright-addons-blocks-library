@@ -1,0 +1,109 @@
+{
+	"$schema": "https://schemas.wp.org/trunk/block.json",
+	"apiVersion": 3,
+	"name": "bright-addons/content-switcher",
+	"version": "1.6.0",
+	"title": "Content Switcher",
+	"category": "bright-addons",
+	"icon": "controls-repeat",
+	"description": "A toggle or tabs that switch between two or more contents, for example monthly and yearly pricing tables.",
+	"keywords": [
+		"switcher",
+		"toggle",
+		"content toggle",
+		"pricing",
+		"monthly",
+		"yearly",
+		"tabs"
+	],
+	"textdomain": "bright-addons-blocks-library",
+	"attributes": {
+		"items": {
+			"type": "array",
+			"default": [
+				{
+					"label": "Monthly",
+					"badge": "",
+					"source": "text",
+					"content": "<h3>Monthly</h3><p>Pay month by month and cancel anytime.</p>",
+					"pattern": ""
+				},
+				{
+					"label": "Yearly",
+					"badge": "Save 20%",
+					"source": "text",
+					"content": "<h3>Yearly</h3><p>Two months free when you pay for the year.</p>",
+					"pattern": ""
+				}
+			]
+		},
+		"variant": {
+			"type": "string",
+			"default": "switch"
+		},
+		"contentAlign": {
+			"type": "string",
+			"default": "center"
+		},
+		"animation": {
+			"type": "string",
+			"default": "fade"
+		},
+		"gap": {
+			"type": "number",
+			"default": 32
+		},
+		"activeBg": {
+			"type": "string",
+			"default": ""
+		},
+		"activeText": {
+			"type": "string",
+			"default": ""
+		},
+		"trackBg": {
+			"type": "string",
+			"default": ""
+		},
+		"labelColor": {
+			"type": "string",
+			"default": ""
+		},
+		"badgeBg": {
+			"type": "string",
+			"default": ""
+		},
+		"bablAnim": {
+			"type": "string",
+			"default": ""
+		},
+		"bablAnimDelay": {
+			"type": "number",
+			"default": 0
+		},
+		"bablAnimDur": {
+			"type": "number",
+			"default": 1000
+		}
+	},
+	"supports": {
+		"html": false,
+		"anchor": true,
+		"align": [
+			"wide",
+			"full"
+		],
+		"className": true
+	},
+	"example": {
+		"attributes": {}
+	},
+	"editorScript": "babl-editor",
+	"editorStyle": "babl-editor",
+	"style": [
+		"babl-common",
+		"file:./style.css"
+	],
+	"render": "file:./render.php",
+	"viewScript": "file:./view.js"
+}

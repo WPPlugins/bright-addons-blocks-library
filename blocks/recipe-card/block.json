@@ -2,7 +2,7 @@
 	"$schema": "https://schemas.wp.org/trunk/block.json",
 	"apiVersion": 3,
 	"name": "bright-addons/recipe-card",
-	"version": "1.5.1",
+	"version": "1.6.0",
 	"title": "Recipe Card",
 	"category": "bright-addons",
 	"icon": "carrot",
