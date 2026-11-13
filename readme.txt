@@ -4,15 +4,15 @@ Tags: blocks, gutenberg blocks, block editor, page builder, animation
 Requires at least: 6.5
 Tested up to: 7.1
 Requires PHP: 7.4
-Stable tag: 1.6.0
+Stable tag: 1.7.0
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
-59 blocks with entrance animations, a Header & Footer Builder and mega menus for the block editor. Translation ready and WPML compatible.
+62 blocks with sliders, a Flex / Grid Container, entrance animations, a Header & Footer Builder and mega menus. WPML ready.
 
 == Description ==
 
-**Bright Addons Blocks Library** adds 59 polished, ready-to-use blocks to the WordPress block editor (Gutenberg). Every block is set up from the sidebar – no code, no page builder, no extra framework.
+**Bright Addons Blocks Library** adds 62 polished, ready-to-use blocks to the WordPress block editor (Gutenberg). Every block is set up from the sidebar – no code, no page builder, no extra framework.
 
 Built by the team behind [Bright Addons for Elementor](https://wordpress.org/plugins/bright-addons-for-elementor/), with the same clean design.
 
@@ -39,7 +39,7 @@ When several fit a page, the most specific one wins. Mega menus are designed her
 * **Entrance animations on every block.** 40 animations, the full Elementor set and more: fading, zooming, bouncing, sliding, rotating, light speed, roll in, flip in and attention seekers (bounce, flash, pulse, rubber band, shake, head shake, swing, tada, wobble, jello), with duration and delay – set in the block sidebar, no code. Animations never change your layout or make the page scroll sideways, and visitors who prefer reduced motion see no animation.
 * **Translation ready and WPML compatible.** Every text in the plugin can be translated, and a wpml-config.xml tells WPML which block settings hold text, so headings, buttons, list items, tabs, reviews and links of every block show up in the WPML Advanced Translation Editor. Headers, footers and mega menus from the Header & Footer Builder can be translated too.
 
-= The 59 blocks =
+= The 62 blocks =
 
 **Header, menu and forms**
 
@@ -49,7 +49,13 @@ When several fit a page, the most specific one wins. Mega menus are designed her
 **Layout**
 
 * **Section & Columns** – build any layout: 1 to 6 columns with quick layouts, nested sections, and padding, margin, gap, column width, minimum height and visibility set separately for desktop, tablet and phone. Color, gradient or image backgrounds with overlay and parallax, borders, rounded corners, shadows, 9 shape dividers, sticky columns, column order on small screens, entrance animations and equal height content: the last block in every column (a card, info box or pricing table) grows so the boxes line up.
+* **Flex / Grid Container** – the modern way to lay out blocks, like containers in Elementor. Choose flexbox (direction, justify, align, wrap, equal width items) or CSS grid (1 to 12 columns, fill order, cell alignment), with gap, row gap, padding, margin and minimum height for desktop, tablet and phone. Theme, full or 100% width, nested containers, backgrounds with overlay, borders, shadows, visibility and entrance animations.
 * **One Page Scroller** – dot, line or number navigation fixed to the side of the screen for one-page sites. It finds your sections by itself (or you choose them), shows where you are, scrolls smoothly with room for a sticky header, and can snap to sections.
+
+**Sliders**
+
+* **Hero Slider** – full-width hero slides with an image or a **video background**, pre-title, title, text and two buttons, overlay per slide, slide or fade transitions, Ken Burns motion on images, text animations, autoplay, arrows, dots, swipe and keyboard support. Only the visible slide's video plays, and videos can be swapped for the poster image on phones.
+* **Image Slider** – an image slider with **motion effects** (zoom in, zoom out, pan in every direction or random), slide or fade, captions on the image or below it, aspect ratio, links, autoplay, arrows, dots and swipe.
 
 **Content**
 
@@ -189,6 +195,10 @@ Block themes get the Appearance › Menus screen as soon as this plugin is activ
 
 They are emailed to the address you set in the Form block (or the site admin email) and saved under **Bright Blocks › Form entries**, unless you switch either off. Need multi-step forms, conditional logic or file uploads? The advanced Form Builder is coming to Bright Addons Pro.
 
+= What is the difference between Section and Flex / Grid Container? =
+
+Section & Columns gives you columns with widths you set per screen. The Flex / Grid Container places any blocks in a flexible row or column, or in a grid of equal columns, without column blocks in between. Use whichever you like; they can be nested in each other.
+
 = Can I put a section inside a column? =
 
 Yes. Add a Section block inside any column to build nested layouts, for example a card with its own two columns.
@@ -223,6 +233,12 @@ All JavaScript and CSS in the plugin is the original, human-readable source. The
 10. Nav Menu with a full-width mega menu designed with blocks.
 
 == Changelog ==
+
+= 1.7.0 =
+* New: Hero Slider block – image or video background slides with overlay, two buttons, slide or fade transitions, Ken Burns motion, text animations, autoplay, arrows, dots, swipe and keyboard support.
+* New: Image Slider block – images with motion effects (zoom in, zoom out, pan or random), slide or fade, captions on or below the image, links and autoplay.
+* New: Flex / Grid Container block – flexbox or CSS grid layout with responsive direction, alignment, wrapping, columns and gaps, nested containers, full width options, backgrounds, borders, visibility and entrance animations.
+* Improved: a full width Section placed inside a container keeps the container's width.
 
 = 1.6.0 =
 * New: Post Carousel block – posts, pages or any custom post type in a carousel with four layouts, items per view per device, arrows, dots, loop and autoplay.
@@ -280,6 +296,9 @@ All JavaScript and CSS in the plugin is the original, human-readable source. The
 * First release with 25 blocks.
 
 == Upgrade Notice ==
+
+= 1.7.0 =
+Three new blocks: Hero Slider with video backgrounds, Image Slider with motion effects and a Flex / Grid Container.
 
 = 1.6.0 =
 Five new blocks (Post Carousel, Lottie Animation, One Page Scroller, Content Switcher, Timeline) and custom post types with five layouts in Post Grid.

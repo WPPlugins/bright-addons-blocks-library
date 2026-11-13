@@ -1,6 +1,6 @@
 <?php
 /**
- * Section and Column blocks: shared assets and helpers.
+ * Section, Column and Container blocks: shared assets and helpers.
  *
  * Both blocks print their settings as CSS custom properties on the wrapper.
  * Each responsive setting has a desktop (-d), tablet (-t) and phone (-m)
@@ -40,9 +40,21 @@ function babl_layout_register_assets() {
  * @return void
  */
 function babl_layout_editor_data() {
+	$registry = WP_Block_Type_Registry::get_instance();
+	$blocks   = array();
+	foreach ( array( 'bright-addons/section', 'bright-addons/column', 'bright-addons/container' ) as $name ) {
+		if ( $registry->is_registered( $name ) ) {
+			$blocks[] = $name;
+		}
+	}
 	wp_add_inline_script(
 		'babl-layout-editor',
-		'window.bablLayoutData = ' . wp_json_encode( array( 'shapes' => babl_layout_shapes() ) ) . ';',
+		'window.bablLayoutData = ' . wp_json_encode(
+			array(
+				'shapes' => babl_layout_shapes(),
+				'blocks' => $blocks,
+			)
+		) . ';',
 		'before'
 	);
 }

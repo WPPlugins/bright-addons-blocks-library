@@ -284,6 +284,19 @@
 			<key name="emailTo" />
 			<key name="emailSubject" />
 		</gutenberg-block>
+		<gutenberg-block type="bright-addons/hero-slider" translate="1">
+			<key name="slides">
+				<key name="*">
+					<key name="preTitle" />
+					<key name="title" />
+					<key name="text" />
+					<key name="btnText" />
+					<key name="btnUrl" />
+					<key name="btn2Text" />
+					<key name="btn2Url" />
+				</key>
+			</key>
+		</gutenberg-block>
 		<gutenberg-block type="bright-addons/image-gallery" translate="1">
 			<key name="filterGroups">
 				<key name="*">

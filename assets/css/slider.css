@@ -1,0 +1,143 @@
+/* Shared slider (Hero Slider, Image Slider). Slides never leave the viewport box, so the page never gets wider. */
+.babl-slider {
+	--babl-sl-speed: 800ms;
+	--babl-sl-interval: 6000ms;
+	--babl-sl-arrow-bg: rgba(255, 255, 255, 0.92);
+	--babl-sl-arrow: #14122b;
+	--babl-sl-dot: rgba(255, 255, 255, 0.55);
+	--babl-sl-dot-active: #fff;
+	position: relative;
+	isolation: isolate;
+	min-width: 0;
+}
+.babl-slider__viewport {
+	position: relative;
+	overflow: hidden;
+	border-radius: inherit;
+	touch-action: pan-y;
+}
+.babl-slider__track {
+	display: grid;
+	grid-auto-flow: column;
+	grid-auto-columns: 100%;
+	margin: 0;
+	padding: 0;
+	list-style: none;
+}
+.babl-slider__slide {
+	position: relative;
+	min-width: 0;
+	overflow: hidden;
+}
+
+.babl-slider--slide .babl-slider__track {
+	transform: translate3d(calc(var(--babl-sl-index, 0) * -100%), 0, 0);
+	transition: transform var(--babl-sl-speed) cubic-bezier(0.22, 1, 0.36, 1);
+}
+[dir="rtl"] .babl-slider--slide .babl-slider__track {
+	transform: translate3d(calc(var(--babl-sl-index, 0) * 100%), 0, 0);
+}
+.babl-slider--fade .babl-slider__slide {
+	grid-area: 1 / 1;
+	opacity: 0;
+	visibility: hidden;
+	transition: opacity var(--babl-sl-speed) ease, visibility 0s linear var(--babl-sl-speed);
+}
+.babl-slider--fade .babl-slider__slide.is-active {
+	z-index: 1;
+	opacity: 1;
+	visibility: visible;
+	transition: opacity var(--babl-sl-speed) ease, visibility 0s;
+}
+.babl-slider--slide .babl-slider__slide:not(.is-active) {
+	visibility: hidden;
+	transition: visibility 0s linear var(--babl-sl-speed);
+}
+
+/* Motion effects on the background or image of the active slide */
+.babl-slider__bg {
+	position: absolute;
+	inset: 0;
+	overflow: hidden;
+}
+.babl-slider__media {
+	display: block;
+	width: 100%;
+	height: 100%;
+	object-fit: cover;
+	will-change: auto;
+}
+.babl-slider__slide.is-active .babl-motion--zoom-in { animation: babl-kb-zoom-in var(--babl-sl-motion, 8000ms) ease-out both; }
+.babl-slider__slide.is-active .babl-motion--zoom-out { animation: babl-kb-zoom-out var(--babl-sl-motion, 8000ms) ease-out both; }
+.babl-slider__slide.is-active .babl-motion--pan-left { animation: babl-kb-pan-left var(--babl-sl-motion, 8000ms) linear both; }
+.babl-slider__slide.is-active .babl-motion--pan-right { animation: babl-kb-pan-right var(--babl-sl-motion, 8000ms) linear both; }
+.babl-slider__slide.is-active .babl-motion--pan-up { animation: babl-kb-pan-up var(--babl-sl-motion, 8000ms) linear both; }
+.babl-slider__slide.is-active .babl-motion--pan-down { animation: babl-kb-pan-down var(--babl-sl-motion, 8000ms) linear both; }
+@keyframes babl-kb-zoom-in { from { transform: scale(1); } to { transform: scale(1.15); } }
+@keyframes babl-kb-zoom-out { from { transform: scale(1.15); } to { transform: scale(1); } }
+@keyframes babl-kb-pan-left { from { transform: scale(1.15) translate3d(4%, 0, 0); } to { transform: scale(1.15) translate3d(-4%, 0, 0); } }
+@keyframes babl-kb-pan-right { from { transform: scale(1.15) translate3d(-4%, 0, 0); } to { transform: scale(1.15) translate3d(4%, 0, 0); } }
+@keyframes babl-kb-pan-up { from { transform: scale(1.15) translate3d(0, 4%, 0); } to { transform: scale(1.15) translate3d(0, -4%, 0); } }
+@keyframes babl-kb-pan-down { from { transform: scale(1.15) translate3d(0, -4%, 0); } to { transform: scale(1.15) translate3d(0, 4%, 0); } }
+
+/* Arrows and dots */
+.babl-slider__arrow {
+	position: absolute;
+	top: 50%;
+	z-index: 3;
+	display: inline-flex;
+	align-items: center;
+	justify-content: center;
+	width: 46px;
+	height: 46px;
+	margin: -23px 0 0;
+	padding: 0;
+	border: 0;
+	border-radius: 50%;
+	background: var(--babl-sl-arrow-bg);
+	box-shadow: 0 6px 18px rgba(20, 18, 43, 0.18);
+	color: var(--babl-sl-arrow);
+	cursor: pointer;
+	transition: transform 0.2s ease, opacity 0.2s ease;
+}
+.babl-slider__arrow:hover { transform: scale(1.06); }
+.babl-slider__arrow:focus-visible { outline: 2px solid var(--babl-sl-dot-active); outline-offset: 3px; }
+.babl-slider__arrow svg { width: 22px; height: 22px; }
+.babl-slider__prev { left: 16px; }
+.babl-slider__next { right: 16px; }
+.babl-slider__dots {
+	position: absolute;
+	left: 50%;
+	bottom: 18px;
+	z-index: 3;
+	display: flex;
+	gap: 8px;
+	transform: translateX(-50%);
+}
+.babl-slider__dot {
+	width: 10px;
+	height: 10px;
+	margin: 0;
+	padding: 0;
+	border: 0;
+	border-radius: 999px;
+	background: var(--babl-sl-dot);
+	box-shadow: 0 1px 4px rgba(0, 0, 0, 0.25);
+	cursor: pointer;
+	transition: width 0.3s ease, background-color 0.3s ease;
+}
+.babl-slider__dot[aria-current="true"] { width: 28px; background: var(--babl-sl-dot-active); }
+.babl-slider__dot:focus-visible { outline: 2px solid var(--babl-sl-dot-active); outline-offset: 2px; }
+.babl-slider.is-static .babl-slider__arrow,
+.babl-slider.is-static .babl-slider__dots { display: none; }
+@media (max-width: 767px) {
+	.babl-slider__arrow { top: auto; bottom: 10px; width: 36px; height: 36px; margin: 0; }
+	.babl-slider__prev { left: 12px; }
+	.babl-slider__next { right: 12px; }
+	.babl-slider__dots { bottom: 23px; }
+}
+@media (prefers-reduced-motion: reduce) {
+	.babl-slider--slide .babl-slider__track,
+	.babl-slider--fade .babl-slider__slide { transition: none; }
+	.babl-slider__slide.is-active [class*="babl-motion--"] { animation: none !important; }
+}

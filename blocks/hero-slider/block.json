@@ -1,0 +1,198 @@
+{
+	"$schema": "https://schemas.wp.org/trunk/block.json",
+	"apiVersion": 3,
+	"name": "bright-addons/hero-slider",
+	"version": "1.7.0",
+	"title": "Hero Slider",
+	"category": "bright-addons",
+	"icon": "cover-image",
+	"description": "Full-width hero slides with image or video backgrounds, headings, text and buttons, Ken Burns motion and fade or slide transitions.",
+	"keywords": [
+		"hero",
+		"slider",
+		"slideshow",
+		"banner",
+		"video background",
+		"carousel",
+		"header"
+	],
+	"textdomain": "bright-addons-blocks-library",
+	"attributes": {
+		"align": {
+			"type": "string",
+			"default": "full"
+		},
+		"slides": {
+			"type": "array",
+			"default": [
+				{
+					"bgType": "image",
+					"image": {},
+					"video": {},
+					"preTitle": "Welcome",
+					"title": "Build pages people remember",
+					"text": "Beautiful, fast blocks for the WordPress editor – no code needed.",
+					"btnText": "Get started",
+					"btnUrl": "#",
+					"btn2Text": "Learn more",
+					"btn2Url": "#",
+					"overlay": "#14122b",
+					"overlayOpacity": 45,
+					"contentAlign": "left"
+				},
+				{
+					"bgType": "image",
+					"image": {},
+					"video": {},
+					"preTitle": "Made for every screen",
+					"title": "Looks great on phones too",
+					"text": "Every slide adapts to tablets and phones automatically.",
+					"btnText": "See examples",
+					"btnUrl": "#",
+					"btn2Text": "",
+					"btn2Url": "",
+					"overlay": "#14122b",
+					"overlayOpacity": 45,
+					"contentAlign": "center"
+				}
+			]
+		},
+		"height": {
+			"type": "number",
+			"default": 80
+		},
+		"heightUnit": {
+			"type": "string",
+			"default": "vh"
+		},
+		"heightMobile": {
+			"type": "number",
+			"default": 0
+		},
+		"contentWidth": {
+			"type": "number",
+			"default": 1200
+		},
+		"titleTag": {
+			"type": "string",
+			"default": "h2"
+		},
+		"titleSize": {
+			"type": "number",
+			"default": 56
+		},
+		"contentAnim": {
+			"type": "string",
+			"default": "fade-up"
+		},
+		"newTab": {
+			"type": "boolean",
+			"default": false
+		},
+		"videoOnMobile": {
+			"type": "boolean",
+			"default": true
+		},
+		"titleColor": {
+			"type": "string",
+			"default": ""
+		},
+		"textColor": {
+			"type": "string",
+			"default": ""
+		},
+		"btnBg": {
+			"type": "string",
+			"default": ""
+		},
+		"btnText": {
+			"type": "string",
+			"default": ""
+		},
+		"btn2Color": {
+			"type": "string",
+			"default": ""
+		},
+		"transition": {
+			"type": "string",
+			"default": "fade"
+		},
+		"speed": {
+			"type": "number",
+			"default": 800
+		},
+		"autoplay": {
+			"type": "boolean",
+			"default": true
+		},
+		"interval": {
+			"type": "number",
+			"default": 6000
+		},
+		"loop": {
+			"type": "boolean",
+			"default": true
+		},
+		"pauseOnHover": {
+			"type": "boolean",
+			"default": true
+		},
+		"showArrows": {
+			"type": "boolean",
+			"default": true
+		},
+		"showDots": {
+			"type": "boolean",
+			"default": true
+		},
+		"motion": {
+			"type": "string",
+			"default": "zoom-in"
+		},
+		"arrowBg": {
+			"type": "string",
+			"default": ""
+		},
+		"arrowColor": {
+			"type": "string",
+			"default": ""
+		},
+		"dotColor": {
+			"type": "string",
+			"default": ""
+		},
+		"bablAnim": {
+			"type": "string",
+			"default": ""
+		},
+		"bablAnimDelay": {
+			"type": "number",
+			"default": 0
+		},
+		"bablAnimDur": {
+			"type": "number",
+			"default": 1000
+		}
+	},
+	"supports": {
+		"html": false,
+		"anchor": true,
+		"align": [
+			"wide",
+			"full"
+		],
+		"className": true
+	},
+	"example": {
+		"attributes": {}
+	},
+	"editorScript": "babl-editor",
+	"editorStyle": "babl-editor",
+	"style": [
+		"babl-common",
+		"babl-slider",
+		"file:./style.css"
+	],
+	"render": "file:./render.php",
+	"viewScript": "babl-slider"
+}

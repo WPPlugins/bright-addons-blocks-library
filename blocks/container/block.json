@@ -1,0 +1,294 @@
+{
+	"$schema": "https://schemas.wp.org/trunk/block.json",
+	"apiVersion": 3,
+	"name": "bright-addons/container",
+	"version": "1.7.0",
+	"title": "Flex / Grid Container",
+	"category": "bright-addons",
+	"icon": "layout",
+	"description": "A container for any blocks with flexbox or CSS grid layout: direction, wrapping, alignment, gaps, grid columns and minimum height for desktop, tablet and phone, plus backgrounds, borders, visibility and entrance animations. Containers can be nested.",
+	"keywords": [
+		"container",
+		"flex",
+		"flexbox",
+		"grid",
+		"layout",
+		"row",
+		"column",
+		"responsive",
+		"wrapper"
+	],
+	"textdomain": "bright-addons-blocks-library",
+	"attributes": {
+		"align": {
+			"type": "string"
+		},
+		"stretch": {
+			"type": "boolean",
+			"default": false
+		},
+		"display": {
+			"type": "string",
+			"default": "flex"
+		},
+		"direction": {
+			"type": "object",
+			"default": {
+				"d": "row",
+				"t": "",
+				"m": "column"
+			}
+		},
+		"justify": {
+			"type": "object",
+			"default": {}
+		},
+		"alignItems": {
+			"type": "object",
+			"default": {}
+		},
+		"wrap": {
+			"type": "object",
+			"default": {}
+		},
+		"grow": {
+			"type": "boolean",
+			"default": true
+		},
+		"gridCols": {
+			"type": "object",
+			"default": {
+				"d": 3,
+				"t": 2,
+				"m": 1
+			}
+		},
+		"gridFlow": {
+			"type": "string",
+			"default": "row"
+		},
+		"justifyItems": {
+			"type": "string",
+			"default": "stretch"
+		},
+		"gap": {
+			"type": "object",
+			"default": {}
+		},
+		"rowGap": {
+			"type": "object",
+			"default": {}
+		},
+		"contentPosition": {
+			"type": "string",
+			"default": "center"
+		},
+		"bgType": {
+			"type": "string",
+			"default": "none"
+		},
+		"bgColor": {
+			"type": "string",
+			"default": ""
+		},
+		"gradFrom": {
+			"type": "string",
+			"default": "#6F4EFB"
+		},
+		"gradTo": {
+			"type": "string",
+			"default": "#F54D94"
+		},
+		"gradAngle": {
+			"type": "number",
+			"default": 135
+		},
+		"gradType": {
+			"type": "string",
+			"default": "linear"
+		},
+		"bgImage": {
+			"type": "object",
+			"default": {}
+		},
+		"bgPosition": {
+			"type": "string",
+			"default": "center center"
+		},
+		"bgSize": {
+			"type": "string",
+			"default": "cover"
+		},
+		"bgRepeat": {
+			"type": "string",
+			"default": "no-repeat"
+		},
+		"bgFixed": {
+			"type": "boolean",
+			"default": false
+		},
+		"overlayColor": {
+			"type": "string",
+			"default": ""
+		},
+		"overlayOpacity": {
+			"type": "number",
+			"default": 50
+		},
+		"contentColor": {
+			"type": "string",
+			"default": ""
+		},
+		"borderWidth": {
+			"type": "number",
+			"default": 0
+		},
+		"borderStyle": {
+			"type": "string",
+			"default": "solid"
+		},
+		"borderColor": {
+			"type": "string",
+			"default": ""
+		},
+		"radius": {
+			"type": "object",
+			"default": {
+				"d": "",
+				"t": "",
+				"m": ""
+			}
+		},
+		"shadow": {
+			"type": "string",
+			"default": "none"
+		},
+		"hide": {
+			"type": "object",
+			"default": {
+				"d": false,
+				"t": false,
+				"m": false
+			}
+		},
+		"animation": {
+			"type": "string",
+			"default": "none"
+		},
+		"animDelay": {
+			"type": "number",
+			"default": 0
+		},
+		"animDuration": {
+			"type": "number",
+			"default": 700
+		},
+		"padding": {
+			"type": "object",
+			"default": {
+				"d": {
+					"top": "40",
+					"right": "24",
+					"bottom": "40",
+					"left": "24"
+				}
+			}
+		},
+		"paddingUnit": {
+			"type": "string",
+			"default": "px"
+		},
+		"margin": {
+			"type": "object",
+			"default": {
+				"d": {
+					"top": "",
+					"bottom": ""
+				},
+				"t": {
+					"top": "",
+					"bottom": ""
+				},
+				"m": {
+					"top": "",
+					"bottom": ""
+				}
+			}
+		},
+		"marginUnit": {
+			"type": "string",
+			"default": "px"
+		},
+		"minHeight": {
+			"type": "object",
+			"default": {
+				"d": "",
+				"t": "",
+				"m": ""
+			}
+		},
+		"minHeightUnit": {
+			"type": "string",
+			"default": "px"
+		},
+		"overflow": {
+			"type": "string",
+			"default": "visible"
+		},
+		"zIndex": {
+			"type": "string",
+			"default": ""
+		},
+		"tag": {
+			"type": "string",
+			"default": "div"
+		},
+		"maxWidth": {
+			"type": "number",
+			"default": 1200
+		},
+		"contentWidth": {
+			"type": "string",
+			"default": "boxed"
+		}
+	},
+	"supports": {
+		"html": false,
+		"anchor": true,
+		"align": [
+			"wide",
+			"full"
+		],
+		"className": true
+	},
+	"example": {
+		"attributes": {
+			"bgType": "gradient"
+		},
+		"innerBlocks": [
+			{
+				"name": "core/heading",
+				"attributes": {
+					"content": "Flex or grid"
+				}
+			},
+			{
+				"name": "core/paragraph",
+				"attributes": {
+					"content": "Put any blocks inside and arrange them for every screen size."
+				}
+			}
+		]
+	},
+	"editorScript": "babl-layout-editor",
+	"editorStyle": [
+		"babl-editor",
+		"babl-layout-editor-style"
+	],
+	"style": [
+		"babl-common",
+		"file:./style.css"
+	],
+	"viewScript": "babl-layout-view",
+	"render": "file:./render.php"
+}

@@ -1,5 +1,5 @@
 /**
- * Bright Addons Blocks Library – Section and Column blocks (editor).
+ * Bright Addons Blocks Library – Section, Column and Container blocks (editor).
  *
  * The blocks keep their columns and content as inner blocks; the settings are
  * turned into the same CSS custom properties and classes that render.php
@@ -1298,6 +1298,354 @@
 		);
 	}
 
+	/* ================================================================ container */
+
+	var CON_KEYWORDS = {
+		direction: [ '--bx-dir', [ 'row', 'row-reverse', 'column', 'column-reverse' ] ],
+		justify: [ '--bx-jc', [ 'flex-start', 'center', 'flex-end', 'space-between', 'space-around', 'space-evenly' ] ],
+		alignItems: [ '--bx-ai', [ 'stretch', 'flex-start', 'center', 'flex-end', 'baseline' ] ],
+		wrap: [ '--bx-wrap', [ 'nowrap', 'wrap' ] ],
+	};
+
+	function containerLook( a, isEmptyBox ) {
+		var vars = {};
+		var display = a.display === 'grid' ? 'grid' : 'flex';
+		var classes = [ 'babl', 'babl-con', 'babl-con--' + display, 'babl-is-editor' ];
+		classes.push( a.contentWidth === 'full' ? 'is-content-full' : 'is-content-boxed' );
+		if ( display === 'flex' && a.grow !== false ) {
+			classes.push( 'has-grow' );
+		}
+		classes.push( 'babl-con--pos-' + choice( a.contentPosition, [ 'top', 'center', 'bottom' ], 'center' ) );
+		if ( a.overflow === 'hidden' ) {
+			classes.push( 'has-overflow-hidden' );
+		}
+		if ( isEmptyBox ) {
+			classes.push( 'is-empty' );
+		}
+		Object.keys( CON_KEYWORDS ).forEach( function ( key ) {
+			var def = CON_KEYWORDS[ key ];
+			[ 'd', 't', 'm' ].forEach( function ( d ) {
+				var v = dev( a[ key ], d );
+				if ( def[ 1 ].indexOf( v ) !== -1 ) {
+					vars[ def[ 0 ] + '-' + d ] = v;
+				}
+			} );
+		} );
+		responsiveVars( vars, '--bx-cols', a.gridCols, '', 1, 12 );
+		responsiveVars( vars, '--bx-gap', a.gap, 'px', 0, 400 );
+		responsiveVars( vars, '--bx-rgap', a.rowGap, 'px', 0, 400 );
+		vars[ '--bx-flow' ] = choice( a.gridFlow, [ 'row', 'column', 'row dense' ], 'row' );
+		vars[ '--bx-ji' ] = choice( a.justifyItems, [ 'stretch', 'start', 'center', 'end' ], 'stretch' );
+		var max = num( isEmpty( a.maxWidth ) ? 1200 : a.maxWidth, 200, 4000 );
+		if ( max !== '' ) {
+			vars[ '--bx-maxw' ] = max + 'px';
+		}
+		var z = num( a.zIndex, -100, 9999 );
+		if ( z !== '' ) {
+			vars[ '--bx-z' ] = z;
+			classes.push( 'has-z' );
+		}
+		if ( responsiveVars( vars, '--bx-minh', a.minHeight, a.minHeightUnit === 'vh' ? 'vh' : 'px', 0, 4000 ).length ) {
+			classes.push( 'has-min-height' );
+		}
+		boxVars( vars, '--bx-p', a.padding, a.paddingUnit );
+		boxVars( vars, '--bx-m', a.margin, a.marginUnit ).forEach( function ( side ) {
+			classes.push( 'has-m-' + side );
+		} );
+		var overlay = decor( a, '--bx', vars, classes );
+		return { vars: clean( vars ), classes: classes, overlay: overlay };
+	}
+
+	/** One keyword per device (direction, alignment…), shown as buttons or a select. */
+	function ResponsiveChoice( props ) {
+		var d = useDevice();
+		var device = d[ 0 ];
+		var value = dev( props.value, device );
+		var fallback = inherited( props.value, device );
+		var shown = isEmpty( value ) ? ( isEmpty( fallback ) ? props.initial : fallback ) : value;
+		var help = props.help;
+		if ( device !== 'd' && isEmpty( value ) ) {
+			help = __( 'Uses the larger screen setting until you pick one here.', TD );
+		}
+		function change( v ) {
+			props.onChange( withDev( props.value, device, v ) );
+		}
+		return el(
+			Field,
+			null,
+			el( Heading, { label: props.label, responsive: true, device: device, setDevice: d[ 1 ] } ),
+			props.select
+				? el( c.SelectControl, {
+					value: shown,
+					options: props.options,
+					onChange: change,
+					__nextHasNoMarginBottom: true,
+					__next40pxDefaultSize: true,
+				} )
+				: el(
+					'div',
+					{ className: 'babl-ed-seg', role: 'group', 'aria-label': props.label },
+					props.options.map( function ( o ) {
+						var active = shown === o.value;
+						return el( c.Button, {
+							key: o.value,
+							variant: active ? 'primary' : 'secondary',
+							isPressed: active,
+							size: 'compact',
+							icon: o.icon,
+							label: o.icon ? o.label : undefined,
+							showTooltip: !! o.icon,
+							onClick: function () {
+								change( o.value );
+							},
+						}, o.icon ? null : o.label );
+					} )
+				),
+			device !== 'd' && ! isEmpty( value ) ? el( c.Button, {
+				variant: 'link',
+				className: 'babl-lay-reset',
+				onClick: function () {
+					change( '' );
+				},
+			}, __( 'Use the larger screen setting', TD ) ) : null,
+			help ? el( 'p', { className: 'babl-lay-help' }, help ) : null
+		);
+	}
+
+	function ContainerInspector( props ) {
+		var a = props.attributes;
+		var set = props.setAttributes;
+		var grid = a.display === 'grid';
+		var hasMinHeight = [ 'd', 't', 'm' ].some( function ( k ) {
+			return ! isEmpty( dev( a.minHeight, k ) );
+		} );
+		return el(
+			be.InspectorControls,
+			null,
+			el(
+				c.PanelBody,
+				{ title: __( 'Container', TD ), initialOpen: true },
+				el( Seg, {
+					label: __( 'Layout', TD ),
+					value: grid ? 'grid' : 'flex',
+					onChange: attrSetter( set, 'display' ),
+					options: [ { value: 'flex', label: __( 'Flexbox', TD ) }, { value: 'grid', label: __( 'Grid', TD ) } ],
+					help: grid
+						? __( 'Blocks fill a grid of equal columns, row by row.', TD )
+						: __( 'Blocks sit in a row or a column, with alignment and wrapping.', TD ),
+				} ),
+				grid ? null : el( ResponsiveChoice, {
+					label: __( 'Direction', TD ),
+					value: a.direction,
+					initial: 'row',
+					onChange: attrSetter( set, 'direction' ),
+					options: [
+						{ value: 'row', icon: 'arrow-right-alt', label: __( 'Row', TD ) },
+						{ value: 'column', icon: 'arrow-down-alt', label: __( 'Column', TD ) },
+						{ value: 'row-reverse', icon: 'arrow-left-alt', label: __( 'Row, reversed', TD ) },
+						{ value: 'column-reverse', icon: 'arrow-up-alt', label: __( 'Column, reversed', TD ) },
+					],
+				} ),
+				grid ? el( ResponsiveRange, { label: __( 'Columns', TD ), value: a.gridCols, min: 1, max: 12, initial: 3, onChange: attrSetter( set, 'gridCols' ) } ) : null,
+				grid ? el( Select, {
+					label: __( 'Fill order', TD ),
+					value: a.gridFlow || 'row',
+					onChange: attrSetter( set, 'gridFlow' ),
+					options: [
+						{ value: 'row', label: __( 'Row by row', TD ) },
+						{ value: 'column', label: __( 'Column by column', TD ) },
+						{ value: 'row dense', label: __( 'Row by row, fill gaps', TD ) },
+					],
+				} ) : null,
+				grid ? null : el( ResponsiveChoice, {
+					label: __( 'Justify content', TD ),
+					value: a.justify,
+					initial: 'flex-start',
+					select: true,
+					onChange: attrSetter( set, 'justify' ),
+					options: [
+						{ value: 'flex-start', label: __( 'Start', TD ) },
+						{ value: 'center', label: __( 'Center', TD ) },
+						{ value: 'flex-end', label: __( 'End', TD ) },
+						{ value: 'space-between', label: __( 'Space between', TD ) },
+						{ value: 'space-around', label: __( 'Space around', TD ) },
+						{ value: 'space-evenly', label: __( 'Space evenly', TD ) },
+					],
+				} ),
+				el( ResponsiveChoice, {
+					label: __( 'Align items', TD ),
+					value: a.alignItems,
+					initial: 'stretch',
+					select: true,
+					onChange: attrSetter( set, 'alignItems' ),
+					options: [
+						{ value: 'stretch', label: __( 'Stretch (equal height)', TD ) },
+						{ value: 'flex-start', label: __( 'Start', TD ) },
+						{ value: 'center', label: __( 'Center', TD ) },
+						{ value: 'flex-end', label: __( 'End', TD ) },
+						{ value: 'baseline', label: __( 'Baseline', TD ) },
+					],
+				} ),
+				grid ? el( Select, {
+					label: __( 'Justify items in their cell', TD ),
+					value: a.justifyItems || 'stretch',
+					onChange: attrSetter( set, 'justifyItems' ),
+					options: [
+						{ value: 'stretch', label: __( 'Stretch', TD ) },
+						{ value: 'start', label: __( 'Start', TD ) },
+						{ value: 'center', label: __( 'Center', TD ) },
+						{ value: 'end', label: __( 'End', TD ) },
+					],
+				} ) : null,
+				grid ? null : el( ResponsiveChoice, {
+					label: __( 'Wrap', TD ),
+					value: a.wrap,
+					initial: 'nowrap',
+					onChange: attrSetter( set, 'wrap' ),
+					options: [ { value: 'nowrap', label: __( 'No wrap', TD ) }, { value: 'wrap', label: __( 'Wrap', TD ) } ],
+				} ),
+				grid ? null : el( Toggle, {
+					label: __( 'Equal width items', TD ),
+					help: __( 'Every block inside grows to share the space equally.', TD ),
+					value: a.grow !== false,
+					onChange: attrSetter( set, 'grow' ),
+				} ),
+				el( ResponsiveRange, { label: grid ? __( 'Column gap (px)', TD ) : __( 'Gap (px)', TD ), value: a.gap, min: 0, max: 200, initial: 24, unit: 'px', onChange: attrSetter( set, 'gap' ) } ),
+				el( ResponsiveRange, { label: __( 'Row gap (px)', TD ), value: a.rowGap, min: 0, max: 200, initial: 24, unit: 'px', help: __( 'Empty uses the gap above.', TD ), onChange: attrSetter( set, 'rowGap' ) } )
+			),
+			el(
+				c.PanelBody,
+				{ title: __( 'Size', TD ), initialOpen: false },
+				props.nested
+					? el( 'p', { className: 'babl-lay-help' }, __( 'This container is inside another layout block, so it uses the width it gets there.', TD ) )
+					: el( Seg, {
+						label: __( 'Container width', TD ),
+						value: a.stretch ? ( a.contentWidth === 'full' ? 'full100' : 'full' ) : 'theme',
+						onChange: function ( v ) {
+							if ( v === 'theme' ) {
+								set( { stretch: false } );
+							} else {
+								set( { stretch: true, contentWidth: v === 'full100' ? 'full' : 'boxed', align: 'full' } );
+							}
+						},
+						options: [
+							{ value: 'theme', label: __( 'Theme width', TD ) },
+							{ value: 'full', label: __( 'Full width', TD ) },
+							{ value: 'full100', label: __( '100% width', TD ) },
+						],
+						help: a.stretch
+							? ( a.contentWidth === 'full'
+								? __( 'Background and content run edge to edge.', TD )
+								: __( 'The background runs edge to edge; the content stays in a centered box.', TD ) )
+							: __( 'The container stays inside your theme\'s content area.', TD ),
+					} ),
+				! a.stretch || props.nested ? el( Seg, {
+					label: __( 'Content width', TD ),
+					value: a.contentWidth || 'boxed',
+					onChange: attrSetter( set, 'contentWidth' ),
+					options: [ { value: 'boxed', label: __( 'Boxed', TD ) }, { value: 'full', label: __( 'Full width', TD ) } ],
+				} ) : null,
+				a.contentWidth !== 'full' ? el( Range, { label: __( 'Content max width (px)', TD ), value: isEmpty( a.maxWidth ) ? 1200 : a.maxWidth, min: 200, max: 2000, step: 10, onChange: attrSetter( set, 'maxWidth' ) } ) : null,
+				el( ResponsiveRange, {
+					label: __( 'Minimum height', TD ),
+					value: a.minHeight,
+					min: 0,
+					max: a.minHeightUnit === 'vh' ? 100 : 1200,
+					initial: 0,
+					unit: a.minHeightUnit === 'vh' ? 'vh' : 'px',
+					onChange: attrSetter( set, 'minHeight' ),
+					extra: el( 'select', {
+						className: 'babl-lay-unit',
+						value: a.minHeightUnit || 'px',
+						'aria-label': __( 'Unit', TD ),
+						onChange: function ( e ) {
+							set( { minHeightUnit: e.target.value } );
+						},
+					}, el( 'option', { value: 'px' }, 'px' ), el( 'option', { value: 'vh' }, 'vh' ) ),
+				} ),
+				hasMinHeight ? el( Seg, {
+					label: __( 'Content position in a tall container', TD ),
+					value: a.contentPosition || 'center',
+					onChange: attrSetter( set, 'contentPosition' ),
+					options: [ { value: 'top', label: __( 'Top', TD ) }, { value: 'center', label: __( 'Middle', TD ) }, { value: 'bottom', label: __( 'Bottom', TD ) } ],
+				} ) : null,
+				el( Select, {
+					label: __( 'HTML tag', TD ),
+					value: a.tag || 'div',
+					onChange: attrSetter( set, 'tag' ),
+					options: [ 'div', 'section', 'header', 'footer', 'main', 'article', 'aside', 'nav' ].map( function ( t ) {
+						return { value: t, label: '<' + t + '>' };
+					} ),
+				} )
+			),
+			el(
+				c.PanelBody,
+				{ title: __( 'Spacing', TD ), initialOpen: false },
+				el( SpacingControl, { label: __( 'Padding', TD ), value: a.padding, unit: a.paddingUnit, onUnit: attrSetter( set, 'paddingUnit' ), onChange: attrSetter( set, 'padding' ) } ),
+				el( SpacingControl, {
+					label: __( 'Margin', TD ),
+					value: a.margin,
+					unit: a.marginUnit,
+					units: [ 'px', 'em', 'rem', 'vh' ],
+					sides: [ SIDES[ 0 ], SIDES[ 2 ] ],
+					onUnit: attrSetter( set, 'marginUnit' ),
+					onChange: attrSetter( set, 'margin' ),
+				} )
+			),
+			el( BackgroundPanel, { attributes: a, setAttributes: set } ),
+			el( BorderPanel, { attributes: a, setAttributes: set } ),
+			el( VisibilityPanel, { attributes: a, setAttributes: set } ),
+			el( AnimationPanel, { attributes: a, setAttributes: set } ),
+			el(
+				c.PanelBody,
+				{ title: __( 'Overflow and layering', TD ), initialOpen: false },
+				el( Toggle, { label: __( 'Clip content that overflows', TD ), value: a.overflow === 'hidden', onChange: function ( v ) { set( { overflow: v ? 'hidden' : 'visible' } ); } } ),
+				el( Field, null, el( c.TextControl, {
+					label: __( 'Z-index', TD ),
+					type: 'number',
+					value: a.zIndex || '',
+					onChange: attrSetter( set, 'zIndex' ),
+					__nextHasNoMarginBottom: true,
+					__next40pxDefaultSize: true,
+				} ) )
+			)
+		);
+	}
+
+	function ContainerEdit( props ) {
+		var a = props.attributes;
+		var count = useSelect( function ( select ) {
+			return select( 'core/block-editor' ).getBlockCount( props.clientId );
+		}, [ props.clientId ] );
+		var nested = useSelect( function ( select ) {
+			var store = select( 'core/block-editor' );
+			return store.getBlockParentsByBlockName( props.clientId, [ COLUMN, 'bright-addons/container' ] ).length > 0;
+		}, [ props.clientId ] );
+		var look = containerLook( a, count === 0 );
+		var Tag = choice( a.tag, [ 'div', 'section', 'header', 'footer', 'main', 'article', 'aside', 'nav' ], 'div' );
+		var row = a.display !== 'grid' && String( dev( a.direction, 'd' ) || 'row' ).indexOf( 'row' ) === 0;
+		var blockProps = be.useBlockProps( { className: look.classes.join( ' ' ), style: look.vars } );
+		var innerProps = be.useInnerBlocksProps(
+			{ className: 'babl-con__inner' },
+			{
+				templateLock: false,
+				orientation: row ? 'horizontal' : 'vertical',
+				renderAppender: count ? be.InnerBlocks.DefaultBlockAppender : be.InnerBlocks.ButtonBlockAppender,
+			}
+		);
+		return el(
+			Fragment,
+			null,
+			el( ContainerInspector, { attributes: a, setAttributes: props.setAttributes, nested: nested } ),
+			el(
+				Tag,
+				blockProps,
+				look.overlay ? el( 'span', { className: 'babl-con__overlay', 'aria-hidden': true } ) : null,
+				el( 'div', innerProps )
+			)
+		);
+	}
+
 	/* ================================================================ register */
 
 	function save() {
@@ -1308,7 +1656,18 @@
 		return { src: el( 'svg', { xmlns: 'http://www.w3.org/2000/svg', viewBox: '0 0 24 24' }, paths ), foreground: BRAND };
 	};
 
-	wp.blocks.registerBlockType( 'bright-addons/section', {
+	function enabled( name ) {
+		var list = window.bablLayoutData && window.bablLayoutData.blocks;
+		return ! Array.isArray( list ) || list.indexOf( name ) !== -1;
+	}
+
+	var register = function ( name, settings ) {
+		if ( enabled( name ) && ! wp.blocks.getBlockType( name ) ) {
+			wp.blocks.registerBlockType( name, settings );
+		}
+	};
+
+	register( 'bright-addons/section', {
 		icon: icon( [
 			el( 'rect', { key: 1, x: 2.75, y: 4.75, width: 18.5, height: 14.5, rx: 2.5, fill: 'none', stroke: 'currentColor', strokeWidth: 1.5 } ),
 			el( 'rect', { key: 2, x: 5.5, y: 7.5, width: 5.5, height: 9, rx: 1, fill: 'currentColor' } ),
@@ -1318,12 +1677,23 @@
 		save: save,
 	} );
 
-	wp.blocks.registerBlockType( COLUMN, {
+	register( COLUMN, {
 		icon: icon( [
 			el( 'rect', { key: 1, x: 7.75, y: 3.75, width: 8.5, height: 16.5, rx: 2, fill: 'none', stroke: 'currentColor', strokeWidth: 1.5 } ),
 			el( 'path', { key: 2, d: 'M10 8h4M10 11h4M10 14h2.5', stroke: 'currentColor', strokeWidth: 1.5, strokeLinecap: 'round' } ),
 		] ),
 		edit: ColumnEdit,
+		save: save,
+	} );
+
+	register( 'bright-addons/container', {
+		icon: icon( [
+			el( 'rect', { key: 1, x: 2.75, y: 4.75, width: 18.5, height: 14.5, rx: 2.5, fill: 'none', stroke: 'currentColor', strokeWidth: 1.5 } ),
+			el( 'rect', { key: 2, x: 5.5, y: 7.5, width: 3.5, height: 9, rx: 1, fill: 'currentColor' } ),
+			el( 'rect', { key: 3, x: 10.25, y: 7.5, width: 3.5, height: 9, rx: 1, fill: 'currentColor', opacity: 0.7 } ),
+			el( 'rect', { key: 4, x: 15, y: 7.5, width: 3.5, height: 9, rx: 1, fill: 'currentColor', opacity: 0.45 } ),
+		] ),
+		edit: ContainerEdit,
 		save: save,
 	} );
 }( window.wp ) );

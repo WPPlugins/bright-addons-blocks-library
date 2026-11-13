@@ -210,3 +210,9 @@
 .babl-lay-field .babl-ed-seg .components-button.has-icon {
 	justify-content: center;
 }
+.babl-lay-reset.components-button {
+	height: auto;
+	margin-top: 6px;
+	padding: 0;
+	font-size: 12px;
+}

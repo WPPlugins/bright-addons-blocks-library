@@ -1,0 +1,139 @@
+{
+	"$schema": "https://schemas.wp.org/trunk/block.json",
+	"apiVersion": 3,
+	"name": "bright-addons/image-slider",
+	"version": "1.7.0",
+	"title": "Image Slider",
+	"category": "bright-addons",
+	"icon": "images-alt2",
+	"description": "A slideshow of your images with fade or slide transitions, Ken Burns and pan motion effects, captions, arrows and dots.",
+	"keywords": [
+		"slider",
+		"slideshow",
+		"images",
+		"gallery",
+		"ken burns",
+		"carousel",
+		"photos"
+	],
+	"textdomain": "bright-addons-blocks-library",
+	"attributes": {
+		"images": {
+			"type": "array",
+			"default": []
+		},
+		"ratio": {
+			"type": "string",
+			"default": "16/9"
+		},
+		"imageSize": {
+			"type": "string",
+			"default": "large"
+		},
+		"captionSource": {
+			"type": "string",
+			"default": "caption"
+		},
+		"captionStyle": {
+			"type": "string",
+			"default": "overlay"
+		},
+		"linkTo": {
+			"type": "string",
+			"default": "none"
+		},
+		"radius": {
+			"type": "number",
+			"default": 16
+		},
+		"captionBg": {
+			"type": "string",
+			"default": ""
+		},
+		"captionColor": {
+			"type": "string",
+			"default": ""
+		},
+		"transition": {
+			"type": "string",
+			"default": "fade"
+		},
+		"speed": {
+			"type": "number",
+			"default": 800
+		},
+		"autoplay": {
+			"type": "boolean",
+			"default": true
+		},
+		"interval": {
+			"type": "number",
+			"default": 5000
+		},
+		"loop": {
+			"type": "boolean",
+			"default": true
+		},
+		"pauseOnHover": {
+			"type": "boolean",
+			"default": true
+		},
+		"showArrows": {
+			"type": "boolean",
+			"default": true
+		},
+		"showDots": {
+			"type": "boolean",
+			"default": true
+		},
+		"motion": {
+			"type": "string",
+			"default": "zoom-in"
+		},
+		"arrowBg": {
+			"type": "string",
+			"default": ""
+		},
+		"arrowColor": {
+			"type": "string",
+			"default": ""
+		},
+		"dotColor": {
+			"type": "string",
+			"default": ""
+		},
+		"bablAnim": {
+			"type": "string",
+			"default": ""
+		},
+		"bablAnimDelay": {
+			"type": "number",
+			"default": 0
+		},
+		"bablAnimDur": {
+			"type": "number",
+			"default": 1000
+		}
+	},
+	"supports": {
+		"html": false,
+		"anchor": true,
+		"align": [
+			"wide",
+			"full"
+		],
+		"className": true
+	},
+	"example": {
+		"attributes": {}
+	},
+	"editorScript": "babl-editor",
+	"editorStyle": "babl-editor",
+	"style": [
+		"babl-common",
+		"babl-slider",
+		"file:./style.css"
+	],
+	"render": "file:./render.php",
+	"viewScript": "babl-slider"
+}
