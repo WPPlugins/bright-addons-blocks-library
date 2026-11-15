@@ -99,6 +99,14 @@ function babl_color_vars( $attrs, $map ) {
  */
 function babl_wrapper( $classes, $vars = array(), $extra = array() ) {
 	$args = array( 'class' => implode( ' ', array_filter( array_merge( array( 'babl' ), (array) $classes ) ) ) );
+	// HTML anchor (Advanced > HTML anchor): WordPress adds it only to blocks saved as HTML, so the
+	// server-rendered blocks add it here.
+	if ( ! isset( $extra['id'] ) && class_exists( 'WP_Block_Supports' ) && isset( WP_Block_Supports::$block_to_render['attrs']['anchor'] ) && is_string( WP_Block_Supports::$block_to_render['attrs']['anchor'] ) ) {
+		$anchor = sanitize_html_class( WP_Block_Supports::$block_to_render['attrs']['anchor'] );
+		if ( '' !== $anchor ) {
+			$args['id'] = $anchor;
+		}
+	}
 	$style = babl_vars( $vars );
 	if ( $style ) {
 		$args['style'] = $style;

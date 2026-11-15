@@ -4,7 +4,7 @@ Tags: blocks, gutenberg blocks, block editor, page builder, animation
 Requires at least: 6.5
 Tested up to: 7.1
 Requires PHP: 7.4
-Stable tag: 1.7.0
+Stable tag: 1.7.1
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -234,6 +234,10 @@ All JavaScript and CSS in the plugin is the original, human-readable source. The
 
 == Changelog ==
 
+= 1.7.1 =
+* New: Button colors for every block with buttons (Call to Action, Dual Button, Hero Slider, Pricing Table, Form, Ajax Search, Coupon Code, Event Card, Flip Box, Floating Contact, Image Gallery filters, Job Listing, PDF Viewer, QR Code, Recipe Card and the four form stylers): background, text, border color and border width, each with its hover color, in a Button colors panel of the block sidebar. Blocks with two kinds of buttons get a second panel.
+* Fix: the HTML anchor (Advanced > HTML anchor) now shows on the page for every block, so links such as #my-section jump to the block.
+
 = 1.7.0 =
 * New: Hero Slider block – image or video background slides with overlay, two buttons, slide or fade transitions, Ken Burns motion, text animations, autoplay, arrows, dots, swipe and keyboard support.
 * New: Image Slider block – images with motion effects (zoom in, zoom out, pan or random), slide or fade, captions on or below the image, links and autoplay.
@@ -296,6 +300,9 @@ All JavaScript and CSS in the plugin is the original, human-readable source. The
 * First release with 25 blocks.
 
 == Upgrade Notice ==
+
+= 1.7.1 =
+Button colors with hover colors for every block with buttons, and working HTML anchors.
 
 = 1.7.0 =
 Three new blocks: Hero Slider with video backgrounds, Image Slider with motion effects and a Flex / Grid Container.
