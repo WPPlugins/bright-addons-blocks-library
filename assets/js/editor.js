@@ -116,8 +116,8 @@
 								'div',
 								{ className: 'babl-ed-media__actions' },
 								el( c.Button, { variant: 'secondary', size: 'compact', onClick: obj.open }, value.url ? __( 'Replace', 'bright-addons-blocks-library' ) : __( 'Choose image', 'bright-addons-blocks-library' ) ),
-								value.url
-									? el( c.Button, { variant: 'tertiary', isDestructive: true, size: 'compact', onClick: function () { props.onChange( {} ); } }, __( 'Remove', 'bright-addons-blocks-library' ) )
+								value.url ?
+									el( c.Button, { variant: 'tertiary', isDestructive: true, size: 'compact', onClick: function () { props.onChange( {} ); } }, __( 'Remove', 'bright-addons-blocks-library' ) )
 									: null
 							)
 						);
@@ -147,8 +147,8 @@
 			el(
 				'div',
 				{ className: 'babl-ed-icons' },
-				props.control.allowEmpty
-					? el(
+				props.control.allowEmpty ?
+					el(
 						c.Button,
 						{
 							className: 'babl-ed-icons__none' + ( ! props.value ? ' is-active' : '' ),
@@ -252,8 +252,8 @@
 		return el(
 			c.BaseControl,
 			{ label: props.control.label, help: props.control.help, id: idRef.current, className: 'babl-ed-wysiwyg', __nextHasNoMarginBottom: true },
-			available
-				? el( 'textarea', { id: idRef.current, defaultValue: props.value || '', className: 'wp-editor-area', rows: 8 } )
+			available ?
+				el( 'textarea', { id: idRef.current, defaultValue: props.value || '', className: 'wp-editor-area', rows: 8 } )
 				: el( c.TextareaControl, { value: props.value || '', onChange: props.onChange, rows: 8, __nextHasNoMarginBottom: true } )
 		);
 	}
@@ -297,8 +297,8 @@
 						return el(
 							'div',
 							{ className: 'babl-ed-gallery' },
-							images.length
-								? el(
+							images.length ?
+								el(
 									'div',
 									{ className: 'babl-ed-gallery__thumbs' },
 									images.slice( 0, 12 ).map( function ( image ) {
@@ -310,8 +310,8 @@
 								'div',
 								{ className: 'babl-ed-media__actions' },
 								el( c.Button, { variant: 'secondary', size: 'compact', onClick: obj.open }, images.length ? __( 'Edit gallery', 'bright-addons-blocks-library' ) : __( 'Choose images', 'bright-addons-blocks-library' ) ),
-								images.length
-									? el( c.Button, { variant: 'tertiary', isDestructive: true, size: 'compact', onClick: function () { props.onChange( [] ); } }, __( 'Clear', 'bright-addons-blocks-library' ) )
+								images.length ?
+									el( c.Button, { variant: 'tertiary', isDestructive: true, size: 'compact', onClick: function () { props.onChange( [] ); } }, __( 'Clear', 'bright-addons-blocks-library' ) )
 									: null
 							)
 						);
@@ -345,8 +345,8 @@
 								'div',
 								{ className: 'babl-ed-media__actions' },
 								el( c.Button, { variant: 'secondary', size: 'compact', onClick: obj.open }, value.url ? __( 'Replace file', 'bright-addons-blocks-library' ) : __( 'Choose file', 'bright-addons-blocks-library' ) ),
-								value.url
-									? el( c.Button, { variant: 'tertiary', isDestructive: true, size: 'compact', onClick: function () { props.onChange( {} ); } }, __( 'Remove', 'bright-addons-blocks-library' ) )
+								value.url ?
+									el( c.Button, { variant: 'tertiary', isDestructive: true, size: 'compact', onClick: function () { props.onChange( {} ); } }, __( 'Remove', 'bright-addons-blocks-library' ) )
 									: null
 							)
 						);
@@ -367,8 +367,8 @@
 		return el(
 			c.BaseControl,
 			{ label: props.control.label, help: props.control.help, __nextHasNoMarginBottom: true },
-			options.length
-				? options.map( function ( option ) {
+			options.length ?
+				options.map( function ( option ) {
 					return el( c.CheckboxControl, {
 						key: String( option.value ),
 						label: option.label,
@@ -480,8 +480,8 @@
 						el( c.Button, { icon: 'arrow-down-alt2', size: 'small', label: __( 'Move down', 'bright-addons-blocks-library' ), disabled: index === items.length - 1, onClick: function () { move( index, 1 ); } } ),
 						el( c.Button, { icon: 'trash', size: 'small', isDestructive: true, label: __( 'Remove', 'bright-addons-blocks-library' ), onClick: function () { remove( index ); } } )
 					),
-					isOpen
-						? el(
+					isOpen ?
+						el(
 							'div',
 							{ className: 'babl-ed-repeater__body' },
 							control.fields.map( function ( field ) {
@@ -552,8 +552,8 @@
 				field = el( c.ToggleControl, Object.assign( {}, common, { checked: !! value, onChange: onChange } ) );
 				break;
 			case 'select':
-				field = control.groups
-					? el( GroupedSelect, { common: common, groups: control.groups, value: value, onChange: onChange } )
+				field = control.groups ?
+					el( GroupedSelect, { common: common, groups: control.groups, value: value, onChange: onChange } )
 					: el( c.SelectControl, Object.assign( {}, common, { value: value, options: control.options, onChange: onChange, __next40pxDefaultSize: true } ) );
 				break;
 			case 'buttons':

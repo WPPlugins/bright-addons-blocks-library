@@ -412,7 +412,17 @@ final class BABL_Button_Colors {
 			return $html;
 		}
 		$tags->add_class( $class );
-		return '<style id="' . esc_attr( $class ) . '">' . wp_strip_all_tags( $css ) . '</style>' . $tags->get_updated_html();
+		$css = wp_strip_all_tags( $css );
+		// Block editor previews (REST) have no page footer, so they get the rules next to the block.
+		if ( ( defined( 'REST_REQUEST' ) && REST_REQUEST ) || is_admin() ) {
+			return '<style id="' . esc_attr( $class ) . '">' . $css . '</style>' . $tags->get_updated_html();
+		}
+		if ( ! wp_style_is( 'babl-button-colors', 'registered' ) ) {
+			wp_register_style( 'babl-button-colors', false, array(), BABL_VERSION );
+		}
+		wp_enqueue_style( 'babl-button-colors' );
+		wp_add_inline_style( 'babl-button-colors', $css );
+		return $tags->get_updated_html();
 	}
 }
 

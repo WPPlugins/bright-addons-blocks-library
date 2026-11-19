@@ -141,8 +141,8 @@
 			var to = color( a.gradTo || '#F54D94' );
 			var angle = parseInt( num( isEmpty( a.gradAngle ) ? 135 : a.gradAngle, 0, 360 ), 10 );
 			if ( from && to ) {
-				vars[ prefix + '-bgi' ] = a.gradType === 'radial'
-					? 'radial-gradient(circle at center, ' + from + ', ' + to + ')'
+				vars[ prefix + '-bgi' ] = a.gradType === 'radial' ?
+					'radial-gradient(circle at center, ' + from + ', ' + to + ')'
 					: 'linear-gradient(' + angle + 'deg, ' + from + ', ' + to + ')';
 			}
 		} else if ( type === 'image' ) {
@@ -460,8 +460,8 @@
 		var fallback = inherited( props.value, device );
 		var help = props.help;
 		if ( device !== 'd' && isEmpty( value ) ) {
-			help = isEmpty( fallback )
-				? __( 'Uses the larger screen setting.', TD )
+			help = isEmpty( fallback ) ?
+				__( 'Uses the larger screen setting.', TD )
 				/* translators: 1: inherited value, 2: unit. */
 				: sprintf( __( 'Uses %1$s%2$s from the larger screen. Move the slider to change it here.', TD ), fallback, props.unit || '' );
 		}
@@ -930,12 +930,12 @@
 					} )
 				);
 			} ),
-			device === 'd' && allSet && Math.abs( total - 100 ) > 0.6
+			device === 'd' && allSet && Math.abs( total - 100 ) > 0.6 ?
 				/* translators: %s: total width. */
-				? el( 'p', { className: 'babl-lay-help is-warning' }, sprintf( __( 'Widths add up to %s%%. Use 100%% to fill one row; more than 100%% wraps onto a new row.', TD ), Math.round( total * 10 ) / 10 ) )
+				el( 'p', { className: 'babl-lay-help is-warning' }, sprintf( __( 'Widths add up to %s%%. Use 100%% to fill one row; more than 100%% wraps onto a new row.', TD ), Math.round( total * 10 ) / 10 ) )
 				: null,
-			el( 'p', { className: 'babl-lay-help' }, device === 'd'
-				? __( 'Empty widths share the row equally.', TD )
+			el( 'p', { className: 'babl-lay-help' }, device === 'd' ?
+				__( 'Empty widths share the row equally.', TD )
 				: __( 'Set tablet or phone widths (for example 50 for two per row) when columns are not stacked on that screen.', TD ) ),
 			el( c.Button, {
 				variant: 'secondary',
@@ -987,8 +987,8 @@
 			el(
 				c.PanelBody,
 				{ title: __( 'Layout', TD ), initialOpen: false },
-				props.nested
-					? el( 'p', { className: 'babl-lay-help' }, __( 'This section is inside a column, so it uses the width of that column.', TD ) )
+				props.nested ?
+					el( 'p', { className: 'babl-lay-help' }, __( 'This section is inside a column, so it uses the width of that column.', TD ) )
 					: el( Seg, {
 						label: __( 'Section width', TD ),
 						value: a.stretch === false ? 'theme' : ( a.contentWidth === 'full' ? 'full100' : 'full' ),
@@ -1004,10 +1004,10 @@
 							{ value: 'full', label: __( 'Full width', TD ) },
 							{ value: 'full100', label: __( '100% width', TD ) },
 						],
-						help: a.stretch === false
-							? __( 'The section stays inside your theme\'s content area.', TD )
-							: ( a.contentWidth === 'full'
-								? __( 'Section and columns both run edge to edge on every theme.', TD )
+						help: a.stretch === false ?
+							__( 'The section stays inside your theme\'s content area.', TD )
+							: ( a.contentWidth === 'full' ?
+								__( 'Section and columns both run edge to edge on every theme.', TD )
 								: __( 'The background runs edge to edge on every theme; the columns stay in a centered box.', TD ) ),
 					} ),
 				a.stretch === false || props.nested ? el( Seg, {
@@ -1374,8 +1374,8 @@
 			Field,
 			null,
 			el( Heading, { label: props.label, responsive: true, device: device, setDevice: d[ 1 ] } ),
-			props.select
-				? el( c.SelectControl, {
+			props.select ?
+				el( c.SelectControl, {
 					value: shown,
 					options: props.options,
 					onChange: change,
@@ -1430,8 +1430,8 @@
 					value: grid ? 'grid' : 'flex',
 					onChange: attrSetter( set, 'display' ),
 					options: [ { value: 'flex', label: __( 'Flexbox', TD ) }, { value: 'grid', label: __( 'Grid', TD ) } ],
-					help: grid
-						? __( 'Blocks fill a grid of equal columns, row by row.', TD )
+					help: grid ?
+						__( 'Blocks fill a grid of equal columns, row by row.', TD )
 						: __( 'Blocks sit in a row or a column, with alignment and wrapping.', TD ),
 				} ),
 				grid ? null : el( ResponsiveChoice, {
@@ -1516,8 +1516,8 @@
 			el(
 				c.PanelBody,
 				{ title: __( 'Size', TD ), initialOpen: false },
-				props.nested
-					? el( 'p', { className: 'babl-lay-help' }, __( 'This container is inside another layout block, so it uses the width it gets there.', TD ) )
+				props.nested ?
+					el( 'p', { className: 'babl-lay-help' }, __( 'This container is inside another layout block, so it uses the width it gets there.', TD ) )
 					: el( Seg, {
 						label: __( 'Container width', TD ),
 						value: a.stretch ? ( a.contentWidth === 'full' ? 'full100' : 'full' ) : 'theme',
@@ -1533,9 +1533,9 @@
 							{ value: 'full', label: __( 'Full width', TD ) },
 							{ value: 'full100', label: __( '100% width', TD ) },
 						],
-						help: a.stretch
-							? ( a.contentWidth === 'full'
-								? __( 'Background and content run edge to edge.', TD )
+						help: a.stretch ?
+							( a.contentWidth === 'full' ?
+								__( 'Background and content run edge to edge.', TD )
 								: __( 'The background runs edge to edge; the content stays in a centered box.', TD ) )
 							: __( 'The container stays inside your theme\'s content area.', TD ),
 					} ),

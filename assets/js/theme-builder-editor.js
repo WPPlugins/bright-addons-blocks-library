@@ -245,8 +245,8 @@
 			'div',
 			{ className: 'babl-tb-rules' },
 			el( 'p', { className: 'babl-tb-rules__title' }, props.title ),
-			list.length
-				? el(
+			list.length ?
+				el(
 					'ul',
 					{ className: 'babl-tb-chips' },
 					list.map( function ( token ) {

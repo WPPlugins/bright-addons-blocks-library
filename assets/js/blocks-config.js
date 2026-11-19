@@ -3,6 +3,7 @@
  * Each block lists its panels; each panel lists its controls (type, attribute key, label).
  */
 ( function ( wp ) {
+	'use strict';
 	var __ = wp.i18n.__;
 	window.bablBlocksConfig = {
 		"bright-addons/advanced-heading": {

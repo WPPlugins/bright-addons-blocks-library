@@ -4,7 +4,7 @@ Tags: blocks, gutenberg blocks, block editor, page builder, animation
 Requires at least: 6.5
 Tested up to: 7.1
 Requires PHP: 7.4
-Stable tag: 1.7.2
+Stable tag: 1.7.3
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -233,6 +233,11 @@ All JavaScript and CSS in the plugin is the original, human-readable source. The
 10. Nav Menu with a full-width mega menu designed with blocks.
 
 == Changelog ==
+
+= 1.7.3 =
+* Improved: Button colors are printed with the page styles instead of next to each block.
+* Improved: small JavaScript clean-ups in the block editor (no change in how it works).
+* Updated the translation template.
 
 = 1.7.2 =
 * The plugin is now called Bright Addons for Gutenberg Blocks (it was Bright Addons Blocks Library). Nothing else changes: same plugin, same blocks, same settings, and updates arrive as before.

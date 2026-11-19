@@ -3,7 +3,7 @@
  * Plugin Name:       Bright Addons for Gutenberg Blocks
  * Plugin URI:        https://brightaddons.com/
  * Description:       62 beautiful, fast blocks with entrance animations, a Header & Footer Builder and mega menus for the WordPress block editor, translation ready and WPML compatible: Hero Slider with video, Image Slider, Flex / Grid Container, Nav Menu, Form, responsive Section & Columns, advanced heading, info box, tabs, FAQ with schema, pricing table, live search, image gallery, code block, recipe card, QR code, form stylers and more.
- * Version:           1.7.2
+ * Version:           1.7.3
  * Requires at least: 6.5
  * Requires PHP:      7.4
  * Author:            Bright Addons
@@ -22,7 +22,7 @@ if ( defined( 'BABL_VERSION' ) ) {
 	return;
 }
 
-define( 'BABL_VERSION', '1.7.2' );
+define( 'BABL_VERSION', '1.7.3' );
 define( 'BABL_FILE', __FILE__ );
 define( 'BABL_PATH', plugin_dir_path( __FILE__ ) );
 define( 'BABL_URL', plugin_dir_url( __FILE__ ) );
