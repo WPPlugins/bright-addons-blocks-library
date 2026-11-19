@@ -1,5 +1,5 @@
 /**
- * Bright Addons Blocks Library: sidebar settings for every block.
+ * Bright Addons for Gutenberg Blocks: sidebar settings for every block.
  * Each block lists its panels; each panel lists its controls (type, attribute key, label).
  */
 ( function ( wp ) {

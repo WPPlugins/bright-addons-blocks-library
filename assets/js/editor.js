@@ -1,5 +1,5 @@
 /**
- * Bright Addons Blocks Library – editor.
+ * Bright Addons for Gutenberg Blocks – editor.
  *
  * Registers the editor side of every block. Each block is rendered by PHP
  * (render.php), so the editor shows the real front-end output through

@@ -1,5 +1,5 @@
 /**
- * Bright Addons Blocks Library – settings page: "switch all on/off" buttons.
+ * Bright Addons for Gutenberg Blocks – settings page: "switch all on/off" buttons.
  */
 ( function () {
 	'use strict';

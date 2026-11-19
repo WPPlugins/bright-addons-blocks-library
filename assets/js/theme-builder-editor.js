@@ -1,5 +1,5 @@
 /**
- * Bright Addons Blocks Library – Header and Footer Builder: settings panel
+ * Bright Addons for Gutenberg Blocks – Header and Footer Builder: settings panel
  * in the block editor (type, where it shows, header scrolling) and starter
  * layouts for an empty template.
  *

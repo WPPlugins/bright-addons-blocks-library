@@ -1,10 +1,10 @@
-=== Bright Addons Blocks Library ===
+=== Bright Addons for Gutenberg Blocks ===
 Contributors: nayem07
 Tags: blocks, gutenberg blocks, block editor, page builder, animation
 Requires at least: 6.5
 Tested up to: 7.1
 Requires PHP: 7.4
-Stable tag: 1.7.1
+Stable tag: 1.7.2
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -12,7 +12,7 @@ License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
 == Description ==
 
-**Bright Addons Blocks Library** adds 62 polished, ready-to-use blocks to the WordPress block editor (Gutenberg). Every block is set up from the sidebar – no code, no page builder, no extra framework.
+**Bright Addons for Gutenberg Blocks** (formerly Bright Addons Blocks Library) adds 62 polished, ready-to-use blocks to the WordPress block editor (Gutenberg). Every block is set up from the sidebar – no code, no page builder, no extra framework.
 
 Built by the team behind [Bright Addons for Elementor](https://wordpress.org/plugins/bright-addons-for-elementor/), with the same clean design.
 
@@ -133,7 +133,7 @@ Want more? [Bright Addons Pro](https://brightaddons.com/) adds more blocks, Elem
 
 == Installation ==
 
-1. In your dashboard go to **Plugins › Add New**, search for **Bright Addons Blocks Library** and click **Install Now**, then **Activate**.
+1. In your dashboard go to **Plugins › Add New**, search for **Bright Addons for Gutenberg Blocks** and click **Install Now**, then **Activate**.
 2. Open any post or page in the block editor and click the **+** inserter. You'll find all blocks in the **Bright Addons** category.
 3. Optional: go to **Bright Blocks** in the dashboard menu to switch off blocks you don't use.
 
@@ -234,6 +234,9 @@ All JavaScript and CSS in the plugin is the original, human-readable source. The
 
 == Changelog ==
 
+= 1.7.2 =
+* The plugin is now called Bright Addons for Gutenberg Blocks (it was Bright Addons Blocks Library). Nothing else changes: same plugin, same blocks, same settings, and updates arrive as before.
+
 = 1.7.1 =
 * New: Button colors for every block with buttons (Call to Action, Dual Button, Hero Slider, Pricing Table, Form, Ajax Search, Coupon Code, Event Card, Flip Box, Floating Contact, Image Gallery filters, Job Listing, PDF Viewer, QR Code, Recipe Card and the four form stylers): background, text, border color and border width, each with its hover color, in a Button colors panel of the block sidebar. Blocks with two kinds of buttons get a second panel.
 * Fix: the HTML anchor (Advanced > HTML anchor) now shows on the page for every block, so links such as #my-section jump to the block.
@@ -300,6 +303,9 @@ All JavaScript and CSS in the plugin is the original, human-readable source. The
 * First release with 25 blocks.
 
 == Upgrade Notice ==
+
+= 1.7.2 =
+New name: Bright Addons for Gutenberg Blocks. Your blocks and settings stay as they are.
 
 = 1.7.1 =
 Button colors with hover colors for every block with buttons, and working HTML anchors.

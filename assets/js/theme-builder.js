@@ -1,5 +1,5 @@
 /**
- * Bright Addons Blocks Library – sticky site header.
+ * Bright Addons for Gutenberg Blocks – sticky site header.
  *
  * "sticky": the header stays at the top and gets a shadow once the page scrolls.
  * "smart": the header also slides away while scrolling down and comes back

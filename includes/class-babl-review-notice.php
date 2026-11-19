@@ -115,7 +115,7 @@ final class BABL_Review_Notice {
 		?>
 		<div class="notice notice-info babl-review-notice">
 			<p>
-				<strong><?php esc_html_e( 'Enjoying Bright Addons Blocks Library?', 'bright-addons-blocks-library' ); ?></strong>
+				<strong><?php esc_html_e( 'Enjoying Bright Addons for Gutenberg Blocks?', 'bright-addons-blocks-library' ); ?></strong>
 				<?php esc_html_e( 'A quick review on WordPress.org helps other people find the plugin and keeps the free blocks coming. Thank you!', 'bright-addons-blocks-library' ); ?>
 			</p>
 			<p>

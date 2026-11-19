@@ -1,5 +1,5 @@
 /**
- * Bright Addons Blocks Library – Section, Column and Container blocks (editor).
+ * Bright Addons for Gutenberg Blocks – Section, Column and Container blocks (editor).
  *
  * The blocks keep their columns and content as inner blocks; the settings are
  * turned into the same CSS custom properties and classes that render.php
