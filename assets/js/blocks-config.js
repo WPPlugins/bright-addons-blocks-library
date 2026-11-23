@@ -18576,6 +18576,674 @@
 							}
 						}
 					]
+				},
+				{
+					"title": __( "Layout width", 'bright-addons-blocks-library' ),
+					"initialOpen": false,
+					"controls": [
+						{
+							"key": "heroStretch",
+							"type": "toggle",
+							"label": __( "Full width layout", 'bright-addons-blocks-library' ),
+							"help": __( "The slider fills the whole screen width, also inside a boxed page or section.", 'bright-addons-blocks-library' )
+						},
+						{
+							"key": "heroContent",
+							"type": "buttons",
+							"label": __( "Content container", 'bright-addons-blocks-library' ),
+							"options": [
+								{
+									"value": "boxed",
+									"label": __( "Boxed", 'bright-addons-blocks-library' )
+								},
+								{
+									"value": "full",
+									"label": __( "Full width", 'bright-addons-blocks-library' )
+								}
+							],
+							"help": __( "Boxed uses the Content width setting.", 'bright-addons-blocks-library' )
+						},
+						{
+							"key": "heroPadX",
+							"type": "range",
+							"label": __( "Content side space (px)", 'bright-addons-blocks-library' ),
+							"min": -1,
+							"max": 200,
+							"help": __( "-1 uses the default.", 'bright-addons-blocks-library' )
+						},
+						{
+							"key": "heroPadXM",
+							"type": "range",
+							"label": __( "Content side space on phones (px)", 'bright-addons-blocks-library' ),
+							"min": -1,
+							"max": 80
+						}
+					]
+				},
+				{
+					"title": __( "Item animations", 'bright-addons-blocks-library' ),
+					"initialOpen": false,
+					"controls": [
+						{
+							"key": "animPre",
+							"type": "select",
+							"label": __( "Pre-title", 'bright-addons-blocks-library' ),
+							"options": [
+								{
+									"value": "",
+									"label": __( "Same as the block", 'bright-addons-blocks-library' )
+								},
+								{
+									"value": "fade-up",
+									"label": __( "Fade up", 'bright-addons-blocks-library' )
+								},
+								{
+									"value": "fade-down",
+									"label": __( "Fade down", 'bright-addons-blocks-library' )
+								},
+								{
+									"value": "fade",
+									"label": __( "Fade", 'bright-addons-blocks-library' )
+								},
+								{
+									"value": "zoom",
+									"label": __( "Zoom in", 'bright-addons-blocks-library' )
+								},
+								{
+									"value": "zoom-out",
+									"label": __( "Zoom out", 'bright-addons-blocks-library' )
+								},
+								{
+									"value": "slide-left",
+									"label": __( "Slide from the right", 'bright-addons-blocks-library' )
+								},
+								{
+									"value": "slide-right",
+									"label": __( "Slide from the left", 'bright-addons-blocks-library' )
+								},
+								{
+									"value": "flip",
+									"label": __( "Flip", 'bright-addons-blocks-library' )
+								},
+								{
+									"value": "blur",
+									"label": __( "Blur in", 'bright-addons-blocks-library' )
+								},
+								{
+									"value": "bounce",
+									"label": __( "Bounce", 'bright-addons-blocks-library' )
+								},
+								{
+									"value": "none",
+									"label": __( "None", 'bright-addons-blocks-library' )
+								}
+							]
+						},
+						{
+							"key": "animTitle",
+							"type": "select",
+							"label": __( "Heading", 'bright-addons-blocks-library' ),
+							"options": [
+								{
+									"value": "",
+									"label": __( "Same as the block", 'bright-addons-blocks-library' )
+								},
+								{
+									"value": "fade-up",
+									"label": __( "Fade up", 'bright-addons-blocks-library' )
+								},
+								{
+									"value": "fade-down",
+									"label": __( "Fade down", 'bright-addons-blocks-library' )
+								},
+								{
+									"value": "fade",
+									"label": __( "Fade", 'bright-addons-blocks-library' )
+								},
+								{
+									"value": "zoom",
+									"label": __( "Zoom in", 'bright-addons-blocks-library' )
+								},
+								{
+									"value": "zoom-out",
+									"label": __( "Zoom out", 'bright-addons-blocks-library' )
+								},
+								{
+									"value": "slide-left",
+									"label": __( "Slide from the right", 'bright-addons-blocks-library' )
+								},
+								{
+									"value": "slide-right",
+									"label": __( "Slide from the left", 'bright-addons-blocks-library' )
+								},
+								{
+									"value": "flip",
+									"label": __( "Flip", 'bright-addons-blocks-library' )
+								},
+								{
+									"value": "blur",
+									"label": __( "Blur in", 'bright-addons-blocks-library' )
+								},
+								{
+									"value": "bounce",
+									"label": __( "Bounce", 'bright-addons-blocks-library' )
+								},
+								{
+									"value": "none",
+									"label": __( "None", 'bright-addons-blocks-library' )
+								}
+							]
+						},
+						{
+							"key": "animText",
+							"type": "select",
+							"label": __( "Text", 'bright-addons-blocks-library' ),
+							"options": [
+								{
+									"value": "",
+									"label": __( "Same as the block", 'bright-addons-blocks-library' )
+								},
+								{
+									"value": "fade-up",
+									"label": __( "Fade up", 'bright-addons-blocks-library' )
+								},
+								{
+									"value": "fade-down",
+									"label": __( "Fade down", 'bright-addons-blocks-library' )
+								},
+								{
+									"value": "fade",
+									"label": __( "Fade", 'bright-addons-blocks-library' )
+								},
+								{
+									"value": "zoom",
+									"label": __( "Zoom in", 'bright-addons-blocks-library' )
+								},
+								{
+									"value": "zoom-out",
+									"label": __( "Zoom out", 'bright-addons-blocks-library' )
+								},
+								{
+									"value": "slide-left",
+									"label": __( "Slide from the right", 'bright-addons-blocks-library' )
+								},
+								{
+									"value": "slide-right",
+									"label": __( "Slide from the left", 'bright-addons-blocks-library' )
+								},
+								{
+									"value": "flip",
+									"label": __( "Flip", 'bright-addons-blocks-library' )
+								},
+								{
+									"value": "blur",
+									"label": __( "Blur in", 'bright-addons-blocks-library' )
+								},
+								{
+									"value": "bounce",
+									"label": __( "Bounce", 'bright-addons-blocks-library' )
+								},
+								{
+									"value": "none",
+									"label": __( "None", 'bright-addons-blocks-library' )
+								}
+							]
+						},
+						{
+							"key": "animButtons",
+							"type": "select",
+							"label": __( "Buttons", 'bright-addons-blocks-library' ),
+							"options": [
+								{
+									"value": "",
+									"label": __( "Same as the block", 'bright-addons-blocks-library' )
+								},
+								{
+									"value": "fade-up",
+									"label": __( "Fade up", 'bright-addons-blocks-library' )
+								},
+								{
+									"value": "fade-down",
+									"label": __( "Fade down", 'bright-addons-blocks-library' )
+								},
+								{
+									"value": "fade",
+									"label": __( "Fade", 'bright-addons-blocks-library' )
+								},
+								{
+									"value": "zoom",
+									"label": __( "Zoom in", 'bright-addons-blocks-library' )
+								},
+								{
+									"value": "zoom-out",
+									"label": __( "Zoom out", 'bright-addons-blocks-library' )
+								},
+								{
+									"value": "slide-left",
+									"label": __( "Slide from the right", 'bright-addons-blocks-library' )
+								},
+								{
+									"value": "slide-right",
+									"label": __( "Slide from the left", 'bright-addons-blocks-library' )
+								},
+								{
+									"value": "flip",
+									"label": __( "Flip", 'bright-addons-blocks-library' )
+								},
+								{
+									"value": "blur",
+									"label": __( "Blur in", 'bright-addons-blocks-library' )
+								},
+								{
+									"value": "bounce",
+									"label": __( "Bounce", 'bright-addons-blocks-library' )
+								},
+								{
+									"value": "none",
+									"label": __( "None", 'bright-addons-blocks-library' )
+								}
+							]
+						},
+						{
+							"key": "animDuration",
+							"type": "range",
+							"label": __( "Duration (ms)", 'bright-addons-blocks-library' ),
+							"min": 0,
+							"max": 3000,
+							"step": 50,
+							"help": __( "0 uses the default (800).", 'bright-addons-blocks-library' )
+						},
+						{
+							"key": "animStep",
+							"type": "range",
+							"label": __( "Delay between items (ms)", 'bright-addons-blocks-library' ),
+							"min": -1,
+							"max": 1500,
+							"step": 10,
+							"help": __( "-1 uses the default (120).", 'bright-addons-blocks-library' )
+						}
+					]
+				},
+				{
+					"title": __( "Item style", 'bright-addons-blocks-library' ),
+					"initialOpen": false,
+					"controls": [
+						{
+							"key": "preColor",
+							"type": "color",
+							"label": __( "Pre-title color", 'bright-addons-blocks-library' )
+						},
+						{
+							"key": "preBg",
+							"type": "color",
+							"label": __( "Pre-title background", 'bright-addons-blocks-library' ),
+							"help": __( "Shows the pre-title as a pill.", 'bright-addons-blocks-library' )
+						},
+						{
+							"key": "preSize",
+							"type": "range",
+							"label": __( "Pre-title size (px)", 'bright-addons-blocks-library' ),
+							"min": 0,
+							"max": 40,
+							"help": __( "0 uses the default.", 'bright-addons-blocks-library' )
+						},
+						{
+							"key": "preWeight",
+							"type": "select",
+							"label": __( "Pre-title weight", 'bright-addons-blocks-library' ),
+							"options": [
+								{
+									"value": "",
+									"label": __( "Default", 'bright-addons-blocks-library' )
+								},
+								{
+									"value": "300",
+									"label": __( "Light", 'bright-addons-blocks-library' )
+								},
+								{
+									"value": "400",
+									"label": __( "Normal", 'bright-addons-blocks-library' )
+								},
+								{
+									"value": "500",
+									"label": __( "Medium", 'bright-addons-blocks-library' )
+								},
+								{
+									"value": "600",
+									"label": __( "Semi bold", 'bright-addons-blocks-library' )
+								},
+								{
+									"value": "700",
+									"label": __( "Bold", 'bright-addons-blocks-library' )
+								},
+								{
+									"value": "800",
+									"label": __( "Extra bold", 'bright-addons-blocks-library' )
+								},
+								{
+									"value": "900",
+									"label": __( "Black", 'bright-addons-blocks-library' )
+								}
+							]
+						},
+						{
+							"key": "preSpacing",
+							"type": "range",
+							"label": __( "Space below the pre-title (px)", 'bright-addons-blocks-library' ),
+							"min": -1,
+							"max": 80
+						},
+						{
+							"key": "titleSizeT",
+							"type": "range",
+							"label": __( "Heading size on tablets (px)", 'bright-addons-blocks-library' ),
+							"min": 0,
+							"max": 120,
+							"help": __( "0 uses the desktop size.", 'bright-addons-blocks-library' )
+						},
+						{
+							"key": "titleSizeM",
+							"type": "range",
+							"label": __( "Heading size on phones (px)", 'bright-addons-blocks-library' ),
+							"min": 0,
+							"max": 96
+						},
+						{
+							"key": "titleWeight",
+							"type": "select",
+							"label": __( "Heading weight", 'bright-addons-blocks-library' ),
+							"options": [
+								{
+									"value": "",
+									"label": __( "Default", 'bright-addons-blocks-library' )
+								},
+								{
+									"value": "300",
+									"label": __( "Light", 'bright-addons-blocks-library' )
+								},
+								{
+									"value": "400",
+									"label": __( "Normal", 'bright-addons-blocks-library' )
+								},
+								{
+									"value": "500",
+									"label": __( "Medium", 'bright-addons-blocks-library' )
+								},
+								{
+									"value": "600",
+									"label": __( "Semi bold", 'bright-addons-blocks-library' )
+								},
+								{
+									"value": "700",
+									"label": __( "Bold", 'bright-addons-blocks-library' )
+								},
+								{
+									"value": "800",
+									"label": __( "Extra bold", 'bright-addons-blocks-library' )
+								},
+								{
+									"value": "900",
+									"label": __( "Black", 'bright-addons-blocks-library' )
+								}
+							]
+						},
+						{
+							"key": "titleSpacing",
+							"type": "range",
+							"label": __( "Space below the heading (px)", 'bright-addons-blocks-library' ),
+							"min": -1,
+							"max": 80
+						},
+						{
+							"key": "titleGrad1",
+							"type": "color",
+							"label": __( "Heading gradient first color", 'bright-addons-blocks-library' ),
+							"help": __( "Set both colors for gradient heading text.", 'bright-addons-blocks-library' )
+						},
+						{
+							"key": "titleGrad2",
+							"type": "color",
+							"label": __( "Heading gradient second color", 'bright-addons-blocks-library' )
+						},
+						{
+							"key": "textSize",
+							"type": "range",
+							"label": __( "Text size (px)", 'bright-addons-blocks-library' ),
+							"min": 0,
+							"max": 40,
+							"help": __( "0 uses the default.", 'bright-addons-blocks-library' )
+						},
+						{
+							"key": "textSizeM",
+							"type": "range",
+							"label": __( "Text size on phones (px)", 'bright-addons-blocks-library' ),
+							"min": 0,
+							"max": 32
+						},
+						{
+							"key": "textWidth",
+							"type": "range",
+							"label": __( "Text width (px)", 'bright-addons-blocks-library' ),
+							"min": 0,
+							"max": 1600,
+							"step": 10,
+							"help": __( "0 uses the default.", 'bright-addons-blocks-library' )
+						},
+						{
+							"key": "textSpacing",
+							"type": "range",
+							"label": __( "Space below the text (px)", 'bright-addons-blocks-library' ),
+							"min": -1,
+							"max": 80
+						},
+						{
+							"key": "btnSize",
+							"type": "range",
+							"label": __( "Button text size (px)", 'bright-addons-blocks-library' ),
+							"min": 0,
+							"max": 32
+						},
+						{
+							"key": "btnWeight",
+							"type": "select",
+							"label": __( "Button weight", 'bright-addons-blocks-library' ),
+							"options": [
+								{
+									"value": "",
+									"label": __( "Default", 'bright-addons-blocks-library' )
+								},
+								{
+									"value": "300",
+									"label": __( "Light", 'bright-addons-blocks-library' )
+								},
+								{
+									"value": "400",
+									"label": __( "Normal", 'bright-addons-blocks-library' )
+								},
+								{
+									"value": "500",
+									"label": __( "Medium", 'bright-addons-blocks-library' )
+								},
+								{
+									"value": "600",
+									"label": __( "Semi bold", 'bright-addons-blocks-library' )
+								},
+								{
+									"value": "700",
+									"label": __( "Bold", 'bright-addons-blocks-library' )
+								},
+								{
+									"value": "800",
+									"label": __( "Extra bold", 'bright-addons-blocks-library' )
+								},
+								{
+									"value": "900",
+									"label": __( "Black", 'bright-addons-blocks-library' )
+								}
+							]
+						},
+						{
+							"key": "btnRadius",
+							"type": "range",
+							"label": __( "Button roundness (px)", 'bright-addons-blocks-library' ),
+							"min": -1,
+							"max": 100
+						},
+						{
+							"key": "btnPadY",
+							"type": "range",
+							"label": __( "Button height space (px)", 'bright-addons-blocks-library' ),
+							"min": -1,
+							"max": 60
+						},
+						{
+							"key": "btnPadX",
+							"type": "range",
+							"label": __( "Button side space (px)", 'bright-addons-blocks-library' ),
+							"min": -1,
+							"max": 120
+						},
+						{
+							"key": "btnGap",
+							"type": "range",
+							"label": __( "Space between buttons (px)", 'bright-addons-blocks-library' ),
+							"min": -1,
+							"max": 80
+						}
+					]
+				},
+				{
+					"title": __( "Background animation", 'bright-addons-blocks-library' ),
+					"initialOpen": false,
+					"controls": [
+						{
+							"key": "bgAnim",
+							"type": "select",
+							"label": __( "Background animation", 'bright-addons-blocks-library' ),
+							"options": [
+								{
+									"value": "",
+									"label": __( "Same as Motion", 'bright-addons-blocks-library' )
+								},
+								{
+									"value": "breathe",
+									"label": __( "Breathe (slow zoom in and out)", 'bright-addons-blocks-library' )
+								},
+								{
+									"value": "drift",
+									"label": __( "Drift", 'bright-addons-blocks-library' )
+								},
+								{
+									"value": "sway",
+									"label": __( "Sway left and right", 'bright-addons-blocks-library' )
+								},
+								{
+									"value": "rotate",
+									"label": __( "Slow turn", 'bright-addons-blocks-library' )
+								},
+								{
+									"value": "blur-in",
+									"label": __( "Blur in", 'bright-addons-blocks-library' )
+								},
+								{
+									"value": "none",
+									"label": __( "None", 'bright-addons-blocks-library' )
+								}
+							]
+						},
+						{
+							"key": "bgAnimSpeed",
+							"type": "range",
+							"label": __( "Animation length (seconds)", 'bright-addons-blocks-library' ),
+							"min": 0,
+							"max": 60,
+							"help": __( "0 uses the default (14).", 'bright-addons-blocks-library' )
+						},
+						{
+							"key": "glow",
+							"type": "toggle",
+							"label": __( "Moving color light", 'bright-addons-blocks-library' ),
+							"help": __( "A soft animated gradient above the background.", 'bright-addons-blocks-library' )
+						},
+						{
+							"key": "glowColor1",
+							"type": "color",
+							"label": __( "Light first color", 'bright-addons-blocks-library' ),
+							"show": {
+								"glow": true
+							}
+						},
+						{
+							"key": "glowColor2",
+							"type": "color",
+							"label": __( "Light second color", 'bright-addons-blocks-library' ),
+							"show": {
+								"glow": true
+							}
+						},
+						{
+							"key": "glowColor3",
+							"type": "color",
+							"label": __( "Light third color", 'bright-addons-blocks-library' ),
+							"show": {
+								"glow": true
+							}
+						},
+						{
+							"key": "glowOpacity",
+							"type": "range",
+							"label": __( "Light strength (%)", 'bright-addons-blocks-library' ),
+							"min": 0,
+							"max": 100,
+							"show": {
+								"glow": true
+							}
+						},
+						{
+							"key": "glowSpeed",
+							"type": "range",
+							"label": __( "Light speed (seconds)", 'bright-addons-blocks-library' ),
+							"min": 3,
+							"max": 60,
+							"show": {
+								"glow": true
+							}
+						},
+						{
+							"key": "glowBlend",
+							"type": "select",
+							"label": __( "Light blend mode", 'bright-addons-blocks-library' ),
+							"options": [
+								{
+									"value": "soft-light",
+									"label": __( "Soft light", 'bright-addons-blocks-library' )
+								},
+								{
+									"value": "overlay",
+									"label": __( "Overlay", 'bright-addons-blocks-library' )
+								},
+								{
+									"value": "screen",
+									"label": __( "Screen", 'bright-addons-blocks-library' )
+								},
+								{
+									"value": "color",
+									"label": __( "Color", 'bright-addons-blocks-library' )
+								},
+								{
+									"value": "multiply",
+									"label": __( "Multiply", 'bright-addons-blocks-library' )
+								},
+								{
+									"value": "normal",
+									"label": __( "Normal", 'bright-addons-blocks-library' )
+								}
+							],
+							"show": {
+								"glow": true
+							}
+						}
+					]
 				}
 			]
 		},

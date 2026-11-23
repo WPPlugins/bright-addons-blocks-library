@@ -1,0 +1,112 @@
+/* Hero Slider options (Bright Addons for Gutenberg Blocks). */
+
+/* Full width layout: the slider fills the screen width, also inside a boxed area. */
+.babl-hero.babl-hero--stretch {
+	width: 100vw;
+	max-width: 100vw;
+	margin-left: calc(50% - 50vw);
+	margin-right: calc(50% - 50vw);
+	border-radius: 0;
+}
+
+/* Content container: full width */
+.babl-hero.babl-hero--content-full .babl-hero__inner,
+.babl-hero.babl-hero--content-full .babl-hero__inner > *:not(.babl-hero__buttons) {
+	max-width: none;
+}
+
+/* Entrance animation of each item (pre-title, title, text, buttons) */
+.babl-hero.is-ready[class*="babl-ha-"] .babl-hero__slide.is-active .babl-hero__inner > * {
+	animation-duration: var(--babl-hero-dur, 0.8s);
+}
+.babl-hero.babl-hero--step.is-ready .babl-hero__slide.is-active .babl-hero__inner > :nth-child(1) { animation-delay: calc(var(--babl-sl-speed) * 0.35); }
+.babl-hero.babl-hero--step.is-ready .babl-hero__slide.is-active .babl-hero__inner > :nth-child(2) { animation-delay: calc(var(--babl-sl-speed) * 0.35 + var(--babl-hero-step)); }
+.babl-hero.babl-hero--step.is-ready .babl-hero__slide.is-active .babl-hero__inner > :nth-child(3) { animation-delay: calc(var(--babl-sl-speed) * 0.35 + var(--babl-hero-step) * 2); }
+.babl-hero.babl-hero--step.is-ready .babl-hero__slide.is-active .babl-hero__inner > :nth-child(4) { animation-delay: calc(var(--babl-sl-speed) * 0.35 + var(--babl-hero-step) * 3); }
+
+.babl-hero.is-ready.babl-ha-pre-fade-up .babl-hero__slide.is-active .babl-hero__pre,
+.babl-hero.is-ready.babl-ha-title-fade-up .babl-hero__slide.is-active .babl-hero__title,
+.babl-hero.is-ready.babl-ha-text-fade-up .babl-hero__slide.is-active .babl-hero__text,
+.babl-hero.is-ready.babl-ha-buttons-fade-up .babl-hero__slide.is-active .babl-hero__buttons { animation-name: babl-hero-in; }
+.babl-hero.is-ready.babl-ha-pre-fade-down .babl-hero__slide.is-active .babl-hero__pre,
+.babl-hero.is-ready.babl-ha-title-fade-down .babl-hero__slide.is-active .babl-hero__title,
+.babl-hero.is-ready.babl-ha-text-fade-down .babl-hero__slide.is-active .babl-hero__text,
+.babl-hero.is-ready.babl-ha-buttons-fade-down .babl-hero__slide.is-active .babl-hero__buttons { animation-name: babl-hero-down; }
+.babl-hero.is-ready.babl-ha-pre-fade .babl-hero__slide.is-active .babl-hero__pre,
+.babl-hero.is-ready.babl-ha-title-fade .babl-hero__slide.is-active .babl-hero__title,
+.babl-hero.is-ready.babl-ha-text-fade .babl-hero__slide.is-active .babl-hero__text,
+.babl-hero.is-ready.babl-ha-buttons-fade .babl-hero__slide.is-active .babl-hero__buttons { animation-name: babl-hero-fade; }
+.babl-hero.is-ready.babl-ha-pre-zoom .babl-hero__slide.is-active .babl-hero__pre,
+.babl-hero.is-ready.babl-ha-title-zoom .babl-hero__slide.is-active .babl-hero__title,
+.babl-hero.is-ready.babl-ha-text-zoom .babl-hero__slide.is-active .babl-hero__text,
+.babl-hero.is-ready.babl-ha-buttons-zoom .babl-hero__slide.is-active .babl-hero__buttons { animation-name: babl-hero-zoom; }
+.babl-hero.is-ready.babl-ha-pre-zoom-out .babl-hero__slide.is-active .babl-hero__pre,
+.babl-hero.is-ready.babl-ha-title-zoom-out .babl-hero__slide.is-active .babl-hero__title,
+.babl-hero.is-ready.babl-ha-text-zoom-out .babl-hero__slide.is-active .babl-hero__text,
+.babl-hero.is-ready.babl-ha-buttons-zoom-out .babl-hero__slide.is-active .babl-hero__buttons { animation-name: babl-hero-zoom-out; }
+.babl-hero.is-ready.babl-ha-pre-slide-left .babl-hero__slide.is-active .babl-hero__pre,
+.babl-hero.is-ready.babl-ha-title-slide-left .babl-hero__slide.is-active .babl-hero__title,
+.babl-hero.is-ready.babl-ha-text-slide-left .babl-hero__slide.is-active .babl-hero__text,
+.babl-hero.is-ready.babl-ha-buttons-slide-left .babl-hero__slide.is-active .babl-hero__buttons { animation-name: babl-hero-left; }
+.babl-hero.is-ready.babl-ha-pre-slide-right .babl-hero__slide.is-active .babl-hero__pre,
+.babl-hero.is-ready.babl-ha-title-slide-right .babl-hero__slide.is-active .babl-hero__title,
+.babl-hero.is-ready.babl-ha-text-slide-right .babl-hero__slide.is-active .babl-hero__text,
+.babl-hero.is-ready.babl-ha-buttons-slide-right .babl-hero__slide.is-active .babl-hero__buttons { animation-name: babl-hero-right; }
+.babl-hero.is-ready.babl-ha-pre-flip .babl-hero__slide.is-active .babl-hero__pre,
+.babl-hero.is-ready.babl-ha-title-flip .babl-hero__slide.is-active .babl-hero__title,
+.babl-hero.is-ready.babl-ha-text-flip .babl-hero__slide.is-active .babl-hero__text,
+.babl-hero.is-ready.babl-ha-buttons-flip .babl-hero__slide.is-active .babl-hero__buttons { animation-name: babl-hero-flip; }
+.babl-hero.is-ready.babl-ha-pre-blur .babl-hero__slide.is-active .babl-hero__pre,
+.babl-hero.is-ready.babl-ha-title-blur .babl-hero__slide.is-active .babl-hero__title,
+.babl-hero.is-ready.babl-ha-text-blur .babl-hero__slide.is-active .babl-hero__text,
+.babl-hero.is-ready.babl-ha-buttons-blur .babl-hero__slide.is-active .babl-hero__buttons { animation-name: babl-hero-blur; }
+.babl-hero.is-ready.babl-ha-pre-bounce .babl-hero__slide.is-active .babl-hero__pre,
+.babl-hero.is-ready.babl-ha-title-bounce .babl-hero__slide.is-active .babl-hero__title,
+.babl-hero.is-ready.babl-ha-text-bounce .babl-hero__slide.is-active .babl-hero__text,
+.babl-hero.is-ready.babl-ha-buttons-bounce .babl-hero__slide.is-active .babl-hero__buttons { animation-name: babl-hero-bounce; animation-timing-function: ease-out; }
+.babl-hero.is-ready.babl-ha-pre-none .babl-hero__slide .babl-hero__inner > .babl-hero__pre,
+.babl-hero.is-ready.babl-ha-title-none .babl-hero__slide .babl-hero__inner > .babl-hero__title,
+.babl-hero.is-ready.babl-ha-text-none .babl-hero__slide .babl-hero__inner > .babl-hero__text,
+.babl-hero.is-ready.babl-ha-buttons-none .babl-hero__slide .babl-hero__inner > .babl-hero__buttons { opacity: 1; animation: none; }
+
+@keyframes babl-hero-down { from { opacity: 0; transform: translate3d(0, -28px, 0); } to { opacity: 1; transform: none; } }
+@keyframes babl-hero-zoom-out { from { opacity: 0; transform: scale(1.12); } to { opacity: 1; transform: none; } }
+@keyframes babl-hero-right { from { opacity: 0; transform: translate3d(-36px, 0, 0); } to { opacity: 1; transform: none; } }
+@keyframes babl-hero-flip { from { opacity: 0; transform: perspective(600px) rotateX(70deg); } to { opacity: 1; transform: none; } }
+@keyframes babl-hero-blur { from { opacity: 0; filter: blur(12px); } to { opacity: 1; filter: none; } }
+@keyframes babl-hero-bounce { 0% { opacity: 0; transform: translate3d(0, 40px, 0); } 60% { opacity: 1; transform: translate3d(0, -8px, 0); } 80% { transform: translate3d(0, 3px, 0); } 100% { opacity: 1; transform: none; } }
+
+/* Background animation */
+.babl-hero[class*="babl-hbg-"] .babl-slider__slide .babl-slider__media {
+	will-change: transform;
+}
+.babl-hero.babl-hbg-breathe .babl-slider__slide .babl-slider__media { animation: babl-hbg-breathe var(--babl-hbg-speed, 14s) ease-in-out infinite alternate; }
+.babl-hero.babl-hbg-drift .babl-slider__slide .babl-slider__media { animation: babl-hbg-drift var(--babl-hbg-speed, 14s) ease-in-out infinite alternate; }
+.babl-hero.babl-hbg-rotate .babl-slider__slide .babl-slider__media { animation: babl-hbg-rotate var(--babl-hbg-speed, 14s) ease-in-out infinite alternate; }
+.babl-hero.babl-hbg-sway .babl-slider__slide .babl-slider__media { animation: babl-hbg-sway var(--babl-hbg-speed, 14s) ease-in-out infinite alternate; }
+.babl-hero.babl-hbg-blur-in .babl-slider__slide.is-active .babl-slider__media { animation: babl-hbg-blur-in 1.6s ease-out both; }
+.babl-hero.babl-hbg-none .babl-slider__slide .babl-slider__media { animation: none; }
+@keyframes babl-hbg-breathe { from { transform: scale(1); } to { transform: scale(1.12); } }
+@keyframes babl-hbg-drift { from { transform: scale(1.15) translate3d(-3%, -2%, 0); } to { transform: scale(1.15) translate3d(3%, 2%, 0); } }
+@keyframes babl-hbg-rotate { from { transform: scale(1.18) rotate(-2deg); } to { transform: scale(1.18) rotate(2deg); } }
+@keyframes babl-hbg-sway { from { transform: scale(1.12) translate3d(-4%, 0, 0); } to { transform: scale(1.12) translate3d(4%, 0, 0); } }
+@keyframes babl-hbg-blur-in { from { filter: blur(18px); transform: scale(1.08); } to { filter: none; transform: none; } }
+
+/* Moving color light above the background */
+.babl-hero__glow {
+	position: absolute;
+	inset: 0;
+	z-index: 1;
+	pointer-events: none;
+	background: linear-gradient(120deg, var(--babl-hg-1, #6f4efb), var(--babl-hg-2, #f54d94), var(--babl-hg-3, #ffd66b), var(--babl-hg-1, #6f4efb));
+	background-size: 300% 300%;
+	opacity: var(--babl-hg-op, 0.35);
+	mix-blend-mode: var(--babl-hg-blend, soft-light);
+	animation: babl-hero-glow var(--babl-hg-speed, 10s) ease-in-out infinite;
+}
+@keyframes babl-hero-glow { 0% { background-position: 0% 50%; } 50% { background-position: 100% 50%; } 100% { background-position: 0% 50%; } }
+
+@media (prefers-reduced-motion: reduce) {
+	.babl-hero[class*="babl-hbg-"] .babl-slider__slide .babl-slider__media,
+	.babl-hero__glow { animation: none !important; }
+}

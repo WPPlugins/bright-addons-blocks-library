@@ -4,7 +4,7 @@ Tags: blocks, gutenberg blocks, block editor, page builder, animation
 Requires at least: 6.5
 Tested up to: 7.1
 Requires PHP: 7.4
-Stable tag: 1.7.3
+Stable tag: 1.8.0
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -234,6 +234,16 @@ All JavaScript and CSS in the plugin is the original, human-readable source. The
 
 == Changelog ==
 
+= 1.8.0 =
+* New: text size and heading size for every block, with a value for desktop, tablet and phone.
+* New: margin and padding for every block, with a value for desktop, tablet and phone.
+* New: Dual Button width (px, %, em, rem, vw) and full width, for each device.
+* New: content alignment for Sections and Columns (direction, horizontal and vertical alignment, wrap) for each device.
+* New: Section structure with 18 column layouts and up to 10 equal columns. Blocks inside the columns are kept.
+* New: Flex / Grid Container layout picker (flexbox column layouts and grid layouts with columns and rows), on an empty container and in the sidebar. Grid rows for each device.
+* New: minimum width and minimum height for Sections, Columns and Containers, for each device.
+* New: Hero Slider full width layout, full width content, entrance animation for each item (pre-title, heading, text, buttons), style for each item (sizes for each device, gradient heading, pill pre-title, button shape) and background animations with a moving color light.
+
 = 1.7.3 =
 * Improved: Button colors are printed with the page styles instead of next to each block.
 * Improved: small JavaScript clean-ups in the block editor (no change in how it works).
@@ -308,6 +318,9 @@ All JavaScript and CSS in the plugin is the original, human-readable source. The
 * First release with 25 blocks.
 
 == Upgrade Notice ==
+
+= 1.8.0 =
+Responsive text size, margin and padding for every block, Section and Container layouts like Elementor, and many new Hero Slider options.
 
 = 1.7.2 =
 New name: Bright Addons for Gutenberg Blocks. Your blocks and settings stay as they are.
