@@ -2,12 +2,12 @@
 # This file is distributed under the GPL-2.0-or-later.
 msgid ""
 msgstr ""
-"Project-Id-Version: Bright Addons for Gutenberg Blocks 1.8.0\n"
+"Project-Id-Version: Bright Addons for Gutenberg Blocks 1.9.0\n"
 "Report-Msgid-Bugs-To: https://brightaddons.com/support/\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"POT-Creation-Date: 2026-11-23T03:02:55+00:00\n"
+"POT-Creation-Date: 2026-11-26T05:47:44+00:00\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
@@ -153,7 +153,7 @@ msgstr ""
 #: assets/js/blocks-config.js:17953 assets/js/blocks-config.js:19313 assets/js/blocks-config.js:20053 assets/js/blocks-config.js:20092
 #: assets/js/blocks-config.js:21395 assets/js/blocks-config.js:22468 assets/js/blocks-config.js:22868 assets/js/blocks-config.js:25049
 #: assets/js/blocks-config.js:25773 assets/js/blocks-config.js:27436 assets/js/blocks-config.js:28024 assets/js/blocks-config.js:28587
-#: assets/js/blocks-config.js:29096 assets/js/blocks-config.js:29841 assets/js/blocks-config.js:30880 assets/js/style-ext-editor.js:527
+#: assets/js/blocks-config.js:29096 assets/js/blocks-config.js:29841 assets/js/blocks-config.js:30880 assets/js/style-ext-editor.js:592
 msgid "Center"
 msgstr ""
 
@@ -1679,7 +1679,7 @@ msgstr ""
 msgid "Answer"
 msgstr ""
 
-#: assets/js/blocks-config.js:3329 assets/js/blocks-config.js:9013 assets/js/blocks-config.js:23544 includes/class-babl-admin.php:143
+#: assets/js/blocks-config.js:3329 assets/js/blocks-config.js:9013 assets/js/blocks-config.js:23544 includes/class-babl-admin.php:155
 msgid "Settings"
 msgstr ""
 
@@ -1734,11 +1734,11 @@ msgstr ""
 msgid "New tab"
 msgstr ""
 
-#: assets/js/blocks-config.js:3814 assets/js/blocks-config.js:22849 assets/js/blocks-config.js:28568 assets/js/style-ext-editor.js:547
+#: assets/js/blocks-config.js:3814 assets/js/blocks-config.js:22849 assets/js/blocks-config.js:28568 assets/js/style-ext-editor.js:612
 msgid "Horizontal"
 msgstr ""
 
-#: assets/js/blocks-config.js:3818 assets/js/blocks-config.js:22853 assets/js/blocks-config.js:28572 assets/js/style-ext-editor.js:546
+#: assets/js/blocks-config.js:3818 assets/js/blocks-config.js:22853 assets/js/blocks-config.js:28572 assets/js/style-ext-editor.js:611
 msgid "Vertical"
 msgstr ""
 
@@ -3838,7 +3838,7 @@ msgstr ""
 msgid "Content container"
 msgstr ""
 
-#: assets/js/blocks-config.js:18601 assets/js/style-ext-editor.js:497
+#: assets/js/blocks-config.js:18601 assets/js/style-ext-editor.js:562
 msgid "Full width"
 msgstr ""
 
@@ -3935,8 +3935,8 @@ msgstr ""
 msgid "Pre-title weight"
 msgstr ""
 
-#: assets/js/blocks-config.js:18897 assets/js/blocks-config.js:18958 assets/js/blocks-config.js:19053 assets/js/style-ext-editor.js:525
-#: assets/js/style-ext-editor.js:555 includes/blocks/button-colors.php:253
+#: assets/js/blocks-config.js:18897 assets/js/blocks-config.js:18958 assets/js/blocks-config.js:19053 assets/js/style-ext-editor.js:590
+#: assets/js/style-ext-editor.js:623 includes/blocks/button-colors.php:253
 msgid "Default"
 msgstr ""
 
@@ -4185,7 +4185,7 @@ msgstr ""
 msgid "Nothing"
 msgstr ""
 
-#: assets/js/blocks-config.js:19386 assets/js/style-ext-editor.js:268
+#: assets/js/blocks-config.js:19386 assets/js/style-ext-editor.js:276
 msgid "Grid"
 msgstr ""
 
@@ -5855,7 +5855,7 @@ msgstr ""
 msgid "Brand outline"
 msgstr ""
 
-#: assets/js/blocks-config.js:28564 assets/js/style-ext-editor.js:544
+#: assets/js/blocks-config.js:28564 assets/js/style-ext-editor.js:609
 msgid "Direction"
 msgstr ""
 
@@ -5935,7 +5935,7 @@ msgstr ""
 msgid "Leave empty if the drawing is only decoration."
 msgstr ""
 
-#: assets/js/blocks-config.js:29122 assets/js/style-ext-editor.js:526
+#: assets/js/blocks-config.js:29122 assets/js/style-ext-editor.js:591
 msgid "Start"
 msgstr ""
 
@@ -6189,183 +6189,191 @@ msgstr ""
 msgid "Tablet"
 msgstr ""
 
-#: assets/js/style-ext-editor.js:265
+#: assets/js/style-ext-editor.js:273
 msgid "Flexbox"
 msgstr ""
 
 #. translators: 1: columns, 2: rows.
-#: assets/js/style-ext-editor.js:276
+#: assets/js/style-ext-editor.js:284
 #, php-format
 msgid "%1$d columns, %2$d rows"
 msgstr ""
 
-#: assets/js/style-ext-editor.js:368
+#: assets/js/style-ext-editor.js:376
 #, php-format
 msgid "A number with a unit, for example 16px, 1.2em or 50%."
 msgstr ""
 
-#: assets/js/style-ext-editor.js:469
-msgid "Text size"
+#: assets/js/style-ext-editor.js:520
+msgid "All text in the block"
 msgstr ""
 
-#: assets/js/style-ext-editor.js:471
-msgid "Text font size"
+#: assets/js/style-ext-editor.js:525
+msgid "Headings and titles"
 msgstr ""
 
-#: assets/js/style-ext-editor.js:475
-msgid "Heading and title font size"
+#: assets/js/style-ext-editor.js:535
+msgid "Font sizes"
 msgstr ""
 
-#: assets/js/style-ext-editor.js:478
+#: assets/js/style-ext-editor.js:538
 msgid "Empty means the size of the block style. A smaller screen uses the larger screen value until you set its own."
 msgstr ""
 
-#: assets/js/style-ext-editor.js:481
-msgid "Margin and padding"
-msgstr ""
-
-#: assets/js/style-ext-editor.js:483
+#: assets/js/style-ext-editor.js:545 assets/js/style-ext-editor.js:547
 msgid "Margin"
 msgstr ""
 
-#: assets/js/style-ext-editor.js:487
+#: assets/js/style-ext-editor.js:545 assets/js/style-ext-editor.js:551
 msgid "Padding"
 msgstr ""
 
-#: assets/js/style-ext-editor.js:494
+#: assets/js/style-ext-editor.js:545
+msgid "Margin and padding"
+msgstr ""
+
+#: assets/js/style-ext-editor.js:559
 msgid "Button width"
 msgstr ""
 
-#: assets/js/style-ext-editor.js:500 includes/blocks/form.php:444
+#: assets/js/style-ext-editor.js:565 includes/blocks/form.php:444
 msgid "No"
 msgstr ""
 
-#: assets/js/style-ext-editor.js:500
+#: assets/js/style-ext-editor.js:565
 msgid "Same as the larger screen"
 msgstr ""
 
-#: assets/js/style-ext-editor.js:501
+#: assets/js/style-ext-editor.js:566
 msgid "Yes, full width"
 msgstr ""
 
-#: assets/js/style-ext-editor.js:502
+#: assets/js/style-ext-editor.js:567
 msgid "No, custom or auto width"
 msgstr ""
 
-#: assets/js/style-ext-editor.js:511
+#: assets/js/style-ext-editor.js:576
 msgid "Width of each button"
 msgstr ""
 
-#: assets/js/style-ext-editor.js:516
+#: assets/js/style-ext-editor.js:581
 #, php-format
 msgid "Full width puts each button on its own line. A width in % is a share of the block width."
 msgstr ""
 
-#: assets/js/style-ext-editor.js:528
+#: assets/js/style-ext-editor.js:593
 msgid "End"
 msgstr ""
 
-#: assets/js/style-ext-editor.js:531
+#: assets/js/style-ext-editor.js:596
 msgid "Space between"
 msgstr ""
 
-#: assets/js/style-ext-editor.js:532
+#: assets/js/style-ext-editor.js:597
 msgid "Space around"
 msgstr ""
 
-#: assets/js/style-ext-editor.js:533
+#: assets/js/style-ext-editor.js:598
 msgid "Space evenly"
 msgstr ""
 
-#: assets/js/style-ext-editor.js:535
+#: assets/js/style-ext-editor.js:600
 msgid "Stretch"
 msgstr ""
 
-#: assets/js/style-ext-editor.js:536 assets/js/style-ext-editor.js:539
+#: assets/js/style-ext-editor.js:601 assets/js/style-ext-editor.js:604
 msgid "Horizontal alignment"
 msgstr ""
 
-#: assets/js/style-ext-editor.js:536 assets/js/style-ext-editor.js:539
+#: assets/js/style-ext-editor.js:601 assets/js/style-ext-editor.js:604
 msgid "Vertical alignment"
 msgstr ""
 
-#: assets/js/style-ext-editor.js:542
+#: assets/js/style-ext-editor.js:607
 msgid "Content alignment"
 msgstr ""
 
-#: assets/js/style-ext-editor.js:545
+#: assets/js/style-ext-editor.js:610
 msgid "Default (vertical)"
 msgstr ""
 
-#: assets/js/style-ext-editor.js:548
+#: assets/js/style-ext-editor.js:613
 msgid "Vertical, reversed"
 msgstr ""
 
-#: assets/js/style-ext-editor.js:549
+#: assets/js/style-ext-editor.js:614
 msgid "Horizontal, reversed"
 msgstr ""
 
-#: assets/js/style-ext-editor.js:554 assets/js/style-ext-editor.js:557
+#: assets/js/style-ext-editor.js:619
+msgid "On desktop, use the alignment settings of the Section panel above. Pick tablet or phone to change them for that screen."
+msgstr ""
+
+#: assets/js/style-ext-editor.js:620
+msgid "Vertical alignment on desktop is in the Column panel above."
+msgstr ""
+
+#: assets/js/style-ext-editor.js:622 assets/js/style-ext-editor.js:625
 msgid "Wrap"
 msgstr ""
 
-#: assets/js/style-ext-editor.js:556
+#: assets/js/style-ext-editor.js:624
 msgid "No wrap"
 msgstr ""
 
-#: assets/js/style-ext-editor.js:562
+#: assets/js/style-ext-editor.js:630
 msgid "Places the blocks inside this column."
 msgstr ""
 
-#: assets/js/style-ext-editor.js:563
+#: assets/js/style-ext-editor.js:631
 msgid "Places the columns inside this section."
 msgstr ""
 
-#: assets/js/style-ext-editor.js:568
+#: assets/js/style-ext-editor.js:636
 msgid "Size (minimum width and height)"
 msgstr ""
 
-#: assets/js/style-ext-editor.js:571
+#: assets/js/style-ext-editor.js:639
 msgid "Minimum width"
 msgstr ""
 
-#: assets/js/style-ext-editor.js:575
+#: assets/js/style-ext-editor.js:643
 msgid "Minimum height"
 msgstr ""
 
-#: assets/js/style-ext-editor.js:578
+#: assets/js/style-ext-editor.js:646
 msgid "Empty means no minimum. Use vh for a share of the screen height."
 msgstr ""
 
-#: assets/js/style-ext-editor.js:583
+#: assets/js/style-ext-editor.js:651
 msgid "Structure (all column layouts)"
 msgstr ""
 
-#: assets/js/style-ext-editor.js:590
+#: assets/js/style-ext-editor.js:658
 msgid "Equal columns (up to 10)"
 msgstr ""
 
-#: assets/js/style-ext-editor.js:604
+#: assets/js/style-ext-editor.js:672
 msgid "Blocks inside the columns are kept. When there are fewer columns, the extra blocks move to the last column."
 msgstr ""
 
-#: assets/js/style-ext-editor.js:610
+#: assets/js/style-ext-editor.js:678
 msgid "Structure (flexbox and grid layouts)"
 msgstr ""
 
-#: assets/js/style-ext-editor.js:623
+#: assets/js/style-ext-editor.js:691
 msgid "Grid rows"
 msgstr ""
 
-#: assets/js/style-ext-editor.js:624
+#: assets/js/style-ext-editor.js:692
 msgid "Rows of equal height. Empty: rows as tall as their content."
 msgstr ""
 
-#: assets/js/style-ext-editor.js:635
+#: assets/js/style-ext-editor.js:703
 msgid "Flexbox layouts add a container for each column. Grid layouts set the columns and rows and add a container for each cell. Blocks already inside are kept."
 msgstr ""
 
-#: assets/js/style-ext-editor.js:642
+#: assets/js/style-ext-editor.js:710
 msgid "Which layout would you like to use?"
 msgstr ""
 
@@ -9068,137 +9076,137 @@ msgstr ""
 msgid "%1$d of %2$d"
 msgstr ""
 
-#: includes/class-babl-admin.php:66 includes/class-babl-admin.php:77 includes/class-babl-admin.php:203
+#: includes/class-babl-admin.php:67 includes/class-babl-admin.php:78 includes/class-babl-admin.php:215
 msgid "Bright Addons Blocks"
 msgstr ""
 
-#: includes/class-babl-admin.php:67
+#: includes/class-babl-admin.php:68
 msgid "Bright Blocks"
 msgstr ""
 
-#: includes/class-babl-admin.php:78 includes/class-babl-admin.php:229
+#: includes/class-babl-admin.php:79 includes/class-babl-admin.php:241
 msgid "Blocks"
 msgstr ""
 
-#: includes/class-babl-admin.php:145
+#: includes/class-babl-admin.php:157
 msgid "Get Pro"
 msgstr ""
 
-#: includes/class-babl-admin.php:161
+#: includes/class-babl-admin.php:173
 msgid "Docs"
 msgstr ""
 
-#: includes/class-babl-admin.php:162
+#: includes/class-babl-admin.php:174
 msgid "Support"
 msgstr ""
 
-#: includes/class-babl-admin.php:207 includes/class-babl-plugin.php:259
+#: includes/class-babl-admin.php:219 includes/class-babl-plugin.php:259
 msgid "Bright Addons"
 msgstr ""
 
-#: includes/class-babl-admin.php:208
+#: includes/class-babl-admin.php:220
 msgid "Blocks Library"
 msgstr ""
 
 #. translators: 1: number of active blocks, 2: total number of blocks.
-#: includes/class-babl-admin.php:213
+#: includes/class-babl-admin.php:225
 #, php-format
 msgid "%1$d of %2$d blocks are switched on. Switch off the ones you do not use and they will not load at all."
 msgstr ""
 
-#: includes/class-babl-admin.php:221
+#: includes/class-babl-admin.php:233
 msgid "Header & Footer Builder"
 msgstr ""
 
-#: includes/class-babl-admin.php:222
+#: includes/class-babl-admin.php:234
 msgid "Design your site header and footer with blocks and choose the pages they show on."
 msgstr ""
 
-#: includes/class-babl-admin.php:231
+#: includes/class-babl-admin.php:243
 msgid "Switch all on"
 msgstr ""
 
-#: includes/class-babl-admin.php:232
+#: includes/class-babl-admin.php:244
 msgid "Switch all off"
 msgstr ""
 
-#: includes/class-babl-admin.php:248
+#: includes/class-babl-admin.php:260
 msgid "Pro"
 msgstr ""
 
-#: includes/class-babl-admin.php:256
+#: includes/class-babl-admin.php:268
 msgid "Save changes"
 msgstr ""
 
-#: includes/class-babl-admin.php:262 includes/class-babl-admin.php:277
+#: includes/class-babl-admin.php:274 includes/class-babl-admin.php:289
 msgid "Bright Addons Pro"
 msgstr ""
 
-#: includes/class-babl-admin.php:263
+#: includes/class-babl-admin.php:275
 msgid "Pro is active"
 msgstr ""
 
 #. translators: %d: number of Pro blocks.
-#: includes/class-babl-admin.php:268
+#: includes/class-babl-admin.php:280
 #, php-format
 msgid "%d Pro block is listed above with a Pro label, next to the free blocks."
 msgid_plural "%d Pro blocks are listed above with a Pro label, next to the free blocks."
 msgstr[0] ""
 msgstr[1] ""
 
-#: includes/class-babl-admin.php:273
+#: includes/class-babl-admin.php:285
 msgid "Find them in the block inserter under \"Bright Addons Pro\"."
 msgstr ""
 
-#: includes/class-babl-admin.php:278
+#: includes/class-babl-admin.php:290
 msgid "Want more? Go Pro"
 msgstr ""
 
-#: includes/class-babl-admin.php:279
+#: includes/class-babl-admin.php:291
 msgid "One licence for everything Bright Addons makes, including every free block and widget."
 msgstr ""
 
-#: includes/class-babl-admin.php:281
+#: includes/class-babl-admin.php:293
 msgid "35 Pro blocks: animated headlines, image hotspots, charts, popups, galleries, sliders and more"
 msgstr ""
 
-#: includes/class-babl-admin.php:282
+#: includes/class-babl-admin.php:294
 msgid "80 premium Elementor widgets and 10 extensions"
 msgstr ""
 
-#: includes/class-babl-admin.php:283
+#: includes/class-babl-admin.php:295
 msgid "Popup Builder and a full Theme Builder for Elementor"
 msgstr ""
 
-#: includes/class-babl-admin.php:284
+#: includes/class-babl-admin.php:296
 msgid "Priority email support"
 msgstr ""
 
-#: includes/class-babl-admin.php:287
+#: includes/class-babl-admin.php:299
 msgid "See Pro plans"
 msgstr ""
 
-#: includes/class-babl-admin.php:289
+#: includes/class-babl-admin.php:301
 msgid "This free plugin is complete on its own and never needs Pro."
 msgstr ""
 
-#: includes/class-babl-admin.php:293
+#: includes/class-babl-admin.php:305
 msgid "Help and feedback"
 msgstr ""
 
-#: includes/class-babl-admin.php:294
+#: includes/class-babl-admin.php:306
 msgid "Questions, ideas for new blocks or found a bug? We read every message."
 msgstr ""
 
-#: includes/class-babl-admin.php:296
+#: includes/class-babl-admin.php:308
 msgid "Documentation"
 msgstr ""
 
-#: includes/class-babl-admin.php:298
+#: includes/class-babl-admin.php:310
 msgid "Support forum"
 msgstr ""
 
-#: includes/class-babl-admin.php:300 includes/class-babl-review-notice.php:122
+#: includes/class-babl-admin.php:312 includes/class-babl-review-notice.php:122
 msgid "Leave a review"
 msgstr ""
 

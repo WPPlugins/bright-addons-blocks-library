@@ -4,7 +4,7 @@ Tags: blocks, gutenberg blocks, block editor, page builder, animation
 Requires at least: 6.5
 Tested up to: 7.1
 Requires PHP: 7.4
-Stable tag: 1.8.0
+Stable tag: 1.9.0
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -234,6 +234,11 @@ All JavaScript and CSS in the plugin is the original, human-readable source. The
 
 == Changelog ==
 
+= 1.9.0 =
+* New: a font size for each text item of a block (for example pre-title, title, text and button of the Hero Slider, or badge, title, price and features of the Pricing Table), for desktop, tablet and phone. It replaces the general text and heading sizes, which still work on pages that use them.
+* Improved: no duplicate options. Margin and padding show only when the block does not have its own, and the Section and Column alignment options do not repeat the block's own alignment settings on desktop.
+* New: colored menu icon for Bright Blocks.
+
 = 1.8.0 =
 * New: text size and heading size for every block, with a value for desktop, tablet and phone.
 * New: margin and padding for every block, with a value for desktop, tablet and phone.
@@ -318,6 +323,9 @@ All JavaScript and CSS in the plugin is the original, human-readable source. The
 * First release with 25 blocks.
 
 == Upgrade Notice ==
+
+= 1.9.0 =
+A font size for each text item of every block, and no duplicate spacing or alignment options.
 
 = 1.8.0 =
 Responsive text size, margin and padding for every block, Section and Container layouts like Elementor, and many new Hero Slider options.

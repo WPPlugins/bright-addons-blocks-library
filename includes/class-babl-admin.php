@@ -51,6 +51,7 @@ final class BABL_Admin {
 		add_action( 'admin_menu', array( $this, 'menu' ), 9 );
 		add_action( 'admin_init', array( $this, 'register_setting' ) );
 		add_action( 'admin_enqueue_scripts', array( $this, 'assets' ) );
+		add_action( 'admin_enqueue_scripts', array( __CLASS__, 'menu_icon_style' ) );
 		add_filter( 'plugin_action_links_' . plugin_basename( BABL_FILE ), array( $this, 'action_links' ) );
 		add_filter( 'plugin_row_meta', array( $this, 'row_meta' ), 10, 2 );
 	}
@@ -61,7 +62,7 @@ final class BABL_Admin {
 	 * @return void
 	 */
 	public function menu() {
-		$icon = 'data:image/svg+xml;base64,' . base64_encode( '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 20 20"><path fill="#a7aaad" d="M6 2.5a1.5 1.5 0 0 1 1.5 1.5v4.05A5 5 0 1 1 4.5 12.5V4A1.5 1.5 0 0 1 6 2.5Zm3.5 7.5a2.5 2.5 0 1 0 0 5 2.5 2.5 0 0 0 0-5Zm6.2-8 .55 1.45L17.7 4l-1.45.55-.55 1.45-.55-1.45L13.7 4l1.45-.55Z"/></svg>' ); // phpcs:ignore WordPress.PHP.DiscouragedPHPFunctions.obfuscation_base64_encode -- data URI for the menu icon.
+		$icon = BABL_URL . 'assets/images/menu-icon.png';
 		add_menu_page(
 			__( 'Bright Addons Blocks', 'bright-addons-blocks-library' ),
 			__( 'Bright Blocks', 'bright-addons-blocks-library' ),
@@ -134,6 +135,17 @@ final class BABL_Admin {
 	}
 
 	/**
+	 * Size of the colored menu icon (on every admin screen, where the menu shows).
+	 *
+	 * @return void
+	 */
+	public static function menu_icon_style() {
+		wp_register_style( 'babl-menu-icon', false, array(), BABL_VERSION );
+		wp_enqueue_style( 'babl-menu-icon' );
+		wp_add_inline_style( 'babl-menu-icon', '#adminmenu #toplevel_page_bright-addons-blocks div.wp-menu-image img{width:20px;height:20px;padding:7px 0 0;opacity:1;border-radius:5px}#adminmenu #toplevel_page_bright-addons-blocks:not(.current):not(:hover) div.wp-menu-image img{opacity:.9}' );
+	}
+
+	/**
 	 * "Settings" link on the Plugins screen.
 	 *
 	 * @param array $links Links.
@@ -197,7 +209,7 @@ final class BABL_Admin {
 		);
 		$pro_active = defined( 'BAPRO_VERSION' );
 		$pro_count  = count( wp_list_filter( $blocks, array( 'pro' => true ) ) );
-		$active = count( $blocks ) - count( array_intersect( $disabled, array_keys( $blocks ) ) );
+		$active     = count( $blocks ) - count( array_intersect( $disabled, array_keys( $blocks ) ) );
 		?>
 		<div class="wrap babl-admin">
 			<h1 class="screen-reader-text"><?php esc_html_e( 'Bright Addons Blocks', 'bright-addons-blocks-library' ); ?></h1>

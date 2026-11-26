@@ -95,6 +95,30 @@ final class BABL_Style_Ext {
 			true
 		);
 		wp_set_script_translations( 'babl-style-ext-editor', 'bright-addons-blocks-library', BABL_PATH . 'languages' );
+		wp_add_inline_script( 'babl-style-ext-editor', 'window.bablStyleItems = ' . wp_json_encode( self::items() ) . ';', 'before' );
+	}
+
+	/**
+	 * Text items of every block for the "Font sizes" panel (block name => list of class and label).
+	 * Plugins with more blocks add theirs with the babl_style_items filter.
+	 *
+	 * @return array
+	 */
+	public static function items() {
+		$file  = BABL_PATH . 'assets/js/style-items.json';
+		$items = is_readable( $file ) ? wp_json_file_decode( $file, array( 'associative' => true ) ) : array();
+		$items = apply_filters( 'babl_style_items', is_array( $items ) ? $items : array() );
+		return is_array( $items ) ? $items : array();
+	}
+
+	/**
+	 * Whether a text item class is safe to use in a selector.
+	 *
+	 * @param mixed $cls Class.
+	 * @return bool
+	 */
+	public static function item_class( $cls ) {
+		return is_string( $cls ) && (bool) preg_match( '/^[a-z][a-z0-9-]{0,40}__[a-z0-9-]{1,40}$/', $cls );
 	}
 
 	/**
@@ -177,6 +201,15 @@ final class BABL_Style_Ext {
 			$hs = self::length( self::at( $s, 'hs', $device ) );
 			if ( '' !== $hs ) {
 				$add( $sel( $heads ), 'font-size:' . $hs );
+			}
+			// Font size of each text item of the block.
+			if ( isset( $s['ty'] ) && is_array( $s['ty'] ) ) {
+				foreach ( array_slice( $s['ty'], 0, 20, true ) as $cls => $sizes ) {
+					$size = is_array( $sizes ) && isset( $sizes[ $device ] ) ? self::length( $sizes[ $device ] ) : '';
+					if ( '' !== $size && self::item_class( $cls ) ) {
+						$add( $sel( ' .' . $cls ), 'font-size:' . $size );
+					}
+				}
 			}
 			$boxes = array(
 				'mg' => 'margin',

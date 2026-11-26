@@ -111,6 +111,14 @@
 			if ( hs ) {
 				add( sel( heads ), 'font-size:' + hs );
 			}
+			if ( s && s.ty && 'object' === typeof s.ty ) {
+				Object.keys( s.ty ).slice( 0, 20 ).forEach( function ( cls ) {
+					var size = s.ty[ cls ] && 'object' === typeof s.ty[ cls ] ? length( s.ty[ cls ][ d ] ) : '';
+					if ( size && /^[a-z][a-z0-9-]{0,40}__[a-z0-9-]{1,40}$/.test( cls ) ) {
+						add( sel( [ ' .' + cls ] ), 'font-size:' + size );
+					}
+				} );
+			}
 			[ [ 'mg', 'margin' ], [ 'pd', 'padding' ] ].forEach( function ( pair ) {
 				var box = at( s, pair[ 0 ], d );
 				var decl = '';
@@ -466,28 +474,85 @@
 			var tabs = el( DeviceTabs, { device: device, onChange: setDevice } );
 			var panels = [];
 
-			panels.push( el( C.PanelBody, { key: 'type', title: __( 'Text size', 'bright-addons-blocks-library' ) + ( hasAny( s, 'fs' ) || hasAny( s, 'hs' ) ? ' ●' : '' ), initialOpen: false },
-				tabs,
-				el( Length, { label: __( 'Text font size', 'bright-addons-blocks-library' ), value: value( 'fs' ), onChange: function ( v ) {
-					update( 'fs', v );
-				} } ),
-				el( 'div', { style: { height: '12px' } } ),
-				el( Length, { label: __( 'Heading and title font size', 'bright-addons-blocks-library' ), value: value( 'hs' ), onChange: function ( v ) {
+			var typeAttrs = ( wp.blocks.getBlockType( props.name ) || {} ).attributes || {};
+			var ownKeys = Object.keys( typeAttrs ).map( function ( k ) {
+				return k.toLowerCase();
+			} );
+			var hasOwn = function ( names ) {
+				return names.some( function ( n ) {
+					return ownKeys.indexOf( n.toLowerCase() ) !== -1;
+				} );
+			};
+			/* Text items of this block, without the ones the block already sizes itself. */
+			var items = ( ( window.bablStyleItems || {} )[ props.name ] || [] ).filter( function ( it ) {
+				var part = String( it.c ).split( '__' )[ 1 ] || '';
+				var camel = part.replace( /-([a-z0-9])/g, function ( m, c ) {
+					return c.toUpperCase();
+				} );
+				return ! hasOwn( [ camel + 'Size', camel + 'FontSize', camel + 'Fs' ] );
+			} );
+			function itemValue( cls ) {
+				return s.ty && s.ty[ cls ] && undefined !== s.ty[ cls ][ device ] ? s.ty[ cls ][ device ] : '';
+			}
+			function itemUpdate( cls, v ) {
+				var ty = Object.assign( {}, s.ty || {} );
+				var one = Object.assign( {}, ty[ cls ] || {} );
+				if ( v ) {
+					one[ device ] = v;
+				} else {
+					delete one[ device ];
+				}
+				if ( Object.keys( one ).length ) {
+					ty[ cls ] = one;
+				} else {
+					delete ty[ cls ];
+				}
+				var next = Object.assign( {}, props.attributes[ ATTR ] || {} );
+				if ( Object.keys( ty ).length ) {
+					next.ty = ty;
+				} else {
+					delete next.ty;
+				}
+				var patch = {};
+				patch[ ATTR ] = next;
+				props.setAttributes( patch );
+			}
+			var sizeRows = [ el( Length, { key: 'fs', label: __( 'All text in the block', 'bright-addons-blocks-library' ), value: value( 'fs' ), onChange: function ( v ) {
+				update( 'fs', v );
+			} } ) ];
+			if ( ! items.length && ! hasOwn( [ 'titleSize', 'headingSize' ] ) ) {
+				sizeRows.push( el( 'div', { key: 'gap-hs', style: { height: '12px' } } ) );
+				sizeRows.push( el( Length, { key: 'hs', label: __( 'Headings and titles', 'bright-addons-blocks-library' ), value: value( 'hs' ), onChange: function ( v ) {
 					update( 'hs', v );
-				} } ),
+				} } ) );
+			}
+			items.forEach( function ( it ) {
+				sizeRows.push( el( 'div', { key: 'gap-' + it.c, style: { height: '12px' } } ) );
+				sizeRows.push( el( Length, { key: it.c, label: it.l, value: itemValue( it.c ), onChange: function ( v ) {
+					itemUpdate( it.c, v );
+				} } ) );
+			} );
+			panels.push( el( C.PanelBody, { key: 'type', title: __( 'Font sizes', 'bright-addons-blocks-library' ) + ( hasAny( s, 'fs' ) || hasAny( s, 'hs' ) || ( s.ty && Object.keys( s.ty ).length ) ? ' ●' : '' ), initialOpen: false },
+				tabs,
+				sizeRows,
 				el( 'p', { className: 'components-base-control__help' }, __( 'Empty means the size of the block style. A smaller screen uses the larger screen value until you set its own.', 'bright-addons-blocks-library' ) )
 			) );
 
-			panels.push( el( C.PanelBody, { key: 'space', title: __( 'Margin and padding', 'bright-addons-blocks-library' ) + ( hasAny( s, 'mg' ) || hasAny( s, 'pd' ) ? ' ●' : '' ), initialOpen: false },
-				tabs,
-				el( Box, { label: __( 'Margin', 'bright-addons-blocks-library' ), negative: true, value: value( 'mg' ), onChange: function ( v ) {
-					update( 'mg', v );
-				} } ),
-				el( 'div', { style: { height: '12px' } } ),
-				el( Box, { label: __( 'Padding', 'bright-addons-blocks-library' ), value: value( 'pd' ), onChange: function ( v ) {
-					update( 'pd', v );
-				} } )
-			) );
+			/* Margin and padding, only the ones the block does not have already. */
+			var ownMargin = hasOwn( [ 'margin' ] );
+			var ownPadding = hasOwn( [ 'padding' ] );
+			if ( ! ownMargin || ! ownPadding ) {
+				panels.push( el( C.PanelBody, { key: 'space', title: ( ownPadding ? __( 'Margin', 'bright-addons-blocks-library' ) : ( ownMargin ? __( 'Padding', 'bright-addons-blocks-library' ) : __( 'Margin and padding', 'bright-addons-blocks-library' ) ) ) + ( hasAny( s, 'mg' ) || hasAny( s, 'pd' ) ? ' ●' : '' ), initialOpen: false },
+					tabs,
+					ownMargin ? null : el( Box, { label: __( 'Margin', 'bright-addons-blocks-library' ), negative: true, value: value( 'mg' ), onChange: function ( v ) {
+						update( 'mg', v );
+					} } ),
+					ownMargin || ownPadding ? null : el( 'div', { style: { height: '12px' } } ),
+					ownPadding ? null : el( Box, { label: __( 'Padding', 'bright-addons-blocks-library' ), value: value( 'pd' ), onChange: function ( v ) {
+						update( 'pd', v );
+					} } )
+				) );
+			}
 
 			if ( 'bright-addons/dual-button' === props.name ) {
 				var full = value( 'bf' );
@@ -550,8 +615,11 @@
 					], onChange: function ( v ) {
 						flexUpdate( 'dir', v );
 					}, __next40pxDefaultSize: true } ) : null,
-					row ? [ jc, ai ] : [ ai, jc ],
-					el( C.SelectControl, { label: __( 'Wrap', 'bright-addons-blocks-library' ), value: flexValue( 'wrap' ), options: [
+					/* The block's own settings already align the content on desktop: those fields show here only for tablet and phone. */
+					! isColumn && 'd' === device ? el( 'p', { className: 'components-base-control__help' }, __( 'On desktop, use the alignment settings of the Section panel above. Pick tablet or phone to change them for that screen.', 'bright-addons-blocks-library' ) ) : (
+						row ? [ jc, ai ] : [ ai, isColumn && 'd' === device ? el( 'p', { key: 'own', className: 'components-base-control__help' }, __( 'Vertical alignment on desktop is in the Column panel above.', 'bright-addons-blocks-library' ) ) : jc ]
+					),
+					! isColumn && 'd' === device ? null : el( C.SelectControl, { label: __( 'Wrap', 'bright-addons-blocks-library' ), value: flexValue( 'wrap' ), options: [
 						{ value: '', label: __( 'Default', 'bright-addons-blocks-library' ) },
 						{ value: 'nowrap', label: __( 'No wrap', 'bright-addons-blocks-library' ) },
 						{ value: 'wrap', label: __( 'Wrap', 'bright-addons-blocks-library' ) },
