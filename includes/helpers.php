@@ -111,7 +111,50 @@ function babl_wrapper( $classes, $vars = array(), $extra = array() ) {
 	if ( $style ) {
 		$args['style'] = $style;
 	}
-	return get_block_wrapper_attributes( array_merge( $args, $extra ) );
+	return babl_kses_safe_attributes( get_block_wrapper_attributes( array_merge( $args, $extra ) ) );
+}
+
+/**
+ * Keeps an escaped attribute string intact when it is printed through wp_kses_data().
+ *
+ * Newer versions of wp_kses() read the text with the HTML API and print a quote character
+ * where the text has the entity &quot;. A value such as data-settings="{&quot;a&quot;:1}"
+ * would then end at the first quote. Values with &quot; are therefore written between
+ * single quotes with plain double quotes inside, which both the old and the new wp_kses()
+ * leave as they are. JSON values are written without single quotes for this.
+ *
+ * @param string $html Attribute string from get_block_wrapper_attributes() (escaped, double quoted).
+ * @return string Escaped attribute string.
+ */
+function babl_kses_safe_attributes( $html ) {
+	if ( ! is_string( $html ) || false === strpos( $html, '&quot;' ) ) {
+		return (string) $html;
+	}
+	$out = preg_replace_callback(
+		'/([^\s="\']+)="([^"]*)"/',
+		static function ( $m ) {
+			$value = $m[2];
+			if ( false === strpos( $value, '&quot;' ) ) {
+				return $m[0];
+			}
+			if ( false !== strpos( $value, '&#039;' ) ) {
+				$raw  = html_entity_decode( $value, ENT_QUOTES | ENT_HTML5, 'UTF-8' );
+				$data = json_decode( $raw );
+				if ( null === $data && 'null' !== trim( $raw ) ) {
+					// Plain text with both quote kinds (a label): a typographic apostrophe keeps it readable.
+					$value = str_replace( '&#039;', "\u{2019}", $value );
+				} else {
+					$value = esc_attr( (string) wp_json_encode( $data, JSON_HEX_APOS ) );
+				}
+				if ( false !== strpos( $value, '&#039;' ) ) {
+					return $m[0];
+				}
+			}
+			return $m[1] . "='" . str_replace( '&quot;', '"', $value ) . "'";
+		},
+		$html
+	);
+	return is_string( $out ) ? $out : $html;
 }
 
 /**

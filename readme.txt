@@ -4,7 +4,7 @@ Tags: blocks, gutenberg blocks, block editor, page builder, animation
 Requires at least: 6.5
 Tested up to: 7.1
 Requires PHP: 7.4
-Stable tag: 1.9.1
+Stable tag: 1.9.2
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -234,6 +234,9 @@ All JavaScript and CSS in the plugin is the original, human-readable source. The
 
 == Changelog ==
 
+= 1.9.2 =
+* Fix: blocks that keep their settings in the page (sliders, counters, countdowns, tabs, forms and others) keep working with the new wp_kses() of WordPress 7.2, and on older WordPress versions as before.
+
 = 1.9.1 =
 * New: page templates in Page Attributes > Template, like Elementor's: Block Canvas (only your content, no header, footer or sidebar) and Block Full Width (the site header and footer, content across the full width). When the theme has no templates of its own, Theme is added too, so the list shows Default template, Block Canvas, Block Full Width and Theme. Works with block themes and classic themes, for pages and posts.
 * Improved: Form blocks save every submission automatically (on by default), and the screen is now called Form Submissions (Bright Blocks > Form Submissions).
@@ -327,6 +330,9 @@ All JavaScript and CSS in the plugin is the original, human-readable source. The
 * First release with 25 blocks.
 
 == Upgrade Notice ==
+
+= 1.9.2 =
+Ready for WordPress 7.2: blocks keep their settings intact with its new wp_kses().
 
 = 1.9.0 =
 A font size for each text item of every block, and no duplicate spacing or alignment options.
