@@ -4,7 +4,7 @@ Tags: blocks, gutenberg blocks, block editor, page builder, animation
 Requires at least: 6.5
 Tested up to: 7.1
 Requires PHP: 7.4
-Stable tag: 1.9.0
+Stable tag: 1.9.1
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -233,6 +233,10 @@ All JavaScript and CSS in the plugin is the original, human-readable source. The
 10. Nav Menu with a full-width mega menu designed with blocks.
 
 == Changelog ==
+
+= 1.9.1 =
+* New: page templates in Page Attributes > Template, like Elementor's: Block Canvas (only your content, no header, footer or sidebar) and Block Full Width (the site header and footer, content across the full width). When the theme has no templates of its own, Theme is added too, so the list shows Default template, Block Canvas, Block Full Width and Theme. Works with block themes and classic themes, for pages and posts.
+* Improved: Form blocks save every submission automatically (on by default), and the screen is now called Form Submissions (Bright Blocks > Form Submissions).
 
 = 1.9.0 =
 * New: a font size for each text item of a block (for example pre-title, title, text and button of the Hero Slider, or badge, title, price and features of the Pricing Table), for desktop, tablet and phone. It replaces the general text and heading sizes, which still work on pages that use them.

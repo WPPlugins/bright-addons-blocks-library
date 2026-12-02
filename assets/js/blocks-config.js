@@ -16784,7 +16784,7 @@
 							"key": "formName",
 							"type": "text",
 							"label": __( "Form name", 'bright-addons-blocks-library' ),
-							"help": __( "Shown in the email subject and in Bright Blocks → Form entries.", 'bright-addons-blocks-library' )
+							"help": __( "Shown in the email subject and in Bright Blocks → Form Submissions.", 'bright-addons-blocks-library' )
 						},
 						{
 							"key": "proNote",
@@ -16892,8 +16892,8 @@
 						{
 							"key": "saveEntries",
 							"type": "toggle",
-							"label": __( "Save entries in the dashboard", 'bright-addons-blocks-library' ),
-							"help": __( "See them under Bright Blocks → Form entries.", 'bright-addons-blocks-library' )
+							"label": __( "Save submissions in the dashboard (on by default)", 'bright-addons-blocks-library' ),
+							"help": __( "Every submission is saved automatically under Bright Blocks → Form Submissions.", 'bright-addons-blocks-library' )
 						},
 						{
 							"key": "mailNote",
